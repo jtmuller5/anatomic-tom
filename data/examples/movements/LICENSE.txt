@@ -1,0 +1,5 @@
+The movements in this folder (GLB, JSON and BVH) are by Joe Muller, part of anatomic-tom, under CC BY 4.0:
+https://creativecommons.org/licenses/by/4.0/
+
+The bone lengths come from BodyParts3D, © The Database Center for Life Science licensed under CC Attribution
+4.0 International, changed. Credit both. A BVH file has no place for a licence, so keep this file with it.

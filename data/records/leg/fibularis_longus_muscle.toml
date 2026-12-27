@@ -1,0 +1,56 @@
+search = ["Peronaeus longus", "Peronseus longus", "Peroneus longus"]
+refs = ["uw:peroneus-longus", "loyola:perl"]
+training_areas = []
+
+[nerve]
+text = "Superficial peroneal nerve (L5, S1, S2); now and then also from the common or deep peroneal nerve"
+src = "uw:peroneus-longus#nerve"
+
+[[origin]]
+bone = "fibula"
+landmark = "lateral surface"
+text = "Outer face of the outer leg bone: its head and most of its upper part (two thirds)."
+src = "gray:486:36211"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The partitions in front and behind."
+src = "gray:486:36211"
+
+[[origin]]
+bone = "fascia"
+landmark = "deep fascia"
+text = "The deep fascia."
+src = "gray:486:36211"
+
+[[insertion]]
+bone = "metatarsal_1"
+landmark = "base of the first metatarsal"
+text = "Crosses the sole to reach the big toe's long bone at its base, on the outer side."
+src = "gray:486:36211"
+
+[[insertion]]
+bone = "medial_cuneiform"
+landmark = "first cuneiform"
+text = "Outer side of the inner wedge bone."
+src = "gray:486:36211"
+
+[[action]]
+joint = "subtalar"
+movement = "eversion"
+src = "uw:peroneus-longus#action"
+
+[[action]]
+joint = "ankle"
+movement = "plantarflexion"
+src = "uw:peroneus-longus#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["fibula"]
+action = ["plantarflexion"]
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+not_claimed = { fibula = "this sentence is about small foot muscles that lie near the tendon sheath", metatarsals = "said of the small muscles of the foot, not this one" }

@@ -1,0 +1,76 @@
+search = ["Flexor digitorum longus"]
+refs = ["uw:flexor-digitorum-longus", "loyola:fdl"]
+training_areas = []
+
+[nerve]
+text = "Tibial nerve (S2, S3)"
+src = "uw:flexor-digitorum-longus#nerve"
+
+[[origin]]
+bone = "tibia"
+landmark = "posterior surface of tibia"
+text = "Back of the shin bone from below the slanting line to a few centimetres above its lower end."
+src = "gray:485:36139"
+
+[[origin]]
+bone = "fascia"
+landmark = "Tibialis posterior"
+text = "The fascia over tibialis posterior."
+src = "gray:485:36139"
+
+[[origin]]
+bone = "fibula"
+landmark = "fibula"
+text = "Also from the outer leg bone by a broad thin tendon sheet."
+src = "loyola:fdl#origin"
+
+[[insertion]]
+bone = "foot_distal_phalanx_2"
+landmark = "bases of the last phalanges"
+text = "By one of four tendons to the base of the end bone of toes two to five."
+src = "gray:485:36139"
+
+[[insertion]]
+bone = "foot_distal_phalanx_3"
+landmark = "bases of the last phalanges"
+text = "By one of four tendons to the base of the end bone of toes two to five."
+src = "gray:485:36139"
+
+[[insertion]]
+bone = "foot_distal_phalanx_4"
+landmark = "bases of the last phalanges"
+text = "By one of four tendons to the base of the end bone of toes two to five."
+src = "gray:485:36139"
+
+[[insertion]]
+bone = "foot_distal_phalanx_5"
+landmark = "bases of the last phalanges"
+text = "By one of four tendons to the base of the end bone of toes two to five."
+src = "gray:485:36139"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "flexion"
+src = "uw:flexor-digitorum-longus#action"
+
+[[action]]
+joint = "ankle"
+movement = "plantarflexion"
+role = "synergist"
+src = "uw:flexor-digitorum-longus#action"
+role_src = "gray:486:36190"
+
+[[action]]
+joint = "subtalar"
+movement = "inversion"
+src = "openstax:m46482:fs-id2980597"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+src = "gray:486:36190"
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["tibia"]
+action = ["flexion", "inversion", "plantarflexion"]

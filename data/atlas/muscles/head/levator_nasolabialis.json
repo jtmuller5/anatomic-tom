@@ -1,0 +1,118 @@
+{
+ "id": "levator_nasolabialis",
+ "name": {
+  "value": "Levator nasolabialis",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Levator nasolabialis",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p383_l29750"
+   },
+   "landmark": {
+    "value": "frontal process of the maxilla",
+    "source": "gray1918_p383_l29750"
+   },
+   "text": {
+    "value": "Upper part of the bar of the maxilla that runs up beside the nose.",
+    "source": "gray1918_p383_l29750"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "nasal_cartilage",
+    "source": "gray1918_p383_l29750"
+   },
+   "landmark": {
+    "value": "greater alar cartilage",
+    "source": "gray1918_p383_l29750"
+   },
+   "text": {
+    "value": "One slip: cartilage of the nostril wing.",
+    "source": "gray1918_p383_l29750"
+   }
+  },
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p383_l29750"
+   },
+   "landmark": {
+    "value": "skin of the nose",
+    "source": "gray1918_p383_l29750"
+   },
+   "text": {
+    "value": "The same slip also reaches the skin of the nose.",
+    "source": "gray1918_p383_l29750"
+   }
+  },
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p383_l29750"
+   },
+   "landmark": {
+    "value": "upper lip",
+    "source": "gray1918_p383_l29750"
+   },
+   "text": {
+    "value": "Other slip: outer part of the upper lip.",
+    "source": "gray1918_p383_l29750"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "nose",
+    "source": "gray1918_p383_l29776"
+   },
+   "movement": {
+    "value": "dilation",
+    "source": "gray1918_p383_l29776"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p383_l29776"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "loyola_llsa_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "loyola_llsa_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_llsa_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), buccal branch",
+  "source": "loyola_llsa_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

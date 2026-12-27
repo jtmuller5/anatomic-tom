@@ -1,0 +1,34 @@
+search = ["Rectus femoris"]
+part_label = "reflected"
+training_areas = ["quads", "hip_flexors"]
+training_areas_why = "Part of rectus femoris."
+
+[[origin]]
+bone = "ilium"
+landmark = "groove above the acetabulum"
+text = "Reflected head: a groove just above the hip socket."
+src = "gray:470:35095"
+bone_src = "loyola:recf#origin"
+
+[[insertion]]
+bone = "patella"
+landmark = "base of the patella"
+text = "Upper edge of the kneecap, as the middle of the quadriceps tendon."
+src = "gray:470:35095"
+
+[[insertion]]
+bone = "tibia"
+landmark = "tubercle of tibia"
+text = "Through the patellar ligament, to the bump at the top front of the shin bone."
+src = "loyola:recf#insertion"
+
+[[action]]
+joint = "knee"
+movement = "extension"
+src = "uw:rectus-femoris#action"
+
+[[action]]
+joint = "hip"
+movement = "flexion"
+role = "synergist"
+src = "gray:471:35163"

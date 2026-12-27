@@ -1,0 +1,58 @@
+search = ["Extensor pollicis longus", "Extensor secundi internodii pollicis"]
+refs = ["uw:extensor-pollicis-longus", "loyola:epl"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Posterior interosseous nerve (C7, C8), from the deep radial nerve"
+src = "uw:extensor-pollicis-longus#nerve"
+
+[[origin]]
+bone = "ulna"
+landmark = "dorsal surface"
+text = "Back of the ulna, its middle third, toward the outer side."
+src = "gray:455:34181"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "The neighbouring part of the forearm sheet."
+src = "gray:455:34181"
+landmark_note = "The scan breaks the word across two lines."
+
+[[insertion]]
+bone = "hand_distal_phalanx_1"
+landmark = "base of the last phalanx"
+text = "Base of the end bone of the thumb."
+src = "gray:455:34181"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "extension"
+src = "uw:extensor-pollicis-longus#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "extension"
+src = "loyola:epl#action"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "extension"
+src = "uw:extensor-pollicis-longus#action"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+role = "synergist"
+src = "gray:456:34215"
+
+[[action]]
+joint = "wrist"
+movement = "radial_deviation"
+role = "synergist"
+src = "gray:456:34215"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["radius", "ulna"]
+action = ["extension"]

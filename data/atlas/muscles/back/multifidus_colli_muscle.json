@@ -1,0 +1,92 @@
+{
+ "id": "multifidus_colli_muscle",
+ "name": {
+  "value": "Multifidus colli muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculus multifidus colli",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p400_l30835"
+   },
+   "landmark": {
+    "value": "articular processes",
+    "source": "gray1918_p400_l30835"
+   },
+   "text": {
+    "value": "Joint processes of the lowest four cervical vertebrae.",
+    "source": "gray1918_p400_l30835"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p400_l30835"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p400_l30835"
+   },
+   "text": {
+    "value": "Whole length of the spine of a vertebra two to four levels up, or of the next one for the deepest fibres.",
+    "source": "gray1918_p400_l30835"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_mult_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_mult_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_mult_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_mult_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "erectors"
+  ],
+  "source": "area_mapping_multifidus_colli_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

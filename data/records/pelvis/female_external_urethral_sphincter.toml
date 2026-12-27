@@ -1,0 +1,29 @@
+search = ["Sphincter urethra^ membranacea", "Sphincter urethrae membranaceae", "Constrictor urethra", "Transversus perinaei profundus", "external uretral sphincter"]
+refs = ["loyola:sphu"]
+training_areas = []
+
+[nerve]
+text = "Perineal branch of the pudendal nerve (S2, S3, S4)"
+src = "loyola:sphu#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "inferior ramus of the pubis"
+text = "Edge of the lower pubic ramus."
+src = "gray:431:32647"
+
+[[insertion]]
+bone = "muscle"
+landmark = "between the urethra and vagina"
+text = "Crosses in front of the urethra and blends with the other side between urethra and vagina."
+src = "gray:431:32647"
+
+[[action]]
+joint = "sphincter"
+movement = "constriction"
+src = "loyola:sphu#action"
+
+[[second]]
+src = "openstax:m46485:fs-id1990564"
+origin = ["pubis", "ischium"]
+action = ["constriction"]

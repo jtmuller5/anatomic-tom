@@ -1,0 +1,287 @@
+{
+ "id": "trapezius_muscle",
+ "name": {
+  "value": "Trapezius muscle",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Musculus trapezius",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p432_l32713"
+   },
+   "landmark": {
+    "value": "external occipital protuberance",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "External occipital protuberance.",
+    "source": "gray1918_p432_l32713"
+   }
+  },
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p432_l32713"
+   },
+   "landmark": {
+    "value": "superior nuchal line",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "Inner third of the superior nuchal line.",
+    "source": "gray1918_p432_l32713"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "uw_trapezius_origin"
+   },
+   "landmark": {
+    "value": "nuchal ligament",
+    "source": "uw_trapezius_origin"
+   },
+   "text": {
+    "value": "Nuchal ligament.",
+    "source": "uw_trapezius_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "gray1918_p432_l32713"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "Spinous process of C7.",
+    "source": "gray1918_p432_l32713"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "uw_trapezius_origin"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "uw_trapezius_origin"
+   },
+   "text": {
+    "value": "Spinous processes of T1 to T12.",
+    "source": "gray1918_p432_l32713"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p432_l32713"
+   },
+   "landmark": {
+    "value": "supraspinous ligament",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "The supraspinous ligament, from C7 down the thoracic spines.",
+    "source": "gray1918_p432_l32713"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "clavicle",
+    "source": "gray1918_p432_l32713"
+   },
+   "landmark": {
+    "value": "lateral third",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "Descending fibres: back border of the outer third of the clavicle.",
+    "source": "gray1918_p432_l32713"
+   }
+  },
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "uw_trapezius_insertion"
+   },
+   "landmark": {
+    "value": "acromion",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "Middle fibres: inner margin of the acromion.",
+    "source": "gray1918_p432_l32713"
+   }
+  },
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "uw_trapezius_insertion"
+   },
+   "landmark": {
+    "value": "spine of the scapula",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "Upper lip of the spine; the ascending fibres end on a small tubercle near its inner end.",
+    "source": "gray1918_p432_l32713"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_trapezius_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "uw_trapezius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_trapezius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_trapezius_action"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "uw_trapezius_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p435_l32860"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_trapezius_action"
+   },
+   "movement": {
+    "value": "upward_rotation",
+    "source": "uw_trapezius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_trapezius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_trap_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_trap_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_trap_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   },
+   "text": {
+    "value": "Both sides, shoulders fixed.",
+    "source": "gray1918_p435_l32860"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_trap_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_trap_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_trap_action"
+   },
+   "text": {
+    "value": "One side, shoulders fixed.",
+    "source": "loyola_trap_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   },
+   "text": {
+    "value": "One side, shoulders fixed.",
+    "source": "gray1918_p435_l32860"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Accessory nerve (CN XI) for movement, with branches from C3 and C4",
+  "source": "uw_trapezius_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "traps_upper",
+   "traps_mid"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

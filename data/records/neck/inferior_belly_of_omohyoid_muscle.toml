@@ -1,0 +1,37 @@
+search = ["Omohyoid"]
+training_areas = []
+
+[[origin]]
+bone = "scapula"
+landmark = "upper border of the scapula"
+text = "Top edge of the shoulder blade, sometimes also over its notch."
+src = "gray:394:30451"
+
+[[origin]]
+bone = "ligament"
+landmark = "superior transverse ligament"
+text = "The band across the scapular notch, at times."
+src = "gray:394:30451"
+bone_src = "gray:394:30451"
+
+[[insertion]]
+bone = "tendon"
+landmark = "intermediate tendon"
+text = "Becomes a tendon behind the sternocleidomastoid."
+src = "gray:394:30451"
+landmark_note = "Gray calls it the central tendon."
+
+[[action]]
+joint = "hyoid"
+movement = "depression"
+src = "gray:394:30479"
+
+[[action]]
+joint = "hyoid"
+movement = "retraction"
+src = "gray:394:30479"
+
+[[action]]
+joint = "larynx"
+movement = "depression"
+src = "gray:394:30479"

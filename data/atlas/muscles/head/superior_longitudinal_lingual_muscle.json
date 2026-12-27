@@ -1,0 +1,104 @@
+{
+ "id": "superior_longitudinal_lingual_muscle",
+ "name": {
+  "value": "Superior longitudinal lingual muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus longitudinalis superior linguae",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mucosa",
+    "source": "gray1918_p1130_l79541"
+   },
+   "landmark": {
+    "value": "fibrous layer close to the epiglottis",
+    "source": "gray1918_p1130_l79541"
+   },
+   "text": {
+    "value": "Fibrous layer under the lining, far back.",
+    "source": "gray1918_p1130_l79541"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p1130_l79541"
+   },
+   "landmark": {
+    "value": "median fibrous septum",
+    "source": "gray1918_p1130_l79541"
+   },
+   "text": {
+    "value": "The midline partition of the tongue.",
+    "source": "gray1918_p1130_l79541"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p1130_l79541"
+   },
+   "landmark": {
+    "value": "edges of the tongue",
+    "source": "gray1918_p1130_l79541"
+   },
+   "text": {
+    "value": "Runs forward to the rim of the tongue.",
+    "source": "gray1918_p1130_l79541"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "shape_change",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "wikipedia_superior_longitudinal_muscle_of_tongue_1222222715_infobox"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "wikipedia_superior_longitudinal_muscle_of_tongue_1222222715_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_superior_longitudinal_muscle_of_tongue_1222222715_infobox"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Hypoglossal nerve (XII)",
+  "source": "loyola_imot_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

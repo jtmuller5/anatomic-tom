@@ -1,0 +1,132 @@
+{
+ "id": "extensor_hallucis_longus",
+ "name": {
+  "value": "Extensor hallucis longus",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Extensor longus hallucis",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p481_l35837"
+   },
+   "landmark": {
+    "value": "anterior surface",
+    "source": "gray1918_p481_l35837"
+   },
+   "text": {
+    "value": "Middle half of the front of the outer leg bone.",
+    "source": "gray1918_p481_l35837"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p481_l35837"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p481_l35837"
+   },
+   "text": {
+    "value": "The sheet between the leg bones over the same length.",
+    "source": "gray1918_p481_l35837"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_1",
+    "source": "gray1918_p481_l35837"
+   },
+   "landmark": {
+    "value": "base of the distal phalanx",
+    "source": "gray1918_p481_l35837"
+   },
+   "text": {
+    "value": "Base of the end bone of the big toe, often with a slip to the first bone.",
+    "source": "gray1918_p481_l35837"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_foot",
+    "source": "uw_extensor_hallucis_longus_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_hallucis_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_hallucis_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_extensor_hallucis_longus_action"
+   },
+   "movement": {
+    "value": "dorsiflexion",
+    "source": "uw_extensor_hallucis_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_hallucis_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "loyola_exhl_action"
+   },
+   "movement": {
+    "value": "inversion",
+    "source": "loyola_exhl_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_exhl_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "gray1918_p482_l35934"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p482_l35934"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p482_l35934"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Deep peroneal nerve (L4, L5, S1)",
+  "source": "uw_extensor_hallucis_longus_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

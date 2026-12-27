@@ -1,0 +1,66 @@
+search = ["Flexor carpi radialis"]
+refs = ["uw:flexor-carpi-radialis", "loyola:fcr"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Median nerve (C6, C7)"
+src = "uw:flexor-carpi-radialis#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "medial epicondyle"
+text = "By the common flexor tendon at the inner elbow knob."
+src = "gray:446:33544"
+bone_src = "uw:flexor-carpi-radialis#origin"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The forearm fascia and partitions."
+src = "gray:446:33544"
+
+[[insertion]]
+bone = "metacarpal_2"
+landmark = "base of the second metacarpal"
+text = "Base of the index finger's hand bone."
+src = "gray:446:33544"
+
+[[insertion]]
+bone = "metacarpal_3"
+landmark = "base of the third metacarpal"
+text = "A slip to the base of the middle finger's hand bone."
+src = "gray:446:33544"
+
+[[insertion]]
+bone = "scaphoid"
+landmark = "scaphoid"
+text = "A slip to the boat-shaped wrist bone."
+src = "loyola:fcr#insertion"
+
+[[action]]
+joint = "wrist"
+movement = "flexion"
+src = "uw:flexor-carpi-radialis#action"
+
+[[action]]
+joint = "wrist"
+movement = "radial_deviation"
+src = "uw:flexor-carpi-radialis#action"
+
+[[action]]
+joint = "radioulnar"
+movement = "pronation"
+role = "synergist"
+src = "gray:450:33803"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+role = "synergist"
+src = "gray:450:33803"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["humerus"]
+action = ["flexion", "radial_deviation"]
+not_claimed = { lateral_flexion = "a tilt of the hand, which our list calls radial or ulnar deviation" }

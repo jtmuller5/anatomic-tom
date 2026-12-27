@@ -1,0 +1,132 @@
+{
+ "id": "platysma",
+ "name": {
+  "value": "Platysma",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Platysma",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p388_l30052"
+   },
+   "landmark": {
+    "value": "fascia over pectoralis major and deltoid",
+    "source": "gray1918_p388_l30052"
+   },
+   "text": {
+    "value": "Sheet covering the upper parts of the chest and shoulder muscles.",
+    "source": "gray1918_p388_l30052"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p388_l30052"
+   },
+   "landmark": {
+    "value": "below the oblique line",
+    "source": "gray1918_p388_l30052"
+   },
+   "text": {
+    "value": "Back fibres reach the lower jaw under its slanting ridge.",
+    "source": "gray1918_p388_l30052"
+   }
+  },
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p388_l30052"
+   },
+   "landmark": {
+    "value": "skin of the lower face",
+    "source": "gray1918_p388_l30052"
+   },
+   "text": {
+    "value": "Skin and the tissue under it, low on the face.",
+    "source": "gray1918_p388_l30052"
+   }
+  },
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p388_l30052"
+   },
+   "landmark": {
+    "value": "muscles about the mouth",
+    "source": "gray1918_p388_l30052"
+   },
+   "text": {
+    "value": "Blends with the muscles round the corner of the mouth.",
+    "source": "gray1918_p388_l30052"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p388_l30072"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p388_l30072"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p388_l30072"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p388_l30072"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p388_l30072"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p388_l30072"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p383_l29807"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p383_l29807"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p383_l29807"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), cervical branch",
+  "source": "loyola_plat_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

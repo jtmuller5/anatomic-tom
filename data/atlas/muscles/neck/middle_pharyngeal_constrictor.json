@@ -1,0 +1,104 @@
+{
+ "id": "middle_pharyngeal_constrictor",
+ "name": {
+  "value": "Middle pharyngeal constrictor",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Constrictor medius pharyngis",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p1143_l80390"
+   },
+   "landmark": {
+    "value": "greater cornu",
+    "source": "gray1918_p1143_l80390"
+   },
+   "text": {
+    "value": "Greater cornu of the hyoid, along all of its top edge.",
+    "source": "gray1918_p1143_l80390"
+   }
+  },
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p1143_l80390"
+   },
+   "landmark": {
+    "value": "lesser cornu",
+    "source": "gray1918_p1143_l80390"
+   },
+   "text": {
+    "value": "Lesser cornu of the hyoid.",
+    "source": "gray1918_p1143_l80390"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p1143_l80390"
+   },
+   "landmark": {
+    "value": "stylohyoid ligament",
+    "source": "gray1918_p1143_l80390"
+   },
+   "text": {
+    "value": "The stylohyoid ligament.",
+    "source": "gray1918_p1143_l80390"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p1143_l80390"
+   },
+   "landmark": {
+    "value": "posterior median raphe",
+    "source": "gray1918_p1143_l80390"
+   },
+   "text": {
+    "value": "Posterior median raphe of the pharynx.",
+    "source": "gray1918_p1143_l80390"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1143_l80440"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p1143_l80440"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1143_l80440"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Pharyngeal plexus (vagus, carrying cranial accessory fibres).",
+  "source": "loyola_mcon_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

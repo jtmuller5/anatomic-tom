@@ -1,0 +1,118 @@
+{
+ "id": "obturator_internus",
+ "name": {
+  "value": "Obturator internus",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Obturator internus",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p477_l35586"
+   },
+   "landmark": {
+    "value": "inferior ramus",
+    "source": "gray1918_p477_l35586"
+   },
+   "text": {
+    "value": "Inner face of the pelvic wall around the obturator foramen, including the lower ramus of the pubis.",
+    "source": "gray1918_p477_l35586"
+   }
+  },
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p477_l35586"
+   },
+   "landmark": {
+    "value": "inferior ramus",
+    "source": "gray1918_p477_l35586"
+   },
+   "text": {
+    "value": "Lower ramus of the ischium.",
+    "source": "gray1918_p477_l35586"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p477_l35586"
+   },
+   "landmark": {
+    "value": "obturator membrane",
+    "source": "gray1918_p477_l35586"
+   },
+   "text": {
+    "value": "Pelvic face of the obturator membrane, and a little from its fascia.",
+    "source": "gray1918_p477_l35586"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_obturator_internus_insertion"
+   },
+   "landmark": {
+    "value": "medial surface of the greater trochanter",
+    "source": "gray1918_p477_l35586"
+   },
+   "text": {
+    "value": "Inner face of the greater trochanter at its front, higher than the trochanteric fossa, together with the gemelli.",
+    "source": "gray1918_p477_l35586"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p478_l35674"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "loyola_obi_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "loyola_obi_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "loyola_obi_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Nerve to obturator internus (L5, S1)",
+  "source": "uw_obturator_internus_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

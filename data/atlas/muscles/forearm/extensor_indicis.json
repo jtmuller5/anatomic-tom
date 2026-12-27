@@ -1,0 +1,120 @@
+{
+ "id": "extensor_indicis",
+ "name": {
+  "value": "Extensor indicis",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Extensor indicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p456_l34198"
+   },
+   "landmark": {
+    "value": "dorsal surface",
+    "source": "gray1918_p456_l34198"
+   },
+   "text": {
+    "value": "Back of the ulna below extensor pollicis longus.",
+    "source": "gray1918_p456_l34198"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p456_l34198"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p456_l34198"
+   },
+   "text": {
+    "value": "The neighbouring part of the forearm sheet.",
+    "source": "gray1918_p456_l34198"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_2",
+    "source": "uw_extensor_indicis_insertion"
+   },
+   "landmark": {
+    "value": "extensor expansion",
+    "source": "uw_extensor_indicis_insertion"
+   },
+   "text": {
+    "value": "Joins the index finger tendon of extensor digitorum, on its ulnar side, and so reaches the sheet on the back of that finger.",
+    "source": "uw_extensor_indicis_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "loyola_exi_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_exi_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_exi_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "loyola_exi_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_exi_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_exi_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_extensor_indicis_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_indicis_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_extensor_indicis_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior interosseous nerve (C7, C8), from the deep radial nerve",
+  "source": "uw_extensor_indicis_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

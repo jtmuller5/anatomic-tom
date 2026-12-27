@@ -1,0 +1,92 @@
+{
+ "id": "pronator_quadratus",
+ "name": {
+  "value": "Pronator quadratus",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Pronator quadratus",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p449_l33725"
+   },
+   "landmark": {
+    "value": "pronator ridge",
+    "source": "gray1918_p449_l33725"
+   },
+   "text": {
+    "value": "A ridge low on the front of the ulna and the lowest quarter beside it.",
+    "source": "gray1918_p449_l33725"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p449_l33725"
+   },
+   "landmark": {
+    "value": "lateral border",
+    "source": "gray1918_p449_l33725"
+   },
+   "text": {
+    "value": "Lowest quarter of the front and outer edge of the radius, with deep fibres just above the notch for the ulna.",
+    "source": "gray1918_p449_l33725"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "radioulnar",
+    "source": "uw_pronator_quadratus_action"
+   },
+   "movement": {
+    "value": "pronation",
+    "source": "uw_pronator_quadratus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pronator_quadratus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "radioulnar",
+    "source": "uw_pronator_quadratus_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "uw_pronator_quadratus_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "uw_pronator_quadratus_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior interosseous nerve, from the median nerve (C8, T1)",
+  "source": "uw_pronator_quadratus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

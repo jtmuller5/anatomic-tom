@@ -1,0 +1,57 @@
+{
+ "id": "pyramidal_muscle_of_auricle",
+ "name": {
+  "value": "Pyramidal muscle of auricle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus pyramidalis auriculae",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "wikipedia_pyramidalis_1278363236_lead"
+   },
+   "landmark": {
+    "value": "muscle of tragus",
+    "source": "wikipedia_pyramidalis_1278363236_lead"
+   },
+   "text": {
+    "value": "Fibres carried on from the tragus muscle.",
+    "source": "wikipedia_pyramidalis_1278363236_lead"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "wikipedia_pyramidalis_1278363236_lead"
+   },
+   "landmark": {
+    "value": "spine of helix",
+    "source": "wikipedia_pyramidalis_1278363236_lead"
+   },
+   "text": {
+    "value": "Spine on the outer rim of the ear.",
+    "source": "wikipedia_pyramidalis_1278363236_lead"
+   }
+  }
+ ],
+ "actions": [],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

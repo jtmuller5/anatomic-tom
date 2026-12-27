@@ -1,0 +1,36 @@
+search = ["Constrictor"]
+refs = ["loyola:mcon"]
+training_areas = []
+
+[nerve]
+text = "Pharyngeal plexus (vagus, carrying cranial accessory fibres)."
+src = "loyola:mcon#nerve"
+
+[[origin]]
+bone = "hyoid"
+landmark = "greater cornu"
+text = "Greater cornu of the hyoid, along all of its top edge."
+src = "gray:1143:80390"
+
+[[origin]]
+bone = "hyoid"
+landmark = "lesser cornu"
+text = "Lesser cornu of the hyoid."
+src = "gray:1143:80390"
+
+[[origin]]
+bone = "ligament"
+landmark = "stylohyoid ligament"
+text = "The stylohyoid ligament."
+src = "gray:1143:80390"
+
+[[insertion]]
+bone = "raphe"
+landmark = "posterior median raphe"
+text = "Posterior median raphe of the pharynx."
+src = "gray:1143:80390"
+
+[[action]]
+joint = "pharynx"
+movement = "constriction"
+src = "gray:1143:80440"

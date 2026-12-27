@@ -1,0 +1,177 @@
+{
+ "mv_ander": {
+  "title": "Anderst et al. 2015; 29 adults, dynamic biplane radiography (PMID 25814180)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_aob": {
+  "title": "Dynamic in vivo atlantooccipital kinematics, 2024; 20 young adults, biplane radiography (PMID 39084063)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_cadsh": {
+  "title": "Kinematic analysis of scapulothoracic movements in the shoulder girdle: a whole cadaver study, JSES Int 2023; 14 cadaver shoulders",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_cdc": {
+  "title": "Soucie et al., Haemophilia 2011; CDC Joint Range of Motion Study page",
+  "licence": "US government work, public domain (CDC page)",
+  "note": "table \"ages 20-44\", column Males (spread: Females); passive ROM, healthy adults"
+ },
+ "mv_cmca": {
+  "title": "Normal range of motion of trapeziometacarpal joint, 2009; 101 subjects, active, optoelectronic (PMID 19762264)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_cmcp": {
+  "title": "Normative passive ROM of the thumb CMC joint, 2018; 96 subjects, goniometer (PMID 28478845)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_dia": {
+  "title": "Boussuges et al. 2009; 210 adults, M-mode ultrasound",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_duct": {
+  "title": "Duction ranges by Goldmann perimeter, 100 normal subjects (PMID 9700009)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_fujl": {
+  "title": "Fujimori et al. 2014, thoracic lateral bending; 15 men, CT (PMID 24333460)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_fujr": {
+  "title": "Fujimori et al. 2012, thoracic axial rotation; 13 adults, CT (PMID 22772578)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_gait": {
+  "title": "OpenSim gait2392 model",
+  "licence": "CC BY 3.0 (model credits)",
+  "note": "CustomJoint axes"
+ },
+ "mv_hipj": {
+  "title": "Hallux interphalangeal joint ROM, 2012; 60 normal feet (PMID 22232321)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_india": {
+  "title": "Normal active ROM of index, middle, ring and little fingers, Indian population 2024 (PMC11436331); 195 adults",
+  "licence": "CC BY-NC-ND; single values cited as facts, no table copied",
+  "note": "Table 2, column National, rows Index"
+ },
+ "mv_isb2": {
+  "title": "Wu et al., ISB recommendation Part I (ankle, hip, spine), J Biomech 2002",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "sections 3-5"
+ },
+ "mv_isb5": {
+  "title": "Wu et al., ISB recommendation Part II (shoulder, elbow, wrist, hand), J Biomech 2005",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "sections 2-4"
+ },
+ "mv_lil": {
+  "title": "Li et al. 2009, segmental in vivo lumbar motion; 8 subjects (PMID 19301040)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_lud": {
+  "title": "Ludewig et al., J Bone Joint Surg Am 2009;91:378 (author manuscript, PMC2657311); 12 subjects, bone pins, active",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "Results and Table I"
+ },
+ "mv_mcpab": {
+  "title": "Active abduction of MCP joints by inclinometer, 2006; 41 students",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_moss": {
+  "title": "Mossberg and Smith 1983; 85 women, active, seated",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_mtp65": {
+  "title": "Motion of the first MTP joint, 1995; 20 adults (PMID 7738816)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_nuss": {
+  "title": "Nussbaumer et al., BMC Musculoskelet Disord 2010;11:194; 15 healthy controls, passive, supine",
+  "licence": "CC BY (BMC open access)",
+  "note": "Table 1, Healthy columns (goniometer; ETS)"
+ },
+ "mv_ocr": {
+  "title": "Static ocular counterroll, 2010; 11 controls (PMID 19661233)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_pearcy": {
+  "title": "Pearcy and Tibrewal 1984; active, 3D radiography",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_peri": {
+  "title": "Normal periocular measurements, Turkish population 2006; 353 subjects",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_raj": {
+  "title": "OpenSim Rajagopal 2016 model",
+  "licence": "MIT (SimTK)",
+  "note": "walker_knee_r, patellofemoral_r functions"
+ },
+ "mv_sh6635": {
+  "title": "Active range of motion of the shoulder: a cross-sectional study of 6635 subjects, JSES Int 2023 (PMC9937824); markerless motion capture",
+  "licence": "CC BY; single values, cite",
+  "note": "Appendix A (from the supplement zip), row 20-29 years, column Male Right; start positions in Table I of the article"
+ },
+ "mv_simon": {
+  "title": "Simoneau et al. 1998; 60 college-age adults, active",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_subct": {
+  "title": "In-vivo range of motion of the subtalar joint using CT, 2008; 20 subjects, loaded (PMID 18405904)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_tmj1": {
+  "title": "Quantification of translation and rotation in TMJ during mouth opening, 2005; 27 adults (PMID 15777532)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_tmjp": {
+  "title": "Incisor and condylar movements in young adult females, 2001; 27 women (PMID 11163594)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_troke": {
+  "title": "Troke et al. 2005; 405 adults 16-90, active, standing (PMID 16038855)",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ },
+ "mv_va150": {
+  "title": "38 CFR 4.150 (2023), DC 9905",
+  "licence": "US government work, public domain",
+  "note": "Note (2)"
+ },
+ "mv_va71": {
+  "title": "38 CFR 4.71 (2023), Plates I and II",
+  "licence": "US government work, public domain",
+  "note": "Plate I p.426, Plate II p.427 (normal range drawings; anatomical 0 except shoulder rotation at 90 abduction, forearm at midposition)"
+ },
+ "mv_va71a": {
+  "title": "38 CFR 4.71a (2023)",
+  "licence": "US government work, public domain",
+  "note": "General Rating Formula for spine, Note (2); digits note"
+ },
+ "mv_vocal": {
+  "title": "Endoscopic vocal fold movement, 2005; 21 adults",
+  "licence": "copyrighted; single values cited as facts, no table copied",
+  "note": "PubMed abstract"
+ }
+}

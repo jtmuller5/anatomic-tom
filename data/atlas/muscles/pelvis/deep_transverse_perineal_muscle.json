@@ -1,0 +1,75 @@
+{
+ "id": "deep_transverse_perineal_muscle",
+ "name": {
+  "value": "Deep transverse perineal muscle",
+  "source": "ta2_p67"
+ },
+ "latin_name": {
+  "value": "Musculus transversus profundus perinei",
+  "source": "ta2_p67"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p67"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p429_l32565"
+   },
+   "landmark": {
+    "value": "inferior ramus",
+    "source": "gray1918_p429_l32565"
+   },
+   "text": {
+    "value": "Lower ramus of the ischium.",
+    "source": "gray1918_p429_l32565"
+   }
+  },
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "loyola_dtp_origin"
+   },
+   "landmark": {
+    "value": "ischiopubic ramus",
+    "source": "loyola_dtp_origin"
+   },
+   "text": {
+    "value": "The strip of bone joining pubis and ischium, on its inner face.",
+    "source": "loyola_dtp_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p429_l32565"
+   },
+   "landmark": {
+    "value": "median line",
+    "source": "gray1918_p429_l32565"
+   },
+   "text": {
+    "value": "Midline, woven with its partner in a tendinous seam.",
+    "source": "gray1918_p429_l32565"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Perineal branch of the pudendal nerve (S2, S3, S4)",
+  "source": "loyola_dtp_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

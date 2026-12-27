@@ -1,0 +1,36 @@
+search = ["Levator ani", "Levatores ani", "Iliococcygeus", "Levator prostatae"]
+refs = ["loyola:pubv"]
+training_areas = []
+
+[nerve]
+text = "Perineal branches of the anterior rami of S3 and S4; Gray's also has a branch from the pudendal nerve"
+src = "loyola:pubv#nerve"
+also_src = "gray:424:32250"
+
+[[origin]]
+bone = "pubis"
+landmark = "superior ramus of the pubis"
+text = "Back of the upper pubic ramus beside the symphysis, with the front of levator ani."
+src = "gray:422:32193"
+
+[[insertion]]
+bone = "raphe"
+landmark = "midline raphe"
+text = "Midline raphe behind the prostate."
+src = "loyola:pubv#insertion"
+
+[[action]]
+joint = "pelvic_floor"
+movement = "elevation"
+src = "gray:424:32277"
+
+[[action]]
+joint = "pelvic_floor"
+movement = "constriction"
+src = "gray:424:32277"
+
+[[second]]
+src = "openstax:m46485:fs-id2240978"
+
+[[second]]
+src = "openstax:m46485:fs-id2336693"

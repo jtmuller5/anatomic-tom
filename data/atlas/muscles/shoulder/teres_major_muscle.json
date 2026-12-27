@@ -1,0 +1,134 @@
+{
+ "id": "teres_major_muscle",
+ "name": {
+  "value": "Teres major muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus teres major",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p442_l33221"
+   },
+   "landmark": {
+    "value": "inferior angle",
+    "source": "gray1918_p442_l33221"
+   },
+   "text": {
+    "value": "Oval area on the back of the lower angle of the scapula.",
+    "source": "gray1918_p442_l33221"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p442_l33221"
+   },
+   "landmark": {
+    "value": "fibrous septa",
+    "source": "gray1918_p442_l33221"
+   },
+   "text": {
+    "value": "Fibrous partitions shared with teres minor and infraspinatus.",
+    "source": "gray1918_p442_l33221"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p442_l33221"
+   },
+   "landmark": {
+    "value": "crest of the lesser tubercle",
+    "source": "gray1918_p442_l33221"
+   },
+   "text": {
+    "value": "Crest running down from the lesser tubercle of the humerus.",
+    "source": "gray1918_p442_l33221"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46495_fs_id2501482"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "openstax_m46495_fs_id2501482"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "openstax_m46495_fs_id2501482"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "loyola_tmj_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "loyola_tmj_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "loyola_tmj_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Lower subscapular nerve (C6, C7)",
+  "source": "uw_teres_major_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "lats"
+  ],
+  "source": "area_mapping_teres_major_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

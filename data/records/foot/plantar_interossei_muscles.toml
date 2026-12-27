@@ -1,0 +1,73 @@
+search = ["Interossei plantares", "Plantar interossei"]
+refs = ["loyola:pif"]
+training_areas = []
+
+[nerve]
+text = "Deep branch of the lateral plantar nerve (S2, S3)"
+src = "loyola:pif#nerve"
+
+[[origin]]
+bone = "metatarsal_3"
+landmark = "metatarsal"
+text = "For toe 3: base and inner side of long foot bone 3."
+src = "gray:495:36809"
+
+[[origin]]
+bone = "metatarsal_4"
+landmark = "metatarsal"
+text = "For toe 4: base and inner side of long foot bone 4."
+src = "gray:495:36809"
+
+[[origin]]
+bone = "metatarsal_5"
+landmark = "metatarsal"
+text = "For toe 5: base and inner side of long foot bone 5."
+src = "gray:495:36809"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_3"
+landmark = "bases of the first phalanges"
+text = "Toe 3: inner side of the first bone's base and the extensor sheet."
+src = "gray:495:36809"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_4"
+landmark = "bases of the first phalanges"
+text = "Toe 4: inner side of the first bone's base and the extensor sheet."
+src = "gray:495:36809"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_5"
+landmark = "bases of the first phalanges"
+text = "Toe 5: inner side of the first bone's base and the extensor sheet."
+src = "gray:495:36809"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "aponeurosis"
+text = "Every muscle of the set also reaches the extensor sheet of its digit."
+src = "gray:495:36809"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "adduction"
+src = "loyola:pif#action"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+role = "synergist"
+src = "loyola:pif#action"
+role_src = "gray:495:36822"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "extension"
+role = "synergist"
+src = "loyola:pif#action"
+role_src = "gray:495:36822"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+origin = ["metatarsals"]
+action = ["abduction", "extension", "flexion"]

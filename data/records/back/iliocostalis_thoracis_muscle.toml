@@ -1,0 +1,47 @@
+search = ["erector spinae", "Sacrospinalis", "Iliocostalis dorsi"]
+refs = ["loyola:ili"]
+training_areas = ["erectors"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:ili#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "upper borders"
+text = "Ribs 7 to 12, on the upper edge at each angle, just inside the tendons of the lumbar iliocostalis."
+src = "gray:399:30758"
+
+[[insertion]]
+bone = "ribs"
+landmark = "upper borders"
+text = "Ribs 1 to 6, on the upper edge at each angle."
+src = "gray:399:30758"
+
+[[insertion]]
+bone = "cervical_vertebra_7"
+landmark = "transverse process"
+text = "Back of the side process of C7."
+src = "gray:399:30758"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "extension"
+role = "prime_mover"
+src = "gray:402:30950"
+role_src = "openstax:m46484:fs-id2586421"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+src = "loyola:ili#action"
+
+[[second]]
+src = "openstax:m46484:fs-id2586421"
+action = ["flexion", "extension", "lateral_flexion", "ipsilateral_rotation"]
+
+[[second]]
+src = "openstax:m46484:fs-id2419122"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

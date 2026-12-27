@@ -1,0 +1,41 @@
+refs = ["loyola:tvp"]
+training_areas = []
+
+[nerve]
+text = "Nerve to medial pterygoid, from the mandibular nerve (V)"
+src = "loyola:tvp#nerve"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "scaphoid fossa"
+text = "Boat-shaped hollow at the root of the inner pterygoid plate."
+src = "gray:1139:80173"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "spina angularis"
+text = "Angular spine of the sphenoid."
+src = "gray:1139:80173"
+
+[[origin]]
+bone = "auditory_tube_cartilage"
+landmark = "cartilage of the auditory tube"
+text = "Side wall of the tube cartilage."
+src = "gray:1139:80173"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "palatine aponeurosis"
+text = "Turns round the pterygoid hook and ends in the palate tendon sheet."
+src = "gray:1139:80173"
+
+[[insertion]]
+bone = "palatine"
+landmark = "transverse ridge of the palatine bone"
+text = "Surface behind the cross ridge on the flat part of the palatine bone."
+src = "gray:1139:80173"
+
+[[action]]
+joint = "soft_palate"
+movement = "tension"
+src = "gray:1140:80242"

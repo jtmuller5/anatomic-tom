@@ -1,0 +1,37 @@
+search = ["Flexor digiti quinti brevis", "Flexor digit! quinti brevis", "Flexor brevis minimi digiti"]
+refs = ["uw:flexor-digiti-minimi-brevis", "loyola:fdmh"]
+training_areas = []
+
+[nerve]
+text = "Deep branch of the ulnar nerve (C8, T1)"
+src = "uw:flexor-digiti-minimi-brevis#nerve"
+
+[[origin]]
+bone = "hamate"
+landmark = "hamulus of the hamate"
+text = "The hook of the hamate."
+src = "gray:464:34639"
+
+[[origin]]
+bone = "ligament"
+landmark = "transverse carpal ligament"
+text = "The band across the front of the wrist."
+src = "gray:464:34639"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_5"
+landmark = "base of the first phalanx"
+text = "Base of the little finger's first bone, on the side away from the other fingers."
+src = "gray:464:34639"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+role = "synergist"
+src = "uw:flexor-digiti-minimi-brevis#action"
+role_src = "gray:464:34662"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "abduction"
+src = "gray:464:34662"

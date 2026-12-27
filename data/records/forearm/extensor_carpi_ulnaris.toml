@@ -1,0 +1,51 @@
+search = ["Extensor carpi ulnaris"]
+refs = ["uw:extensor-carpi-ulnaris", "loyola:ecu"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Posterior interosseous nerve (C7, C8), from the deep radial nerve"
+src = "uw:extensor-carpi-ulnaris#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral epicondyle"
+text = "Humeral head: the common extensor tendon at the outer elbow knob."
+src = "gray:454:34054"
+
+[[origin]]
+bone = "ulna"
+landmark = "dorsal border of the ulna"
+text = "Ulnar head: by a sheet from the back edge of the ulna."
+src = "gray:454:34054"
+
+[[origin]]
+bone = "fascia"
+landmark = "deep fascia"
+text = "Ulnar head: the forearm fascia."
+src = "gray:454:34054"
+
+[[insertion]]
+bone = "metacarpal_5"
+landmark = "base of the fifth metacarpal"
+text = "A bump on the base of the little finger's hand bone, on the side away from the thumb."
+src = "gray:454:34054"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+src = "uw:extensor-carpi-ulnaris#action"
+
+[[action]]
+joint = "wrist"
+movement = "ulnar_deviation"
+src = "uw:extensor-carpi-ulnaris#action"
+
+[[action]]
+joint = "elbow"
+movement = "extension"
+src = "gray:456:34215"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["humerus", "ulna"]
+not_claimed = { lateral_flexion = "a tilt of the hand, which our list calls radial or ulnar deviation" }

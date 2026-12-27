@@ -1,0 +1,188 @@
+{
+ "id": "flexor_digitorum_longus",
+ "name": {
+  "value": "Flexor digitorum longus",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Flexor longus digitorum",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p485_l36139"
+   },
+   "landmark": {
+    "value": "posterior surface of tibia",
+    "source": "gray1918_p485_l36139"
+   },
+   "text": {
+    "value": "Back of the shin bone from below the slanting line to a few centimetres above its lower end.",
+    "source": "gray1918_p485_l36139"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p485_l36139"
+   },
+   "landmark": {
+    "value": "Tibialis posterior",
+    "source": "gray1918_p485_l36139"
+   },
+   "text": {
+    "value": "The fascia over tibialis posterior.",
+    "source": "gray1918_p485_l36139"
+   }
+  },
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "loyola_fdl_origin"
+   },
+   "landmark": {
+    "value": "fibula",
+    "source": "loyola_fdl_origin"
+   },
+   "text": {
+    "value": "Also from the outer leg bone by a broad thin tendon sheet.",
+    "source": "loyola_fdl_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_2",
+    "source": "gray1918_p485_l36139"
+   },
+   "landmark": {
+    "value": "bases of the last phalanges",
+    "source": "gray1918_p485_l36139"
+   },
+   "text": {
+    "value": "By one of four tendons to the base of the end bone of toes two to five.",
+    "source": "gray1918_p485_l36139"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_3",
+    "source": "gray1918_p485_l36139"
+   },
+   "landmark": {
+    "value": "bases of the last phalanges",
+    "source": "gray1918_p485_l36139"
+   },
+   "text": {
+    "value": "By one of four tendons to the base of the end bone of toes two to five.",
+    "source": "gray1918_p485_l36139"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_4",
+    "source": "gray1918_p485_l36139"
+   },
+   "landmark": {
+    "value": "bases of the last phalanges",
+    "source": "gray1918_p485_l36139"
+   },
+   "text": {
+    "value": "By one of four tendons to the base of the end bone of toes two to five.",
+    "source": "gray1918_p485_l36139"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_5",
+    "source": "gray1918_p485_l36139"
+   },
+   "landmark": {
+    "value": "bases of the last phalanges",
+    "source": "gray1918_p485_l36139"
+   },
+   "text": {
+    "value": "By one of four tendons to the base of the end bone of toes two to five.",
+    "source": "gray1918_p485_l36139"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_foot",
+    "source": "uw_flexor_digitorum_longus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_digitorum_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_digitorum_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_flexor_digitorum_longus_action"
+   },
+   "movement": {
+    "value": "plantarflexion",
+    "source": "uw_flexor_digitorum_longus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p486_l36190"
+   }
+  },
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "openstax_m46482_fs_id2980597"
+   },
+   "movement": {
+    "value": "inversion",
+    "source": "openstax_m46482_fs_id2980597"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46482_fs_id2980597"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "gray1918_p486_l36190"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p486_l36190"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p486_l36190"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial nerve (S2, S3)",
+  "source": "uw_flexor_digitorum_longus_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

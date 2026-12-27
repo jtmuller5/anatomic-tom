@@ -1,0 +1,9 @@
+search = ["Orbicularis oculi"]
+training_areas = []
+
+[[action]]
+joint = "eyelid"
+movement = "closing"
+role = "prime_mover"
+src = "gray:381:29660"
+role_src = "openstax:m46484:tbl-ch11_03"

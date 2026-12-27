@@ -1,0 +1,40 @@
+search = ["Rectus superior", "Levator palpebrse superioris"]
+refs = ["loyola:sr"]
+training_areas = []
+
+[nerve]
+text = "Oculomotor nerve (III), superior division"
+src = "loyola:sr#nerve"
+
+[[origin]]
+bone = "tendon"
+landmark = "fibrous ring"
+text = "The upper band of the fibrous ring that surrounds the optic canal opening at the back of the orbit."
+src = "gray:1021:71860"
+
+[[insertion]]
+bone = "eyeball"
+landmark = "sclera"
+text = "Upper side of the white of the eye, a few millimetres behind the edge of the cornea."
+src = "gray:1021:71860"
+
+[[action]]
+joint = "eyeball"
+movement = "elevation"
+src = "gray:1023:71969"
+
+[[action]]
+joint = "eyeball"
+movement = "adduction"
+src = "gray:1023:71969"
+
+[[action]]
+joint = "eyeball"
+movement = "intorsion"
+src = "wiki:Superior rectus muscle@1387367638#infobox"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_03"
+action = ["eyeball elevation", "eyeball adduction"]
+insertion = ["eyeball"]
+not_claimed = { abduction = "from the row of another muscle, which names this one as a neighbour", depression = "from the row of another muscle, which names this one as a neighbour" }

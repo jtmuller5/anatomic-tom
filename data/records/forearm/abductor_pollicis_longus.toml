@@ -1,0 +1,65 @@
+search = ["Abductor pollicis longus"]
+refs = ["uw:abductor-pollicis-longus", "loyola:abpl"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Posterior interosseous nerve (C7, C8), from the deep radial nerve"
+src = "uw:abductor-pollicis-longus#nerve"
+
+[[origin]]
+bone = "ulna"
+landmark = "dorsal surface"
+text = "Outer part of the back of the ulna below anconeus."
+src = "gray:455:34114"
+
+[[origin]]
+bone = "radius"
+landmark = "dorsal surface"
+text = "Middle third of the back of the radius."
+src = "gray:455:34114"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "The sheet between the two."
+src = "gray:455:34114"
+landmark_note = "The scan breaks the word across two lines."
+
+[[insertion]]
+bone = "metacarpal_1"
+landmark = "base of the first metacarpal"
+text = "Thumb-side edge of the base of the thumb's hand bone."
+src = "gray:455:34114"
+
+[[insertion]]
+bone = "trapezium"
+landmark = "trapezium"
+text = "Often a slip to the wrist bone under the thumb."
+src = "loyola:abpl#insertion"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "abduction"
+src = "uw:abductor-pollicis-longus#action"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "extension"
+src = "uw:abductor-pollicis-longus#action"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+role = "synergist"
+src = "gray:456:34215"
+
+[[action]]
+joint = "wrist"
+movement = "radial_deviation"
+role = "synergist"
+src = "gray:456:34215"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["radius", "ulna"]
+action = ["extension"]

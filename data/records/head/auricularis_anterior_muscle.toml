@@ -1,0 +1,28 @@
+refs = ["loyola:aur"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), temporal branch"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "lateral edge of the galea aponeurotica"
+text = "Side edge of the tendon sheet over the skull."
+src = "gray:1035:72728"
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "front of the helix"
+text = "A bump at the front of the rim of the ear."
+src = "gray:1035:72728"
+
+[[action]]
+joint = "ear"
+movement = "protraction"
+src = "gray:1035:72752"
+
+[[action]]
+joint = "ear"
+movement = "elevation"
+src = "gray:1035:72752"

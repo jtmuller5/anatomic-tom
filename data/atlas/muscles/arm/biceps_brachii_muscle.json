@@ -1,0 +1,148 @@
+{
+ "id": "biceps_brachii_muscle",
+ "name": {
+  "value": "Biceps brachii muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus biceps brachii",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "arm",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p443_l33350"
+   },
+   "landmark": {
+    "value": "coracoid process",
+    "source": "gray1918_p443_l33350"
+   },
+   "text": {
+    "value": "Short head: tip of the coracoid process, together with coracobrachialis.",
+    "source": "gray1918_p443_l33350"
+   }
+  },
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p443_l33350"
+   },
+   "landmark": {
+    "value": "supraglenoid tuberosity",
+    "source": "gray1918_p443_l33350"
+   },
+   "text": {
+    "value": "Long head: the bump above the socket of the shoulder joint; its tendon runs over the head of the humerus and down the intertubercular groove.",
+    "source": "gray1918_p443_l33350"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p443_l33350"
+   },
+   "landmark": {
+    "value": "radial tuberosity",
+    "source": "gray1918_p443_l33350"
+   },
+   "text": {
+    "value": "Back part of the radial tuberosity.",
+    "source": "gray1918_p443_l33350"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p443_l33350"
+   },
+   "landmark": {
+    "value": "bicipital fascia",
+    "source": "gray1918_p443_l33350"
+   },
+   "text": {
+    "value": "A flat sheet from the tendon that joins the deep fascia over the forearm flexors.",
+    "source": "gray1918_p443_l33350"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p444_l33409"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p444_l33409"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p444_l33409"
+   }
+  },
+  {
+   "joint": {
+    "value": "radioulnar",
+    "source": "gray1918_p444_l33409"
+   },
+   "movement": {
+    "value": "supination",
+    "source": "gray1918_p444_l33409"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p444_l33409"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p444_l33409"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p444_l33409"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p444_l33409"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "wikipedia_biceps_1383126595_function"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "wikipedia_biceps_1383126595_function"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "wikipedia_biceps_1383126595_function"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Musculocutaneous nerve (C5, C6)",
+  "source": "uw_biceps_brachii_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "biceps"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "semispinalis_capitis_muscle",
+ "name": {
+  "value": "Semispinalis capitis muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculus semispinalis capitis",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p400_l30824"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p400_l30824"
+   },
+   "text": {
+    "value": "Tips of the side processes of the top six or seven thoracic vertebrae.",
+    "source": "gray1918_p400_l30824"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "gray1918_p400_l30824"
+   },
+   "landmark": {
+    "value": "transverse process",
+    "source": "gray1918_p400_l30824"
+   },
+   "text": {
+    "value": "Tip of the side process of C7.",
+    "source": "gray1918_p400_l30824"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p400_l30824"
+   },
+   "landmark": {
+    "value": "articular processes",
+    "source": "gray1918_p400_l30824"
+   },
+   "text": {
+    "value": "Joint processes of the three vertebrae above C7.",
+    "source": "gray1918_p400_l30824"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p400_l30824"
+   },
+   "landmark": {
+    "value": "between the nuchal lines",
+    "source": "gray1918_p400_l30824"
+   },
+   "text": {
+    "value": "Occiput, in the band between the upper and lower nuchal lines.",
+    "source": "gray1918_p400_l30824"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_ssps_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_ssps_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_ssps_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_ssps_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_ssps_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_ssps_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

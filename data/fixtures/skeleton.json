@@ -1,0 +1,31 @@
+[
+ {
+  "bone": "sternum",
+  "mesh": {
+   "value": {
+    "mid": "meshes/torso.glb"
+   },
+   "source": "fixture_source"
+  }
+ },
+ {
+  "bone": "humerus",
+  "mesh": {
+   "value": {
+    "left": "meshes/humerus_left.glb",
+    "right": "meshes/humerus_right.glb"
+   },
+   "source": "fixture_source"
+  }
+ },
+ {
+  "bone": "radius",
+  "mesh": {
+   "value": {
+    "left": "meshes/radius_left.glb",
+    "right": "meshes/radius_right.glb"
+   },
+   "source": "fixture_source"
+  }
+ }
+]

@@ -1,0 +1,94 @@
+{
+ "id": "glossopharyngeal_part_of_superior_pharyngeal_constrictor",
+ "name": {
+  "value": "Glossopharyngeal part of superior pharyngeal constrictor",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Pars glossopharyngea constrictoris superioris pharyngis",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "superior_pharyngeal_constrictor",
+  "source": "ta2_p59"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "wikipedia_superior_pharyngeal_constrictor_muscle_1379296747_origin"
+   },
+   "landmark": {
+    "value": "side of the tongue",
+    "source": "wikipedia_superior_pharyngeal_constrictor_muscle_1379296747_origin"
+   },
+   "text": {
+    "value": "A few fibres from the side of the tongue.",
+    "source": "wikipedia_superior_pharyngeal_constrictor_muscle_1379296747_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p1143_l80403"
+   },
+   "landmark": {
+    "value": "median raphe",
+    "source": "gray1918_p1143_l80403"
+   },
+   "text": {
+    "value": "Median raphe at the back of the pharynx.",
+    "source": "gray1918_p1143_l80403"
+   }
+  },
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "wikipedia_superior_pharyngeal_constrictor_muscle_1379296747_insertion"
+   },
+   "landmark": {
+    "value": "pharyngeal spine",
+    "source": "gray1918_p1143_l80403"
+   },
+   "text": {
+    "value": "Pharyngeal spine on the basilar occipital, through an aponeurosis.",
+    "source": "gray1918_p1143_l80403"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1143_l80440"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p1143_l80440"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1143_l80440"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "superior_pharyngeal_constrictor",
+  "source": "ta2_p59"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

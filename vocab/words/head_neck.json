@@ -1,0 +1,23 @@
+{
+ "bones": {
+  "sclera": "eyeball", "transverse process": "vertebrae", "mental spine": "mandible", "symphysis menti": "mandible", "cartilage of the first rib": "costal_cartilage", "tongue": "organ", "pterygoid plate": "sphenoid", "auditory tube": "auditory_tube_cartilage", "helix": "auricular_cartilage", "antitragus": "auricular_cartilage", "tragus": "auricular_cartilage", "concha": "auricular_cartilage", "auricle": "auricular_cartilage", "auricula": "auricular_cartilage", "pterygoid hamulus": "sphenoid", "nasal septum": "nasal_cartilage", "alar cartilage": "nasal_cartilage", "lateral cartilage": "nasal_cartilage", "septum of the nose": "nasal_cartilage", "eyeball": "eyeball", "tarsal plate": "tarsal_plate", "tendinous ring": "tendon", "hvoid": "hyoid",
+  "subcutaneous": "skin", "skin": "skin", "mandibular": "mandible", "lower jaw": "mandible", "upper jaw": "maxilla",
+  "modiolus": "muscle", "orbicularis": "muscle", "galea": "aponeurosis", "epicranial aponeurosis": "aponeurosis",
+  "raphe": "raphe", "mucous membrane": "mucosa", "mucosa": "mucosa"
+ },
+ "movements": {
+  "\\bcloses? (?:the )?(?:eye ?lids?|eyes?|lips|mouth)\\b|\\bclosure of\\b|\\badducts? (?:the )?vocal": "closing",
+  "\\bopens? (?:the )?(?:eye ?lids?|eyes?|mouth|jaw|lips|auditory|pharyngotympanic)\\b|\\babducts? (?:the )?vocal": "opening",
+  "\\bdilat(?:e|es|ion|ing|ors? of)\\b|\\bflares?\\b": "dilation",
+  "\\bconstrict(?:s|ion|ing)?\\b": "constriction",
+  "\\bwrinkl": "wrinkling",
+  "\\bintorsion\\b|\\bintorts?\\b|\\bmedially rotates? (?:the )?eye": "intorsion",
+  "\\bextorsion\\b|\\bextorts?\\b|\\blaterally rotates? (?:the )?eye": "extorsion",
+  "\\braises? (?:the )?(?:upper lip|lower lip|eye ?brows?|eyelid|larynx|hyoid|soft palate|mandible|jaw|angle|ala|ear|tongue|skin|chin|pharynx)": "elevation",
+  "\\bprotru(?:de|des|ding|sion)\\b": "protrusion",
+  "\\bcompress(?:es|ion|ing)? (?:the )?(?:cheek|lips|nostril|nasal)": "compression",
+  "\\btens(?:es|ing|ion of|ors? of)\\b(?![^.,;]*(?:fascia|aponeurosis))": "tension",
+  "\\brelax(?:es|ation|ing)?\\b": "relaxation",
+  "\\bdamp(?:s|ens|ing|ening)\\b": "damping"
+ }
+}

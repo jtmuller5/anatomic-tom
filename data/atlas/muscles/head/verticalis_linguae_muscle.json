@@ -1,0 +1,76 @@
+{
+ "id": "verticalis_linguae_muscle",
+ "name": {
+  "value": "Verticalis linguae muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus verticalis linguae",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mucosa",
+    "source": "wikipedia_vertical_muscle_of_tongue_1301031965_infobox"
+   },
+   "landmark": {
+    "value": "submucosal fibrous layer of the dorsum",
+    "source": "wikipedia_vertical_muscle_of_tongue_1301031965_infobox"
+   },
+   "text": {
+    "value": "Fibrous layer under the top lining, near the front edges.",
+    "source": "wikipedia_vertical_muscle_of_tongue_1301031965_infobox"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "wikipedia_vertical_muscle_of_tongue_1301031965_infobox"
+   },
+   "landmark": {
+    "value": "inferior surface borders",
+    "source": "wikipedia_vertical_muscle_of_tongue_1301031965_infobox"
+   },
+   "text": {
+    "value": "Edges of the underside.",
+    "source": "wikipedia_vertical_muscle_of_tongue_1301031965_infobox"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "shape_change",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Hypoglossal nerve (XII)",
+  "source": "gray1918_p1131_l79601"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

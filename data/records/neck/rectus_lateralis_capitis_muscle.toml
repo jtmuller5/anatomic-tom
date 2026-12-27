@@ -1,0 +1,32 @@
+search = ["Rectus capitis lateralis"]
+refs = ["loyola:rcl"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Front branch of spinal nerve C1"
+src = "loyola:rcl#nerve"
+
+[[origin]]
+bone = "cervical_vertebra_1"
+landmark = "transverse process of the atlas"
+text = "Upper face of the side process of C1."
+src = "gray:395:30534"
+bone_src = "loyola:rcl#origin"
+
+[[insertion]]
+bone = "occipital"
+landmark = "jugular process of the occipital bone"
+text = "Under face of that process."
+src = "gray:395:30534"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+src = "gray:396:30547"
+text = "One side."
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "stabilization"
+role = "stabiliser"
+src = "wiki:Rectus capitis lateralis muscle@1263738184#infobox"

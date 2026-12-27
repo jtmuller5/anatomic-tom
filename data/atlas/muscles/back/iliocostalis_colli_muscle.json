@@ -1,0 +1,110 @@
+{
+ "id": "iliocostalis_colli_muscle",
+ "name": {
+  "value": "Iliocostalis colli muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus iliocostalis colli",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p399_l30764"
+   },
+   "landmark": {
+    "value": "angles",
+    "source": "gray1918_p399_l30764"
+   },
+   "text": {
+    "value": "Angles of ribs 3 to 6.",
+    "source": "gray1918_p399_l30764"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "loyola_ili_insertion"
+   },
+   "landmark": {
+    "value": "posterior tubercles of the transverse processes",
+    "source": "gray1918_p399_l30764"
+   },
+   "text": {
+    "value": "Back tubercles of the side processes of C4 to C6.",
+    "source": "gray1918_p399_l30764"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   },
+   "text": {
+    "value": "Acting from above, neck fixed.",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_ili_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping_iliocostalis_colli_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

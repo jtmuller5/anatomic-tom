@@ -1,0 +1,118 @@
+{
+ "id": "splenius_colli_muscle",
+ "name": {
+  "value": "Splenius colli muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus splenius colli",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p397_l30672"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p397_l30672"
+   },
+   "text": {
+    "value": "Spinous processes of T3 to T6, by a narrow tendon.",
+    "source": "gray1918_p397_l30672"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p397_l30672"
+   },
+   "landmark": {
+    "value": "posterior tubercles of the transverse processes",
+    "source": "gray1918_p397_l30672"
+   },
+   "text": {
+    "value": "Back tubercles of the side processes of the top two or three cervical vertebrae.",
+    "source": "gray1918_p397_l30672"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p397_l30683"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p397_l30683"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p397_l30683"
+   },
+   "text": {
+    "value": "Both sides. The sources say the head.",
+    "source": "gray1918_p397_l30683"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p397_l30683"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p397_l30683"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p397_l30683"
+   },
+   "text": {
+    "value": "One side. The sources say the head.",
+    "source": "gray1918_p397_l30683"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p397_l30683"
+   },
+   "movement": {
+    "value": "ipsilateral_rotation",
+    "source": "gray1918_p397_l30683"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p397_l30683"
+   },
+   "text": {
+    "value": "One side. The sources say the head.",
+    "source": "gray1918_p397_l30683"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior rami of C5 and C6",
+  "source": "loyola_spce_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,121 @@
+{
+ "id": "gluteus_minimus_muscle",
+ "name": {
+  "value": "Gluteus minimus muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus gluteus minimus",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "uw_gluteus_minimus_origin"
+   },
+   "landmark": {
+    "value": "inferior gluteal line",
+    "source": "gray1918_p475_l35466"
+   },
+   "text": {
+    "value": "Outer face of the ilium, in the band from the anterior to the inferior gluteal line.",
+    "source": "gray1918_p475_l35466"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "uw_gluteus_minimus_origin"
+   },
+   "landmark": {
+    "value": "greater sciatic notch",
+    "source": "gray1918_p475_l35466"
+   },
+   "text": {
+    "value": "Behind, the edge of the greater sciatic notch.",
+    "source": "gray1918_p475_l35466"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p475_l35466"
+   },
+   "landmark": {
+    "value": "anterior border of the greater trochanter",
+    "source": "gray1918_p475_l35466"
+   },
+   "text": {
+    "value": "Front edge of the greater trochanter, with a slip to the hip capsule.",
+    "source": "gray1918_p475_l35466"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gluteus_minimus_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "uw_gluteus_minimus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_gluteus_minimus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gluteus_minimus_action"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "uw_gluteus_minimus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_gluteus_minimus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p478_l35674"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Superior gluteal nerve (L4, L5, S1)",
+  "source": "uw_gluteus_minimus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "glutes",
+   "abductors"
+  ],
+  "source": "area_mapping_gluteus_minimus_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

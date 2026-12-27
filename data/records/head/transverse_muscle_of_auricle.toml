@@ -1,0 +1,19 @@
+search = ["Transversus auriculae"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), posterior auricular branch"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "auricular_cartilage"
+landmark = "eminentia conchae"
+text = "The bulge behind the bowl of the ear."
+src = "gray:1035:72787"
+landmark_note = "Gray writes eminentia conchie in the scan."
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "scapha"
+text = "The raised area behind the groove inside the rim."
+src = "gray:1035:72787"

@@ -1,0 +1,184 @@
+{
+ "id": "psoas_major",
+ "name": {
+  "value": "Psoas major",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Psoas major",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "lumbar_vertebrae",
+    "source": "gray1918_p466_l34892"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p466_l34892"
+   },
+   "text": {
+    "value": "Front and lower edges of the side processes of all five lumbar vertebrae.",
+    "source": "gray1918_p466_l34892"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_12",
+    "source": "uw_psoas_origin"
+   },
+   "landmark": {
+    "value": "bodies",
+    "source": "uw_psoas_origin"
+   },
+   "text": {
+    "value": "Side of the body of T12 and the disc below.",
+    "source": "gray1918_p466_l34892"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebrae",
+    "source": "gray1918_p466_l34892"
+   },
+   "landmark": {
+    "value": "bodies",
+    "source": "gray1918_p466_l34892"
+   },
+   "text": {
+    "value": "Sides of all the lumbar bodies and discs.",
+    "source": "gray1918_p466_l34892"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p466_l34892"
+   },
+   "landmark": {
+    "value": "tendinous arches",
+    "source": "gray1918_p466_l34892"
+   },
+   "text": {
+    "value": "Fibrous arches across the waist of each lumbar body.",
+    "source": "gray1918_p466_l34892"
+   }
+  },
+  {
+   "bone": {
+    "value": "intervertebral_disc",
+    "source": "loyola_psmj_origin"
+   },
+   "landmark": {
+    "value": "intervertebral discs",
+    "source": "loyola_psmj_origin"
+   },
+   "text": {
+    "value": "Discs below the bodies of T12 to L4.",
+    "source": "loyola_psmj_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p466_l34892"
+   },
+   "landmark": {
+    "value": "lesser trochanter",
+    "source": "gray1918_p466_l34892"
+   },
+   "text": {
+    "value": "Lesser trochanter, by a tendon that also takes in nearly all of iliacus.",
+    "source": "gray1918_p466_l34892"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p466_l34931"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p466_l34931"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p466_l34931"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "loyola_psmj_action"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "loyola_psmj_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_psmj_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p466_l34931"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p466_l34931"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p466_l34931"
+   },
+   "text": {
+    "value": "Femur fixed.",
+    "source": "gray1918_p466_l34931"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p466_l34931"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p466_l34931"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p466_l34931"
+   },
+   "text": {
+    "value": "One side, femur fixed.",
+    "source": "gray1918_p466_l34931"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Direct branches of the lumbar plexus (L1 to L3)",
+  "source": "uw_psoas_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "hip_flexors"
+  ],
+  "source": "area_mapping_psoas_major"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

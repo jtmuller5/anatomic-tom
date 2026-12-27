@@ -1,0 +1,88 @@
+search = ["Splenii"]
+refs = ["loyola:spca"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Posterior rami of C3 and C4"
+src = "loyola:spca#nerve"
+
+[[origin]]
+bone = "ligament"
+landmark = "nuchal ligament"
+text = "Lower half of the nuchal ligament."
+src = "gray:397:30664"
+
+[[origin]]
+bone = "cervical_vertebra_7"
+landmark = "spinous process"
+text = "Spinous process of C7."
+src = "gray:397:30664"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Spinous processes of the top 3 or 4 thoracic vertebrae."
+src = "gray:397:30664"
+bone_src = "loyola:spca#origin"
+
+[[insertion]]
+bone = "temporal"
+landmark = "mastoid process"
+text = "Mastoid process, under cover of sternocleidomastoid."
+src = "gray:397:30664"
+
+[[insertion]]
+bone = "occipital"
+landmark = "superior nuchal line"
+text = "Rough area just below the outer third of the superior nuchal line."
+src = "gray:397:30664"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+role = "synergist"
+src = "loyola:spca#action"
+role_src = "gray:397:30683"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+role = "synergist"
+src = "gray:397:30683"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "openstax:m46484:tbl-ch11_05"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+src = "gray:397:30683"
+
+[[action]]
+joint = "cervical_spine"
+movement = "ipsilateral_rotation"
+src = "openstax:m46484:tbl-ch11_05"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "ipsilateral_rotation"
+src = "gray:397:30683"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_05"
+origin = ["vertebrae"]
+insertion = ["temporal", "occipital"]
+action = ["lateral_flexion", "ipsilateral_rotation", "extension"]
+
+[[second]]
+src = "openstax:m46484:fs-id1489644"
+action = ["lateral_flexion", "extension"]
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["lateral_flexion", "extension"]

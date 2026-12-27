@@ -1,0 +1,94 @@
+{
+ "id": "deep_head_of_flexor_pollicis_brevis",
+ "name": {
+  "value": "Deep head of flexor pollicis brevis",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Caput profundum flexoris brevis pollicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "flexor_pollicis_brevis",
+  "source": "ta2_p71"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "metacarpal_1",
+    "source": "gray1918_p461_l34545"
+   },
+   "landmark": {
+    "value": "ulnar side of the first metacarpal",
+    "source": "gray1918_p461_l34545"
+   },
+   "text": {
+    "value": "Deep part: inner side of the thumb's hand bone.",
+    "source": "gray1918_p461_l34545"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_1",
+    "source": "uw_flexor_pollicis_brevis_insertion"
+   },
+   "landmark": {
+    "value": "ulnar side of the base",
+    "source": "gray1918_p461_l34545"
+   },
+   "text": {
+    "value": "Deep part: inner edge of the base of the first thumb bone, with adductor pollicis.",
+    "source": "gray1918_p461_l34545"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "loyola_fpb_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_fpb_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_fpb_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "gray1918_p462_l34599"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "gray1918_p462_l34599"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p462_l34599"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Ulnar nerve",
+  "source": "gray1918_p462_l34595"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

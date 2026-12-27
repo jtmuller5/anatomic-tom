@@ -1,0 +1,104 @@
+{
+ "id": "intertransversarii_thoracis_muscles",
+ "name": {
+  "value": "Intertransversarii thoracis muscles",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculi intertransversarii thoracis",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p401_l30880"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p401_l30880"
+   },
+   "text": {
+    "value": "Between the side processes of the lowest three thoracic vertebrae.",
+    "source": "gray1918_p401_l30880"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_1",
+    "source": "gray1918_p401_l30880"
+   },
+   "landmark": {
+    "value": "transverse process",
+    "source": "gray1918_p401_l30880"
+   },
+   "text": {
+    "value": "The lowest pair reaches on to the side process of L1.",
+    "source": "gray1918_p401_l30880"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p401_l30880"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p401_l30880"
+   },
+   "text": {
+    "value": "The neighbouring side process.",
+    "source": "gray1918_p401_l30880"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "openstax_m46484_fs_id2080091"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "openstax_m46484_fs_id2080091"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "openstax_m46484_fs_id2080091"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_intt_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

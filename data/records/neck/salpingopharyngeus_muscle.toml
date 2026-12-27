@@ -1,0 +1,44 @@
+refs = ["loyola:salp"]
+training_areas = []
+
+[nerve]
+text = "Pharyngeal branch of the vagus, carrying cranial accessory fibres."
+src = "loyola:salp#nerve"
+
+[[origin]]
+bone = "auditory_tube_cartilage"
+landmark = "near the orifice of the tube"
+text = "Auditory tube, low down by its opening into the pharynx."
+src = "gray:1143:80432"
+bone_src = "loyola:salp#origin"
+
+[[insertion]]
+bone = "muscle"
+landmark = "posterior fasciculus of palatopharyngeus"
+text = "Blends with the posterior fasciculus of palatopharyngeus."
+src = "gray:1143:80432"
+landmark_note = "Gray calls palatopharyngeus Pharyngopalatinus."
+
+[[insertion]]
+bone = "thyroid_cartilage"
+landmark = "upper border"
+text = "Top edge of the thyroid cartilage, mingling with constrictor fibres."
+src = "loyola:salp#insertion"
+
+[[insertion]]
+bone = "muscle"
+landmark = "inferior constrictor muscle fibers"
+text = "Some fibres run into the lowest constrictor of the throat."
+src = "loyola:salp#insertion"
+
+[[action]]
+joint = "pharynx"
+movement = "elevation"
+role = "synergist"
+src = "loyola:salp#action"
+role_src = "wiki:Salpingopharyngeus muscle@1313572490#infobox"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "loyola:salp#action"

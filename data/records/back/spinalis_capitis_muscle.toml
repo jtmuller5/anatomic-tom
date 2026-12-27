@@ -1,0 +1,33 @@
+search = ["erector spinae", "Sacrospinalis", "Spinales", "Semispinalis capitis"]
+refs = ["loyola:spin"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:spin#nerve"
+
+[[insertion]]
+bone = "occipital"
+landmark = "between the nuchal lines"
+text = "As the inner part of semispinalis capitis, with which it is usually fused."
+src = "gray:400:30824"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+src = "gray:402:30950"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "loyola:spin#action"
+
+[[second]]
+src = "openstax:m46484:fs-id2586421"
+action = ["flexion", "extension", "lateral_flexion", "ipsilateral_rotation"]
+
+[[second]]
+src = "openstax:m46484:fs-id2419122"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

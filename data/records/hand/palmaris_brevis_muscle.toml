@@ -1,0 +1,25 @@
+search = ["Palmaris brevis", "Palmans brevis"]
+refs = ["loyola:pb"]
+training_areas = []
+
+[nerve]
+text = "Superficial branch of the ulnar nerve (C8, T1)"
+src = "loyola:pb#nerve"
+
+[[origin]]
+bone = "ligament"
+landmark = "transverse carpal ligament"
+text = "Small tendon bundles from the band across the front of the wrist."
+src = "gray:463:34621"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "palmar aponeurosis"
+text = "The fibrous sheet of the palm."
+src = "gray:463:34621"
+
+[[insertion]]
+bone = "skin"
+landmark = "skin"
+text = "Skin along the little finger edge of the palm."
+src = "gray:463:34621"

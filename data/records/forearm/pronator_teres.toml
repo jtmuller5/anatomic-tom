@@ -1,0 +1,57 @@
+search = ["Pronator teres"]
+refs = ["uw:pronator-teres", "loyola:prt"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Median nerve (C6, C7)"
+src = "uw:pronator-teres#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "medial epicondyle"
+text = "Humeral head: just above the inner elbow knob, from the common flexor tendon."
+src = "gray:446:33527"
+landmark_src = "gray:446:33527"
+landmark_note = "The scan breaks the word across two lines."
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septum"
+text = "Humeral head: the neighbouring partition and the forearm fascia."
+src = "gray:446:33527"
+
+[[origin]]
+bone = "ulna"
+landmark = "coronoid process"
+text = "Ulnar head: the inner side of the beak of the ulna."
+src = "gray:446:33527"
+
+[[insertion]]
+bone = "radius"
+landmark = "lateral surface"
+text = "A rough patch halfway down the outer side of the radius."
+src = "gray:446:33527"
+
+[[action]]
+joint = "radioulnar"
+movement = "pronation"
+src = "uw:pronator-teres#action"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+src = "uw:pronator-teres#action"
+
+[[second]]
+src = "openstax:m46495:fs-id2271811"
+action = ["pronation"]
+not_claimed = { supination = "said of the supinator in the same passage" }
+
+[[second]]
+src = "openstax:m46495:fs-id2443705"
+action = ["pronation"]
+
+[[second]]
+src = "openstax:m46495:fs-id2515826"
+origin = ["humerus", "ulna"]
+action = ["pronation"]

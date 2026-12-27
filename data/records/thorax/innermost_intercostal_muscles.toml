@@ -1,0 +1,31 @@
+search = ["Intercostales"]
+refs = ["loyola:inms"]
+training_areas = []
+
+[nerve]
+text = "Intercostal nerves (muscular branches)"
+src = "loyola:inms#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "internal aspect"
+text = "Inner faces of neighbouring ribs, upper one."
+src = "loyola:inms#origin"
+
+[[insertion]]
+bone = "ribs"
+landmark = "internal aspect"
+text = "Inner faces of neighbouring ribs, lower one."
+src = "loyola:inms#insertion"
+
+[[action]]
+joint = "costovertebral"
+movement = "depression"
+role = "synergist"
+src = "openstax:m46485:fs-id2586421"
+
+[[second]]
+src = "openstax:m46485:fs-id2586421"
+origin = ["ribs"]
+action = ["depression"]
+not_claimed = { elevation = "that sentence is about the external intercostals" }

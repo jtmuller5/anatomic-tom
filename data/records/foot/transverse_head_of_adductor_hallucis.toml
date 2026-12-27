@@ -1,0 +1,31 @@
+search = ["Adductor hallucis", "Adductor obliquiis hallucis"]
+part_label = "transverse"
+training_areas = []
+
+[[origin]]
+bone = "ligament"
+landmark = "metatarsophalangeal ligaments"
+text = "Transverse head: the ligaments under the toe joints three to five, sometimes only three and four."
+src = "gray:493:36727"
+
+[[origin]]
+bone = "ligament"
+landmark = "transverse ligament"
+text = "Transverse head: the band joining the heads of the long foot bones."
+src = "gray:493:36727"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Transverse head: outer side of the base of the big toe's first bone."
+src = "gray:493:36727"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "adduction"
+src = "loyola:adhf#action"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+src = "loyola:adhf#action"

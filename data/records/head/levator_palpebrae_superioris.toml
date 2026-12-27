@@ -1,0 +1,43 @@
+search = ["Levator palpebrse superioris", "Levator palpehrce superioris", "Levator palpebral", "Orbicularis oculi"]
+also_called = ["Levator palpabrae superioris"]
+refs = ["loyola:lps"]
+training_areas = []
+
+[nerve]
+text = "Oculomotor nerve (III), superior division; sympathetic fibres to its smooth muscle part"
+src = "loyola:lps#nerve"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "small wing of the sphenoid"
+text = "Under the lesser wing of the sphenoid, just over the optic canal and forward of it."
+src = "gray:1021:71860"
+
+[[insertion]]
+bone = "tarsal_plate"
+landmark = "superior tarsus"
+text = "Upper edge of the upper eyelid plate, through a broad tendon sheet."
+src = "gray:1021:71860"
+
+[[insertion]]
+bone = "skin"
+landmark = "skin of the upper eyelid"
+text = "The deep face of the skin of the upper lid."
+src = "gray:1021:71860"
+
+[[insertion]]
+bone = "mucosa"
+landmark = "superior fornix of the conjunctiva"
+text = "The deepest sheet reaches the upper fold of the conjunctiva."
+src = "gray:1021:71860"
+
+[[action]]
+joint = "eyelid"
+movement = "opening"
+src = "gray:1023:71969"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_03"
+action = ["eyelid elevation", "opening"]
+origin = ["sphenoid"]
+insertion = ["skin"]

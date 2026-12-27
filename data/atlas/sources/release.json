@@ -1,0 +1,22 @@
+{
+ "atlas_own": {
+  "title": "anatomic-tom: our own lists, definitions, schema and computations",
+  "licence": "CC BY 4.0",
+  "note": "Our own work."
+ },
+ "ta2_terms": {
+  "title": "FIPAT, Terminologia Anatomica 2nd edition (muscle names, ids and grouping)",
+  "licence": "Individual terms are public domain (FIPAT)",
+  "note": "Used for the canonical muscle list."
+ },
+ "anatomic_tom_movements": {
+  "title": "anatomic-tom's own example movements, made from hand-written descriptions",
+  "licence": "CC BY 4.0",
+  "note": "Our own work."
+ },
+ "free_exercise_db": {
+  "title": "free-exercise-db, where the exercise names and muscle roles of the example movements start",
+  "url": "https://github.com/yuhonas/free-exercise-db",
+  "licence": "Unlicense (public domain)"
+ }
+}

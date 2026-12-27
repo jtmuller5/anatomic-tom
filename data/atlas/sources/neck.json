@@ -1,0 +1,693 @@
+{
+ "area_mapping": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "A judgement by name and position, not taken from an anatomy source."
+ },
+ "atlas_list": {
+  "title": "anatomic-tom canonical list: left and right",
+  "licence": "Our own",
+  "note": "Paired where BodyParts3D or Z-Anatomy has left and right shapes, otherwise assumed. See data/canonical/muscles.csv."
+ },
+ "gray1918_p1081_l76125": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1081",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76125 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1082_l76142": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1082",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76142 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1082_l76153": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1082",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76153 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1082_l76162": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1082",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76162 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1082_l76203": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1082",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76203 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1083_l76225": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1083",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76225 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1083_l76255": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1083",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76255 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1083_l76260": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1083",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76260 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1083_l76263": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1083",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76263 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1083_l76266": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1083",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76266 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1083_l76271": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1083",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 76271 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1142_l80369": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1142",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 80369 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1143_l80390": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1143",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 80390 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1143_l80403": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1143",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 80403 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1143_l80423": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1143",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 80423 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1143_l80432": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1143",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 80432 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p1143_l80440": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1143",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 80440 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p383_l29807": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 383",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 29807 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p388_l30052": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 388",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30052 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p388_l30072": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 388",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30072 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p390_l30236": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 390",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30236 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p391_l30283": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 391",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30283 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p391_l30307": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 391",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30307 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p392_l30352": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 392",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30352 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p393_l30374": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 393",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30374 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p393_l30388": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 393",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30388 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p393_l30397": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 393",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30397 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p393_l30401": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 393",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30401 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p393_l30418": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 393",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30418 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p393_l30430": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 393",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30430 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p394_l30446": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 394",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30446 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p394_l30451": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 394",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30451 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p394_l30479": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 394",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30479 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p394_l30496": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 394",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30496 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p395_l30517": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 395",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30517 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p395_l30527": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 395",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30527 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p395_l30534": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 395",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30534 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p396_l30547": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 396",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30547 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p396_l30565": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 396",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30565 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p396_l30572": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 396",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30572 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p396_l30578": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 396",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30578 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p396_l30593": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 396",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 30593 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "loyola_ary_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, ary, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/ary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_ary_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, ary, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/ary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_ary_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, ary, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/ary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_cry_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, cry, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/cry.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_dig_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, dig, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/dig.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_genh_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, genh, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/genh.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_genh_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, genh, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/genh.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_icon_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, icon, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/icon.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_icon_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, icon, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/icon.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_icon_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, icon, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/icon.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_lcri_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, lcri, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/lcri.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_lcri_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, lcri, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/lcri.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_lncl_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, lncl, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/lncl.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_lncl_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, lncl, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/lncl.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_lonc_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, lonc, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/lonc.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_lonc_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, lonc, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/lonc.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_mcon_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, mcon, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/mcon.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_myl_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, myl, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/myl.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_oary_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, oary, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/oary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_oary_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, oary, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/oary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_oary_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, oary, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/oary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_omo_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, omo, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/omo.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_pcay_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, pcay, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/pcay.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_pcay_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, pcay, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/pcay.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_pcay_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, pcay, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/pcay.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_plat_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, plat, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/plat.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_rca_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, rca, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/rca.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_rca_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, rca, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/rca.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_rcl_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, rcl, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/rcl.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_rcl_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, rcl, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/rcl.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_sa_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, sa, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/sa.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_sa_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, sa, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/sa.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_salp_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, salp, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/salp.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_salp_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, salp, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/salp.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_salp_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, salp, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/salp.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_salp_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, salp, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/salp.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_scm_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, scm, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/scm.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_scm_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, scm, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/scm.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_scon_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, scon, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/scon.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_sm_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, sm, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/sm.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_sm_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, sm, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/sm.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_sp_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, sp, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/sp.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_sp_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, sp, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/sp.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_steh_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, steh, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/steh.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_sthr_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, sthr, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/sthr.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_styh_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, styh, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/styh.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_styp_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, styp, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/styp.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_styp_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, styp, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/styp.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_tary_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, tary, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/tary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_tary_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, tary, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/tary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_tary_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, tary, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/tary.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_thar_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, thar, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/thar.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_thep_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, thep, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/thep.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_thep_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, thep, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/thep.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_thyh_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, thyh, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/thyh.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "nerve_inferior_pharyngeal_constrictor": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, icon, nerve; and Gray, Anatomy of the Human Body, 20th US edition (1918), p. 1143",
+  "licence": "Copyright of the university; bare facts only; Public domain in the United States",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/icon.htm",
+  "note": "Bare fact only, restated in our own words. Second passage: gray:1143:80436."
+ },
+ "nerve_sternocleidomastoid_muscle": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, scm, nerve; and Gray, Anatomy of the Human Body, 20th US edition (1918), p. 391",
+  "licence": "Copyright of the university; bare facts only; Public domain in the United States",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/scm.htm",
+  "note": "Bare fact only, restated in our own words. Second passage: gray:391:30280."
+ },
+ "openstax_m46484_fs_id1917122": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46484, element fs-id1917122",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46484/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "openstax_m46484_fs_id2455581": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46484, element fs-id2455581",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46484/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "openstax_m46484_fs_id2522796": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46484, element fs-id2522796",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46484/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "openstax_m46484_tbl_ch11_05": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46484, element tbl-ch11_05",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46484/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "study_pmc6023174": {
+  "title": "Mortensen, Vasavada and Merryweather, The inclusion of hyoid muscles improve moment generating capacity and dynamic simulations in musculoskeletal models of the head and neck, PLOS ONE (2018)",
+  "licence": "CC BY 4.0; bare fact only",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6023174/",
+  "note": "Peer-reviewed musculoskeletal model study. Bare fact only, restated in our own words."
+ },
+ "ta2_p58": {
+  "title": "FIPAT, Terminologia Anatomica 2 (2.07), Part 2, PDF page 58",
+  "licence": "Individual terms are public domain (FIPAT)",
+  "note": "Term numbers are in data/canonical/muscles.csv. Regions are our grouping of its sections."
+ },
+ "ta2_p59": {
+  "title": "FIPAT, Terminologia Anatomica 2 (2.07), Part 2, PDF page 59",
+  "licence": "Individual terms are public domain (FIPAT)",
+  "note": "Term numbers are in data/canonical/muscles.csv. Regions are our grouping of its sections."
+ },
+ "ta2_p60": {
+  "title": "FIPAT, Terminologia Anatomica 2 (2.07), Part 2, PDF page 60",
+  "licence": "Individual terms are public domain (FIPAT)",
+  "note": "Term numbers are in data/canonical/muscles.csv. Regions are our grouping of its sections."
+ },
+ "wikipedia_middle_pharyngeal_constrictor_muscle_1313572522_origin": {
+  "title": "Wikipedia, Middle pharyngeal constrictor muscle, Origin (revision 1313572522)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1313572522",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ },
+ "wikipedia_rectus_capitis_lateralis_muscle_1263738184_infobox": {
+  "title": "Wikipedia, Rectus capitis lateralis muscle, infobox (revision 1263738184)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1263738184",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ },
+ "wikipedia_salpingopharyngeus_muscle_1313572490_infobox": {
+  "title": "Wikipedia, Salpingopharyngeus muscle, infobox (revision 1313572490)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1313572490",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ },
+ "wikipedia_stylohyoid_muscle_1387367762_infobox": {
+  "title": "Wikipedia, Stylohyoid muscle, infobox (revision 1387367762)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1387367762",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ },
+ "wikipedia_stylopharyngeus_muscle_1302607408_infobox": {
+  "title": "Wikipedia, Stylopharyngeus muscle, infobox (revision 1302607408)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1302607408",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ },
+ "wikipedia_superior_pharyngeal_constrictor_muscle_1379296747_insertion": {
+  "title": "Wikipedia, Superior pharyngeal constrictor muscle, Insertion (revision 1379296747)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1379296747",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ },
+ "wikipedia_superior_pharyngeal_constrictor_muscle_1379296747_origin": {
+  "title": "Wikipedia, Superior pharyngeal constrictor muscle, Origin (revision 1379296747)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1379296747",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ }
+}

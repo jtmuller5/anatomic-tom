@@ -1,0 +1,104 @@
+{
+ "id": "popliteus_muscle",
+ "name": {
+  "value": "Popliteus muscle",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Musculus popliteus",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p484_l36097"
+   },
+   "landmark": {
+    "value": "lateral condyle",
+    "source": "gray1918_p484_l36097"
+   },
+   "text": {
+    "value": "A strong tendon from a pit at the front of the groove on the outer knob of the thigh bone.",
+    "source": "gray1918_p484_l36097"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p484_l36097"
+   },
+   "landmark": {
+    "value": "oblique popliteal ligament",
+    "source": "gray1918_p484_l36097"
+   },
+   "text": {
+    "value": "A small part from the slanting ligament behind the knee.",
+    "source": "gray1918_p484_l36097"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p484_l36097"
+   },
+   "landmark": {
+    "value": "popliteal line",
+    "source": "gray1918_p484_l36097"
+   },
+   "text": {
+    "value": "Inner two thirds of the triangle of bone above the slanting line on the back of the shin bone.",
+    "source": "gray1918_p484_l36097"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_popliteus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_popliteus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p486_l36190"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_popliteus_action"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "uw_popliteus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_popliteus_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial nerve (L4, L5, S1)",
+  "source": "uw_popliteus_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

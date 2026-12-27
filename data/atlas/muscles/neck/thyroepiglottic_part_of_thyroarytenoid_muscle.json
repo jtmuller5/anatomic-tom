@@ -1,0 +1,80 @@
+{
+ "id": "thyroepiglottic_part_of_thyroarytenoid_muscle",
+ "name": {
+  "value": "Thyroepiglottic part of thyroarytenoid muscle",
+  "source": "ta2_p60"
+ },
+ "latin_name": {
+  "value": "Pars thyreoepiglottica musculi thyreoarytenoidei",
+  "source": "ta2_p60"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p60"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "thyroarytenoid_muscle",
+  "source": "ta2_p60"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "loyola_thep_origin"
+   },
+   "landmark": {
+    "value": "posterior surface of the thyroid",
+    "source": "loyola_thep_origin"
+   },
+   "text": {
+    "value": "Lower back surface of the thyroid cartilage.",
+    "source": "loyola_thep_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "epiglottis",
+    "source": "gray1918_p1083_l76225"
+   },
+   "landmark": {
+    "value": "margin of the epiglottis",
+    "source": "gray1918_p1083_l76225"
+   },
+   "text": {
+    "value": "Margin of the epiglottis.",
+    "source": "gray1918_p1083_l76225"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "loyola_thep_action"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "loyola_thep_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "loyola_thep_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "thyroarytenoid_muscle",
+  "source": "ta2_p60"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

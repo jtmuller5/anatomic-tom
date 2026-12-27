@@ -1,0 +1,76 @@
+{
+ "id": "lateral_cricoarytenoid_muscle",
+ "name": {
+  "value": "Lateral cricoarytenoid muscle",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Musculus cricoarytenoideus lateralis",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cricoid_cartilage",
+    "source": "gray1918_p1082_l76153"
+   },
+   "landmark": {
+    "value": "arch",
+    "source": "gray1918_p1082_l76153"
+   },
+   "text": {
+    "value": "Arch of the cricoid, top edge.",
+    "source": "gray1918_p1082_l76153"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "arytenoid_cartilage",
+    "source": "loyola_lcri_insertion"
+   },
+   "landmark": {
+    "value": "muscular process",
+    "source": "gray1918_p1082_l76153"
+   },
+   "text": {
+    "value": "Arytenoid muscular process, front face.",
+    "source": "gray1918_p1082_l76153"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76260"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "gray1918_p1083_l76260"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76260"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Recurrent laryngeal branch of the vagus.",
+  "source": "loyola_lcri_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

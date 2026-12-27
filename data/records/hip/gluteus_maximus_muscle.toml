@@ -1,0 +1,103 @@
+search = ["Gluteous maximus", "Glutaeus maximus", "Gluteus maximus"]
+refs = ["uw:gluteus-maximus", "loyola:glmx"]
+training_areas = ["glutes"]
+
+[nerve]
+text = "Inferior gluteal nerve (L5, S1, S2)"
+src = "uw:gluteus-maximus#nerve"
+
+[[origin]]
+bone = "ilium"
+landmark = "posterior gluteal line"
+text = "Behind the posterior gluteal line, up to and including the crest."
+src = "gray:474:35403"
+
+[[origin]]
+bone = "sacrum"
+landmark = "lower part"
+text = "Back of the lower sacrum."
+src = "gray:474:35403"
+
+[[origin]]
+bone = "coccyx"
+landmark = "side"
+text = "Side of the coccyx."
+src = "gray:474:35403"
+
+[[origin]]
+bone = "tendon"
+landmark = "aponeurosis of the Sacrospinalis"
+text = "Tendon sheet of the erector spinae."
+src = "gray:474:35403"
+
+[[origin]]
+bone = "ligament"
+landmark = "sacrotuberous ligament"
+text = "Sacrotuberous ligament."
+src = "gray:474:35403"
+
+[[origin]]
+bone = "fascia"
+landmark = "gluteal aponeurosis"
+text = "Fascia over gluteus medius."
+src = "gray:474:35403"
+
+[[insertion]]
+bone = "fascia"
+landmark = "iliotibial band"
+text = "Most of the muscle: a thick tendon sheet crossing the greater trochanter into the iliotibial band."
+src = "gray:474:35403"
+
+[[insertion]]
+bone = "femur"
+landmark = "gluteal tuberosity"
+text = "Deep fibres of the lower part: gluteal tuberosity."
+src = "gray:474:35403"
+
+[[action]]
+joint = "hip"
+movement = "extension"
+role = "prime_mover"
+src = "uw:gluteus-maximus#action"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+role = "synergist"
+src = "uw:gluteus-maximus#action"
+
+[[action]]
+joint = "hip"
+movement = "abduction"
+src = "uw:gluteus-maximus#action"
+
+[[action]]
+joint = "hip"
+movement = "adduction"
+src = "gray:478:35674"
+
+[[action]]
+joint = "knee"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:478:35674"
+
+[[second]]
+src = "openstax:m46498:fs-id1290061"
+
+[[second]]
+src = "openstax:m46482:fs-id2105968"
+
+[[second]]
+src = "openstax:m46482:fs-id2472929"
+not_claimed = { lateral_rotation = "said there of other muscles" }
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+action = ["extension", "abduction"]
+
+[[second]]
+src = "openstax:m46482:fs-id2786015"
+origin = ["ilium", "sacrum", "coccyx"]
+action = ["extension"]
+not_claimed = { ischium = "said there of other muscles", lateral_rotation = "said there of other muscles", pubis = "said there of other muscles", stabilization = "said there of other muscles", vertebrae = "said there of other muscles", abduction = "said there of other muscles", adduction = "said there of other muscles", flexion = "said there of other muscles", medial_rotation = "said there of other muscles" }

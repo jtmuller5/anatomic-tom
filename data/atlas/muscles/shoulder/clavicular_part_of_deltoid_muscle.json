@@ -1,0 +1,110 @@
+{
+ "id": "clavicular_part_of_deltoid_muscle",
+ "name": {
+  "value": "Clavicular part of deltoid muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Pars clavicularis musculi deltoidei",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "deltoid_muscle",
+  "source": "ta2_p69"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "clavicle",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "lateral third",
+    "source": "gray1918_p439_l33104"
+   },
+   "text": {
+    "value": "Outer third of the clavicle: its front edge and top.",
+    "source": "gray1918_p439_l33104"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "deltoid tuberosity",
+    "source": "openstax_m46487_fs_id2434368"
+   },
+   "text": {
+    "value": "Deltoid tuberosity, halfway down the outer side of the shaft of the humerus.",
+    "source": "gray1918_p439_l33104"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p440_l33137"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p440_l33137"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p440_l33137"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "openstax_m46487_fs_id2360657"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "openstax_m46487_fs_id2360657"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46495_fs_id2501482"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "uw_deltoid_action"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "uw_deltoid_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_deltoid_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "delts_front"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "deltoid_muscle",
+  "source": "ta2_p69"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

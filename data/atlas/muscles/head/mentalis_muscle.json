@@ -1,0 +1,90 @@
+{
+ "id": "mentalis_muscle",
+ "name": {
+  "value": "Mentalis muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus mentalis",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p383_l29785"
+   },
+   "landmark": {
+    "value": "incisive fossa",
+    "source": "gray1918_p383_l29785"
+   },
+   "text": {
+    "value": "Hollow of the mandible under the incisor teeth.",
+    "source": "gray1918_p383_l29785"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p383_l29785"
+   },
+   "landmark": {
+    "value": "skin of the chin",
+    "source": "gray1918_p383_l29785"
+   },
+   "text": {
+    "value": "Down into the skin of the chin.",
+    "source": "gray1918_p383_l29785"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p383_l29807"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p383_l29807"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p383_l29807"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p383_l29807"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "gray1918_p383_l29807"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2319967"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), mandibular branch",
+  "source": "loyola_men_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

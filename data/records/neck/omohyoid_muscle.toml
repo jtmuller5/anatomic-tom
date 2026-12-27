@@ -1,0 +1,46 @@
+search = ["Omohyoideus"]
+refs = ["loyola:omo"]
+training_areas = []
+
+[nerve]
+text = "Ansa cervicalis (C1, C2, C3)"
+src = "loyola:omo#nerve"
+
+[[origin]]
+bone = "scapula"
+landmark = "upper border of the scapula"
+text = "Top edge of the shoulder blade, sometimes also over its notch."
+src = "gray:394:30451"
+
+[[origin]]
+bone = "ligament"
+landmark = "superior transverse ligament"
+text = "The band across the scapular notch, at times."
+src = "gray:394:30451"
+bone_src = "gray:394:30451"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "lower border of the hyoid body"
+text = "Bottom edge of the hyoid body, outside the sternohyoid."
+src = "gray:394:30451"
+
+[[action]]
+joint = "hyoid"
+movement = "depression"
+src = "gray:394:30479"
+
+[[action]]
+joint = "hyoid"
+movement = "retraction"
+src = "gray:394:30479"
+
+[[action]]
+joint = "larynx"
+movement = "depression"
+src = "gray:394:30479"
+
+[[second]]
+src = "openstax:m46484:fs-id1531116"
+action = ["depression"]
+not_claimed = { elevation = "from the sentences on other muscles" }

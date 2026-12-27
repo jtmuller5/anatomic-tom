@@ -1,0 +1,41 @@
+search = ["Angular head", "Quadratus labii superioris"]
+refs = ["loyola:llsa"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), buccal branch"
+src = "loyola:llsa#nerve"
+
+[[origin]]
+bone = "maxilla"
+landmark = "frontal process of the maxilla"
+text = "Upper part of the bar of the maxilla that runs up beside the nose."
+src = "gray:383:29750"
+
+[[insertion]]
+bone = "nasal_cartilage"
+landmark = "greater alar cartilage"
+text = "One slip: cartilage of the nostril wing."
+src = "gray:383:29750"
+
+[[insertion]]
+bone = "skin"
+landmark = "skin of the nose"
+text = "The same slip also reaches the skin of the nose."
+src = "gray:383:29750"
+
+[[insertion]]
+bone = "muscle"
+landmark = "upper lip"
+text = "Other slip: outer part of the upper lip."
+src = "gray:383:29750"
+
+[[action]]
+joint = "nose"
+movement = "dilation"
+src = "gray:383:29776"
+
+[[action]]
+joint = "mouth"
+movement = "elevation"
+src = "loyola:llsa#action"

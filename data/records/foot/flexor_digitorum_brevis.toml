@@ -1,0 +1,69 @@
+search = ["Flexor digitorum brevis"]
+refs = ["loyola:fdbf"]
+training_areas = []
+
+[nerve]
+text = "Medial plantar nerve (S1, S2)"
+src = "loyola:fdbf#nerve"
+
+[[origin]]
+bone = "calcaneus"
+landmark = "medial process of the tuberosity"
+text = "A narrow tendon from the inner knob under the heel bone."
+src = "gray:491:36597"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "plantar aponeurosis"
+text = "Middle part of the fibrous sheet of the sole."
+src = "gray:491:36597"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The partitions on each side."
+src = "gray:491:36597"
+
+[[insertion]]
+bone = "foot_middle_phalanx_2"
+landmark = "second phalanx"
+text = "Toe 2: a tendon that splits around the long flexor and ends on the sides of the middle bone."
+src = "gray:491:36597"
+
+[[insertion]]
+bone = "foot_middle_phalanx_3"
+landmark = "second phalanx"
+text = "Toe 3: a tendon that splits around the long flexor and ends on the sides of the middle bone."
+src = "gray:491:36597"
+
+[[insertion]]
+bone = "foot_middle_phalanx_4"
+landmark = "second phalanx"
+text = "Toe 4: a tendon that splits around the long flexor and ends on the sides of the middle bone."
+src = "gray:491:36597"
+
+[[insertion]]
+bone = "foot_middle_phalanx_5"
+landmark = "second phalanx"
+text = "Toe 5: a tendon that splits around the long flexor and ends on the sides of the middle bone."
+src = "gray:491:36597"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "flexion"
+src = "gray:495:36822"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+src = "gray:495:36822"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "adduction"
+src = "gray:495:36822"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+origin = ["calcaneus"]
+action = ["flexion"]

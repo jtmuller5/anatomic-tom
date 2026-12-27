@@ -1,0 +1,174 @@
+{
+ "id": "diaphragm",
+ "name": {
+  "value": "Diaphragm",
+  "source": "ta2_p64"
+ },
+ "latin_name": {
+  "value": "DIAPHRAGMA",
+  "source": "ta2_p64"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p64"
+ },
+ "paired": {
+  "value": false,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sternum",
+    "source": "openstax_m46485_fs_id2304478"
+   },
+   "landmark": {
+    "value": "xiphoid process",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Sternal part: two slips off the back of the xiphoid process.",
+    "source": "gray1918_p404_l31122"
+   }
+  },
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p404_l31122"
+   },
+   "landmark": {
+    "value": "lower six ribs",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Costal part: inner side of ribs 7 to 12.",
+    "source": "gray1918_p404_l31122"
+   }
+  },
+  {
+   "bone": {
+    "value": "costal_cartilage",
+    "source": "wikipedia_thoracic_diaphragm_1388110927_infobox"
+   },
+   "landmark": {
+    "value": "inner surfaces",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Costal part: inner side of the cartilages of those ribs, meshing with transversus abdominis.",
+    "source": "gray1918_p404_l31122"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_1",
+    "source": "gray1918_p405_l31156"
+   },
+   "landmark": {
+    "value": "bodies",
+    "source": "gray1918_p405_l31156"
+   },
+   "text": {
+    "value": "Lumbar part: front of the body of L1 through the crura.",
+    "source": "gray1918_p405_l31156"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_2",
+    "source": "gray1918_p405_l31156"
+   },
+   "landmark": {
+    "value": "bodies",
+    "source": "gray1918_p405_l31156"
+   },
+   "text": {
+    "value": "Lumbar part: front of the body of L2 through the crura.",
+    "source": "gray1918_p405_l31156"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_3",
+    "source": "gray1918_p405_l31156"
+   },
+   "landmark": {
+    "value": "bodies",
+    "source": "gray1918_p405_l31156"
+   },
+   "text": {
+    "value": "Right crus only: front of the body of L3.",
+    "source": "gray1918_p405_l31156"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p404_l31122"
+   },
+   "landmark": {
+    "value": "lumbocostal arches",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Lumbar part: medial and lateral arches over psoas and quadratus lumborum.",
+    "source": "gray1918_p404_l31122"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p404_l31122"
+   },
+   "landmark": {
+    "value": "central tendon",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Central tendon of the diaphragm.",
+    "source": "gray1918_p404_l31122"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "diaphragm",
+    "source": "gray1918_p406_l31246"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p406_l31246"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "gray1918_p406_l31246"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p406_l31246"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p406_l31246"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p406_l31246"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Phrenic nerve (C3, C4, C5) for movement; sensation also through the lower intercostal nerves",
+  "source": "loyola_dph_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

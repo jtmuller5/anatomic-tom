@@ -1,0 +1,42 @@
+search = ["Brachioradialis", "BrachioradiaUs"]
+refs = ["uw:brachioradialis", "loyola:brds"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Radial nerve (C5, C6, C7)"
+src = "uw:brachioradialis#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral supracondylar ridge"
+text = "Upper two thirds of the outer ridge above the elbow."
+src = "gray:451:33925"
+
+[[origin]]
+bone = "fascia"
+landmark = "lateral intermuscular septum"
+text = "The outer partition of the upper arm."
+src = "gray:451:33925"
+
+[[insertion]]
+bone = "radius"
+landmark = "styloid process"
+text = "Outer side of the base of the point at the wrist end of the radius."
+src = "gray:451:33925"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+src = "uw:brachioradialis#action"
+
+[[second]]
+src = "openstax:m46487:fs-id2874718"
+action = ["flexion"]
+
+[[second]]
+src = "openstax:m46495:fs-id2831016"
+action = ["flexion"]
+
+[[second]]
+src = "openstax:m46495:fs-id2515826"
+origin = ["humerus"]

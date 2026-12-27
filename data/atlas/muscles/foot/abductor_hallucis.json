@@ -1,0 +1,132 @@
+{
+ "id": "abductor_hallucis",
+ "name": {
+  "value": "Abductor hallucis",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Abductor hallucis",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p491_l36587"
+   },
+   "landmark": {
+    "value": "medial process of the tuberosity",
+    "source": "gray1918_p491_l36587"
+   },
+   "text": {
+    "value": "The inner knob under the back of the heel bone.",
+    "source": "gray1918_p491_l36587"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p491_l36587"
+   },
+   "landmark": {
+    "value": "laciniate ligament",
+    "source": "gray1918_p491_l36587"
+   },
+   "text": {
+    "value": "The band behind the inner ankle.",
+    "source": "gray1918_p491_l36587"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p491_l36587"
+   },
+   "landmark": {
+    "value": "plantar aponeurosis",
+    "source": "gray1918_p491_l36587"
+   },
+   "text": {
+    "value": "The fibrous sheet of the sole.",
+    "source": "gray1918_p491_l36587"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p491_l36587"
+   },
+   "landmark": {
+    "value": "intermuscular septum",
+    "source": "gray1918_p491_l36587"
+   },
+   "text": {
+    "value": "The partition next to flexor digitorum brevis.",
+    "source": "gray1918_p491_l36587"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_1",
+    "source": "gray1918_p491_l36587"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p491_l36587"
+   },
+   "text": {
+    "value": "Inner side of the base of the big toe's first bone, with the inner head of the short big toe flexor.",
+    "source": "gray1918_p491_l36587"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_abhf_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "loyola_abhf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_abhf_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_abhf_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_abhf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_abhf_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Medial plantar nerve (S1, S2)",
+  "source": "loyola_abhf_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

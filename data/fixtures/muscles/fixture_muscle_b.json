@@ -1,0 +1,74 @@
+{
+ "id": "fixture_muscle_b",
+ "fixture": true,
+ "name": {
+  "value": "Fixture muscle B",
+  "source": "fixture_source"
+ },
+ "latin_name": {
+  "value": "Musculus fixturae B",
+  "source": "fixture_source"
+ },
+ "region": {
+  "value": "arm",
+  "source": "fixture_source"
+ },
+ "paired": {
+  "value": true,
+  "source": "fixture_source"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "fixture_source"
+   },
+   "landmark": {
+    "value": "Fixture landmark B1",
+    "source": "fixture_source"
+   },
+   "text": {
+    "value": "Made-up attachment B1, here to test the viewer.",
+    "source": "fixture_source"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "fixture_source"
+   },
+   "landmark": {
+    "value": "Fixture landmark B2",
+    "source": "fixture_source"
+   },
+   "text": {
+    "value": "Made-up attachment B2, here to test the viewer.",
+    "source": "fixture_source"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "fixture_source"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "fixture_source"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "fixture_source"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "triceps"
+  ],
+  "source": "fixture_source"
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "id": "scapular_spinal_part_of_deltoid_muscle",
+ "name": {
+  "value": "Scapular spinal part of deltoid muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Pars spinalis scapularis musculi deltoidei",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "deltoid_muscle",
+  "source": "ta2_p69"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "spine of the scapula",
+    "source": "gray1918_p439_l33104"
+   },
+   "text": {
+    "value": "Spine of the scapula, lower edge of its crest, reaching inwards to the small smooth triangle.",
+    "source": "gray1918_p439_l33104"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "deltoid tuberosity",
+    "source": "openstax_m46487_fs_id2434368"
+   },
+   "text": {
+    "value": "Deltoid tuberosity, halfway down the outer side of the shaft of the humerus.",
+    "source": "gray1918_p439_l33104"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p440_l33137"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p440_l33137"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p440_l33137"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "uw_deltoid_action"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "uw_deltoid_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_deltoid_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "delts_rear"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "deltoid_muscle",
+  "source": "ta2_p69"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

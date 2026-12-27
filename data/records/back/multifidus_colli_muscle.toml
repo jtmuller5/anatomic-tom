@@ -1,0 +1,33 @@
+search = ["Multifidus"]
+refs = ["loyola:mult"]
+training_areas = ["erectors"]
+training_areas_why = "Back extension work loads these deep extensors along with the erector spinae."
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:mult#nerve"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "articular processes"
+text = "Joint processes of the lowest four cervical vertebrae."
+src = "gray:400:30835"
+
+[[insertion]]
+bone = "cervical_vertebrae"
+landmark = "spinous processes"
+text = "Whole length of the spine of a vertebra two to four levels up, or of the next one for the deepest fibres."
+src = "gray:400:30835"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+src = "loyola:mult#action"
+
+[[action]]
+joint = "cervical_spine"
+movement = "contralateral_rotation"
+src = "gray:402:30950"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

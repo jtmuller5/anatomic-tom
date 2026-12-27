@@ -1,0 +1,162 @@
+{
+ "id": "vastus_lateralis_muscle",
+ "name": {
+  "value": "Vastus lateralis muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus vastus lateralis",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_vastus_lateralis_origin"
+   },
+   "landmark": {
+    "value": "intertrochanteric line",
+    "source": "gray1918_p470_l35106"
+   },
+   "text": {
+    "value": "Upper part of the line across the front between the two trochanters.",
+    "source": "gray1918_p470_l35106"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p470_l35106"
+   },
+   "landmark": {
+    "value": "greater trochanter",
+    "source": "gray1918_p470_l35106"
+   },
+   "text": {
+    "value": "Front and lower edges of the big outer knob at the top of the thigh bone.",
+    "source": "gray1918_p470_l35106"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p470_l35106"
+   },
+   "landmark": {
+    "value": "gluteal tuberosity",
+    "source": "gray1918_p470_l35106"
+   },
+   "text": {
+    "value": "Outer lip of the rough patch where gluteus maximus attaches.",
+    "source": "gray1918_p470_l35106"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p470_l35106"
+   },
+   "landmark": {
+    "value": "linea aspera",
+    "source": "gray1918_p470_l35106"
+   },
+   "text": {
+    "value": "Outer edge of the ridge down the back, in its upper half.",
+    "source": "gray1918_p470_l35106"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p470_l35106"
+   },
+   "landmark": {
+    "value": "lateral intermuscular septum",
+    "source": "gray1918_p470_l35106"
+   },
+   "text": {
+    "value": "The partition between it and the hamstrings.",
+    "source": "gray1918_p470_l35106"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "patella",
+    "source": "gray1918_p470_l35106"
+   },
+   "landmark": {
+    "value": "lateral border of the patella",
+    "source": "gray1918_p470_l35106"
+   },
+   "text": {
+    "value": "Outer edge of the kneecap, joining the quadriceps tendon.",
+    "source": "gray1918_p470_l35106"
+   }
+  },
+  {
+   "bone": {
+    "value": "joint_capsule",
+    "source": "gray1918_p470_l35106"
+   },
+   "landmark": {
+    "value": "capsule of the knee",
+    "source": "gray1918_p470_l35106"
+   },
+   "text": {
+    "value": "A spread to the knee capsule.",
+    "source": "gray1918_p470_l35106"
+   }
+  },
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "loyola_vasl_insertion"
+   },
+   "landmark": {
+    "value": "tubercle of tibia",
+    "source": "loyola_vasl_insertion"
+   },
+   "text": {
+    "value": "Through the patellar ligament, to the bump at the top front of the shin bone.",
+    "source": "loyola_vasl_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_vastus_lateralis_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_vastus_lateralis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_vastus_lateralis_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior division of the femoral nerve (L3, L4)",
+  "source": "loyola_vasl_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "quads"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

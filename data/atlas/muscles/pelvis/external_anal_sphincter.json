@@ -1,0 +1,76 @@
+{
+ "id": "external_anal_sphincter",
+ "name": {
+  "value": "External anal sphincter",
+  "source": "ta2_p68"
+ },
+ "latin_name": {
+  "value": "Sphincter externus ani",
+  "source": "ta2_p68"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p68"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p425_l32347"
+   },
+   "landmark": {
+    "value": "anococcygeal raphe",
+    "source": "gray1918_p425_l32347"
+   },
+   "text": {
+    "value": "Anococcygeal raphe, the seam between coccyx and anus.",
+    "source": "gray1918_p425_l32347"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p425_l32347"
+   },
+   "landmark": {
+    "value": "central tendinous point of the perineum",
+    "source": "gray1918_p425_l32347"
+   },
+   "text": {
+    "value": "Circles the anus; its front end joins the point of the perineum where the muscles meet.",
+    "source": "gray1918_p425_l32347"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "sphincter",
+    "source": "gray1918_p426_l32373"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p426_l32373"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p426_l32373"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Inferior rectal branch of the pudendal nerve (S2, S3, S4); Gray's adds a twig off S4",
+  "source": "nerve_external_anal_sphincter"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

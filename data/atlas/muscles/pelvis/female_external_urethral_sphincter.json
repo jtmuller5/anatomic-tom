@@ -1,0 +1,76 @@
+{
+ "id": "female_external_urethral_sphincter",
+ "name": {
+  "value": "Female external urethral sphincter",
+  "source": "ta2_p67"
+ },
+ "latin_name": {
+  "value": "Sphincter externus urethrae femininae",
+  "source": "ta2_p67"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p67"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p431_l32647"
+   },
+   "landmark": {
+    "value": "inferior ramus",
+    "source": "gray1918_p431_l32647"
+   },
+   "text": {
+    "value": "Edge of the lower pubic ramus.",
+    "source": "gray1918_p431_l32647"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p431_l32647"
+   },
+   "landmark": {
+    "value": "between the urethra and vagina",
+    "source": "gray1918_p431_l32647"
+   },
+   "text": {
+    "value": "Crosses in front of the urethra and blends with the other side between urethra and vagina.",
+    "source": "gray1918_p431_l32647"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "sphincter",
+    "source": "loyola_sphu_action"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "loyola_sphu_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_sphu_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Perineal branch of the pudendal nerve (S2, S3, S4)",
+  "source": "loyola_sphu_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

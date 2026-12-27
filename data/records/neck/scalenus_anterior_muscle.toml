@@ -1,0 +1,45 @@
+search = ["Scalenus anterior"]
+refs = ["loyola:sa"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Front branches of the spinal nerves C5 and C6"
+src = "loyola:sa#nerve"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "anterior tubercles of the transverse processes"
+text = "Front bumps of the side processes, C3 to C6."
+src = "gray:396:30565"
+
+[[insertion]]
+bone = "rib_1"
+landmark = "scalene tubercle"
+text = "A tubercle on the inner edge of rib one."
+src = "gray:396:30565"
+bone_src = "loyola:sa#insertion"
+
+[[insertion]]
+bone = "rib_1"
+landmark = "ridge in front of the subclavian groove"
+text = "Ridge on top of rib one, ahead of the subclavian groove."
+src = "gray:396:30565"
+bone_src = "loyola:sa#insertion"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:396:30593"
+text = "Acting from above."
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "gray:396:30593"
+text = "One side, acting from below. OpenStax says the head."
+
+[[action]]
+joint = "cervical_spine"
+movement = "flexion"
+src = "gray:396:30593"
+text = "Both sides, acting from below. Slight. OpenStax says the head."

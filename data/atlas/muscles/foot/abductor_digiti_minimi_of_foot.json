@@ -1,0 +1,146 @@
+{
+ "id": "abductor_digiti_minimi_of_foot",
+ "name": {
+  "value": "Abductor digiti minimi of foot",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Abductor digiti minimi pedis",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p492_l36647"
+   },
+   "landmark": {
+    "value": "lateral process of the tuberosity",
+    "source": "gray1918_p492_l36647"
+   },
+   "text": {
+    "value": "The outer knob under the back of the heel bone, and the bone between the two knobs.",
+    "source": "gray1918_p492_l36647"
+   }
+  },
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p492_l36647"
+   },
+   "landmark": {
+    "value": "medial process of the tuberosity",
+    "source": "gray1918_p492_l36647"
+   },
+   "text": {
+    "value": "The inner knob under the back of the heel bone.",
+    "source": "gray1918_p492_l36647"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p492_l36647"
+   },
+   "landmark": {
+    "value": "plantar aponeurosis",
+    "source": "gray1918_p492_l36647"
+   },
+   "text": {
+    "value": "The fibrous sheet of the sole.",
+    "source": "gray1918_p492_l36647"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p492_l36647"
+   },
+   "landmark": {
+    "value": "intermuscular septum",
+    "source": "gray1918_p492_l36647"
+   },
+   "text": {
+    "value": "The partition next to flexor digitorum brevis.",
+    "source": "gray1918_p492_l36647"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_5",
+    "source": "gray1918_p492_l36647"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p492_l36647"
+   },
+   "text": {
+    "value": "Outer side of the base of the little toe's first bone.",
+    "source": "gray1918_p492_l36647"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_5",
+    "source": "loyola_admf_insertion"
+   },
+   "landmark": {
+    "value": "5th metatarsal",
+    "source": "loyola_admf_insertion"
+   },
+   "text": {
+    "value": "Also the fifth long bone of the foot.",
+    "source": "loyola_admf_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_admf_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "loyola_admf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_admf_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_admf_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_admf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_admf_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Lateral plantar nerve (S2, S3)",
+  "source": "loyola_admf_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

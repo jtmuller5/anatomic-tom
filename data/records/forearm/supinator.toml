@@ -1,0 +1,58 @@
+search = ["Supinator"]
+refs = ["uw:supinator", "loyola:sup"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Deep branch of the radial nerve (C5, C6)"
+src = "uw:supinator#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral epicondyle"
+text = "The outer elbow knob."
+src = "gray:454:34084"
+
+[[origin]]
+bone = "ligament"
+landmark = "radial collateral ligament"
+text = "The outer side ligament of the elbow."
+src = "gray:454:34084"
+
+[[origin]]
+bone = "ligament"
+landmark = "annular ligament"
+text = "The ring around the head of the radius."
+src = "gray:454:34084"
+
+[[origin]]
+bone = "ulna"
+landmark = "ridge on the ulna"
+text = "A slanting ridge below the notch for the radius and the hollow under it."
+src = "gray:454:34084"
+
+[[insertion]]
+bone = "radius"
+landmark = "radial tuberosity"
+text = "Wraps the upper third of the radius: outer edge of its knob, its neck and shaft down to the slanting line."
+src = "gray:454:34084"
+
+[[action]]
+joint = "radioulnar"
+movement = "supination"
+role = "synergist"
+src = "uw:supinator#action"
+role_src = "gray:456:34215"
+
+[[second]]
+src = "openstax:m46495:fs-id2271811"
+action = ["supination"]
+not_claimed = { pronation = "said of the pronators in the same passage" }
+
+[[second]]
+src = "openstax:m46495:fs-id2443705"
+action = ["supination"]
+
+[[second]]
+src = "openstax:m46495:fs-id2515826"
+origin = ["humerus", "ulna"]
+action = ["pronation", "supination"]

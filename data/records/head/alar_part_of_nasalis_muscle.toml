@@ -1,0 +1,25 @@
+search = ["Nasalis", "NasaUs"]
+training_areas = []
+
+[[origin]]
+bone = "nasal_cartilage"
+landmark = "greater alar cartilage"
+text = "One end holds the large cartilage of the nostril."
+src = "gray:382:29699"
+
+[[insertion]]
+bone = "skin"
+landmark = "point of the nose"
+text = "The other end goes into the skin at the tip of the nose."
+src = "gray:382:29699"
+
+[[action]]
+joint = "nose"
+movement = "dilation"
+role = "prime_mover"
+src = "openstax:m46484:fs-id2319967"
+
+[[except]]
+joint = "nose"
+movement = "constriction"
+reason = "This part opens the nostril; squeezing it belongs to the transverse part."

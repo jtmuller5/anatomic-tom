@@ -1,0 +1,4133 @@
+[
+ {
+  "bone": "cervical_vertebra_1",
+  "name": {
+   "value": "atlas",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA12519",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA12519.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "cervical_vertebra_2",
+  "name": {
+   "value": "axis",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA12520",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA12520.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "sternum",
+  "name": {
+   "value": "body of sternum",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7487",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA7487.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_1",
+  "name": {
+   "value": "distal phalanx of left big toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32651",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32651.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_4",
+  "name": {
+   "value": "distal phalanx of left fourth toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32657",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32657.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_2",
+  "name": {
+   "value": "distal phalanx of left index finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23953",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23953.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_5",
+  "name": {
+   "value": "distal phalanx of left little finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23959",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23959.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_5",
+  "name": {
+   "value": "distal phalanx of left little toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32659",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32659.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_3",
+  "name": {
+   "value": "distal phalanx of left middle finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23955",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23955.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_4",
+  "name": {
+   "value": "distal phalanx of left ring finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23957",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23957.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_2",
+  "name": {
+   "value": "distal phalanx of left second toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32653",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32653.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_3",
+  "name": {
+   "value": "distal phalanx of left third toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32655",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32655.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_1",
+  "name": {
+   "value": "distal phalanx of left thumb",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23951",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23951.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_1",
+  "name": {
+   "value": "distal phalanx of right big toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32650",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32650.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_4",
+  "name": {
+   "value": "distal phalanx of right fourth toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32656",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32656.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_2",
+  "name": {
+   "value": "distal phalanx of right index finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24460",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24460.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_5",
+  "name": {
+   "value": "distal phalanx of right little finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24463",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24463.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_5",
+  "name": {
+   "value": "distal phalanx of right little toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32658",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32658.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_3",
+  "name": {
+   "value": "distal phalanx of right middle finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24461",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24461.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_4",
+  "name": {
+   "value": "distal phalanx of right ring finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24462",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24462.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_2",
+  "name": {
+   "value": "distal phalanx of right second toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32652",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32652.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_distal_phalanx_3",
+  "name": {
+   "value": "distal phalanx of right third toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32654",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32654.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_distal_phalanx_1",
+  "name": {
+   "value": "distal phalanx of right thumb",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24459",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24459.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_8",
+  "name": {
+   "value": "eighth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9991",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9991.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_11",
+  "name": {
+   "value": "eleventh thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA10059",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA10059.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "ethmoid",
+  "name": {
+   "value": "ethmoid",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52740",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA52740.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "cervical_vertebra_5",
+  "name": {
+   "value": "fifth cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA12523",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA12523.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lumbar_vertebra_5",
+  "name": {
+   "value": "fifth lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13076",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13076.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_5",
+  "name": {
+   "value": "fifth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9922",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9922.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lumbar_vertebra_1",
+  "name": {
+   "value": "first lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13072",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13072.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_1",
+  "name": {
+   "value": "first thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9165",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9165.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "cervical_vertebra_4",
+  "name": {
+   "value": "fourth cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA12522",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA12522.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lumbar_vertebra_4",
+  "name": {
+   "value": "fourth lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13075",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13075.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_4",
+  "name": {
+   "value": "fourth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9248",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9248.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "frontal",
+  "name": {
+   "value": "frontal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52734",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA52734.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hyoid",
+  "name": {
+   "value": "hyoid bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52749",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA52749.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of axis",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA25058",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA25058.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of eighth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13505",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13505.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of eleventh thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13508",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13508.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of fifth cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13898",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13898.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of fifth lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA16037",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA16037.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of fifth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13502",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13502.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of first lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA16033",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA16033.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of first thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA10458",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA10458.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of fourth cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13897",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13897.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of fourth lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA16036",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA16036.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of fourth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13501",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13501.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of ninth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13506",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13506.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of second lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA16034",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA16034.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of second thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13495",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13495.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of seventh cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13900",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13900.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of seventh thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13504",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13504.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of sixth cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13899",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13899.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of sixth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13503",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13503.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of tenth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13507",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13507.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of third cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13896",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13896.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of third lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA16035",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA16035.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of third thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13500",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13500.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intervertebral_disc",
+  "name": {
+   "value": "intervertebral disk of twelfth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13509",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13509.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "calcaneus",
+  "name": {
+   "value": "left calcaneus",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24498",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24498.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "capitate",
+  "name": {
+   "value": "left capitate",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24447",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24447.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "clavicle",
+  "name": {
+   "value": "left clavicle",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13323",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA13323.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "left costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "BP24",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/BP24.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "cuboid",
+  "name": {
+   "value": "left cuboid bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24529",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24529.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_8",
+  "name": {
+   "value": "left eighth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8310",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8310.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_11",
+  "name": {
+   "value": "left eleventh rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8532",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8532.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "femur",
+  "name": {
+   "value": "left femur",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24475",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24475.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "fibula",
+  "name": {
+   "value": "left fibula",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24481",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24481.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "left fifth costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8112",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8112.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_5",
+  "name": {
+   "value": "left fifth metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24473",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24473.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_5",
+  "name": {
+   "value": "left fifth metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24516",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24516.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_5",
+  "name": {
+   "value": "left fifth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8093",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8093.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "left first costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8005",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8005.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_1",
+  "name": {
+   "value": "left first metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24465",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24465.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_1",
+  "name": {
+   "value": "left first metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24508",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24508.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_1",
+  "name": {
+   "value": "left first rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7987",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA7987.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "left fourth costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8167",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8167.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_4",
+  "name": {
+   "value": "left fourth metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24471",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24471.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_4",
+  "name": {
+   "value": "left fourth metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24514",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24514.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_4",
+  "name": {
+   "value": "left fourth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8148",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8148.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hamate",
+  "name": {
+   "value": "left hamate",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24449",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24449.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hip_bone",
+  "name": {
+   "value": "left hip bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA16587",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA16587.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "humerus",
+  "name": {
+   "value": "left humerus",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23131",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23131.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "inferior_nasal_concha",
+  "name": {
+   "value": "left inferior nasal concha",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA54738",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA54738.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intermediate_cuneiform",
+  "name": {
+   "value": "left intermediate cuneiform bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24524",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24524.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lacrimal",
+  "name": {
+   "value": "left lacrimal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA53646",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA53646.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lateral_cuneiform",
+  "name": {
+   "value": "left lateral cuneiform bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24526",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24526.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lunate",
+  "name": {
+   "value": "left lunate",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24438",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24438.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "maxilla",
+  "name": {
+   "value": "left maxilla",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA53650",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA53650.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "medial_cuneiform",
+  "name": {
+   "value": "left medial cuneiform bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24522",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24522.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "nasal",
+  "name": {
+   "value": "left nasal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA53648",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA53648.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_9",
+  "name": {
+   "value": "left ninth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8391",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8391.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "palatine",
+  "name": {
+   "value": "left palatine bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA53656",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA53656.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "parietal",
+  "name": {
+   "value": "left parietal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52789",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA52789.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "patella",
+  "name": {
+   "value": "left patella",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24487",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24487.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "pisiform",
+  "name": {
+   "value": "left pisiform",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24442",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24442.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "radius",
+  "name": {
+   "value": "left radius",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23465",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23465.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "scaphoid",
+  "name": {
+   "value": "left scaphoid",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24436",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24436.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "scapula",
+  "name": {
+   "value": "left scapula",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13396",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA13396.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "left second costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8031",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8031.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_2",
+  "name": {
+   "value": "left second metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24467",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24467.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_2",
+  "name": {
+   "value": "left second metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24510",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24510.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_2",
+  "name": {
+   "value": "left second rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8012",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8012.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "left seventh costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8275",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8275.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_7",
+  "name": {
+   "value": "left seventh rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8256",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8256.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "left sixth costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8221",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8221.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_6",
+  "name": {
+   "value": "left sixth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8202",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8202.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "talus",
+  "name": {
+   "value": "left talus",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24483",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24483.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "temporal",
+  "name": {
+   "value": "left temporal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52739",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA52739.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_10",
+  "name": {
+   "value": "left tenth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8472",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8472.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "left third costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8058",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8058.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_3",
+  "name": {
+   "value": "left third metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24469",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24469.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_3",
+  "name": {
+   "value": "left third metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24512",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24512.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_3",
+  "name": {
+   "value": "left third rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8039",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8039.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "tibia",
+  "name": {
+   "value": "left tibia",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24478",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24478.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "trapezium",
+  "name": {
+   "value": "left trapezium",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24444",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24444.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "trapezoid",
+  "name": {
+   "value": "left trapezoid",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24445",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24445.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "triquetrum",
+  "name": {
+   "value": "left triquetral",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24440",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24440.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_12",
+  "name": {
+   "value": "left twelfth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8534",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA8534.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "ulna",
+  "name": {
+   "value": "left ulna",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23468",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23468.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "zygomatic",
+  "name": {
+   "value": "left zygomatic bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52893",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA52893.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "mandible",
+  "name": {
+   "value": "mandible",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52748",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA52748.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "sternum",
+  "name": {
+   "value": "manubrium",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7486",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA7486.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_middle_phalanx_4",
+  "name": {
+   "value": "middle phalanx of left fourth toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32647",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32647.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_middle_phalanx_2",
+  "name": {
+   "value": "middle phalanx of left index finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23938",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23938.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_middle_phalanx_5",
+  "name": {
+   "value": "middle phalanx of left little finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23944",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23944.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_middle_phalanx_5",
+  "name": {
+   "value": "middle phalanx of left little toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA230988",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA230988.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_middle_phalanx_3",
+  "name": {
+   "value": "middle phalanx of left middle finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23940",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23940.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_middle_phalanx_4",
+  "name": {
+   "value": "middle phalanx of left ring finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23942",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA23942.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_middle_phalanx_2",
+  "name": {
+   "value": "middle phalanx of left second toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32643",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32643.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_middle_phalanx_3",
+  "name": {
+   "value": "middle phalanx of left third toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32645",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32645.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_middle_phalanx_4",
+  "name": {
+   "value": "middle phalanx of right fourth toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32646",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32646.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_middle_phalanx_2",
+  "name": {
+   "value": "middle phalanx of right index finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24455",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24455.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_middle_phalanx_5",
+  "name": {
+   "value": "middle phalanx of right little finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24458",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24458.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_middle_phalanx_5",
+  "name": {
+   "value": "middle phalanx of right little toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA230986",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA230986.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_middle_phalanx_3",
+  "name": {
+   "value": "middle phalanx of right middle finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24456",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24456.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_middle_phalanx_4",
+  "name": {
+   "value": "middle phalanx of right ring finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24457",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24457.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_middle_phalanx_2",
+  "name": {
+   "value": "middle phalanx of right second toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32642",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32642.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_middle_phalanx_3",
+  "name": {
+   "value": "middle phalanx of right third toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32644",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32644.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "navicular",
+  "name": {
+   "value": "navicular bone of left foot",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24501",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA24501.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "navicular",
+  "name": {
+   "value": "navicular bone of right foot",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24500",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24500.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_9",
+  "name": {
+   "value": "ninth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA10014",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA10014.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "occipital",
+  "name": {
+   "value": "occipital bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52735",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA52735.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_1",
+  "name": {
+   "value": "proximal phalanx of left big toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA43254",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA43254.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_4",
+  "name": {
+   "value": "proximal phalanx of left fourth toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32639",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32639.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_2",
+  "name": {
+   "value": "proximal phalanx of left index finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA71915",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA71915.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_5",
+  "name": {
+   "value": "proximal phalanx of left little finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA66791",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA66791.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_5",
+  "name": {
+   "value": "proximal phalanx of left little toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32641",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32641.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_3",
+  "name": {
+   "value": "proximal phalanx of left middle finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA71908",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA71908.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_4",
+  "name": {
+   "value": "proximal phalanx of left ring finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA71916",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA71916.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_2",
+  "name": {
+   "value": "proximal phalanx of left second toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32635",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32635.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_3",
+  "name": {
+   "value": "proximal phalanx of left third toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32637",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA32637.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_1",
+  "name": {
+   "value": "proximal phalanx of left thumb",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA65470",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA65470.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_1",
+  "name": {
+   "value": "proximal phalanx of right big toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA43253",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA43253.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_4",
+  "name": {
+   "value": "proximal phalanx of right fourth toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32638",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32638.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_2",
+  "name": {
+   "value": "proximal phalanx of right index finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24451",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24451.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_5",
+  "name": {
+   "value": "proximal phalanx of right little finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24454",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24454.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_5",
+  "name": {
+   "value": "proximal phalanx of right little toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32640",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32640.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_3",
+  "name": {
+   "value": "proximal phalanx of right middle finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24452",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24452.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_4",
+  "name": {
+   "value": "proximal phalanx of right ring finger",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24453",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24453.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_2",
+  "name": {
+   "value": "proximal phalanx of right second toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32634",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32634.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "foot_proximal_phalanx_3",
+  "name": {
+   "value": "proximal phalanx of right third toe",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA32636",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA32636.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hand_proximal_phalanx_1",
+  "name": {
+   "value": "proximal phalanx of right thumb",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24450",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24450.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "calcaneus",
+  "name": {
+   "value": "right calcaneus",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24497",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24497.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "capitate",
+  "name": {
+   "value": "right capitate",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24446",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24446.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "clavicle",
+  "name": {
+   "value": "right clavicle",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13322",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA13322.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "right costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "BP28",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/BP28.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "cuboid",
+  "name": {
+   "value": "right cuboid bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24528",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24528.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_8",
+  "name": {
+   "value": "right eighth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8283",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8283.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_11",
+  "name": {
+   "value": "right eleventh rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8531",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8531.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "femur",
+  "name": {
+   "value": "right femur",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24474",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24474.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "fibula",
+  "name": {
+   "value": "right fibula",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24480",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24480.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "right fifth costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8070",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8070.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_5",
+  "name": {
+   "value": "right fifth metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24472",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24472.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_5",
+  "name": {
+   "value": "right fifth metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24515",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24515.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_5",
+  "name": {
+   "value": "right fifth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8066",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8066.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "right first costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7875",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA7875.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_1",
+  "name": {
+   "value": "right first metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24464",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24464.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_1",
+  "name": {
+   "value": "right first metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24507",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24507.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_1",
+  "name": {
+   "value": "right first rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7857",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA7857.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "right fourth costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7976",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA7976.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_4",
+  "name": {
+   "value": "right fourth metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24470",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24470.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_4",
+  "name": {
+   "value": "right fourth metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24513",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24513.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_4",
+  "name": {
+   "value": "right fourth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7957",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA7957.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hamate",
+  "name": {
+   "value": "right hamate",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24448",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24448.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "hip_bone",
+  "name": {
+   "value": "right hip bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA16586",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA16586.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "humerus",
+  "name": {
+   "value": "right humerus",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23130",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA23130.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "inferior_nasal_concha",
+  "name": {
+   "value": "right inferior nasal concha",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA54737",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA54737.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "intermediate_cuneiform",
+  "name": {
+   "value": "right intermediate cuneiform bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24523",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24523.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lacrimal",
+  "name": {
+   "value": "right lacrimal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA53645",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA53645.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lateral_cuneiform",
+  "name": {
+   "value": "right lateral cuneiform bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24525",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24525.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lunate",
+  "name": {
+   "value": "right lunate",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24437",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24437.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "maxilla",
+  "name": {
+   "value": "right maxilla",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA53649",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA53649.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "medial_cuneiform",
+  "name": {
+   "value": "right medial cuneiform bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24521",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24521.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "nasal",
+  "name": {
+   "value": "right nasal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA53647",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA53647.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_9",
+  "name": {
+   "value": "right ninth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8364",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8364.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "palatine",
+  "name": {
+   "value": "right palatine bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA53655",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA53655.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "parietal",
+  "name": {
+   "value": "right parietal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52788",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA52788.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "patella",
+  "name": {
+   "value": "right patella",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24486",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24486.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "pisiform",
+  "name": {
+   "value": "right pisiform",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24441",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24441.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "radius",
+  "name": {
+   "value": "right radius",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23464",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA23464.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "scaphoid",
+  "name": {
+   "value": "right scaphoid",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24435",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24435.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "scapula",
+  "name": {
+   "value": "right scapula",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13395",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA13395.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "right second costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7886",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA7886.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_2",
+  "name": {
+   "value": "right second metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24466",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24466.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_2",
+  "name": {
+   "value": "right second metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24509",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24509.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_2",
+  "name": {
+   "value": "right second rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7882",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA7882.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "right seventh costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8248",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8248.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_7",
+  "name": {
+   "value": "right seventh rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8229",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8229.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "right sixth costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8194",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8194.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_6",
+  "name": {
+   "value": "right sixth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8175",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8175.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "talus",
+  "name": {
+   "value": "right talus",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24482",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24482.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "temporal",
+  "name": {
+   "value": "right temporal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52738",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA52738.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_10",
+  "name": {
+   "value": "right tenth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8445",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8445.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "costal_cartilage",
+  "name": {
+   "value": "right third costal cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7913",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA7913.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metacarpal_3",
+  "name": {
+   "value": "right third metacarpal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24468",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24468.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "metatarsal_3",
+  "name": {
+   "value": "right third metatarsal bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24511",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24511.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_3",
+  "name": {
+   "value": "right third rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7909",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA7909.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "tibia",
+  "name": {
+   "value": "right tibia",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24477",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24477.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "trapezium",
+  "name": {
+   "value": "right trapezium",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24443",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24443.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "trapezoid",
+  "name": {
+   "value": "right trapezoid",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23725",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA23725.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "triquetrum",
+  "name": {
+   "value": "right triquetral",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA24439",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA24439.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "rib_12",
+  "name": {
+   "value": "right twelfth rib",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA8533",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA8533.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "ulna",
+  "name": {
+   "value": "right ulna",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA23467",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA23467.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "zygomatic",
+  "name": {
+   "value": "right zygomatic bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52892",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA52892.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "sacrum",
+  "name": {
+   "value": "sacrum",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA16202",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA16202.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lumbar_vertebra_2",
+  "name": {
+   "value": "second lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13073",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13073.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_2",
+  "name": {
+   "value": "second thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9187",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9187.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "sesamoid",
+  "name": {
+   "value": "sesamoid bone of left foot",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA45098",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "left": "meshes/bones/FMA45098.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "sesamoid",
+  "name": {
+   "value": "sesamoid bone of right foot",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA45097",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "right": "meshes/bones/FMA45097.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "cervical_vertebra_7",
+  "name": {
+   "value": "seventh cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA12525",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA12525.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_7",
+  "name": {
+   "value": "seventh thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9968",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9968.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "cervical_vertebra_6",
+  "name": {
+   "value": "sixth cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA12524",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA12524.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_6",
+  "name": {
+   "value": "sixth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9945",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9945.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "sphenoid",
+  "name": {
+   "value": "sphenoid bone",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA52736",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA52736.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_10",
+  "name": {
+   "value": "tenth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA10037",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA10037.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "cervical_vertebra_3",
+  "name": {
+   "value": "third cervical vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA12521",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA12521.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "lumbar_vertebra_3",
+  "name": {
+   "value": "third lumbar vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA13074",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA13074.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_3",
+  "name": {
+   "value": "third thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9209",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9209.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thyroid_cartilage",
+  "name": {
+   "value": "thyroid cartilage",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA55099",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA55099.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "thoracic_vertebra_12",
+  "name": {
+   "value": "twelfth thoracic vertebra",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA10081",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA10081.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "vomer",
+  "name": {
+   "value": "vomer",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA9710",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA9710.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ },
+ {
+  "bone": "sternum",
+  "name": {
+   "value": "xiphoid process",
+   "source": "bp3d_3_0"
+  },
+  "fma": {
+   "value": "FMA7488",
+   "source": "bp3d_3_0"
+  },
+  "mesh": {
+   "value": {
+    "mid": "meshes/bones/FMA7488.glb"
+   },
+   "source": "bp3d_3_0"
+  }
+ }
+]

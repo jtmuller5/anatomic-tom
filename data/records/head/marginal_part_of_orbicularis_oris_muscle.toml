@@ -1,0 +1,17 @@
+search = ["Orbicularis oris"]
+training_areas = []
+
+[[action]]
+joint = "mouth"
+movement = "closing"
+src = "gray:385:29917"
+
+[[action]]
+joint = "mouth"
+movement = "protrusion"
+src = "gray:385:29917"
+
+[[action]]
+joint = "mouth"
+movement = "compression"
+src = "gray:385:29917"

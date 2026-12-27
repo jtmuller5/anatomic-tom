@@ -1,0 +1,50 @@
+{
+ "id": "ciliary_bundle_of_orbicularis_oculi",
+ "name": {
+  "value": "Ciliary bundle of orbicularis oculi",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Fasciculus ciliaris musculi orbicularis oculi",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "palpebral_part_of_orbicularis_oculi",
+  "source": "ta2_p55"
+ },
+ "origins": [],
+ "insertions": [],
+ "actions": [
+  {
+   "joint": {
+    "value": "eyelid",
+    "source": "gray1918_p381_l29660"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "gray1918_p381_l29660"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_tbl_ch11_03"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "orbicularis_oculi_muscle",
+  "source": "ta2_p55"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

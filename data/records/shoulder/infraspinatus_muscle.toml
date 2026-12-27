@@ -1,0 +1,62 @@
+refs = ["uw:infraspinatus", "loyola:infs"]
+training_areas = ["rotator_cuff"]
+
+[nerve]
+text = "Suprascapular nerve (C5, C6)"
+src = "uw:infraspinatus#nerve"
+
+[[origin]]
+bone = "scapula"
+landmark = "infraspinous fossa"
+text = "Inner two thirds of the infraspinous fossa and the ridges on it."
+src = "gray:441:33194"
+landmark_src = "uw:infraspinatus#origin"
+
+[[origin]]
+bone = "fascia"
+landmark = "infraspinous fascia"
+text = "The fascia covering the muscle."
+src = "gray:441:33194"
+
+[[insertion]]
+bone = "humerus"
+landmark = "middle facet of the greater tuberosity"
+text = "Middle facet on the greater tubercle."
+src = "gray:441:33194"
+landmark_src = "uw:infraspinatus#insertion"
+
+[[action]]
+joint = "glenohumeral"
+movement = "lateral_rotation"
+role = "unspecified"
+src = "gray:442:33234"
+
+[[action]]
+joint = "glenohumeral"
+movement = "extension"
+role = "synergist"
+src = "gray:442:33234"
+
+[[action]]
+joint = "glenohumeral"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:442:33234"
+
+[[second]]
+src = "openstax:m46495:fs-id2501482"
+action = ["glenohumeral lateral_rotation"]
+not_claimed = { abduction = "the sentence shares two actions between two muscles: abduction is the supraspinatus's" }
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+origin = ["scapula"]
+action = ["glenohumeral lateral_rotation"]
+
+[[second]]
+src = "openstax:m46495:fs-id2059721"
+action = ["glenohumeral stabilization"]
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"
+origin = ["scapula"]

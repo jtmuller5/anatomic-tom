@@ -1,0 +1,108 @@
+{
+ "id": "external_part_of_thyroarytenoid_muscle",
+ "name": {
+  "value": "External part of thyroarytenoid muscle",
+  "source": "ta2_p60"
+ },
+ "latin_name": {
+  "value": "Pars externa musculi thyreoarytenoidei",
+  "source": "ta2_p60"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p60"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "thyroarytenoid_muscle",
+  "source": "ta2_p60"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "gray1918_p1083_l76225"
+   },
+   "landmark": {
+    "value": "angle of the thyroid cartilage",
+    "source": "gray1918_p1083_l76225"
+   },
+   "text": {
+    "value": "Inside the angle of the thyroid cartilage, lower half.",
+    "source": "gray1918_p1083_l76225"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p1083_l76225"
+   },
+   "landmark": {
+    "value": "middle cricothyroid ligament",
+    "source": "gray1918_p1083_l76225"
+   },
+   "text": {
+    "value": "Middle cricothyroid ligament.",
+    "source": "gray1918_p1083_l76225"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "arytenoid_cartilage",
+    "source": "gray1918_p1083_l76225"
+   },
+   "landmark": {
+    "value": "base and front surface",
+    "source": "gray1918_p1083_l76225"
+   },
+   "text": {
+    "value": "Base and front surface of the arytenoid.",
+    "source": "gray1918_p1083_l76225"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76271"
+   },
+   "movement": {
+    "value": "relaxation",
+    "source": "gray1918_p1083_l76271"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76271"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76271"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "gray1918_p1083_l76271"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76271"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "thyroarytenoid_muscle",
+  "source": "ta2_p60"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

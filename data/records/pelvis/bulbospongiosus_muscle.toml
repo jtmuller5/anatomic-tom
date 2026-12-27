@@ -1,0 +1,46 @@
+search = ["Bulbocavernosus"]
+refs = ["loyola:bulb"]
+training_areas = []
+
+[nerve]
+text = "Perineal branch of the pudendal nerve (S2, S3, S4)"
+src = "loyola:bulb#nerve"
+
+[[origin]]
+bone = "tendon"
+landmark = "tendinous point of the perineum"
+text = "Middle of the perineum, where the muscles meet."
+src = "gray:428:32457"
+
+[[origin]]
+bone = "raphe"
+landmark = "median raphe"
+text = "In males, the median raphe in front of it."
+src = "gray:428:32457"
+
+[[insertion]]
+bone = "fascia"
+landmark = "inferior fascia of the urogenital diaphragm"
+text = "Back fibres: lower fascia of the urogenital diaphragm."
+src = "gray:428:32457"
+
+[[insertion]]
+bone = "organ"
+landmark = "corpus cavernosum"
+text = "In males, round the bulb and into the erectile bodies of the penis."
+src = "gray:428:32457"
+
+[[insertion]]
+bone = "organ"
+landmark = "corpora cavernosa clitoridis"
+text = "In females, past each side of the vagina into the erectile bodies of the clitoris."
+src = "gray:430:32607"
+
+[[action]]
+joint = "sphincter"
+movement = "constriction"
+src = "gray:430:32614"
+
+[[second]]
+src = "openstax:m46485:fs-id1990564"
+action = ["constriction"]

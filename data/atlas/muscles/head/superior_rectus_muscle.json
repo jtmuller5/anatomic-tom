@@ -1,0 +1,104 @@
+{
+ "id": "superior_rectus_muscle",
+ "name": {
+  "value": "Superior rectus muscle",
+  "source": "ta2_p54"
+ },
+ "latin_name": {
+  "value": "Musculus rectus superior",
+  "source": "ta2_p54"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p54"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p1021_l71860"
+   },
+   "landmark": {
+    "value": "fibrous ring",
+    "source": "gray1918_p1021_l71860"
+   },
+   "text": {
+    "value": "The upper band of the fibrous ring that surrounds the optic canal opening at the back of the orbit.",
+    "source": "gray1918_p1021_l71860"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "eyeball",
+    "source": "gray1918_p1021_l71860"
+   },
+   "landmark": {
+    "value": "sclera",
+    "source": "gray1918_p1021_l71860"
+   },
+   "text": {
+    "value": "Upper side of the white of the eye, a few millimetres behind the edge of the cornea.",
+    "source": "gray1918_p1021_l71860"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "eyeball",
+    "source": "gray1918_p1023_l71969"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p1023_l71969"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1023_l71969"
+   }
+  },
+  {
+   "joint": {
+    "value": "eyeball",
+    "source": "gray1918_p1023_l71969"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "gray1918_p1023_l71969"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1023_l71969"
+   }
+  },
+  {
+   "joint": {
+    "value": "eyeball",
+    "source": "wikipedia_superior_rectus_muscle_1387367638_infobox"
+   },
+   "movement": {
+    "value": "intorsion",
+    "source": "wikipedia_superior_rectus_muscle_1387367638_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_superior_rectus_muscle_1387367638_infobox"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Oculomotor nerve (III), superior division",
+  "source": "loyola_sr_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

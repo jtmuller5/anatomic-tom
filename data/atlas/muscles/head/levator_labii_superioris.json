@@ -1,0 +1,90 @@
+{
+ "id": "levator_labii_superioris",
+ "name": {
+  "value": "Levator labii superioris",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Levator labii superioris",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p383_l29750"
+   },
+   "landmark": {
+    "value": "lower margin of the orbit",
+    "source": "gray1918_p383_l29750"
+   },
+   "text": {
+    "value": "Lower rim of the orbit, just over the foramen beneath it.",
+    "source": "gray1918_p383_l29750"
+   }
+  },
+  {
+   "bone": {
+    "value": "zygomatic",
+    "source": "gray1918_p383_l29750"
+   },
+   "landmark": {
+    "value": "lower margin of the orbit",
+    "source": "gray1918_p383_l29750"
+   },
+   "text": {
+    "value": "Some fibres reach the zygomatic part of the same rim.",
+    "source": "gray1918_p383_l29750"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p383_l29750"
+   },
+   "landmark": {
+    "value": "upper lip",
+    "source": "gray1918_p383_l29750"
+   },
+   "text": {
+    "value": "Into the muscle of the upper lip.",
+    "source": "gray1918_p383_l29750"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p383_l29776"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p383_l29776"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2319967"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), buccal branch",
+  "source": "loyola_lls_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

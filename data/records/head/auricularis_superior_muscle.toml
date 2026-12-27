@@ -1,0 +1,24 @@
+refs = ["loyola:aur"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), temporal branch"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "galea aponeurotica"
+text = "The tendon sheet over the skull."
+src = "gray:1035:72736"
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "upper cranial surface of the ear"
+text = "Head side of the ear, high up, by a thin flat tendon."
+src = "gray:1035:72736"
+landmark_note = "Gray writes auricula for ear."
+
+[[action]]
+joint = "ear"
+movement = "elevation"
+src = "gray:1035:72752"

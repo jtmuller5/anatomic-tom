@@ -1,0 +1,76 @@
+search = ["erector spinae", "Sacrospinalis", "Longissimi"]
+refs = ["loyola:long"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:long#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "transverse processes"
+text = "Side processes of the top four or five thoracic vertebrae."
+src = "gray:399:30783"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "articular processes"
+text = "Joint processes of the lowest three or four cervical vertebrae."
+src = "gray:399:30783"
+landmark_note = "The scan splits the word articular across two lines."
+
+[[insertion]]
+bone = "temporal"
+landmark = "mastoid process"
+text = "Back edge of the mastoid process, under splenius capitis and sternocleidomastoid."
+src = "gray:399:30783"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+src = "loyola:long#action"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+src = "gray:402:30950"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "openstax:m46484:tbl-ch11_05"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+src = "gray:402:30950"
+
+[[action]]
+joint = "cervical_spine"
+movement = "ipsilateral_rotation"
+src = "openstax:m46484:tbl-ch11_05"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "ipsilateral_rotation"
+src = "gray:402:30950"
+
+[[second]]
+src = "openstax:m46484:fs-id2586421"
+action = ["flexion", "extension", "lateral_flexion", "ipsilateral_rotation"]
+
+[[second]]
+src = "openstax:m46484:fs-id2419122"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_05"
+origin = ["vertebrae"]
+insertion = ["temporal"]
+action = ["lateral_flexion", "ipsilateral_rotation", "extension"]
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["lateral_flexion", "extension"]

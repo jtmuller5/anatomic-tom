@@ -1,0 +1,66 @@
+# Reasons for the disagreements.
+
+[obturator_internus]
+origin_UW = "Washington says the bone round the back of the obturator foramen without naming which. Gray's names both."
+action_Wikipedia = "Wikipedia's abduction of the flexed or extended hip is not given without a position by any other source, so it is left out."
+action_UW = "Its abduction holds only with the thigh flexed, so it is left out."
+
+[superior_gemellus_muscle]
+origin_Wikipedia = "The infobox covers both gemelli and gives the obturator area, which Gray's and Loyola give to obturator internus. Not used."
+action_UW = "Its abduction holds only with the thigh flexed, so it is left out."
+
+[inferior_gemellus_muscle]
+origin_Wikipedia = "The infobox covers both gemelli and gives the obturator area, which Gray's and Loyola give to obturator internus. Not used."
+action_UW = "Its abduction holds only with the thigh flexed, so it is left out."
+
+[piriformis_muscle]
+action_UW = "Its abduction holds only with the thigh flexed, so it is left out."
+origin = "The ilium, at the edge of the greater sciatic notch, is Gray's and Washington's."
+action = "Steadying the hip is Loyola's and OpenStax's. Washington's abduction holds only with the hip flexed, so it is left out."
+
+[quadratus_femoris_muscle]
+action = "Adduction is Washington's and Wikipedia's, turning out and steadying come from Gray's and Loyola's. Kept."
+
+[tensor_fasciae_latae]
+insertion_Wikipedia = "Wikipedia says the tract is reached by way of the trochanter, which names no bony insertion."
+insertion_Loyola = "Loyola follows the iliotibial tract on to the tibia. The record stops at the band, as Gray's and Washington do."
+action_Wikipedia = "Lateral rotation at the knee is Wikipedia's alone, so it is left out."
+action = "Flexion is OpenStax's, inward rotation Gray's, steadying Washington's. Each source lists only some."
+
+[gluteus_maximus_muscle]
+insertion_Loyola = "Loyola follows the iliotibial tract on to the tibia. The record names the tract, as the other sources do."
+origin_Wikipedia = "The coccyx is Gray's and Washington's."
+action_Loyola_unread = "Holding the knee straight through the iliotibial tract is recorded as steadying the knee."
+action_UW_unread = "Says the upper two thirds of the muscle abduct, which is recorded."
+action = "Washington gives abduction to the upper and middle fibres and Gray adduction to the lower ones, so both are kept. Steadying the knee is Gray's."
+
+[gluteus_medius_muscle]
+action_Loyola_unread = "Levelling the pelvis in walking is the steadying already recorded."
+action_OpenStax = "The extension is said of the three gluteal muscles together and no other source gives it to this one."
+action_Wikipedia = "Flexion and extension by the front and back fibres are Wikipedia's alone, and its adduction is the movement the muscle prevents."
+action = "The front and back fibres turn the hip opposite ways, and steadying it on one leg is Gray's. Kept."
+
+[gluteus_minimus_muscle]
+origin_UW_unread = "Means the edge of the greater sciatic notch, which is recorded."
+action_OpenStax = "OpenStax's figure text says it brings the thighs together and another passage that the gluteals extend. Every other source gives abduction, so neither is used."
+action_Wikipedia = "Its adduction is the movement the muscle prevents."
+action = "Steadying the hip on one leg is Gray's. Kept."
+action_Loyola_unread = "Levelling the pelvis in walking is the steadying already recorded."
+
+[iliacus_muscle]
+action_OpenStax = "Sources conflict on rotation, so none is recorded. The steadying is said of the abdominal wall as a whole."
+action_Loyola = "Sources conflict: Loyola turns the thigh inward, OpenStax outward. No rotation is recorded."
+origin = "The base of the sacrum is Gray's and Washington's."
+
+[psoas_major]
+origin = "The discs are Loyola's and Gray's. Sources that stop at the vertebrae add nothing."
+action_OpenStax = "The steadying is said of the back wall of the abdomen as a whole, not of this muscle's joint."
+action = "Outward rotation is Loyola's and OpenStax's. Kept."
+
+[notes]
+"gluteus_maximus_muscle parts" = "The canonical list has no upper and lower parts, so the record holds both the abduction of the upper fibres and the adduction of the lower."
+"psoas_major positions" = "Lumbar bending with the thigh fixed is recorded from Gray's. The pelvic tilt has no joint in our list."
+"iliacus_muscle rotation" = "Sources conflict: OpenStax turns the thigh outward and Loyola inward. Wikipedia says inward but marks that claim as needing a citation, so it breaks no tie and no rotation is recorded."
+"piriformis_muscle positions" = "Gray's, Washington and others have the short rotators abduct only when the hip is flexed. Not recorded."
+"superior_gemellus_muscle nerve" = "Washington allows either of two nerves, Loyola and Gray's the obturator internus nerve. Washington's wording is used."
+"inferior_gemellus_muscle nerve" = "Washington allows either of two nerves, Loyola and Gray's the quadratus femoris nerve. Washington's wording is used."

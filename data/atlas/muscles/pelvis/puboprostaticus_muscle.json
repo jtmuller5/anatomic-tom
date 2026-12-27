@@ -1,0 +1,90 @@
+{
+ "id": "puboprostaticus_muscle",
+ "name": {
+  "value": "Puboprostaticus muscle",
+  "source": "ta2_p67"
+ },
+ "latin_name": {
+  "value": "Musculus puboprostaticus",
+  "source": "ta2_p67"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p67"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p422_l32193"
+   },
+   "landmark": {
+    "value": "superior ramus of the pubis",
+    "source": "gray1918_p422_l32193"
+   },
+   "text": {
+    "value": "Back of the upper pubic ramus beside the symphysis, with the front of levator ani.",
+    "source": "gray1918_p422_l32193"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "loyola_pubv_insertion"
+   },
+   "landmark": {
+    "value": "midline raphe",
+    "source": "loyola_pubv_insertion"
+   },
+   "text": {
+    "value": "Midline raphe behind the prostate.",
+    "source": "loyola_pubv_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pelvic_floor",
+    "source": "gray1918_p424_l32277"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p424_l32277"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p424_l32277"
+   }
+  },
+  {
+   "joint": {
+    "value": "pelvic_floor",
+    "source": "gray1918_p424_l32277"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p424_l32277"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p424_l32277"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Perineal branches of the anterior rami of S3 and S4; Gray's also has a branch from the pudendal nerve",
+  "source": "nerve_puboprostaticus_muscle"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

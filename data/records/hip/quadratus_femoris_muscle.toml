@@ -1,0 +1,51 @@
+search = ["Quatratus femoris"]
+refs = ["uw:quadratus-femoris", "loyola:qf"]
+training_areas = []
+
+[nerve]
+text = "Nerve to quadratus femoris (L5, S1)"
+src = "uw:quadratus-femoris#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "tuberosity"
+text = "Outer edge of the ischial tuberosity, towards the top."
+src = "gray:477:35622"
+
+[[insertion]]
+bone = "femur"
+landmark = "linea quadrata"
+text = "Upper part of the line running down from the intertrochanteric crest."
+src = "gray:477:35622"
+bone_src = "uw:quadratus-femoris#insertion"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+src = "gray:478:35674"
+
+[[action]]
+joint = "hip"
+movement = "stabilization"
+role = "stabiliser"
+src = "loyola:qf#action"
+
+[[action]]
+joint = "hip"
+movement = "adduction"
+role = "synergist"
+src = "uw:quadratus-femoris#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2472929"
+action = ["lateral_rotation"]
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+action = ["lateral_rotation"]
+
+[[second]]
+src = "openstax:m46482:fs-id2786015"
+origin = ["ischium"]
+action = ["lateral_rotation", "stabilization"]
+not_claimed = { coccyx = "said there of other muscles", ilium = "said there of other muscles", pubis = "said there of other muscles", sacrum = "said there of other muscles", vertebrae = "said there of other muscles", abduction = "said there of other muscles", adduction = "said there of other muscles", extension = "said there of other muscles", flexion = "said there of other muscles", medial_rotation = "said there of other muscles" }

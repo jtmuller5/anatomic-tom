@@ -1,0 +1,122 @@
+{
+ "id": "posterior_belly_of_digastric_muscle",
+ "name": {
+  "value": "Posterior belly of digastric muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Venter posterior musculi digastrici",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "digastric_muscle",
+  "source": "ta2_p58"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "gray1918_p391_l30307"
+   },
+   "landmark": {
+    "value": "mastoid notch",
+    "source": "gray1918_p391_l30307"
+   },
+   "text": {
+    "value": "Notch beside the mastoid process.",
+    "source": "gray1918_p391_l30307"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p391_l30307"
+   },
+   "landmark": {
+    "value": "body of the hyoid bone",
+    "source": "gray1918_p391_l30307"
+   },
+   "text": {
+    "value": "The middle tendon is held to the body of the hyoid by a fibrous loop.",
+    "source": "gray1918_p391_l30307"
+   }
+  },
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p391_l30307"
+   },
+   "landmark": {
+    "value": "greater cornu",
+    "source": "gray1918_p391_l30307"
+   },
+   "text": {
+    "value": "The same loop also holds it to the greater horn.",
+    "source": "gray1918_p391_l30307"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_fs_id2522796"
+   }
+  },
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII)",
+  "source": "gray1918_p393_l30397"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

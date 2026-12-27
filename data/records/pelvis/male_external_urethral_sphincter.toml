@@ -1,0 +1,41 @@
+search = ["Sphincter urethrae membranaceae", "Sphincter urethrae membranacese", "external uretral sphincter"]
+refs = ["loyola:sphu"]
+training_areas = []
+
+[nerve]
+text = "Perineal branch of the pudendal nerve (S2, S3, S4)"
+src = "loyola:sphu#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "inferior rami of the pubis"
+text = "Outer fibres: where the lower rami of pubis and ischium join, for about 1.25 to 2 cm."
+src = "gray:429:32570"
+
+[[origin]]
+bone = "ischium"
+landmark = "junction of the inferior rami"
+text = "The ischial side of the same joint between the rami."
+src = "gray:429:32570"
+
+[[origin]]
+bone = "fascia"
+landmark = "fasciae"
+text = "Fasciae next to it."
+src = "gray:429:32570"
+
+[[insertion]]
+bone = "raphe"
+landmark = "tendinous raphe"
+text = "Passes round the urethra and meets its partner behind it in a tendinous seam."
+src = "gray:429:32570"
+
+[[action]]
+joint = "sphincter"
+movement = "constriction"
+src = "gray:430:32585"
+
+[[second]]
+src = "openstax:m46485:fs-id1990564"
+origin = ["pubis", "ischium"]
+action = ["constriction"]

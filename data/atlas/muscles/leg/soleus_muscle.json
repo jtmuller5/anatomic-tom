@@ -1,0 +1,106 @@
+{
+ "id": "soleus_muscle",
+ "name": {
+  "value": "Soleus muscle",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Musculus soleus",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p483_l35979"
+   },
+   "landmark": {
+    "value": "head of the fibula",
+    "source": "gray1918_p483_l35979"
+   },
+   "text": {
+    "value": "Back of the head of the outer leg bone and the upper third of its shaft behind.",
+    "source": "gray1918_p483_l35979"
+   }
+  },
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p483_l35979"
+   },
+   "landmark": {
+    "value": "popliteal line",
+    "source": "gray1918_p483_l35979"
+   },
+   "text": {
+    "value": "The slanting line on the back of the shin bone and the middle third of its inner edge.",
+    "source": "gray1918_p483_l35979"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p483_l35979"
+   },
+   "landmark": {
+    "value": "tendinous arch",
+    "source": "gray1918_p483_l35979"
+   },
+   "text": {
+    "value": "A fibrous arch bridging the two bony origins.",
+    "source": "gray1918_p483_l35979"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p483_l35992"
+   },
+   "landmark": {
+    "value": "posterior surface of the calcaneus",
+    "source": "gray1918_p483_l35992"
+   },
+   "text": {
+    "value": "Through the Achilles tendon to the heel bone, midway down its rear face.",
+    "source": "gray1918_p483_l35992"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_soleus_action"
+   },
+   "movement": {
+    "value": "plantarflexion",
+    "source": "uw_soleus_action"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "gray1918_p483_l36019"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial nerve (S1, S2)",
+  "source": "uw_soleus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "calves"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

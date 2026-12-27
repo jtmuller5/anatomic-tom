@@ -1,0 +1,24 @@
+search = ["Articularis genu", "Subcrureus"]
+refs = ["loyola:art"]
+training_areas = []
+
+[nerve]
+text = "Posterior division of the femoral nerve (L3, L4)"
+src = "loyola:art#nerve"
+
+[[origin]]
+bone = "femur"
+landmark = "body of the femur"
+text = "Front of the lower shaft of the thigh bone, below vastus intermedius."
+src = "gray:471:35154"
+
+[[insertion]]
+bone = "joint_capsule"
+landmark = "synovial membrane of the knee-joint"
+text = "Upper part of the knee joint lining, at the top of the pouch above the kneecap."
+src = "gray:471:35154"
+
+[[action]]
+joint = "knee_capsule"
+movement = "retraction"
+src = "loyola:art#action"

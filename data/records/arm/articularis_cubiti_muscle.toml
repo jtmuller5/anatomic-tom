@@ -1,0 +1,31 @@
+search = ["Subanconaeus", "SubanconaBUS"]
+refs = ["loyola:artc"]
+training_areas = []
+
+[nerve]
+text = "Radial nerve (C6, C7, C8)"
+src = "loyola:artc#nerve"
+
+[[origin]]
+bone = "muscle"
+landmark = "deep surface of the lower triceps brachii"
+text = "Small bundle of fibres on the underside of triceps, low down."
+src = "gray:445:33464"
+
+[[insertion]]
+bone = "ligament"
+landmark = "posterior ligament of the elbow"
+text = "Back ligament of the elbow joint."
+src = "gray:445:33464"
+
+[[insertion]]
+bone = "joint_capsule"
+landmark = "synovial membrane of the elbow"
+text = "Synovial lining of the elbow joint."
+src = "gray:445:33464"
+
+[[action]]
+joint = "elbow_capsule"
+movement = "retraction"
+role = "unspecified"
+src = "gray:445:33475"

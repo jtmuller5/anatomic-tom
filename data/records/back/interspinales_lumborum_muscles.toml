@@ -1,0 +1,40 @@
+search = ["Interspinales"]
+refs = ["loyola:ints"]
+training_areas = []
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:ints#nerve"
+
+[[origin]]
+bone = "lumbar_vertebrae"
+landmark = "spinous processes"
+text = "Four pairs between the five lumbar spines, sometimes one more above or below."
+src = "gray:400:30858"
+
+[[insertion]]
+bone = "lumbar_vertebrae"
+landmark = "spinous processes"
+text = "Tip of the neighbouring spine."
+src = "gray:400:30858"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "extension"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "stabilization"
+role = "stabiliser"
+src = "openstax:m46484:fs-id2080091"
+
+[[second]]
+src = "openstax:m46484:fs-id2080091"
+origin = ["vertebrae"]
+action = ["stabilization"]
+not_claimed = { flexion = "that sentence is about the scalene muscles", lateral_flexion = "that sentence is about the scalene muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

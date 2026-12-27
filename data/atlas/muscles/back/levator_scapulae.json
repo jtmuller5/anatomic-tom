@@ -1,0 +1,170 @@
+{
+ "id": "levator_scapulae",
+ "name": {
+  "value": "Levator scapulae",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Levator scapulae",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebra_1",
+    "source": "gray1918_p435_l32843"
+   },
+   "landmark": {
+    "value": "transverse process",
+    "source": "gray1918_p435_l32843"
+   },
+   "text": {
+    "value": "Transverse process of the atlas.",
+    "source": "gray1918_p435_l32843"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_2",
+    "source": "gray1918_p435_l32843"
+   },
+   "landmark": {
+    "value": "transverse process",
+    "source": "gray1918_p435_l32843"
+   },
+   "text": {
+    "value": "Transverse process of the axis.",
+    "source": "gray1918_p435_l32843"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_3",
+    "source": "gray1918_p435_l32843"
+   },
+   "landmark": {
+    "value": "posterior tubercle of the transverse process",
+    "source": "gray1918_p435_l32843"
+   },
+   "text": {
+    "value": "Back tubercle of the C3 transverse process.",
+    "source": "gray1918_p435_l32843"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_4",
+    "source": "gray1918_p435_l32843"
+   },
+   "landmark": {
+    "value": "posterior tubercle of the transverse process",
+    "source": "gray1918_p435_l32843"
+   },
+   "text": {
+    "value": "Back tubercle of the C4 transverse process.",
+    "source": "gray1918_p435_l32843"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p435_l32843"
+   },
+   "landmark": {
+    "value": "medial border",
+    "source": "uw_levator_scapulae_insertion"
+   },
+   "text": {
+    "value": "Inner border, from the upper inner angle down to the smooth triangle at the root of the spine.",
+    "source": "gray1918_p435_l32843"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_levator_scapulae_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "uw_levator_scapulae_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_levator_scapulae_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_levator_scapulae_action"
+   },
+   "movement": {
+    "value": "downward_rotation",
+    "source": "uw_levator_scapulae_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_levator_scapulae_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   },
+   "text": {
+    "value": "Shoulder fixed.",
+    "source": "gray1918_p435_l32860"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "ipsilateral_rotation",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   },
+   "text": {
+    "value": "Shoulder fixed.",
+    "source": "gray1918_p435_l32860"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal scapular nerve (C5) and cervical nerves C3 and C4",
+  "source": "uw_levator_scapulae_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "traps_upper"
+  ],
+  "source": "area_mapping_levator_scapulae"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,65 @@
+refs = ["uw:brachialis", "loyola:brac"]
+training_areas = ["brachialis"]
+
+[nerve]
+text = "Musculocutaneous nerve (C5, C6), plus a small branch of the radial nerve (C7)"
+src = "loyola:brac#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "lower half of the front"
+text = "Front of the humerus over its lower half: starts either side of where deltoid attaches and stops just short of the elbow."
+src = "gray:444:33391"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "Both intermuscular septa, more the inner than the outer."
+src = "gray:444:33391"
+
+[[insertion]]
+bone = "ulna"
+landmark = "tuberosity of the ulna"
+text = "Tuberosity of the ulna."
+src = "gray:444:33391"
+
+[[insertion]]
+bone = "ulna"
+landmark = "coronoid process"
+text = "Rough hollow on the front of the coronoid process."
+src = "gray:444:33391"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+role = "prime_mover"
+src = "gray:444:33409"
+role_src = "uw:brachialis#action"
+
+[[action]]
+joint = "elbow"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:444:33409"
+
+[[second]]
+src = "openstax:m46495:fs-id2831016"
+action = ["elbow flexion"]
+
+[[second]]
+src = "openstax:m46495:fs-id2515826"
+origin = ["humerus"]
+
+[[second]]
+src = "openstax:m46487:fs-id2874718"
+action = ["elbow flexion"]
+
+[[second]]
+src = "openstax:m46495:fs-id2271811"
+action = ["elbow flexion"]
+not_claimed = { extension = "said of the triceps" }
+
+[[second]]
+src = "openstax:m46495:fs-id2443705"
+action = ["elbow flexion"]
+not_claimed = { extension = "said of the triceps" }

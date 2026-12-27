@@ -1,0 +1,106 @@
+{
+ "id": "anconeus_muscle",
+ "name": {
+  "value": "Anconeus muscle",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Musculus anconeus",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p454_l34069"
+   },
+   "landmark": {
+    "value": "lateral epicondyle",
+    "source": "gray1918_p454_l34069"
+   },
+   "text": {
+    "value": "A separate tendon from the back of the outer elbow knob.",
+    "source": "gray1918_p454_l34069"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p454_l34069"
+   },
+   "landmark": {
+    "value": "olecranon",
+    "source": "gray1918_p454_l34069"
+   },
+   "text": {
+    "value": "Side of the point of the elbow.",
+    "source": "gray1918_p454_l34069"
+   }
+  },
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p454_l34069"
+   },
+   "landmark": {
+    "value": "dorsal surface",
+    "source": "gray1918_p454_l34069"
+   },
+   "text": {
+    "value": "Upper quarter of the back of the ulna.",
+    "source": "gray1918_p454_l34069"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "uw_anconeus_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_anconeus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_anconeus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "uw_anconeus_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "uw_anconeus_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "uw_anconeus_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Radial nerve (C7, C8, T1)",
+  "source": "uw_anconeus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "triceps"
+  ],
+  "source": "area_mapping_anconeus_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

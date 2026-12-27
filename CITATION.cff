@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use anatomic-tom, cite it like this. Keep the BodyParts3D credit too (see CREDITS.md)."
+title: "anatomic-tom: an open body model of muscles, attachments, skeleton and movements"
+type: dataset
+version: "0.2.0"
+authors:
+  - family-names: Muller
+    given-names: Joe
+license:
+  - CC-BY-4.0
+  - MIT
+references:
+  - type: data
+    title: "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International"
+    authors:
+      - name: "The Database Center for Life Science"
+    url: "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html"
+    license: CC-BY-4.0

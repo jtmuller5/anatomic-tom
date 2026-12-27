@@ -1,0 +1,61 @@
+search = ["Mylohyoideus"]
+refs = ["loyola:myl"]
+training_areas = []
+
+[nerve]
+text = "Mylohyoid nerve (V)"
+src = "loyola:myl#nerve"
+
+[[origin]]
+bone = "mandible"
+landmark = "mylohyoid line"
+text = "Whole length of the mylohyoid line, from the chin midline to the last molar."
+src = "gray:393:30374"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "body of the hyoid bone"
+text = "Rear fibres go to the hyoid body."
+src = "gray:393:30374"
+
+[[insertion]]
+bone = "raphe"
+landmark = "median fibrous raphe"
+text = "Front and middle fibres meet the other side in a midline seam."
+src = "gray:393:30374"
+
+[[action]]
+joint = "hyoid"
+movement = "elevation"
+src = "gray:393:30401"
+
+[[action]]
+joint = "hyoid"
+movement = "protraction"
+src = "gray:393:30401"
+
+[[action]]
+joint = "tongue"
+movement = "elevation"
+src = "openstax:m46484:fs-id2522796"
+
+[[action]]
+joint = "temporomandibular"
+movement = "depression"
+src = "gray:393:30401"
+text = "Hyoid held by the muscles below it."
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "openstax:m46484:fs-id2522796"
+
+[[second]]
+src = "openstax:m46484:fs-id2522796"
+action = ["larynx elevation", "elevation"]
+not_claimed = { depression = "from the sentences on other muscles", retraction = "from the sentences on other muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["elevation"]
+not_claimed = { depression = "from the sentences on other muscles", opening = "from the sentences on other muscles", protrusion = "from the sentences on other muscles", shape_change = "from the sentences on other muscles", lateral_flexion = "from the sentences on other muscles", flexion = "from the sentences on other muscles", retraction = "from the sentences on other muscles", mandible = "from the sentences on other muscles", temporal = "from the sentences on other muscles" }

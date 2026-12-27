@@ -1,0 +1,136 @@
+{
+ "id": "geniohyoid_muscle",
+ "name": {
+  "value": "Geniohyoid muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Musculus geniohyoideus",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "loyola_genh_origin"
+   },
+   "landmark": {
+    "value": "inferior mental spine",
+    "source": "gray1918_p393_l30388"
+   },
+   "text": {
+    "value": "Small lower spine on the back of the chin.",
+    "source": "gray1918_p393_l30388"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30388"
+   },
+   "landmark": {
+    "value": "body of the hyoid bone",
+    "source": "gray1918_p393_l30388"
+   },
+   "text": {
+    "value": "Front face of the hyoid body.",
+    "source": "gray1918_p393_l30388"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   },
+   "text": {
+    "value": "Hyoid held by the muscles below it.",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_fs_id2522796"
+   }
+  },
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "openstax_m46484_fs_id1917122"
+   },
+   "movement": {
+    "value": "dilation",
+    "source": "openstax_m46484_fs_id1917122"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_fs_id1917122"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "C1 fibres carried by the hypoglossal nerve (XII)",
+  "source": "loyola_genh_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

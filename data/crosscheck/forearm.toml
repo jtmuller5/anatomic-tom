@@ -1,0 +1,103 @@
+# Reasons for the disagreements in forearm.md.
+
+[abductor_pollicis_longus]
+insertion = "Loyola and Gray's add the trapezium; the others say less."
+action = "The OpenStax figure text says extension only; Washington and Loyola also move the thumb outward."
+
+[anconeus_muscle]
+action_Loyola = "Moving the ulna outward during pronation is not a movement of any joint in our list."
+action_Wikipedia = "Wikipedia credits it with turning the forearm. No university page does; they describe only the ulna shifting while the forearm turns."
+
+[brachioradialis_muscle]
+origin_Wikipedia = "Its infobox names the radius among the origins by mistake: the other sources end the muscle there."
+action_Wikipedia = "Loyola says it brings the forearm to halfway, which depends on where it starts, so no turning is recorded."
+
+[extensor_carpi_radialis_brevis]
+action = "Wikipedia's infobox names only the sideways pull."
+
+[extensor_carpi_radialis_longus]
+origin_Wikipedia_unread = "The outer ridge above the elbow, on the humerus, which we record."
+action = "Only Gray's adds the elbow."
+
+[extensor_carpi_ulnaris]
+origin = "Loyola names only the outer elbow knob; Gray's and Washington add the ulna."
+insertion_Loyola = "Loyola mentions the ulna only for the groove the tendon runs in."
+
+[ulnar_head_of_extensor_carpi_ulnaris]
+origin_Loyola = "Loyola names no heads, so its whole-muscle origin is compared with this one. The ulnar head is the part from the ulna."
+
+[extensor_digitorum]
+origin = "The page names the elbow knob without the word humerus, so the script cannot read the bone; our record has it."
+action = "Only Gray's says the muscle tends to spread the fingers."
+
+[extensor_indicis]
+insertion_Loyola = "Loyola mentions the ulnar side of a tendon, not the bone."
+insertion_Wikipedia_unread = "The sheet on the back of the index finger, which we record."
+
+[extensor_pollicis_brevis]
+action = "Only Gray's says that, continuing to act, it helps extend the wrist and move the hand to the thumb side."
+origin_OpenStax = "The OpenStax figure text gives this and the long thumb extensor one shared origin from both bones. Gray's and the university pages give this one the radius only."
+
+[extensor_pollicis_longus]
+action = "Only Gray's says that, continuing to act, it helps extend the wrist and move the hand to the thumb side."
+origin_OpenStax = "The same shared OpenStax origin. Gray's and the university pages give this one the ulna only."
+insertion_Loyola = "Loyola names a bump on the radius that the tendon turns round, not an end."
+
+[flexor_carpi_radialis]
+insertion = "Gray's gives no scaphoid slip and the other pages say less; Loyola adds it."
+insertion_Loyola = "Loyola names the trapezium for the groove the tendon runs through, not as an end."
+action = "Only Gray's adds turning the palm down and bending the elbow."
+
+[flexor_carpi_ulnaris]
+origin = "The page names the elbow knob without the word humerus, so the script cannot read the bone; our record has it."
+action = "Only the OpenStax figure text adds steadying the wrist."
+action_Loyola_unread = "Holds the pea bone still for the small finger muscles, which moves no joint in our list."
+action_OpenStax = "The OpenStax figure text tilts the hand away from the body. Gray's, Washington and Loyola say toward the little finger side, so theirs is read as a slip."
+
+[humeral_head_of_flexor_carpi_ulnaris]
+origin_Wikipedia = "The whole-muscle infobox gives this head no readable humerus; our record takes it from Gray's."
+origin_Loyola_unread = "The page names the elbow knob without the word humerus, so the script cannot read the bone; our record has it."
+action = "Only the OpenStax figure text adds steadying the wrist."
+action_Loyola_unread = "Holds the pea bone still for the small finger muscles, which moves no joint in our list."
+
+[ulnar_head_of_flexor_carpi_ulnaris]
+action = "Only the OpenStax figure text adds steadying the wrist."
+action_Loyola_unread = "Holds the pea bone still for the small finger muscles, which moves no joint in our list."
+
+[flexor_pollicis_longus]
+origin = "Gray's adds a frequent slip from the ulna or the inner elbow knob; the pages give the usual radius origin only."
+
+[supinator]
+origin_Loyola = "The page names the elbow knob without the word humerus, so the script cannot read the bone; our record has it."
+action_Loyola_unread = "A remark on when it works without help, not a movement."
+action_OpenStax = "The OpenStax figure text says it turns the palm down, against its own other passages and every other source. Read as a slip."
+
+[humeral_head_of_supinator]
+origin_Loyola = "The page names the elbow knob without the word humerus, so the script cannot read the bone; our record has it."
+action_Loyola_unread = "A remark on when it works without help, not a movement."
+
+[ulnar_head_of_supinator]
+action_Loyola_unread = "A remark on when it works without help, not a movement."
+
+[palmaris_longus_muscle]
+action_Wikipedia_unread = "Calls it a bender of the wrist, which we record."
+
+[pronator_quadratus]
+action = "Washington adds that deep fibres hold the two bones together."
+
+[pronator_teres]
+action = "The OpenStax figure text names only the turning."
+
+[superficial_head_of_pronator_teres]
+origin = "The page names the elbow knob without the word humerus, so the script cannot read the bone; our record has it."
+
+[notes]
+"extensor_digiti_minimi insertion" = "Gray's ends the tendon on the little finger's first phalanx (the proximal one: gray:230:19603 puts the first row next to the metacarpals), Wikipedia on the bases of the middle and distal ones. Washington and Loyola name only the extensor expansion, so Gray's stands."
+"extensor_digiti_minimi joints" = "Washington names the metacarpophalangeal and interphalangeal joints."
+"pronator_teres head names" = "The list's superficial and deep heads are Gray's humeral and ulnar heads."
+"anconeus_muscle abduction" = "Washington and Loyola say it shifts the ulna outward during pronation; no joint in our list takes that."
+"brachioradialis_muscle midprone" = "Turning the forearm to halfway is left out as it depends on the starting position."
+"flexor_digitorum_superficialis heads" = "The list's humeroulnar head holds Gray's humeral and ulnar heads."
+"carpi_ulnaris head names" = "Gray's names the flexor's two heads but none for the extensor; its two parts follow the list and the two bones of origin."
+"flexor_pollicis_longus joints" = "Gray's flexes the phalanges of the thumb, both of them, so the joint at its base is recorded too."
+"thumb extensor roles" = "Gray's says the thumb muscles at the back help, by continued action, to move the wrist; recorded as synergist."

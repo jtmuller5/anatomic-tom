@@ -1,0 +1,34 @@
+refs = ["loyola:pro"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), temporal branch"
+src = "loyola:pro#nerve"
+
+[[origin]]
+bone = "nasal"
+landmark = "nasal bone"
+text = "Tendon fibres out of the sheet that covers the nasal bone low down."
+src = "gray:382:29693"
+
+[[origin]]
+bone = "nasal_cartilage"
+landmark = "lateral nasal cartilage"
+text = "Upper part of the side cartilage of the nose."
+src = "gray:382:29693"
+
+[[insertion]]
+bone = "skin"
+landmark = "between the two eyebrows"
+text = "Skin of the low forehead in the midline, mingling with the frontalis."
+src = "gray:382:29693"
+
+[[action]]
+joint = "brow"
+movement = "depression"
+src = "gray:382:29725"
+
+[[action]]
+joint = "nose"
+movement = "wrinkling"
+src = "gray:382:29725"

@@ -1,0 +1,104 @@
+{
+ "id": "levator_palpebrae_superioris",
+ "name": {
+  "value": "Levator palpebrae superioris",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Levator palpebrae superioris",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sphenoid",
+    "source": "gray1918_p1021_l71860"
+   },
+   "landmark": {
+    "value": "small wing of the sphenoid",
+    "source": "gray1918_p1021_l71860"
+   },
+   "text": {
+    "value": "Under the lesser wing of the sphenoid, just over the optic canal and forward of it.",
+    "source": "gray1918_p1021_l71860"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tarsal_plate",
+    "source": "gray1918_p1021_l71860"
+   },
+   "landmark": {
+    "value": "superior tarsus",
+    "source": "gray1918_p1021_l71860"
+   },
+   "text": {
+    "value": "Upper edge of the upper eyelid plate, through a broad tendon sheet.",
+    "source": "gray1918_p1021_l71860"
+   }
+  },
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p1021_l71860"
+   },
+   "landmark": {
+    "value": "skin of the upper eyelid",
+    "source": "gray1918_p1021_l71860"
+   },
+   "text": {
+    "value": "The deep face of the skin of the upper lid.",
+    "source": "gray1918_p1021_l71860"
+   }
+  },
+  {
+   "bone": {
+    "value": "mucosa",
+    "source": "gray1918_p1021_l71860"
+   },
+   "landmark": {
+    "value": "superior fornix of the conjunctiva",
+    "source": "gray1918_p1021_l71860"
+   },
+   "text": {
+    "value": "The deepest sheet reaches the upper fold of the conjunctiva.",
+    "source": "gray1918_p1021_l71860"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "eyelid",
+    "source": "gray1918_p1023_l71969"
+   },
+   "movement": {
+    "value": "opening",
+    "source": "gray1918_p1023_l71969"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1023_l71969"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Oculomotor nerve (III), superior division; sympathetic fibres to its smooth muscle part",
+  "source": "loyola_lps_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

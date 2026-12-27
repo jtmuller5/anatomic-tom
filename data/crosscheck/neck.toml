@@ -1,0 +1,207 @@
+# Reasons for the disagreements in neck.md.
+
+[sternocleidomastoid_muscle]
+action_Loyola = "Loyola's \"laterally rotates\" names no side, so we take the direction from Gray's and Wikipedia: the face turns to the opposite side. Its neck extension holds only when the neck is already partly extended, a position; the head extension recorded is Wikipedia's, with both sides."
+action_Wikipedia = "Protraction is Loyola's and Wikipedia is silent on it. Wikipedia's raising of the sternum is the chest raising recorded from Gray's."
+action = "Protraction is Loyola's. OpenStax is silent on it."
+
+[sternal_head_of_sternocleidomastoid_muscle]
+action_Loyola = "Loyola's \"laterally rotates\" names no side, so we take the direction from Gray's and Wikipedia: the face turns to the opposite side. Its neck extension holds only when the neck is already partly extended, a position; the head extension recorded is Wikipedia's, with both sides."
+action_Wikipedia = "Protraction is Loyola's and Wikipedia is silent on it. Wikipedia's raising of the sternum is the chest raising recorded from Gray's."
+
+[clavicular_head_of_sternocleidomastoid_muscle]
+action_Loyola = "Loyola's \"laterally rotates\" names no side, so we take the direction from Gray's and Wikipedia: the face turns to the opposite side. Its neck extension holds only when the neck is already partly extended, a position; the head extension recorded is Wikipedia's, with both sides."
+action_Wikipedia = "Protraction is Loyola's and Wikipedia is silent on it. Wikipedia's raising of the sternum is the chest raising recorded from Gray's."
+
+[anterior_belly_of_digastric_muscle]
+action_Loyola = "Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements."
+action_Wikipedia = "The source's phrase is the lowering of the lower jaw recorded."
+
+[posterior_belly_of_digastric_muscle]
+action_Loyola = "Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements."
+action_Wikipedia = "The source's phrase is the lowering of the lower jaw recorded."
+
+[digastric_muscle]
+action_Loyola = "Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements."
+action_Wikipedia = "The source's phrase is the lowering of the lower jaw recorded."
+action_OpenStax = "The source's phrase is the lowering of the lower jaw recorded."
+
+[geniohyoid_muscle]
+action = "Loyola does not mention the larynx. Raising it is from OpenStax's sentence on the suprahyoid muscles as a group, and widening the pharynx from its muscle table."
+action_Wikipedia_unread = "Carrying the hyoid up and back is the elevation and retraction recorded."
+
+[inferior_belly_of_omohyoid_muscle]
+action_Wikipedia_unread = "The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name."
+action = "This source names fewer movements than the record, which takes the others from the sources cited."
+
+[superior_belly_of_omohyoid_muscle]
+action_Wikipedia_unread = "The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name."
+action = "This source names fewer movements than the record, which takes the others from the sources cited."
+
+[omohyoid_muscle]
+action_Wikipedia_unread = "The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name."
+action = "This source names fewer movements than the record, which takes the others from the sources cited."
+
+[mylohyoid_muscle]
+action_Loyola_unread = "Chewing and swallowing are not movements of a joint."
+action = "This source names fewer movements than the record, which takes the others from the sources cited."
+
+[platysma]
+insertion_Wikipedia_unread = "The angle of the mouth is recorded as the muscles about it."
+action_Loyola = "Wrinkling the skin of the face moves no joint in the vocabulary."
+action_Wikipedia_unread = "Drawing the mouth corners down and widening it is the depression and retraction recorded. Tensing the neck skin moves no joint."
+origin_Loyola = "Loyola and Wikipedia start it in the skin of the neck and chest. Gray's starts it on the muscle fascia under that skin, which we keep."
+origin_Wikipedia = "Loyola and Wikipedia start it in the skin of the neck and chest. Gray's starts it on the muscle fascia under that skin, which we keep."
+
+[rectus_lateralis_capitis_muscle]
+action = "Only Wikipedia says it steadies the joint. It adds to the others and is kept."
+
+[scalenus_anterior_muscle]
+action = "Only Wikipedia says it raises the rib without a condition. Gray's does so when acting from above."
+
+[scalenus_medius_muscle]
+action = "The infobox names only the rib raising. Side bending and flexion are from Gray's on the Scaleni acting from below."
+action_Loyola_unread = "Helping breathing in is the raising of the rib recorded."
+
+[scalenus_posterior_muscle]
+action = "The infobox names only the rib raising. Side bending and flexion are from Gray's on the Scaleni acting from below."
+action_Loyola_unread = "Helping breathing in is the raising of the rib recorded."
+
+[sternohyoid_muscle]
+action = "This source says nothing of the larynx. Lowering it is from Gray's on the muscles below the hyoid."
+origin = "Loyola and Wikipedia name only the manubrium. The clavicle and ligament are from Gray's."
+
+[sternothyroid_muscle]
+origin = "The rib cartilage is from Gray's; the others name only the manubrium."
+
+[stylohyoid_muscle]
+origin_Loyola_unread = "Styloid process of the temporal bone, as recorded."
+action = "This source names fewer movements than the record, which takes the others from the sources cited."
+
+[superior_pharyngeal_constrictor]
+insertion = "Both pages name the tubercle or the clivus without the word for the occipital bone; same place."
+action_Loyola_unread = "Says only that it helps swallowing; our constriction of the pharynx comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+origin = "The infobox says alveolar process without saying it is on the mandible; Gray does."
+
+[pterygopharyngeal_part_of_superior_pharyngeal_constrictor]
+insertion = "Both pages name the tubercle or the clivus without the word for the occipital bone; same place."
+action_Loyola_unread = "Says only that it helps swallowing; our constriction of the pharynx comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[buccopharyngeal_part_of_superior_pharyngeal_constrictor]
+insertion = "Both pages name the tubercle or the clivus without the word for the occipital bone; same place."
+action_Loyola_unread = "Says only that it helps swallowing; our constriction of the pharynx comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[mylopharyngeal_part_of_superior_pharyngeal_constrictor]
+insertion = "Both pages name the tubercle or the clivus without the word for the occipital bone; same place."
+action_Loyola_unread = "Says only that it helps swallowing; our constriction of the pharynx comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[glossopharyngeal_part_of_superior_pharyngeal_constrictor]
+insertion = "Both pages name the tubercle or the clivus without the word for the occipital bone; same place."
+action_Loyola_unread = "Says only that it helps swallowing; our constriction of the pharynx comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[middle_pharyngeal_constrictor]
+action_Loyola_unread = "Swallowing and the sphincter at the top of the gullet are tasks; our constriction comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[chondropharyngeal_part_of_middle_pharyngeal_constrictor]
+action_Loyola_unread = "Swallowing and the sphincter at the top of the gullet are tasks; our constriction comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[ceratopharyngeal_part_of_middle_pharyngeal_constrictor]
+action_Loyola_unread = "Swallowing and the sphincter at the top of the gullet are tasks; our constriction comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[inferior_pharyngeal_constrictor]
+action_Loyola_unread = "Swallowing and the sphincter at the top of the gullet are tasks; our constriction comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+insertion_Loyola = "Loyola has the cricopharyngeal fibres run into the other side; that is on the cricopharyngeal part, and Gray puts the whole muscle on the raphe."
+
+[thyropharyngeal_part_of_inferior_pharyngeal_constrictor]
+action_Loyola_unread = "Swallowing and the sphincter at the top of the gullet are tasks; our constriction comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[cricopharyngeal_part_of_inferior_pharyngeal_constrictor]
+action_Loyola_unread = "Swallowing and the sphincter at the top of the gullet are tasks; our constriction comes from Gray."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+insertion_Wikipedia = "The article gives one insertion for the whole muscle; Loyola speaks of this part by name."
+
+[cricothyroid_muscle]
+action_Wikipedia_unread = "Tension of the folds, which we record; lengthening has no movement of its own."
+
+[straight_part_of_cricothyroid_muscle]
+action_Wikipedia_unread = "Tension of the folds, which we record; lengthening has no movement of its own."
+
+[oblique_part_of_cricothyroid_muscle]
+action_Wikipedia_unread = "Tension of the folds, which we record; lengthening has no movement of its own."
+
+[thyroarytenoid_muscle]
+action_Loyola = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx. Closing is from Gray."
+action_Wikipedia_unread = "Less tension on the folds is the relaxation we record."
+
+[external_part_of_thyroarytenoid_muscle]
+action_Loyola = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx. Closing is from Gray."
+action_Wikipedia_unread = "Less tension on the folds is the relaxation we record."
+
+[vocalis_muscle]
+action_Loyola = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx. Tension is from Gray on the deeper fibres."
+action_Wikipedia_unread = "The page is the whole muscle; Gray supposes the deeper part alters tension, which we record."
+
+[thyroepiglottic_part_of_thyroarytenoid_muscle]
+insertion_Wikipedia = "That is the insertion of the whole muscle; these fibres go on to the epiglottis (Gray, Loyola)."
+action_Wikipedia_unread = "Speaks of the whole muscle and the folds, not of this part."
+
+[lateral_cricoarytenoid_muscle]
+action_Loyola = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx."
+action_Wikipedia = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx."
+origin_Loyola_unread = "Same place on the cricoid arch as Gray."
+origin_Wikipedia_unread = "Same place on the cricoid arch as Gray."
+
+[oblique_arytenoid_muscle]
+action_Loyola = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx."
+insertion_Wikipedia_unread = "The fibres going into the fold are recorded as the aryepiglottic part."
+action_Wikipedia_unread = "Sphincter of the inlet: closing, which we record."
+
+[transverse_arytenoid_muscle]
+action_Loyola = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx."
+insertion_Loyola_unread = "Matching surfaces of the other arytenoid, as we have from Gray."
+action_Wikipedia_unread = "Bringing the arytenoids together closes the glottis, which we record."
+
+[posterior_cricoarytenoid_muscle]
+action_Loyola = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx."
+action_Wikipedia = "Adduction and rotation or forward pull are movements of the arytenoid, which has no joint in our list; we record what they do to the larynx."
+origin_Wikipedia_unread = "Same place on the back of the cricoid as Gray."
+
+[aryepiglottic_part_of_oblique_arytenoid_muscle]
+insertion_Wikipedia = "The infobox is for the whole oblique muscle; Loyola gives the epiglottis for this part."
+insertion_Wikipedia_unread = "Says the muscle goes into the fold; Loyola follows it to the epiglottis."
+action_Wikipedia_unread = "Sphincter of the inlet: closing, which we record."
+
+[stylopharyngeus_muscle]
+origin_Loyola_unread = "Styloid process, as we have from Gray."
+action_Loyola_unread = "Swallowing is a task, not a joint movement."
+action = "Loyola gives the lift but not the widening, which is Gray on how the two sides pull."
+action_Wikipedia_unread = "Swallowing is a task, not a joint movement."
+
+[longus_capitis_muscle]
+origin_Loyola_unread = "Vertebrae named by number; the record has the same ones in its text."
+
+[notes]
+"stylohyoid_muscle jaw" = "Gray's sentence on the muscles above the hyoid lowering the jaw, hyoid fixed, is not given to this one or to the back belly of digastric: neither reaches the mandible."
+"sternocleidomastoid_muscle nerve" = "Loyola gives the spinal accessory nerve with roots C1 to C5. Gray's gives the accessory nerve with branches from C2 and C3, and Wikipedia also has C2 and C3 for sensation and position sense. Loyola's levels are for the accessory nerve. C2 and C3 are a second supply that Loyola doesn't mention, so the record has both."
+"sternocleidomastoid_muscle positions" = "Loyola has them extend a neck that is already partly extended. That is a position, so it is not recorded."
+"scalenus positions" = "Gray's has the scalenes raise the ribs acting from above, and bend the neck to one side or, with both sides, flex it slightly acting from below. A fixed end and sides are not positions, so all are recorded with the condition in the text."
+"longus_colli_muscle rotation" = "Gray's and Loyola say it rotates the neck but give no side, so rotation is left out. The same goes for longus capitis and rectus capitis anterior."
+"trust_least scalenes" = "Gray's speaks of the three together, so each takes all three actions, and neck flexion is worded as slight. Loyola gives side bending to the anterior one only; no university page we hold gives neck flexion."
+"trust_least digastric bellies" = "Which belly does which hyoid movement comes from one group sentence in Gray's, and the back belly has no jaw action because it does not reach the jaw."
+"external_part_thyroarytenoid" = "No source describes the external part's own attachments. Like vocalis it is given the whole muscle's statements from Gray's, with the insertion on the base and front of the arytenoid. Its actions are what Gray's says of the lateral portion, which TA2 also calls it."
+"trust_least_pharynx_parts" = "The parts of the three constrictors rest on the Wikipedia articles (one marked citation needed) and, for the inferior one, on Loyola; Gray does not name them."
+"trust_least_vocalis" = "Vocalis tension rests on a sentence Gray words as a supposition."
+"salpingopharyngeus_muscle auditory tube" = "Loyola and Wikipedia say it opens the auditory tube. That moves no joint in our list, so it is not recorded."
+"inferior_pharyngeal_constrictor nerve" = "The Gray's scan we cite garbles \"recurrent\" in the nerve sentence. The other scan (NLM) reads external laryngeal and recurrent nerves."
+"sternocleidomastoid_muscle head" = "OpenStax has both together flex the head and Wikipedia has them extend it. A PLOS ONE modelling study (PMC6023174, Mortensen and others) gives each level: they extend the head on the atlas and flex the lower neck. The head extension rests on that study, and no head flexion is recorded."
+"sternocleidomastoid_muscle protraction" = "Loyola says it draws the head forward, so it is filed at the head joint."

@@ -1,0 +1,104 @@
+search = ["Triceps"]
+refs = ["uw:triceps-brachii", "loyola:tric"]
+training_areas = ["triceps"]
+
+[nerve]
+text = "Radial nerve (C6, C7, C8)"
+src = "uw:triceps-brachii#nerve"
+
+[[origin]]
+bone = "scapula"
+landmark = "infraglenoid tubercle"
+text = "Long head: the bump below the socket of the shoulder joint, blended with the joint capsule."
+src = "gray:444:33417"
+landmark_src = "openstax:m46495:fs-id2515826"
+
+[[origin]]
+bone = "humerus"
+landmark = "posterior surface above the radial groove"
+text = "Lateral head: back of the humerus between the teres minor insertion and the radial groove."
+src = "gray:444:33417"
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral border"
+text = "Lateral head: outer border of the humerus."
+src = "gray:444:33417"
+
+[[origin]]
+bone = "fascia"
+landmark = "lateral intermuscular septum"
+text = "Lateral head: the outer intermuscular septum."
+src = "gray:444:33417"
+
+[[origin]]
+bone = "humerus"
+landmark = "posterior surface below the radial groove"
+text = "Medial head: back of the humerus below the radial groove, from the teres major insertion to just above the trochlea."
+src = "gray:444:33417"
+
+[[origin]]
+bone = "humerus"
+landmark = "medial border"
+text = "Medial head: inner border of the humerus."
+src = "gray:444:33417"
+
+[[origin]]
+bone = "fascia"
+landmark = "medial intermuscular septum"
+text = "Medial head: the whole back of the inner intermuscular septum."
+src = "gray:444:33417"
+
+[[insertion]]
+bone = "ulna"
+landmark = "olecranon"
+text = "Top of the olecranon, towards the back."
+src = "gray:444:33417"
+
+[[insertion]]
+bone = "fascia"
+landmark = "deep fascia of the forearm"
+text = "A band down the outer side, over anconeus, into the deep fascia of the forearm."
+src = "gray:444:33417"
+
+[[action]]
+joint = "elbow"
+movement = "extension"
+role = "prime_mover"
+src = "gray:445:33471"
+
+[[action]]
+joint = "glenohumeral"
+movement = "extension"
+src = "wiki:Triceps@1380879033#infobox"
+
+[[action]]
+joint = "glenohumeral"
+movement = "adduction"
+src = "wiki:Triceps@1380879033#infobox"
+
+[[action]]
+joint = "glenohumeral"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:445:33471"
+
+[[action]]
+joint = "elbow_capsule"
+movement = "retraction"
+src = "loyola:tric#action"
+
+[[second]]
+src = "openstax:m46495:fs-id2271811"
+action = ["elbow extension"]
+
+[[second]]
+src = "openstax:m46495:fs-id2515826"
+origin = ["humerus", "scapula"]
+action = ["elbow extension"]
+not_claimed = { flexion = "said of the biceps" }
+
+[[second]]
+src = "openstax:m46495:fs-id2443705"
+action = ["elbow extension"]
+not_claimed = { flexion = "said of the forearm flexors" }

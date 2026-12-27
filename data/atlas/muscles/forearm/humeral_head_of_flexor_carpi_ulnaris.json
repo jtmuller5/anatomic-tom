@@ -1,0 +1,166 @@
+{
+ "id": "humeral_head_of_flexor_carpi_ulnaris",
+ "name": {
+  "value": "Humeral head of flexor carpi ulnaris",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Caput humerale flexoris ulnaris carpi",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "flexor_carpi_ulnaris",
+  "source": "ta2_p70"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p447_l33590"
+   },
+   "landmark": {
+    "value": "medial epicondyle",
+    "source": "gray1918_p447_l33590"
+   },
+   "text": {
+    "value": "Humeral head: the common flexor tendon at the inner elbow knob.",
+    "source": "gray1918_p447_l33590"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "pisiform",
+    "source": "gray1918_p447_l33590"
+   },
+   "landmark": {
+    "value": "pisiform bone",
+    "source": "gray1918_p447_l33590"
+   },
+   "text": {
+    "value": "The small pea-shaped wrist bone.",
+    "source": "gray1918_p447_l33590"
+   }
+  },
+  {
+   "bone": {
+    "value": "hamate",
+    "source": "gray1918_p447_l33590"
+   },
+   "landmark": {
+    "value": "hamate",
+    "source": "gray1918_p447_l33590"
+   },
+   "text": {
+    "value": "Carried on by a ligament to the hooked wrist bone.",
+    "source": "gray1918_p447_l33590"
+   }
+  },
+  {
+   "bone": {
+    "value": "metacarpal_5",
+    "source": "gray1918_p447_l33590"
+   },
+   "landmark": {
+    "value": "metacarpal",
+    "source": "gray1918_p447_l33590"
+   },
+   "text": {
+    "value": "Carried on by a ligament to the little finger's hand bone.",
+    "source": "gray1918_p447_l33590"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p447_l33590"
+   },
+   "landmark": {
+    "value": "transverse carpal ligament",
+    "source": "gray1918_p447_l33590"
+   },
+   "text": {
+    "value": "A few fibres to the band across the front of the wrist.",
+    "source": "gray1918_p447_l33590"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_flexor_carpi_ulnaris_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_carpi_ulnaris_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_carpi_ulnaris_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_flexor_carpi_ulnaris_action"
+   },
+   "movement": {
+    "value": "ulnar_deviation",
+    "source": "uw_flexor_carpi_ulnaris_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_carpi_ulnaris_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p450_l33803"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p450_l33803"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p450_l33803"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "openstax_m46495_fs_id1908413"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "openstax_m46495_fs_id1908413"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "openstax_m46495_fs_id1908413"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "flexor_carpi_ulnaris",
+  "source": "ta2_p70"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

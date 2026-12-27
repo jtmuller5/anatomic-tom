@@ -1,0 +1,98 @@
+{
+ "id": "fixture_muscle_b_head",
+ "fixture": true,
+ "name": {
+  "value": "Fixture muscle B, first head",
+  "source": "fixture_source"
+ },
+ "latin_name": {
+  "value": "Musculus fixturae B, first head",
+  "source": "fixture_source"
+ },
+ "region": {
+  "value": "arm",
+  "source": "fixture_source"
+ },
+ "paired": {
+  "value": true,
+  "source": "fixture_source"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "fixture_source"
+   },
+   "landmark": {
+    "value": "Fixture landmark B3",
+    "source": "fixture_source"
+   },
+   "text": {
+    "value": "Made-up attachment B3, here to test the viewer.",
+    "source": "fixture_source"
+   },
+   "coordinates": {
+    "value": {
+     "left": [
+      0.215,
+      1.3,
+      -0.025
+     ],
+     "right": [
+      -0.215,
+      1.3,
+      -0.025
+     ]
+    },
+    "source": "fixture_source"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "fixture_source"
+   },
+   "landmark": {
+    "value": "Fixture landmark B4",
+    "source": "fixture_source"
+   },
+   "text": {
+    "value": "Made-up attachment B4, here to test the viewer.",
+    "source": "fixture_source"
+   },
+   "coordinates": {
+    "value": {
+     "left": [
+      0.245,
+      1.08,
+      -0.02
+     ],
+     "right": [
+      -0.245,
+      1.08,
+      -0.02
+     ]
+    },
+    "source": "fixture_source"
+   }
+  }
+ ],
+ "actions": [],
+ "training_areas": {
+  "value": [],
+  "source": "fixture_source"
+ },
+ "parent": {
+  "value": "fixture_muscle_b",
+  "source": "fixture_source"
+ },
+ "mesh": {
+  "value": {
+   "left": "meshes/muscle_b_head_left.glb",
+   "right": "meshes/muscle_b_head_right.glb"
+  },
+  "source": "fixture_source"
+ }
+}

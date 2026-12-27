@@ -1,0 +1,110 @@
+search = ["pelvis alone be fixed", "internal oblique", "external obliques", "internal obliques", "Obliquus internus", "Obliquus intemus"]
+refs = ["loyola:inab"]
+training_areas = ["obliques"]
+
+[nerve]
+text = "Anterior rami of T7 to T12; the iliohypogastric and sometimes the ilioinguinal nerve also supply it"
+src = "loyola:inab#nerve"
+also_src = "gray:417:31839"
+
+[[origin]]
+bone = "ligament"
+landmark = "inguinal ligament"
+text = "Outer half of the inguinal ligament."
+src = "gray:412:31605"
+
+[[origin]]
+bone = "ilium"
+landmark = "iliac crest"
+text = "Middle lip of the iliac crest, along its front two thirds."
+src = "gray:412:31605"
+
+[[origin]]
+bone = "fascia"
+landmark = "lumbodorsal fascia"
+text = "Back layer of the thoracolumbar fascia."
+src = "gray:412:31605"
+
+[[insertion]]
+bone = "pubis"
+landmark = "crest of the pubis"
+text = "Pubic crest, by a tendon shared with transversus abdominis."
+src = "gray:412:31605"
+
+[[insertion]]
+bone = "pubis"
+landmark = "pectineal line"
+text = "Pectineal line, by the same shared tendon."
+src = "gray:412:31605"
+
+[[insertion]]
+bone = "raphe"
+landmark = "linea alba"
+text = "Linea alba, through a tendon sheet that splits around rectus abdominis."
+src = "gray:412:31605"
+
+[[insertion]]
+bone = "costal_cartilage"
+landmark = "seventh, eighth, and ninth ribs"
+text = "Cartilages of ribs 7 to 9, by the back leaf of that sheet."
+src = "gray:412:31605"
+
+[[insertion]]
+bone = "costal_cartilage"
+landmark = "three lower ribs"
+text = "Lower edges of the last three rib cartilages."
+src = "gray:412:31605"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "lateral_flexion"
+src = "loyola:inab#action"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+src = "loyola:inab#action"
+
+[[action]]
+joint = "abdominal_wall"
+movement = "compression"
+src = "loyola:inab#action"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "flexion"
+src = "gray:417:31875"
+text = "Both sides, pelvis fixed."
+
+[[action]]
+joint = "thoracic_spine"
+movement = "flexion"
+src = "gray:417:31875"
+text = "Both sides, pelvis fixed."
+
+[[action]]
+joint = "lumbar_spine"
+movement = "ipsilateral_rotation"
+src = "study:PMC4793016#abstract"
+text = "One side."
+
+[[second]]
+src = "openstax:m46485:tbl-ch11_06"
+origin = ["ribs", "ilium"]
+insertion = ["ribs", "raphe", "ilium"]
+action = ["lateral_flexion"]
+not_claimed = { flexion = "the row says lateral flexion, which is side bending and not flexion", supination = "the word describes a forearm movement and is used loosely there for twisting" }
+
+[[second]]
+src = "openstax:m46485:fs-id2241972"
+
+[[second]]
+src = "openstax:m46485:fs-id2830198"
+not_claimed = { extension = "extend there describes the direction of the fibres, not a movement" }
+
+[[second]]
+src = "openstax:m46485:fs-id2723900"
+not_claimed = { extension = "extends there means running the length of the trunk, not a movement" }
+
+[[second]]
+src = "openstax:m46485:fs-id2612229"

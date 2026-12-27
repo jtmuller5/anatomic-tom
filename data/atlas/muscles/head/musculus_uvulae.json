@@ -1,0 +1,75 @@
+{
+ "id": "musculus_uvulae",
+ "name": {
+  "value": "Musculus uvulae",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus uvulae",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "palatine",
+    "source": "gray1918_p1139_l80184"
+   },
+   "landmark": {
+    "value": "posterior nasal spine",
+    "source": "gray1918_p1139_l80184"
+   },
+   "text": {
+    "value": "The rear nasal spine of the palatine bones.",
+    "source": "gray1918_p1139_l80184"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p1139_l80184"
+   },
+   "landmark": {
+    "value": "palatine aponeurosis",
+    "source": "gray1918_p1139_l80184"
+   },
+   "text": {
+    "value": "The tendon sheet of the soft palate.",
+    "source": "gray1918_p1139_l80184"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "mucosa",
+    "source": "loyola_mu_action"
+   },
+   "landmark": {
+    "value": "uvula",
+    "source": "gray1918_p1139_l80184"
+   },
+   "text": {
+    "value": "Goes down into the uvula.",
+    "source": "gray1918_p1139_l80184"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Pharyngeal branch of the vagus (X), with motor fibres from the cranial accessory (XI)",
+  "source": "loyola_mu_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

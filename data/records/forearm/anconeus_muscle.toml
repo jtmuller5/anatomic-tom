@@ -1,0 +1,38 @@
+search = ["Anconeus", "Anconseus", "Anconaeus"]
+refs = ["uw:anconeus", "loyola:anco"]
+training_areas = ["triceps"]
+training_areas_why = "Helps the triceps straighten the elbow, so triceps training works it."
+
+[nerve]
+text = "Radial nerve (C7, C8, T1)"
+src = "uw:anconeus#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral epicondyle"
+text = "A separate tendon from the back of the outer elbow knob."
+src = "gray:454:34069"
+
+[[insertion]]
+bone = "ulna"
+landmark = "olecranon"
+text = "Side of the point of the elbow."
+src = "gray:454:34069"
+
+[[insertion]]
+bone = "ulna"
+landmark = "dorsal surface"
+text = "Upper quarter of the back of the ulna."
+src = "gray:454:34069"
+
+[[action]]
+joint = "elbow"
+movement = "extension"
+role = "synergist"
+src = "uw:anconeus#action"
+
+[[action]]
+joint = "elbow"
+movement = "stabilization"
+role = "stabiliser"
+src = "uw:anconeus#action"

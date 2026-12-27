@@ -1,0 +1,38 @@
+refs = ["loyola:men"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), mandibular branch"
+src = "loyola:men#nerve"
+
+[[origin]]
+bone = "mandible"
+landmark = "incisive fossa"
+text = "Hollow of the mandible under the incisor teeth."
+src = "gray:383:29785"
+
+[[insertion]]
+bone = "skin"
+landmark = "skin of the chin"
+text = "Down into the skin of the chin."
+src = "gray:383:29785"
+landmark_note = "Gray writes integument for skin."
+
+[[action]]
+joint = "mouth"
+movement = "elevation"
+src = "gray:383:29807"
+
+[[action]]
+joint = "mouth"
+movement = "protrusion"
+role = "prime_mover"
+src = "gray:383:29807"
+role_src = "openstax:m46484:fs-id2319967"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["protrusion", "protraction"]
+origin = ["mandible"]
+insertion = ["skin"]
+not_claimed = { protraction = "the same movement as protrusion of the lip" }

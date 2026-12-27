@@ -1,0 +1,90 @@
+{
+ "id": "levatores_longi_costarum",
+ "name": {
+  "value": "Levatores longi costarum",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Levatores longi costarum",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p403_l31055"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p403_l31055"
+   },
+   "text": {
+    "value": "Ends of the side processes, in the lower four muscles of the set.",
+    "source": "gray1918_p403_l31055"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p403_l31055"
+   },
+   "landmark": {
+    "value": "outer surface",
+    "source": "gray1918_p403_l31055"
+   },
+   "text": {
+    "value": "Long slip that skips a rib and reaches the second one below its vertebra.",
+    "source": "gray1918_p403_l31055"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "loyola_lc_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "loyola_lc_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_lc_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p407_l31299"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p407_l31299"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p407_l31299"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior rami (Loyola); Gray's gives the intercostal nerves for this group",
+  "source": "nerve_levatores_longi_costarum"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

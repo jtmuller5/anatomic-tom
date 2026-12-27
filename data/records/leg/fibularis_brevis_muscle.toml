@@ -1,0 +1,35 @@
+search = ["Peronaeus brevis", "Peronseus brevis", "Peroneus brevis"]
+refs = ["uw:peroneus-brevis", "loyola:perb"]
+training_areas = []
+
+[nerve]
+text = "Superficial peroneal nerve (L5, S1, S2)"
+src = "uw:peroneus-brevis#nerve"
+
+[[origin]]
+bone = "fibula"
+landmark = "lateral surface"
+text = "Lower two thirds of the outer face of the outer leg bone, in front of fibularis longus."
+src = "gray:487:36311"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The partitions in front and behind."
+src = "gray:487:36311"
+
+[[insertion]]
+bone = "metatarsal_5"
+landmark = "tuberosity"
+text = "The knob at the base of the fifth long bone of the foot, on its outer side."
+src = "gray:487:36311"
+
+[[action]]
+joint = "subtalar"
+movement = "eversion"
+src = "uw:peroneus-brevis#action"
+
+[[action]]
+joint = "ankle"
+movement = "plantarflexion"
+src = "uw:peroneus-brevis#action"

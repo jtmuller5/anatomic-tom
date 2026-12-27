@@ -1,0 +1,132 @@
+{
+ "id": "fibularis_tertius_muscle",
+ "name": {
+  "value": "Fibularis tertius muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus fibularis tertius",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p482_l35922"
+   },
+   "landmark": {
+    "value": "anterior surface",
+    "source": "gray1918_p482_l35922"
+   },
+   "text": {
+    "value": "Lower third or more of the front of the outer leg bone.",
+    "source": "gray1918_p482_l35922"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p482_l35922"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p482_l35922"
+   },
+   "text": {
+    "value": "Lower part of the sheet between the leg bones.",
+    "source": "gray1918_p482_l35922"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p482_l35922"
+   },
+   "landmark": {
+    "value": "intermuscular septum",
+    "source": "gray1918_p482_l35922"
+   },
+   "text": {
+    "value": "The partition between it and fibularis brevis.",
+    "source": "gray1918_p482_l35922"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "metatarsal_5",
+    "source": "uw_peroneus_tertius_insertion"
+   },
+   "landmark": {
+    "value": "base of the fifth metatarsal",
+    "source": "gray1918_p482_l35922"
+   },
+   "text": {
+    "value": "Top of the base of the long bone behind the little toe.",
+    "source": "gray1918_p482_l35922"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_peroneus_tertius_action"
+   },
+   "movement": {
+    "value": "dorsiflexion",
+    "source": "uw_peroneus_tertius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_peroneus_tertius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "uw_peroneus_tertius_action"
+   },
+   "movement": {
+    "value": "eversion",
+    "source": "uw_peroneus_tertius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_peroneus_tertius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "uw_peroneus_tertius_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "uw_peroneus_tertius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_peroneus_tertius_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Deep peroneal nerve (L5, S1)",
+  "source": "loyola_pert_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

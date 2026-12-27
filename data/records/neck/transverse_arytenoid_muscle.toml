@@ -1,0 +1,26 @@
+search = ["Arytsenoideus", "Arytmnoideus"]
+refs = ["loyola:tary"]
+training_areas = []
+
+[nerve]
+text = "Recurrent laryngeal branch of the vagus."
+src = "loyola:tary#nerve"
+
+[[origin]]
+bone = "arytenoid_cartilage"
+landmark = "posterior surface and lateral border"
+text = "Back surface and side border of one arytenoid."
+src = "gray:1082:76162"
+
+[[insertion]]
+bone = "arytenoid_cartilage"
+landmark = "corresponding surfaces of the opposite cartilage"
+text = "Matching parts of the other arytenoid."
+src = "gray:1082:76162"
+landmark_src = "loyola:tary#insertion"
+bone_src = "loyola:tary#origin"
+
+[[action]]
+joint = "larynx"
+movement = "closing"
+src = "gray:1083:76263"

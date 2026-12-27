@@ -1,0 +1,70 @@
+search = ["Glutaeus medius", "Gluteus medius", "Glutei medius"]
+refs = ["uw:gluteus-medius", "loyola:glmd"]
+training_areas = ["glutes", "abductors"]
+training_areas_why = "Hip abduction exercises are aimed at it, and it is one of the buttock muscles."
+
+[nerve]
+text = "Superior gluteal nerve (L4, L5, S1)"
+src = "uw:gluteus-medius#nerve"
+
+[[origin]]
+bone = "ilium"
+landmark = "anterior gluteal line"
+text = "Outer face of the ilium: the band bounded by the crest, the posterior gluteal line and the anterior gluteal line."
+src = "gray:474:35426"
+
+[[origin]]
+bone = "fascia"
+landmark = "gluteal aponeurosis"
+text = "Fascia covering its outer face."
+src = "gray:474:35426"
+
+[[insertion]]
+bone = "femur"
+landmark = "greater trochanter"
+text = "Slanting ridge on the outer face of the greater trochanter, by a flat tendon."
+src = "gray:474:35426"
+
+[[action]]
+joint = "hip"
+movement = "abduction"
+role = "prime_mover"
+src = "uw:gluteus-medius#action"
+
+[[action]]
+joint = "hip"
+movement = "medial_rotation"
+role = "synergist"
+src = "uw:gluteus-medius#action"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+role = "synergist"
+src = "uw:gluteus-medius#action"
+
+[[action]]
+joint = "hip"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:478:35674"
+
+[[second]]
+src = "openstax:m46498:fs-id1290061"
+
+[[second]]
+src = "openstax:m46482:fs-id2105968"
+
+[[second]]
+src = "openstax:m46482:fs-id2472929"
+action = ["abduction"]
+not_claimed = { flexion = "said of tensor fasciae latae, which the sentence has helping both gluteus medius and iliopsoas, without saying which of them flexes", stabilization = "said of tensor fasciae latae" }
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+action = ["extension", "abduction"]
+
+[[second]]
+src = "openstax:m46482:fs-id2786015"
+origin = ["ilium"]
+action = ["abduction"]

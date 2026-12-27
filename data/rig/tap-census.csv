@@ -1,0 +1,425 @@
+shape,side,record,pixels_tapped,reachable,best_view,fewest_muscles_over,mostly_under,way,clear_after_uncover
+"abdominal part of left pectoralis major",left,pectoralis_major_muscle,849,yes,90,0,,tap,
+"abdominal part of right pectoralis major",right,pectoralis_major_muscle,828,yes,-90,0,,tap,
+"abductor digiti minimi of left foot",left,abductor_digiti_minimi_of_foot,201,yes,90,0,,tap,
+"abductor digiti minimi of left hand",left,abductor_digiti_minimi_of_hand,238,yes,-45,0,,tap,
+"abductor digiti minimi of right foot",right,abductor_digiti_minimi_of_foot,192,yes,-90,0,,tap,
+"abductor digiti minimi of right hand",right,abductor_digiti_minimi_of_hand,239,yes,45,0,,tap,
+"acromial part of left deltoid",left,acromial_part_of_deltoid_muscle,2114,yes,90,0,,tap,
+"acromial part of right deltoid",right,acromial_part_of_deltoid_muscle,2108,yes,-90,0,,tap,
+"anterior belly of left digastric",left,anterior_belly_of_digastric_muscle,0,no,90,1,"left platysma",hide what covers it,100
+"anterior belly of right digastric",right,anterior_belly_of_digastric_muscle,0,no,90,1,"right platysma",hide what covers it,99
+"ascending part of left trapezius",left,ascending_part_of_trapezius_muscle,4651,yes,180,0,,tap,
+"ascending part of right trapezius",right,ascending_part_of_trapezius_muscle,4633,yes,180,0,,tap,
+"clavicular part of left deltoid",left,clavicular_part_of_deltoid_muscle,1576,yes,0,0,,tap,
+"clavicular part of left pectoralis major",left,clavicular_head_of_pectoralis_major_muscle,1081,yes,0,0,,tap,
+"clavicular part of right deltoid",right,clavicular_part_of_deltoid_muscle,1595,yes,0,0,,tap,
+"clavicular part of right pectoralis major",right,clavicular_head_of_pectoralis_major_muscle,1078,yes,0,0,,tap,
+"deep head of left flexor pollicis brevis",left,deep_head_of_flexor_pollicis_brevis,9,no,0,1,"left opponens pollicis",hide what covers it,100
+"deep head of right flexor pollicis brevis",right,deep_head_of_flexor_pollicis_brevis,12,yes,45,0,,tap,
+"deep part of left masseter",left,deep_part_of_masseter,327,yes,90,0,,tap,
+"deep part of right masseter",right,deep_part_of_masseter,324,yes,-90,0,,tap,
+"descending part of left trapezius",left,descending_part_of_trapezius_muscle,2204,yes,180,0,,tap,
+"descending part of right trapezius",right,descending_part_of_trapezius_muscle,2266,yes,180,0,,tap,
+"diaphragm",mid,diaphragm,78,yes,0,0,,tap,
+"external anal sphincter",mid,external_anal_sphincter,39,yes,180,0,,tap,
+"external intercostal muscle",mid,external_intercostal_muscles,33,yes,90,0,,tap,
+"first lumbrical of left foot",left,lumbrical_muscles_of_foot,16,yes,-135,0,,tap,
+"first lumbrical of right foot",right,lumbrical_muscles_of_foot,21,yes,135,0,,tap,
+"first plantar interosseous of left foot",left,plantar_interossei_muscles,1,no,-135,1,"oblique head of left adductor hallucis",hide what covers it,89
+"first plantar interosseous of right foot",right,plantar_interossei_muscles,1,no,135,1,"oblique head of right adductor hallucis",search only,90
+"flexor digiti minimi brevis of left foot",left,flexor_digiti_minimi_of_foot,21,yes,180,0,,tap,
+"flexor digiti minimi brevis of left hand",left,flexor_digiti_minimi_of_hand,50,yes,0,0,,tap,
+"flexor digiti minimi brevis of right foot",right,flexor_digiti_minimi_of_foot,22,yes,180,0,,tap,
+"flexor digiti minimi brevis of right hand",right,flexor_digiti_minimi_of_hand,51,yes,0,0,,tap,
+"fourth lumbrical of left foot",left,lumbrical_muscles_of_foot,0,no,180,1,"left flexor digitorum longus",hide what covers it,100
+"fourth lumbrical of right foot",right,lumbrical_muscles_of_foot,0,no,180,1,"right flexor digitorum longus",hide what covers it,100
+"humeral head of left extensor carpi ulnaris",left,humeral_head_of_extensor_carpi_ulnaris,595,yes,180,0,,tap,
+"humeral head of left flexor carpi ulnaris",left,humeral_head_of_flexor_carpi_ulnaris,947,yes,-45,0,,tap,
+"humeral head of left pronator teres",left,superficial_head_of_pronator_teres,325,yes,0,0,,tap,
+"humeral head of right extensor carpi ulnaris",right,humeral_head_of_extensor_carpi_ulnaris,600,yes,180,0,,tap,
+"humeral head of right flexor carpi ulnaris",right,humeral_head_of_flexor_carpi_ulnaris,935,yes,45,0,,tap,
+"humeral head of right pronator teres",right,superficial_head_of_pronator_teres,318,yes,0,0,,tap,
+"humeroulnar head of left flexor digitorum superficialis",left,humeroulnar_head_of_flexor_digitorum_superficialis,638,yes,-45,0,,tap,
+"humeroulnar head of right flexor digitorum superficialis",right,humeroulnar_head_of_flexor_digitorum_superficialis,640,yes,45,0,,tap,
+"inferior oblique part of left longus colli",left,longus_colli_muscle,0,no,0,1,"left sternothyroid",hide what covers it,100
+"inferior oblique part of right longus colli",right,longus_colli_muscle,0,no,0,1,"right sternothyroid",hide what covers it,100
+"innermost intercostal muscle",mid,innermost_intercostal_muscles,0,no,45,1,"internal intercostal muscle",hide what covers it,100
+"internal intercostal muscle",mid,internal_intercostal_muscles,0,no,0,1,"external intercostal muscle",hide what covers it,100
+"lateral head of left flexor hallucis brevis",left,lateral_head_of_flexor_hallucis_brevis,14,yes,-135,0,,tap,
+"lateral head of left gastrocnemius",left,lateral_head_of_gastrocnemius,4041,yes,180,0,,tap,
+"lateral head of left triceps brachii",left,lateral_head_of_triceps_brachii,2139,yes,90,0,,tap,
+"lateral head of right flexor hallucis brevis",right,lateral_head_of_flexor_hallucis_brevis,12,yes,135,0,,tap,
+"lateral head of right gastrocnemius",right,lateral_head_of_gastrocnemius,4041,yes,180,0,,tap,
+"lateral head of right triceps brachii",right,lateral_head_of_triceps_brachii,2131,yes,-90,0,,tap,
+"left abductor hallucis",left,abductor_hallucis,196,yes,-45,0,,tap,
+"left abductor pollicis brevis",left,abductor_pollicis_brevis,170,yes,0,0,,tap,
+"left abductor pollicis longus",left,abductor_pollicis_longus,213,yes,90,0,,tap,
+"left adductor brevis",left,adductor_brevis,9,no,0,1,"left adductor longus",hide what covers it,100
+"left adductor longus",left,adductor_longus,929,yes,0,0,,tap,
+"left adductor magnus",left,adductor_magnus,506,yes,-135,0,,tap,
+"left adductor minimus",left,,0,no,0,1,"left adductor brevis",hide what covers it,100
+"left anconeus",left,anconeus_muscle,422,yes,180,0,,tap,
+"left brachialis",left,brachialis_muscle,913,yes,0,0,,tap,
+"left brachioradialis",left,brachioradialis_muscle,2674,yes,0,0,,tap,
+"left buccinator",left,bucinator,23,yes,-45,0,,tap,
+"left cervical rotator",left,,0,no,180,1,"left multifidus",hide what covers it,100
+"left coccygeus",left,coccygeus_muscle,25,yes,180,0,,tap,
+"left coracobrachialis",left,coracobrachialis_muscle,28,yes,0,0,,tap,
+"left corrugator supercilii",left,corrugator_supercilii,0,no,0,1,"left frontalis",hide what covers it,100
+"left depressor anguli oris",left,depressor_anguli_oris,94,yes,90,0,,tap,
+"left depressor labii inferioris",left,depressor_labii_inferioris,51,yes,45,0,,tap,
+"left depressor septi nasi",left,depressor_septi_nasi,4,no,0,1,"orbicularis oris",hide what covers it,100
+"left extensor carpi radialis brevis",left,extensor_carpi_radialis_brevis,372,yes,135,0,,tap,
+"left extensor carpi radialis longus",left,extensor_carpi_radialis_longus,1197,yes,90,0,,tap,
+"left extensor digiti minimi",left,extensor_digiti_minimi,244,yes,180,0,,tap,
+"left extensor digitorum",left,extensor_digitorum,2087,yes,180,0,,tap,
+"left extensor digitorum brevis",left,extensor_digitorum_brevis,395,yes,90,0,,tap,
+"left extensor digitorum longus",left,extensor_digitorum_longus,1424,yes,90,0,,tap,
+"left extensor hallucis brevis",left,extensor_hallucis_brevis,73,yes,0,0,,tap,
+"left extensor hallucis longus",left,extensor_hallucis_longus,222,yes,0,0,,tap,
+"left extensor indicis",left,extensor_indicis,105,yes,180,0,,tap,
+"left extensor pollicis brevis",left,extensor_pollicis_brevis,168,yes,180,0,,tap,
+"left extensor pollicis longus",left,extensor_pollicis_longus,150,yes,180,0,,tap,
+"left external oblique",left,external_abdominal_oblique_muscle,10414,yes,45,0,,tap,
+"left fibularis brevis",left,fibularis_brevis_muscle,484,yes,180,0,,tap,
+"left fibularis longus",left,fibularis_longus_muscle,1942,yes,90,0,,tap,
+"left fibularis tertius",left,fibularis_tertius_muscle,143,yes,90,0,,tap,
+"left flexor accessorius",left,quadratus_plantae_muscle,36,yes,135,0,,tap,
+"left flexor carpi radialis",left,flexor_carpi_radialis,1048,yes,0,0,,tap,
+"left flexor digitorum brevis",left,flexor_digitorum_brevis,289,yes,-45,0,,tap,
+"left flexor digitorum longus",left,flexor_digitorum_longus,825,yes,-45,0,,tap,
+"left flexor digitorum profundus",left,flexor_digitorum_profundus,279,yes,45,0,,tap,
+"left flexor hallucis longus",left,flexor_hallucis_longus,401,yes,180,0,,tap,
+"left flexor pollicis longus",left,flexor_pollicis_longus,195,yes,0,0,,tap,
+"left frontalis",left,frontalis_muscle,1030,yes,0,0,,tap,
+"left gemellus inferior",left,inferior_gemellus_muscle,6,no,180,1,"left gluteus maximus",hide what covers it,100
+"left gemellus superior",left,superior_gemellus_muscle,2,no,180,1,"left gluteus maximus",hide what covers it,100
+"left geniohyoid",left,geniohyoid_muscle,2,no,-135,1,"left mylohyoid",hide what covers it,97
+"left gluteus maximus",left,gluteus_maximus_muscle,6896,yes,180,0,,tap,
+"left gluteus medius",left,gluteus_medius_muscle,2038,yes,135,0,,tap,
+"left gluteus minimus",left,gluteus_minimus_muscle,201,yes,45,0,,tap,
+"left gracilis",left,gracilis_muscle,2228,yes,-45,0,,tap,
+"left iliacus",left,iliacus_muscle,366,yes,0,0,,tap,
+"left iliococcygeus",left,iliococcygeus_muscle,8,no,135,1,"left gluteus maximus",hide what covers it,100
+"left iliocostalis cervicis",left,iliocostalis_colli_muscle,5,no,180,1,"left serratus posterior superior",hide what covers it,100
+"left iliocostalis lumborum",left,iliocostalis_lumborum_muscle,287,yes,180,0,,tap,
+"left iliocostalis thoracis",left,iliocostalis_thoracis_muscle,0,no,180,1,"left latissimus dorsi",hide what covers it,100
+"left infraspinatus muscle",left,infraspinatus_muscle,582,yes,180,0,,tap,
+"left internal oblique",left,internal_abdominal_oblique_muscle,87,yes,-45,0,,tap,
+"left latissimus dorsi",left,latissimus_dorsi_muscle,9965,yes,180,0,,tap,
+"left levator anguli oris",left,levator_anguli_oris,46,yes,90,0,,tap,
+"left levator labii superioris",left,levator_labii_superioris,40,yes,0,0,,tap,
+"left levator labii superioris alaeque nasi",left,levator_nasolabialis,22,yes,45,0,,tap,
+"left levator scapulae",left,levator_scapulae,186,yes,90,0,,tap,
+"left longissimus capitis",left,longissimus_capitis_muscle,1,no,90,1,"left splenius cervicis",hide what covers it,100
+"left longissimus cervicis",left,longissimus_colli_muscle,5,no,180,1,"left splenius cervicis",hide what covers it,100
+"left longissimus thoracis",left,longissimus_thoracis_muscle,55,yes,180,0,,tap,
+"left longus capitis",left,longus_capitis_muscle,32,yes,0,0,,tap,
+"left lumbar rotator",left,,0,no,180,2,"left multifidus",hide what covers it,100
+"left medial pterygoid",left,medial_pterygoid_muscle,1,no,180,1,"orbicularis oris",hide what covers it,100
+"left mentalis",left,mentalis_muscle,9,no,0,1,"left depressor labii inferioris",hide what covers it,98
+"left multifidus",left,multifidus_colli_muscle,0,no,180,1,"left semispinalis thoracis",hide what covers it,100
+"left mylohyoid",left,mylohyoid_muscle,1,no,135,1,"left platysma",hide what covers it,98
+"left nasalis",left,nasalis_muscle,115,yes,90,0,,tap,
+"left obliquus capitis inferior",left,obliquus_inferior_capitis_muscle,0,no,180,1,"left semispinalis capitis",hide what covers it,100
+"left obliquus capitis superior",left,obliquus_superior_capitis_muscle,11,no,90,1,"left splenius capitis",hide what covers it,100
+"left obturator externus",left,obturator_externus,0,no,0,1,"left obturator internus",hide what covers it,100
+"left obturator internus",left,obturator_internus,13,yes,-45,0,,tap,
+"left occipitalis",left,occipitalis_muscle,466,yes,180,0,,tap,
+"left omohyoid",left,omohyoid_muscle,2,no,90,1,"left platysma",hide what covers it,100
+"left opponens pollicis",left,opponens_pollicis_muscle,67,yes,90,0,,tap,
+"left palmaris longus",left,palmaris_longus_muscle,1285,yes,0,0,,tap,
+"left pectineus",left,pectineus_muscle,829,yes,0,0,,tap,
+"left pectoralis minor",left,pectoralis_minor_muscle,0,no,0,1,"sternocostal part of left pectoralis major",hide what covers it,100
+"left piriformis",left,piriformis_muscle,4,no,180,1,"left gluteus maximus",hide what covers it,100
+"left plantaris",left,plantaris_muscle,486,yes,180,0,,tap,
+"left platysma",left,platysma,2785,yes,45,0,,tap,
+"left popliteus",left,popliteus_muscle,27,yes,0,0,,tap,
+"left procerus",left,procerus_muscle,36,yes,0,0,,tap,
+"left pronator quadratus",left,pronator_quadratus,150,yes,0,0,,tap,
+"left psoas major",left,psoas_major,54,yes,45,0,,tap,
+"left pubococcygeus",left,pubococcygeus_muscle,10,no,135,1,"right pubococcygeus",hide what covers it,100
+"left puborectalis",left,puboanalis_muscle,15,yes,0,0,,tap,
+"left pyramidalis",left,pyramidalis_muscle,33,yes,0,0,,tap,
+"left quadratus femoris",left,quadratus_femoris_muscle,7,no,180,1,"left gluteus maximus",hide what covers it,100
+"left quadratus lumborum",left,quadratus_lumborum_muscle,3,no,180,1,"left iliocostalis lumborum",hide what covers it,100
+"left rectus abdominis",left,rectus_abdominis_muscle,6572,yes,0,0,,tap,
+"left rectus capitis anterior",left,rectus_anterior_capitis_muscle,0,no,135,1,"left longus capitis",hide what covers it,100
+"left rectus capitis lateralis",left,rectus_lateralis_capitis_muscle,4,no,45,1,"posterior belly of left digastric",hide what covers it,100
+"left rectus capitis posterior major",left,rectus_posterior_major_capitis_muscle,1,no,90,1,"left semispinalis capitis",hide what covers it,99
+"left rectus capitis posterior minor",left,rectus_posterior_minor_capitis_muscle,0,no,180,1,"left semispinalis capitis",hide what covers it,100
+"left rectus femoris",left,rectus_femoris_muscle,5151,yes,0,0,,tap,
+"left rhomboid major",left,rhomboid_major_muscle,4,no,180,1,"ascending part of left trapezius",hide what covers it,100
+"left rhomboid minor",left,rhomboid_minor_muscle,0,no,180,1,"ascending part of left trapezius",hide what covers it,100
+"left risorius",left,risorius_muscle,99,yes,90,0,,tap,
+"left sartorius",left,sartorius_muscle,3427,yes,0,0,,tap,
+"left scalenus anterior",left,scalenus_anterior_muscle,8,no,0,1,"left scalenus medius",hide what covers it,99
+"left scalenus medius",left,scalenus_medius_muscle,64,yes,90,0,,tap,
+"left scalenus posterior",left,scalenus_posterior_muscle,17,yes,90,0,,tap,
+"left semimembranosus",left,semimembranosus_muscle,2054,yes,-135,0,,tap,
+"left semispinalis capitis",left,semispinalis_capitis_muscle,48,yes,90,0,,tap,
+"left semispinalis cervicis",left,semispinalis_colli_muscle,1,no,180,1,"left splenius capitis",hide what covers it,100
+"left semispinalis thoracis",left,semispinalis_thoracis_muscle,3,no,180,1,"left spinalis thoracis",hide what covers it,100
+"left semitendinosus",left,semitendinosus_muscle,2569,yes,180,0,,tap,
+"left serratus anterior",left,serratus_anterior_muscle,957,yes,45,0,,tap,
+"left serratus posterior inferior",left,serratus_posterior_inferior_muscle,12,yes,-135,0,,tap,
+"left serratus posterior superior",left,serratus_posterior_superior_muscle,0,no,180,1,"left rhomboid minor",hide what covers it,100
+"left soleus",left,soleus_muscle,1991,yes,180,0,,tap,
+"left spinalis cervicis",left,spinalis_colli_muscle,0,no,180,1,"left splenius capitis",hide what covers it,100
+"left spinalis thoracis",left,spinalis_thoracis_muscle,4,no,180,1,"left latissimus dorsi",hide what covers it,100
+"left splenius capitis",left,splenius_capitis_muscle,331,yes,90,0,,tap,
+"left splenius cervicis",left,splenius_colli_muscle,9,no,180,1,"left rhomboid major",hide what covers it,100
+"left sternocleidomastoid",left,sternocleidomastoid_muscle,723,yes,90,0,,tap,
+"left sternohyoid",left,sternohyoid_muscle,17,yes,0,0,,tap,
+"left sternothyroid",left,sternothyroid_muscle,0,no,0,1,"left sternohyoid",hide what covers it,100
+"left stylohyoid",left,stylohyoid_muscle,11,no,135,1,"posterior belly of left digastric",hide what covers it,99
+"left subclavius",left,subclavius_muscle,0,no,45,1,"clavicular part of left pectoralis major",hide what covers it,100
+"left subscapularis",left,subscapularis_muscle,0,no,0,1,"left serratus anterior",hide what covers it,100
+"left supinator",left,supinator,0,no,135,1,"left extensor carpi radialis brevis",hide what covers it,100
+"left supraspinatus",left,supraspinatus_muscle,0,no,180,1,"ascending part of left trapezius",hide what covers it,100
+"left temporalis",left,temporalis_muscle,636,yes,90,0,,tap,
+"left temporoparietalis",left,temporoparietalis_muscle,2355,yes,90,0,,tap,
+"left tensor fasciae latae",left,tensor_fasciae_latae,1446,yes,45,0,,tap,
+"left teres major",left,teres_major_muscle,428,yes,180,0,,tap,
+"left teres minor",left,teres_minor_muscle,105,yes,135,0,,tap,
+"left thyrohyoid",left,thyrohyoid_muscle,5,no,90,1,"left sternohyoid",hide what covers it,100
+"left tibialis anterior",left,tibialis_anterior_muscle,2642,yes,0,0,,tap,
+"left tibialis posterior",left,tibialis_posterior_muscle,183,yes,-45,0,,tap,
+"left transversus abdominis",left,transversus_abdominis_muscle,90,yes,0,0,,tap,
+"left transversus thoracis",left,transversus_thoracis_muscle,0,no,180,1,"internal intercostal muscle",hide what covers it,100
+"left vastus intermedius",left,vastus_intermedius_muscle,12,yes,135,0,,tap,
+"left vastus lateralis",left,vastus_lateralis_muscle,7411,yes,90,0,,tap,
+"left vastus medialis",left,vastus_medialis_muscle,2168,yes,0,0,,tap,
+"left zygomaticus major",left,zygomaticus_major_muscle,165,yes,90,0,,tap,
+"left zygomaticus minor",left,zygomaticus_minor_muscle,72,yes,0,0,,tap,
+"long head of left biceps brachii",left,long_head_of_biceps_brachii,1677,yes,0,0,,tap,
+"long head of left biceps femoris",left,long_head_of_biceps_femoris,4891,yes,180,0,,tap,
+"long head of left triceps brachii",left,long_head_of_triceps_brachii,1838,yes,180,0,,tap,
+"long head of right biceps brachii",right,long_head_of_biceps_brachii,1701,yes,0,0,,tap,
+"long head of right biceps femoris",right,long_head_of_biceps_femoris,4901,yes,180,0,,tap,
+"long head of right triceps brachii",right,long_head_of_triceps_brachii,1824,yes,180,0,,tap,
+"lower head of left lateral pterygoid",left,inferior_head_of_lateral_pterygoid_muscle,0,no,90,1,"left temporalis",hide what covers it,100
+"lower head of right lateral pterygoid",right,inferior_head_of_lateral_pterygoid_muscle,0,no,-90,1,"right temporalis",hide what covers it,100
+"medial head of left flexor hallucis brevis",left,medial_head_of_flexor_hallucis_brevis,63,yes,-45,0,,tap,
+"medial head of left gastrocnemius",left,medial_head_of_gastrocnemius,4105,yes,-135,0,,tap,
+"medial head of left triceps brachii",left,medial_head_of_triceps_brachii,316,yes,-135,0,,tap,
+"medial head of right flexor hallucis brevis",right,medial_head_of_flexor_hallucis_brevis,63,yes,45,0,,tap,
+"medial head of right gastrocnemius",right,medial_head_of_gastrocnemius,4096,yes,135,0,,tap,
+"medial head of right triceps brachii",right,medial_head_of_triceps_brachii,316,yes,135,0,,tap,
+"oblique head of left adductor hallucis",left,oblique_head_of_adductor_hallucis,11,no,-135,1,"lateral head of left flexor hallucis brevis",hide what covers it,100
+"oblique head of left adductor pollicis",left,oblique_head_of_adductor_pollicis,47,yes,0,0,,tap,
+"oblique head of right adductor hallucis",right,oblique_head_of_adductor_hallucis,11,no,135,1,"lateral head of right flexor hallucis brevis",hide what covers it,100
+"oblique head of right adductor pollicis",right,oblique_head_of_adductor_pollicis,41,yes,0,0,,tap,
+"opponens digiti minimi of left foot",left,,4,no,180,1,"abductor digiti minimi of left foot",hide what covers it,100
+"opponens digiti minimi of left hand",left,opponens_digiti_minimi_muscle_of_hand,35,yes,-135,0,,tap,
+"opponens digiti minimi of right foot",right,,2,no,-90,1,"abductor digiti minimi of right foot",hide what covers it,99
+"opponens digiti minimi of right hand",right,opponens_digiti_minimi_muscle_of_hand,35,yes,135,0,,tap,
+"orbicularis oris",mid,orbicularis_oris_muscle,614,yes,0,0,,tap,
+"orbital part of left orbicularis oculi",left,orbital_part_of_orbicularis_oculi,115,yes,0,0,,tap,
+"orbital part of right orbicularis oculi",right,orbital_part_of_orbicularis_oculi,121,yes,0,0,,tap,
+"palpebral part of left orbicularis oculi",left,palpebral_part_of_orbicularis_oculi,371,yes,0,0,,tap,
+"palpebral part of right orbicularis oculi",right,palpebral_part_of_orbicularis_oculi,360,yes,0,0,,tap,
+"posterior belly of left digastric",left,posterior_belly_of_digastric_muscle,33,yes,45,0,,tap,
+"posterior belly of right digastric",right,posterior_belly_of_digastric_muscle,33,yes,-45,0,,tap,
+"radial head of left flexor digitorum superficialis",left,radial_head_of_flexor_digitorum_superficialis,425,yes,45,0,,tap,
+"radial head of right flexor digitorum superficialis",right,radial_head_of_flexor_digitorum_superficialis,437,yes,-45,0,,tap,
+"right abductor hallucis",right,abductor_hallucis,193,yes,45,0,,tap,
+"right abductor pollicis brevis",right,abductor_pollicis_brevis,171,yes,0,0,,tap,
+"right abductor pollicis longus",right,abductor_pollicis_longus,232,yes,-135,0,,tap,
+"right adductor brevis",right,adductor_brevis,4,no,0,1,"right adductor longus",hide what covers it,100
+"right adductor longus",right,adductor_longus,934,yes,0,0,,tap,
+"right adductor magnus",right,adductor_magnus,502,yes,135,0,,tap,
+"right adductor minimus",right,,0,no,0,1,"right adductor magnus",hide what covers it,100
+"right anconeus",right,anconeus_muscle,418,yes,180,0,,tap,
+"right brachialis",right,brachialis_muscle,894,yes,0,0,,tap,
+"right brachioradialis",right,brachioradialis_muscle,2721,yes,0,0,,tap,
+"right buccinator",right,bucinator,29,yes,45,0,,tap,
+"right cervical rotator",right,,0,no,180,1,"right multifidus",hide what covers it,100
+"right coccygeus",right,coccygeus_muscle,26,yes,180,0,,tap,
+"right coracobrachialis",right,coracobrachialis_muscle,32,yes,0,0,,tap,
+"right corrugator supercilii",right,corrugator_supercilii,0,no,0,1,"right frontalis",hide what covers it,100
+"right depressor anguli oris",right,depressor_anguli_oris,87,yes,-45,0,,tap,
+"right depressor labii inferioris",right,depressor_labii_inferioris,55,yes,-45,0,,tap,
+"right depressor septi nasi",right,depressor_septi_nasi,4,no,0,1,"orbicularis oris",hide what covers it,100
+"right extensor carpi radialis brevis",right,extensor_carpi_radialis_brevis,369,yes,-135,0,,tap,
+"right extensor carpi radialis longus",right,extensor_carpi_radialis_longus,1149,yes,-90,0,,tap,
+"right extensor digiti minimi",right,extensor_digiti_minimi,250,yes,180,0,,tap,
+"right extensor digitorum",right,extensor_digitorum,2100,yes,180,0,,tap,
+"right extensor digitorum brevis",right,extensor_digitorum_brevis,384,yes,-90,0,,tap,
+"right extensor digitorum longus",right,extensor_digitorum_longus,1407,yes,-90,0,,tap,
+"right extensor hallucis brevis",right,extensor_hallucis_brevis,64,yes,0,0,,tap,
+"right extensor hallucis longus",right,extensor_hallucis_longus,211,yes,0,0,,tap,
+"right extensor indicis",right,extensor_indicis,92,yes,135,0,,tap,
+"right extensor pollicis brevis",right,extensor_pollicis_brevis,168,yes,180,0,,tap,
+"right extensor pollicis longus",right,extensor_pollicis_longus,169,yes,180,0,,tap,
+"right external oblique",right,external_abdominal_oblique_muscle,10495,yes,-45,0,,tap,
+"right fibularis brevis",right,fibularis_brevis_muscle,507,yes,180,0,,tap,
+"right fibularis longus",right,fibularis_longus_muscle,1959,yes,-90,0,,tap,
+"right fibularis tertius",right,fibularis_tertius_muscle,132,yes,-90,0,,tap,
+"right flexor accessorius",right,quadratus_plantae_muscle,45,yes,-135,0,,tap,
+"right flexor carpi radialis",right,flexor_carpi_radialis,1051,yes,0,0,,tap,
+"right flexor digitorum brevis",right,flexor_digitorum_brevis,276,yes,45,0,,tap,
+"right flexor digitorum longus",right,flexor_digitorum_longus,790,yes,45,0,,tap,
+"right flexor digitorum profundus",right,flexor_digitorum_profundus,286,yes,45,0,,tap,
+"right flexor hallucis longus",right,flexor_hallucis_longus,397,yes,180,0,,tap,
+"right flexor pollicis longus",right,flexor_pollicis_longus,188,yes,0,0,,tap,
+"right frontalis",right,frontalis_muscle,1058,yes,0,0,,tap,
+"right gemellus inferior",right,inferior_gemellus_muscle,6,no,180,1,"right gluteus maximus",hide what covers it,100
+"right gemellus superior",right,superior_gemellus_muscle,4,no,180,1,"right gluteus maximus",hide what covers it,100
+"right geniohyoid",right,geniohyoid_muscle,2,no,135,1,"right mylohyoid",hide what covers it,97
+"right gluteus maximus",right,gluteus_maximus_muscle,6948,yes,180,0,,tap,
+"right gluteus medius",right,gluteus_medius_muscle,2062,yes,-135,0,,tap,
+"right gluteus minimus",right,gluteus_minimus_muscle,200,yes,-45,0,,tap,
+"right gracilis",right,gracilis_muscle,2212,yes,45,0,,tap,
+"right iliacus",right,iliacus_muscle,360,yes,0,0,,tap,
+"right iliococcygeus",right,iliococcygeus_muscle,8,no,-135,1,"right gluteus maximus",hide what covers it,100
+"right iliocostalis cervicis",right,iliocostalis_colli_muscle,0,no,180,1,"right serratus posterior superior",hide what covers it,100
+"right iliocostalis lumborum",right,iliocostalis_lumborum_muscle,262,yes,180,0,,tap,
+"right iliocostalis thoracis",right,iliocostalis_thoracis_muscle,0,no,180,1,"right latissimus dorsi",hide what covers it,100
+"right infraspinatus muscle",right,infraspinatus_muscle,613,yes,180,0,,tap,
+"right internal oblique",right,internal_abdominal_oblique_muscle,100,yes,45,0,,tap,
+"right latissimus dorsi",right,latissimus_dorsi_muscle,10030,yes,180,0,,tap,
+"right levator anguli oris",right,levator_anguli_oris,46,yes,-90,0,,tap,
+"right levator labii superioris",right,levator_labii_superioris,44,yes,0,0,,tap,
+"right levator labii superioris alaeque nasi",right,levator_nasolabialis,17,yes,-45,0,,tap,
+"right levator scapulae",right,levator_scapulae,188,yes,-90,0,,tap,
+"right longissimus capitis",right,longissimus_capitis_muscle,1,no,-90,1,"right splenius cervicis",hide what covers it,100
+"right longissimus cervicis",right,longissimus_colli_muscle,7,no,180,1,"right splenius cervicis",hide what covers it,100
+"right longissimus thoracis",right,longissimus_thoracis_muscle,74,yes,180,0,,tap,
+"right longus capitis",right,longus_capitis_muscle,32,yes,0,0,,tap,
+"right lumbar rotator",right,,0,no,180,2,"right multifidus",hide what covers it,100
+"right medial pterygoid",right,medial_pterygoid_muscle,5,no,180,1,"orbicularis oris",hide what covers it,100
+"right mentalis",right,mentalis_muscle,4,no,0,1,"right depressor labii inferioris",hide what covers it,98
+"right multifidus",right,multifidus_colli_muscle,0,no,180,1,"right longissimus thoracis",hide what covers it,100
+"right mylohyoid",right,mylohyoid_muscle,2,no,135,1,"right platysma",hide what covers it,98
+"right nasalis",right,nasalis_muscle,115,yes,-90,0,,tap,
+"right obliquus capitis inferior",right,obliquus_inferior_capitis_muscle,0,no,180,1,"right semispinalis capitis",hide what covers it,100
+"right obliquus capitis superior",right,obliquus_superior_capitis_muscle,12,yes,-90,0,,tap,
+"right obturator externus",right,obturator_externus,0,no,0,1,"right obturator internus",hide what covers it,100
+"right obturator internus",right,obturator_internus,12,yes,45,0,,tap,
+"right occipitalis",right,occipitalis_muscle,468,yes,-135,0,,tap,
+"right omohyoid",right,omohyoid_muscle,2,no,-45,1,"right platysma",hide what covers it,99
+"right opponens pollicis",right,opponens_pollicis_muscle,62,yes,-90,0,,tap,
+"right palmaris longus",right,palmaris_longus_muscle,1299,yes,0,0,,tap,
+"right pectineus",right,pectineus_muscle,838,yes,0,0,,tap,
+"right pectoralis minor",right,pectoralis_minor_muscle,0,no,0,1,"sternocostal part of right pectoralis major",hide what covers it,100
+"right piriformis",right,piriformis_muscle,3,no,180,1,"right gluteus maximus",hide what covers it,100
+"right plantaris",right,plantaris_muscle,520,yes,180,0,,tap,
+"right platysma",right,platysma,2820,yes,-45,0,,tap,
+"right popliteus",right,popliteus_muscle,32,yes,0,0,,tap,
+"right procerus",right,procerus_muscle,44,yes,0,0,,tap,
+"right pronator quadratus",right,pronator_quadratus,139,yes,0,0,,tap,
+"right psoas major",right,psoas_major,50,yes,-45,0,,tap,
+"right pubococcygeus",right,pubococcygeus_muscle,7,no,135,1,"left pubococcygeus",hide what covers it,100
+"right puborectalis",right,puboanalis_muscle,17,yes,0,0,,tap,
+"right pyramidalis",right,pyramidalis_muscle,33,yes,0,0,,tap,
+"right quadratus femoris",right,quadratus_femoris_muscle,10,no,180,1,"right gluteus maximus",hide what covers it,100
+"right quadratus lumborum",right,quadratus_lumborum_muscle,0,no,180,1,"right iliocostalis lumborum",hide what covers it,100
+"right rectus abdominis",right,rectus_abdominis_muscle,6552,yes,0,0,,tap,
+"right rectus capitis anterior",right,rectus_anterior_capitis_muscle,0,no,-135,1,"right longus capitis",hide what covers it,100
+"right rectus capitis lateralis",right,rectus_lateralis_capitis_muscle,4,no,-90,1,"posterior belly of right digastric",hide what covers it,100
+"right rectus capitis posterior major",right,rectus_posterior_major_capitis_muscle,3,no,-90,1,"right semispinalis capitis",hide what covers it,100
+"right rectus capitis posterior minor",right,rectus_posterior_minor_capitis_muscle,0,no,180,1,"right semispinalis capitis",hide what covers it,100
+"right rectus femoris",right,rectus_femoris_muscle,5181,yes,0,0,,tap,
+"right rhomboid major",right,rhomboid_major_muscle,5,no,180,1,"ascending part of right trapezius",hide what covers it,100
+"right rhomboid minor",right,rhomboid_minor_muscle,0,no,180,1,"ascending part of right trapezius",hide what covers it,100
+"right risorius",right,risorius_muscle,98,yes,-90,0,,tap,
+"right sartorius",right,sartorius_muscle,3429,yes,0,0,,tap,
+"right scalenus anterior",right,scalenus_anterior_muscle,8,no,0,1,"right sternocleidomastoid",hide what covers it,99
+"right scalenus medius",right,scalenus_medius_muscle,68,yes,-90,0,,tap,
+"right scalenus posterior",right,scalenus_posterior_muscle,18,yes,-90,0,,tap,
+"right semimembranosus",right,semimembranosus_muscle,2041,yes,135,0,,tap,
+"right semispinalis capitis",right,semispinalis_capitis_muscle,50,yes,-90,0,,tap,
+"right semispinalis cervicis",right,semispinalis_colli_muscle,0,no,180,1,"right splenius capitis",hide what covers it,100
+"right semispinalis thoracis",right,semispinalis_thoracis_muscle,0,no,180,1,"right spinalis thoracis",hide what covers it,100
+"right semitendinosus",right,semitendinosus_muscle,2574,yes,180,0,,tap,
+"right serratus anterior",right,serratus_anterior_muscle,942,yes,-45,0,,tap,
+"right serratus posterior inferior",right,serratus_posterior_inferior_muscle,24,yes,180,0,,tap,
+"right serratus posterior superior",right,serratus_posterior_superior_muscle,0,no,180,1,"right rhomboid minor",hide what covers it,100
+"right soleus",right,soleus_muscle,1967,yes,180,0,,tap,
+"right spinalis cervicis",right,spinalis_colli_muscle,0,no,180,1,"right splenius capitis",hide what covers it,99
+"right spinalis thoracis",right,spinalis_thoracis_muscle,0,no,180,1,"right latissimus dorsi",hide what covers it,100
+"right splenius capitis",right,splenius_capitis_muscle,324,yes,-90,0,,tap,
+"right splenius cervicis",right,splenius_colli_muscle,4,no,180,1,"right rhomboid major",hide what covers it,100
+"right sternocleidomastoid",right,sternocleidomastoid_muscle,719,yes,-90,0,,tap,
+"right sternohyoid",right,sternohyoid_muscle,15,yes,45,0,,tap,
+"right sternothyroid",right,sternothyroid_muscle,0,no,0,1,"right sternohyoid",hide what covers it,100
+"right stylohyoid",right,stylohyoid_muscle,13,yes,-90,0,,tap,
+"right subclavius",right,subclavius_muscle,0,no,-45,1,"clavicular part of right pectoralis major",hide what covers it,100
+"right subscapularis",right,subscapularis_muscle,0,no,0,1,"right serratus anterior",hide what covers it,100
+"right supinator",right,supinator,2,no,-135,1,"right extensor carpi radialis brevis",hide what covers it,100
+"right supraspinatus",right,supraspinatus_muscle,0,no,180,1,"ascending part of right trapezius",hide what covers it,100
+"right temporalis",right,temporalis_muscle,632,yes,-90,0,,tap,
+"right temporoparietalis",right,temporoparietalis_muscle,2360,yes,-90,0,,tap,
+"right tensor fasciae latae",right,tensor_fasciae_latae,1463,yes,-45,0,,tap,
+"right teres major",right,teres_major_muscle,436,yes,180,0,,tap,
+"right teres minor",right,teres_minor_muscle,101,yes,180,0,,tap,
+"right thyrohyoid",right,thyrohyoid_muscle,6,no,-90,1,"right sternohyoid",hide what covers it,100
+"right tibialis anterior",right,tibialis_anterior_muscle,2669,yes,0,0,,tap,
+"right tibialis posterior",right,tibialis_posterior_muscle,178,yes,45,0,,tap,
+"right transversus abdominis",right,transversus_abdominis_muscle,90,yes,45,0,,tap,
+"right transversus thoracis",right,transversus_thoracis_muscle,0,no,180,1,"internal intercostal muscle",hide what covers it,100
+"right vastus intermedius",right,vastus_intermedius_muscle,10,no,0,1,"right vastus lateralis",hide what covers it,100
+"right vastus lateralis",right,vastus_lateralis_muscle,7383,yes,-90,0,,tap,
+"right vastus medialis",right,vastus_medialis_muscle,2173,yes,0,0,,tap,
+"right zygomaticus major",right,zygomaticus_major_muscle,160,yes,-90,0,,tap,
+"right zygomaticus minor",right,zygomaticus_minor_muscle,74,yes,0,0,,tap,
+"second lumbrical of left foot",left,lumbrical_muscles_of_foot,10,no,135,1,"third lumbrical of left foot",hide what covers it,100
+"second lumbrical of right foot",right,lumbrical_muscles_of_foot,6,no,135,1,"right flexor digitorum longus",hide what covers it,98
+"second plantar interosseous of left foot",left,plantar_interossei_muscles,1,no,-135,1,"oblique head of left adductor hallucis",hide what covers it,91
+"second plantar interosseous of right foot",right,plantar_interossei_muscles,0,no,135,1,"oblique head of right adductor hallucis",hide what covers it,93
+"set of anterior cervical intertransversarii",mid,anterior_intertransversarii_colli_muscles,3,no,45,1,"set of posterior cervical intertransversarii",hide what covers it,99
+"set of dorsal interossei of left foot",left,dorsal_interossei_muscles_of_foot,105,yes,0,0,,tap,
+"set of dorsal interossei of left hand",left,dorsal_interossei_muscles_of_hand,408,yes,180,0,,tap,
+"set of dorsal interossei of right foot",right,dorsal_interossei_muscles_of_foot,104,yes,0,0,,tap,
+"set of dorsal interossei of right hand",right,dorsal_interossei_muscles_of_hand,407,yes,180,0,,tap,
+"set of interspinales cervicis",mid,interspinales_colli_muscles,0,no,180,1,"right splenius capitis",hide what covers it,99
+"set of interspinales lumborum",mid,interspinales_lumborum_muscles,1,no,180,1,"right longissimus thoracis",hide what covers it,100
+"set of interspinales thoracis",mid,interspinales_thoracis_muscles,0,no,180,3,"right splenius capitis",hide what covers it,100
+"set of lateral lumbar intertransversarius muscles",mid,lateral_intertransversarii_lumborum_muscles,0,no,0,2,"left quadratus lumborum",hide what covers it,100
+"set of left levatores costarum breves",left,levatores_breves_costarum,0,no,180,1,"set of left levatores costarum longi",hide what covers it,100
+"set of left levatores costarum longi",left,levatores_longi_costarum,0,no,180,1,"left longissimus thoracis",hide what covers it,100
+"set of lumbricals of left hand",left,lumbrical_muscles_of_hand,165,yes,45,0,,tap,
+"set of lumbricals of right hand",right,lumbrical_muscles_of_hand,160,yes,-45,0,,tap,
+"set of medial lumbar intertransversarius muscles",mid,medial_intertransversarii_lumborum_muscles,0,no,0,3,"right psoas major",hide what covers it,100
+"set of palmar interossei of left hand",left,palmar_interossei_muscles,12,yes,0,0,,tap,
+"set of palmar interossei of right hand",right,palmar_interossei_muscles,17,yes,0,0,,tap,
+"set of posterior cervical intertransversarii",mid,lateral_posterior_intertransversarii_colli_muscles,2,no,180,1,"left longissimus capitis",hide what covers it,99
+"set of right levatores costarum breves",right,levatores_breves_costarum,0,no,180,1,"set of right levatores costarum longi",hide what covers it,100
+"set of right levatores costarum longi",right,levatores_longi_costarum,0,no,180,1,"right longissimus thoracis",hide what covers it,100
+"short head of left biceps brachii",left,short_head_of_biceps_brachii,772,yes,0,0,,tap,
+"short head of left biceps femoris",left,short_head_of_biceps_femoris,407,yes,90,0,,tap,
+"short head of right biceps brachii",right,short_head_of_biceps_brachii,766,yes,0,0,,tap,
+"short head of right biceps femoris",right,short_head_of_biceps_femoris,408,yes,-90,0,,tap,
+"spinal part of left deltoid",left,scapular_spinal_part_of_deltoid_muscle,2939,yes,180,0,,tap,
+"spinal part of right deltoid",right,scapular_spinal_part_of_deltoid_muscle,2972,yes,180,0,,tap,
+"sternocostal part of left pectoralis major",left,pectoralis_major_muscle,5871,yes,0,0,,tap,
+"sternocostal part of right pectoralis major",right,pectoralis_major_muscle,5880,yes,0,0,,tap,
+"superficial head of left flexor pollicis brevis",left,superficial_head_of_flexor_pollicis_brevis,82,yes,0,0,,tap,
+"superficial head of right flexor pollicis brevis",right,superficial_head_of_flexor_pollicis_brevis,83,yes,0,0,,tap,
+"superficial part of left masseter",left,superficial_part_of_masseter,110,yes,90,0,,tap,
+"superficial part of right masseter",right,superficial_part_of_masseter,121,yes,-90,0,,tap,
+"superior oblique part of left longus colli",left,longus_colli_muscle,1,no,0,1,"left longus capitis",hide what covers it,100
+"superior oblique part of right longus colli",right,longus_colli_muscle,2,no,-90,1,"right longus capitis",hide what covers it,100
+"third lumbrical of left foot",left,lumbrical_muscles_of_foot,0,no,135,1,"fourth lumbrical of left foot",hide what covers it,99
+"third lumbrical of right foot",right,lumbrical_muscles_of_foot,0,no,-135,1,"right flexor digitorum longus",hide what covers it,99
+"third plantar interosseous of left foot",left,plantar_interossei_muscles,3,no,-135,1,"left flexor digitorum longus",hide what covers it,94
+"third plantar interosseous of right foot",right,plantar_interossei_muscles,2,no,135,1,"right flexor accessorius",hide what covers it,100
+"thoracic rotator",mid,rotatores_thoracis,0,no,180,1,"right multifidus",hide what covers it,100
+"transverse head of left adductor hallucis",left,transverse_head_of_adductor_hallucis,0,no,180,1,"third lumbrical of left foot",hide what covers it,97
+"transverse head of left adductor pollicis",left,transverse_head_of_adductor_pollicis,123,yes,0,0,,tap,
+"transverse head of right adductor hallucis",right,transverse_head_of_adductor_hallucis,1,no,180,1,"third lumbrical of right foot",hide what covers it,99
+"transverse head of right adductor pollicis",right,transverse_head_of_adductor_pollicis,130,yes,0,0,,tap,
+"transverse part of left trapezius",left,transverse_part_of_trapezius_muscle,1679,yes,180,0,,tap,
+"transverse part of right trapezius",right,transverse_part_of_trapezius_muscle,1703,yes,180,0,,tap,
+"ulnar head of left extensor carpi ulnaris",left,ulnar_head_of_extensor_carpi_ulnaris,17,yes,-45,0,,tap,
+"ulnar head of left flexor carpi ulnaris",left,ulnar_head_of_flexor_carpi_ulnaris,855,yes,180,0,,tap,
+"ulnar head of left pronator teres",left,deep_head_of_pronator_teres,0,no,0,1,"humeral head of left pronator teres",hide what covers it,99
+"ulnar head of right extensor carpi ulnaris",right,ulnar_head_of_extensor_carpi_ulnaris,39,yes,180,0,,tap,
+"ulnar head of right flexor carpi ulnaris",right,ulnar_head_of_flexor_carpi_ulnaris,862,yes,180,0,,tap,
+"ulnar head of right pronator teres",right,deep_head_of_pronator_teres,0,no,0,1,"humeral head of right pronator teres",hide what covers it,100
+"upper head of left lateral pterygoid",left,superior_head_of_lateral_pterygoid_muscle,0,no,90,1,"palpebral part of left orbicularis oculi",hide what covers it,100
+"upper head of right lateral pterygoid",right,superior_head_of_lateral_pterygoid_muscle,0,no,-90,1,"superficial part of right masseter",hide what covers it,100
+"vertical intermediate part of left longus colli",left,longus_colli_muscle,3,no,0,1,"vertical intermediate part of right longus colli",hide what covers it,100
+"vertical intermediate part of right longus colli",right,longus_colli_muscle,5,no,0,1,"vertical intermediate part of left longus colli",hide what covers it,100

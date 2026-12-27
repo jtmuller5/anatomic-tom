@@ -1,0 +1,118 @@
+{
+ "id": "pubococcygeus_muscle",
+ "name": {
+  "value": "Pubococcygeus muscle",
+  "source": "ta2_p67"
+ },
+ "latin_name": {
+  "value": "Musculus pubococcygeus",
+  "source": "ta2_p67"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p67"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p424_l32250"
+   },
+   "landmark": {
+    "value": "back of the pubis",
+    "source": "gray1918_p424_l32250"
+   },
+   "text": {
+    "value": "Back of the pubic bone.",
+    "source": "gray1918_p424_l32250"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p424_l32250"
+   },
+   "landmark": {
+    "value": "obturator fascia",
+    "source": "gray1918_p424_l32250"
+   },
+   "text": {
+    "value": "Front part of the obturator fascia.",
+    "source": "gray1918_p424_l32250"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "coccyx",
+    "source": "gray1918_p424_l32250"
+   },
+   "landmark": {
+    "value": "coccyx",
+    "source": "gray1918_p424_l32250"
+   },
+   "text": {
+    "value": "Mainly into the coccyx.",
+    "source": "gray1918_p424_l32250"
+   }
+  },
+  {
+   "bone": {
+    "value": "sacrum",
+    "source": "gray1918_p424_l32250"
+   },
+   "landmark": {
+    "value": "sacrum",
+    "source": "gray1918_p424_l32250"
+   },
+   "text": {
+    "value": "Also the lowest sacral segments, though not every anatomist accepts this.",
+    "source": "gray1918_p424_l32250"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pelvic_floor",
+    "source": "gray1918_p424_l32277"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p424_l32277"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p424_l32277"
+   }
+  },
+  {
+   "joint": {
+    "value": "pelvic_floor",
+    "source": "gray1918_p424_l32277"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p424_l32277"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p424_l32277"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Perineal branches of the anterior rami of S3 and S4; Gray's also has a branch from the pudendal nerve",
+  "source": "nerve_pubococcygeus_muscle"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

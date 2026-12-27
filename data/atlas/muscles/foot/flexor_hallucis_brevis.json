@@ -1,0 +1,118 @@
+{
+ "id": "flexor_hallucis_brevis",
+ "name": {
+  "value": "Flexor hallucis brevis",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Flexor brevis hallucis",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cuboid",
+    "source": "gray1918_p493_l36712"
+   },
+   "landmark": {
+    "value": "cuboid",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "Inner part of the underside of the cuboid.",
+    "source": "gray1918_p493_l36712"
+   }
+  },
+  {
+   "bone": {
+    "value": "lateral_cuneiform",
+    "source": "loyola_fhbf_origin"
+   },
+   "landmark": {
+    "value": "third cuneiform",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "The neighbouring part of the outer wedge bone.",
+    "source": "gray1918_p493_l36712"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p493_l36712"
+   },
+   "landmark": {
+    "value": "Tibialis posterior",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "The slip of the tibialis posterior tendon to that bone.",
+    "source": "gray1918_p493_l36712"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_1",
+    "source": "gray1918_p493_l36712"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "Inner head: inner side of the base of the big toe's first bone, with a sesamoid bone in the tendon.",
+    "source": "gray1918_p493_l36712"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_1",
+    "source": "gray1918_p493_l36712"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "Outer head: outer side of the same base, with a sesamoid bone in the tendon.",
+    "source": "gray1918_p493_l36712"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_fhbf_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_fhbf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_fhbf_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Medial plantar nerve (S2, S3)",
+  "source": "loyola_fhbf_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

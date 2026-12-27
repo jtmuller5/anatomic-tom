@@ -1,0 +1,90 @@
+{
+ "id": "articularis_cubiti_muscle",
+ "name": {
+  "value": "Articularis cubiti muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus articularis cubiti",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "arm",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p445_l33464"
+   },
+   "landmark": {
+    "value": "deep surface of the lower triceps brachii",
+    "source": "gray1918_p445_l33464"
+   },
+   "text": {
+    "value": "Small bundle of fibres on the underside of triceps, low down.",
+    "source": "gray1918_p445_l33464"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p445_l33464"
+   },
+   "landmark": {
+    "value": "posterior ligament of the elbow",
+    "source": "gray1918_p445_l33464"
+   },
+   "text": {
+    "value": "Back ligament of the elbow joint.",
+    "source": "gray1918_p445_l33464"
+   }
+  },
+  {
+   "bone": {
+    "value": "joint_capsule",
+    "source": "gray1918_p445_l33464"
+   },
+   "landmark": {
+    "value": "synovial membrane of the elbow",
+    "source": "gray1918_p445_l33464"
+   },
+   "text": {
+    "value": "Synovial lining of the elbow joint.",
+    "source": "gray1918_p445_l33464"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "elbow_capsule",
+    "source": "gray1918_p445_l33475"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p445_l33475"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p445_l33475"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Radial nerve (C6, C7, C8)",
+  "source": "loyola_artc_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

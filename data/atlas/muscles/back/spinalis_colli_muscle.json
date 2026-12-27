@@ -1,0 +1,148 @@
+{
+ "id": "spinalis_colli_muscle",
+ "name": {
+  "value": "Spinalis colli muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus spinalis colli",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p400_l30803"
+   },
+   "landmark": {
+    "value": "nuchal ligament",
+    "source": "gray1918_p400_l30803"
+   },
+   "text": {
+    "value": "Lower part of the nuchal ligament.",
+    "source": "gray1918_p400_l30803"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "gray1918_p400_l30803"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p400_l30803"
+   },
+   "text": {
+    "value": "Spine of C7.",
+    "source": "gray1918_p400_l30803"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p400_l30803"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p400_l30803"
+   },
+   "text": {
+    "value": "Sometimes also the spines of T1 and T2.",
+    "source": "gray1918_p400_l30803"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "cervical_vertebra_2",
+    "source": "gray1918_p400_l30803"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p400_l30803"
+   },
+   "text": {
+    "value": "Spine of the axis.",
+    "source": "gray1918_p400_l30803"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_3",
+    "source": "gray1918_p400_l30803"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p400_l30803"
+   },
+   "text": {
+    "value": "Variant: now and then also the spine of C3.",
+    "source": "gray1918_p400_l30803"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_4",
+    "source": "gray1918_p400_l30803"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p400_l30803"
+   },
+   "text": {
+    "value": "Variant: now and then also the spine of C4.",
+    "source": "gray1918_p400_l30803"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_spin_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_spin_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_spin_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_spin_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

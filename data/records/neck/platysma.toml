@@ -1,0 +1,45 @@
+refs = ["loyola:plat"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), cervical branch"
+src = "loyola:plat#nerve"
+
+[[origin]]
+bone = "fascia"
+landmark = "fascia over pectoralis major and deltoid"
+text = "Sheet covering the upper parts of the chest and shoulder muscles."
+src = "gray:388:30052"
+
+[[insertion]]
+bone = "mandible"
+landmark = "below the oblique line"
+text = "Back fibres reach the lower jaw under its slanting ridge."
+src = "gray:388:30052"
+
+[[insertion]]
+bone = "skin"
+landmark = "skin of the lower face"
+text = "Skin and the tissue under it, low on the face."
+src = "gray:388:30052"
+
+[[insertion]]
+bone = "muscle"
+landmark = "muscles about the mouth"
+text = "Blends with the muscles round the corner of the mouth."
+src = "gray:388:30052"
+
+[[action]]
+joint = "temporomandibular"
+movement = "depression"
+src = "gray:388:30072"
+
+[[action]]
+joint = "mouth"
+movement = "depression"
+src = "gray:388:30072"
+
+[[action]]
+joint = "mouth"
+movement = "retraction"
+src = "gray:383:29807"

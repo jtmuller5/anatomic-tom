@@ -1,0 +1,148 @@
+{
+ "id": "subscapularis_muscle",
+ "name": {
+  "value": "Subscapularis muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus subscapularis",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p440_l33146"
+   },
+   "landmark": {
+    "value": "subscapular fossa",
+    "source": "gray1918_p440_l33146"
+   },
+   "text": {
+    "value": "Inner two thirds of the subscapular fossa.",
+    "source": "gray1918_p440_l33146"
+   }
+  },
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p440_l33146"
+   },
+   "landmark": {
+    "value": "lateral border",
+    "source": "gray1918_p440_l33146"
+   },
+   "text": {
+    "value": "Lower two thirds of the groove along the outer border.",
+    "source": "gray1918_p440_l33146"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p440_l33146"
+   },
+   "landmark": {
+    "value": null,
+    "source": "gray1918_p440_l33146"
+   },
+   "text": {
+    "value": "Tendon sheet dividing it from teres major and triceps (long head).",
+    "source": "gray1918_p440_l33146"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p440_l33146"
+   },
+   "landmark": {
+    "value": "lesser tubercle",
+    "source": "gray1918_p440_l33146"
+   },
+   "text": {
+    "value": "Lesser tubercle of the humerus.",
+    "source": "gray1918_p440_l33146"
+   }
+  },
+  {
+   "bone": {
+    "value": "joint_capsule",
+    "source": "gray1918_p440_l33146"
+   },
+   "landmark": {
+    "value": "front of the shoulder joint capsule",
+    "source": "gray1918_p440_l33146"
+   },
+   "text": {
+    "value": "Shoulder joint capsule, at the front.",
+    "source": "gray1918_p440_l33146"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p440_l33161"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "gray1918_p440_l33161"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p440_l33161"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "uw_subscapularis_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_subscapularis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_subscapularis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p440_l33161"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p440_l33161"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p440_l33161"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Upper and lower subscapular nerves (C5, C6, C7)",
+  "source": "uw_subscapularis_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "rotator_cuff"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

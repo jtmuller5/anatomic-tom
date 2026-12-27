@@ -1,0 +1,48 @@
+search = ["Triceps", "long head"]
+training_areas = ["triceps"]
+
+[[origin]]
+bone = "scapula"
+landmark = "infraglenoid tubercle"
+text = "Long head: the bump below the socket of the shoulder joint, blended with the joint capsule."
+src = "gray:444:33417"
+landmark_src = "openstax:m46495:fs-id2515826"
+
+[[insertion]]
+bone = "ulna"
+landmark = "olecranon"
+text = "Top of the olecranon, towards the back."
+src = "gray:444:33417"
+
+[[insertion]]
+bone = "fascia"
+landmark = "deep fascia of the forearm"
+text = "A band down the outer side, over anconeus, into the deep fascia of the forearm."
+src = "gray:444:33417"
+
+[[action]]
+joint = "elbow"
+movement = "extension"
+role = "prime_mover"
+src = "gray:445:33471"
+
+[[action]]
+joint = "glenohumeral"
+movement = "extension"
+src = "wiki:Triceps@1380879033#infobox"
+
+[[action]]
+joint = "glenohumeral"
+movement = "adduction"
+src = "wiki:Triceps@1380879033#infobox"
+
+[[action]]
+joint = "glenohumeral"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:445:33471"
+
+[[except]]
+joint = "elbow_capsule"
+movement = "retraction"
+reason = "Loyola credits the medial head alone."

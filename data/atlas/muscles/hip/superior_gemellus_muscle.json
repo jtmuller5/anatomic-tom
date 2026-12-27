@@ -1,0 +1,90 @@
+{
+ "id": "superior_gemellus_muscle",
+ "name": {
+  "value": "Superior gemellus muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus gemellus superior",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p477_l35612"
+   },
+   "landmark": {
+    "value": "ischial spine",
+    "source": "gray1918_p477_l35612"
+   },
+   "text": {
+    "value": "Outer face of the ischial spine.",
+    "source": "gray1918_p477_l35612"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_superior_gemellus_insertion"
+   },
+   "landmark": {
+    "value": "medial surface of the greater trochanter",
+    "source": "gray1918_p477_l35612"
+   },
+   "text": {
+    "value": "Joins the top of the obturator internus tendon and ends with it.",
+    "source": "gray1918_p477_l35612"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p478_l35674"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "loyola_gems_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "loyola_gems_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "loyola_gems_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Nerve to obturator internus or to quadratus femoris, or both (L4 to S1)",
+  "source": "uw_superior_gemellus_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

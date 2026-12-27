@@ -1,0 +1,82 @@
+{
+ "id": "acromial_part_of_deltoid_muscle",
+ "name": {
+  "value": "Acromial part of deltoid muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Pars acromialis musculi deltoidei",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "deltoid_muscle",
+  "source": "ta2_p69"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "acromion",
+    "source": "gray1918_p439_l33104"
+   },
+   "text": {
+    "value": "Outer edge and upper surface of the acromion.",
+    "source": "gray1918_p439_l33104"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "deltoid tuberosity",
+    "source": "openstax_m46487_fs_id2434368"
+   },
+   "text": {
+    "value": "Deltoid tuberosity, halfway down the outer side of the shaft of the humerus.",
+    "source": "gray1918_p439_l33104"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "uw_deltoid_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "uw_deltoid_action"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46495_fs_id2501482"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "delts_side"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "deltoid_muscle",
+  "source": "ta2_p69"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

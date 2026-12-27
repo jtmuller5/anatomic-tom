@@ -1,0 +1,134 @@
+{
+ "id": "iliacus_muscle",
+ "name": {
+  "value": "Iliacus muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus iliacus",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p466_l34915"
+   },
+   "landmark": {
+    "value": "iliac fossa",
+    "source": "gray1918_p466_l34915"
+   },
+   "text": {
+    "value": "Iliac fossa, its top two thirds.",
+    "source": "gray1918_p466_l34915"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p466_l34915"
+   },
+   "landmark": {
+    "value": "iliac crest",
+    "source": "gray1918_p466_l34915"
+   },
+   "text": {
+    "value": "Inner lip of the iliac crest, reaching forward to the two front iliac spines.",
+    "source": "gray1918_p466_l34915"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p466_l34915"
+   },
+   "landmark": {
+    "value": "anterior sacroiliac and the iliolumbar ligaments",
+    "source": "gray1918_p466_l34915"
+   },
+   "text": {
+    "value": "Front sacroiliac ligament.",
+    "source": "gray1918_p466_l34915"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p466_l34915"
+   },
+   "landmark": {
+    "value": "iliolumbar ligaments",
+    "source": "gray1918_p466_l34915"
+   },
+   "text": {
+    "value": "Iliolumbar ligament.",
+    "source": "gray1918_p466_l34915"
+   }
+  },
+  {
+   "bone": {
+    "value": "sacrum",
+    "source": "gray1918_p466_l34915"
+   },
+   "landmark": {
+    "value": "base of the sacrum",
+    "source": "gray1918_p466_l34915"
+   },
+   "text": {
+    "value": "Base of the sacrum.",
+    "source": "gray1918_p466_l34915"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "loyola_ilia_insertion"
+   },
+   "landmark": {
+    "value": "lesser trochanter",
+    "source": "gray1918_p466_l34915"
+   },
+   "text": {
+    "value": "Outer side of the psoas major tendon, with some fibres reaching the femur just beyond the lesser trochanter.",
+    "source": "gray1918_p466_l34915"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p466_l34931"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p466_l34931"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p466_l34931"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Femoral nerve (L2, L3)",
+  "source": "loyola_ilia_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "hip_flexors"
+  ],
+  "source": "area_mapping_iliacus_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

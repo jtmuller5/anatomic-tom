@@ -1,0 +1,146 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "required": [
+  "id",
+  "version",
+  "frame",
+  "root",
+  "joints",
+  "links",
+  "t_pose",
+  "figure_neutral",
+  "vrm",
+  "points"
+ ],
+ "properties": {
+  "joints": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "id",
+     "type",
+     "side",
+     "parent",
+     "link",
+     "position",
+     "end",
+     "length",
+     "rest_rotation",
+     "axes"
+    ],
+    "properties": {
+     "position": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+     },
+     "end": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+     },
+     "length": {
+      "type": "number",
+      "exclusiveMinimum": 0
+     },
+     "rest_rotation": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+     },
+     "axes": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "positive",
+        "negative",
+        "axis",
+        "isb",
+        "note",
+        "limits"
+       ],
+       "properties": {
+        "axis": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         },
+         "minItems": 3,
+         "maxItems": 3
+        },
+        "isb": {
+         "enum": [
+          "isb",
+          "approximated",
+          "deviated",
+          "not covered"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "links": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "joint",
+     "bones",
+     "muscles"
+    ],
+    "properties": {
+     "bones": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "muscles": {
+      "type": "object",
+      "required": [
+       "origin",
+       "insertion"
+      ],
+      "properties": {}
+     }
+    }
+   }
+  },
+  "t_pose": {
+   "type": "object",
+   "required": [
+    "rotations"
+   ],
+   "properties": {
+    "rotations": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+     }
+    }
+   }
+  }
+ },
+ "title": "Skeleton definition"
+}

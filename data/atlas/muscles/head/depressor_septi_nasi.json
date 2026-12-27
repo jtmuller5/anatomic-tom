@@ -1,0 +1,90 @@
+{
+ "id": "depressor_septi_nasi",
+ "name": {
+  "value": "Depressor septi nasi",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Depressor septi nasi",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p382_l29707"
+   },
+   "landmark": {
+    "value": "incisive fossa",
+    "source": "gray1918_p382_l29707"
+   },
+   "text": {
+    "value": "Hollow of the maxilla above the incisor teeth.",
+    "source": "gray1918_p382_l29707"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "nasal_cartilage",
+    "source": "wikipedia_depressor_septi_nasi_muscle_1292092954_infobox"
+   },
+   "landmark": {
+    "value": "septum of the nose",
+    "source": "gray1918_p382_l29707"
+   },
+   "text": {
+    "value": "Upwards into the nasal septum.",
+    "source": "gray1918_p382_l29707"
+   }
+  },
+  {
+   "bone": {
+    "value": "nasal_cartilage",
+    "source": "wikipedia_depressor_septi_nasi_muscle_1292092954_infobox"
+   },
+   "landmark": {
+    "value": "back part of the ala",
+    "source": "gray1918_p382_l29707"
+   },
+   "text": {
+    "value": "Rear of the nostril wing.",
+    "source": "gray1918_p382_l29707"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "nose",
+    "source": "gray1918_p382_l29725"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p382_l29725"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p382_l29725"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII)",
+  "source": "gray1918_p382_l29723"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

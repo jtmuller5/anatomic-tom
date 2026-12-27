@@ -1,0 +1,104 @@
+{
+ "id": "styloglossus_muscle",
+ "name": {
+  "value": "Styloglossus muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus styloglossus",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "wikipedia_styloglossus_1391814743_infobox"
+   },
+   "landmark": {
+    "value": "styloid process",
+    "source": "gray1918_p1130_l79521"
+   },
+   "text": {
+    "value": "Front and side of the styloid process close to its tip.",
+    "source": "gray1918_p1130_l79521"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p1130_l79521"
+   },
+   "landmark": {
+    "value": "stylomandibular ligament",
+    "source": "gray1918_p1130_l79521"
+   },
+   "text": {
+    "value": "From the band running from the styloid to the jaw.",
+    "source": "gray1918_p1130_l79521"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p1130_l79521"
+   },
+   "landmark": {
+    "value": "side of the tongue",
+    "source": "gray1918_p1130_l79521"
+   },
+   "text": {
+    "value": "Splits on the side of the tongue into a lengthwise and a crossing part.",
+    "source": "gray1918_p1130_l79521"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Hypoglossal nerve (XII)",
+  "source": "loyola_stgl_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

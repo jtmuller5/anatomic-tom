@@ -1,0 +1,43 @@
+search = ["Plantaris"]
+refs = ["uw:plantaris", "loyola:plnt"]
+training_areas = ["calves"]
+training_areas_why = "A small helper of gastrocnemius, so calf training works it."
+
+[nerve]
+text = "Tibial nerve (L5, S1, S2)"
+src = "uw:plantaris#nerve"
+
+[[origin]]
+bone = "femur"
+landmark = "lateral prolongation of the linea aspera"
+text = "Lower end of the outer line that continues the ridge at the back of the thigh bone."
+src = "gray:483:36007"
+
+[[origin]]
+bone = "ligament"
+landmark = "oblique popliteal ligament"
+text = "Also the slanting ligament at the back of the knee."
+src = "gray:483:36007"
+
+[[insertion]]
+bone = "calcaneus"
+landmark = "posterior part of the calcaneus"
+text = "A long thin tendon to the back of the heel bone, beside the Achilles tendon."
+src = "gray:483:36007"
+
+[[action]]
+joint = "ankle"
+movement = "plantarflexion"
+role = "synergist"
+src = "uw:plantaris#action"
+role_src = "gray:483:36019"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+src = "uw:plantaris#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["femur"]
+action = ["flexion", "plantarflexion"]

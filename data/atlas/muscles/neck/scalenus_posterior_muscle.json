@@ -1,0 +1,118 @@
+{
+ "id": "scalenus_posterior_muscle",
+ "name": {
+  "value": "Scalenus posterior muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Musculus scalenus posterior",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p396_l30578"
+   },
+   "landmark": {
+    "value": "posterior tubercles of the transverse processes",
+    "source": "gray1918_p396_l30578"
+   },
+   "text": {
+    "value": "Back bumps of the lowest two or three neck vertebrae.",
+    "source": "gray1918_p396_l30578"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "rib_2",
+    "source": "loyola_sp_insertion"
+   },
+   "landmark": {
+    "value": "outer surface of the second rib",
+    "source": "gray1918_p396_l30578"
+   },
+   "text": {
+    "value": "Behind the hold of the serratus anterior.",
+    "source": "gray1918_p396_l30578"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p396_l30593"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p396_l30593"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30593"
+   },
+   "text": {
+    "value": "Acting from above.",
+    "source": "gray1918_p396_l30593"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p396_l30593"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p396_l30593"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30593"
+   },
+   "text": {
+    "value": "One side, acting from below. OpenStax says the head.",
+    "source": "gray1918_p396_l30593"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p396_l30593"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p396_l30593"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30593"
+   },
+   "text": {
+    "value": "Both sides, acting from below. Slight. OpenStax says the head.",
+    "source": "gray1918_p396_l30593"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Front branches of the spinal nerves C6 to C8",
+  "source": "loyola_sp_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

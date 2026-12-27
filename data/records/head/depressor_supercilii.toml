@@ -1,0 +1,10 @@
+training_areas = []
+
+[nerve]
+text = "Facial nerve"
+src = "wiki:Depressor supercilii muscle@1313423266#infobox"
+
+[[action]]
+joint = "brow"
+movement = "depression"
+src = "wiki:Depressor supercilii muscle@1313423266#infobox"

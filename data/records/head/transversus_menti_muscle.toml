@@ -1,0 +1,20 @@
+search = ["Transversus menti", "Triangularis"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII)"
+src = "gray:383:29805"
+
+[[origin]]
+bone = "muscle"
+landmark = "fibres of the triangularis"
+text = "Fibres of the depressor of the mouth corner that cross under the chin to the other side."
+src = "gray:383:29797"
+landmark_note = "Gray writes fibers and names the muscle Triangularis."
+
+[[insertion]]
+bone = "muscle"
+landmark = "muscle of the other side"
+text = "Ends in the matching depressor of the mouth corner across the midline."
+src = "gray:383:29797"
+landmark_note = "Gray words it as crossing from one side to the other."

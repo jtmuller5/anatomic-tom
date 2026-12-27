@@ -1,0 +1,39 @@
+search = ["Quadratus labii superioris"]
+refs = ["loyola:lls"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), buccal branch"
+src = "loyola:lls#nerve"
+
+[[origin]]
+bone = "maxilla"
+landmark = "lower margin of the orbit"
+text = "Lower rim of the orbit, just over the foramen beneath it."
+src = "gray:383:29750"
+
+[[origin]]
+bone = "zygomatic"
+landmark = "lower margin of the orbit"
+text = "Some fibres reach the zygomatic part of the same rim."
+src = "gray:383:29750"
+
+[[insertion]]
+bone = "muscle"
+landmark = "upper lip"
+text = "Into the muscle of the upper lip."
+src = "gray:383:29750"
+
+[[action]]
+joint = "mouth"
+movement = "elevation"
+role = "prime_mover"
+src = "gray:383:29776"
+role_src = "openstax:m46484:fs-id2319967"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["mouth elevation"]
+origin = ["maxilla"]
+insertion = ["skin", "muscle"]
+not_claimed = { depression = "from a sentence in the table about another muscle" }

@@ -1,0 +1,69 @@
+search = ["Digastricus"]
+refs = ["loyola:dig"]
+training_areas = []
+
+[nerve]
+text = "Mylohyoid nerve (V) to the front belly; facial nerve (VII) to the back belly"
+src = "gray:393:30397"
+
+[[origin]]
+bone = "temporal"
+landmark = "mastoid notch"
+text = "Notch beside the mastoid process."
+src = "gray:391:30307"
+
+[[origin]]
+bone = "mandible"
+landmark = "inner side of the lower border"
+text = "Hollow on the inner face of the jaw low down, near the midline."
+src = "gray:391:30307"
+landmark_note = "Gray writes a depression there."
+
+[[insertion]]
+bone = "hyoid"
+landmark = "hyoid body"
+text = "The middle tendon is held to the body of the hyoid by a fibrous loop."
+src = "gray:391:30307"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "greater cornu"
+text = "The same loop also holds it to the greater horn."
+src = "gray:391:30307"
+
+[[action]]
+joint = "hyoid"
+movement = "elevation"
+src = "gray:393:30401"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "openstax:m46484:fs-id2522796"
+
+[[action]]
+joint = "temporomandibular"
+movement = "depression"
+src = "gray:393:30401"
+text = "Hyoid held by the muscles below it."
+
+[[action]]
+joint = "hyoid"
+movement = "protraction"
+src = "gray:393:30401"
+
+[[action]]
+joint = "hyoid"
+movement = "retraction"
+src = "gray:393:30401"
+
+[[second]]
+src = "openstax:m46484:fs-id2522796"
+action = ["elevation", "depression"]
+not_claimed = { protraction = "from the sentences on other muscles", retraction = "from the sentences on other muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["elevation", "depression", "opening"]
+origin = ["mandible", "temporal"]
+not_claimed = { protraction = "from the sentences on other muscles", retraction = "from the sentences on other muscles", protrusion = "from the sentences on other muscles", shape_change = "from the sentences on other muscles", lateral_flexion = "from the sentences on other muscles", flexion = "from the sentences on other muscles" }

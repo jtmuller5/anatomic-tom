@@ -1,0 +1,90 @@
+{
+ "id": "depressor_anguli_oris",
+ "name": {
+  "value": "Depressor anguli oris",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Depressor anguli oris",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p383_l29797"
+   },
+   "landmark": {
+    "value": "oblique line",
+    "source": "gray1918_p383_l29797"
+   },
+   "text": {
+    "value": "Oblique line on the outer face of the mandible.",
+    "source": "gray1918_p383_l29797"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p383_l29797"
+   },
+   "landmark": {
+    "value": "angle of the mouth",
+    "source": "gray1918_p383_l29797"
+   },
+   "text": {
+    "value": "A narrow band into the mouth corner, continuous with the muscles there.",
+    "source": "gray1918_p383_l29797"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p383_l29807"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p383_l29807"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2319967"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "loyola_dao_action"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "loyola_dao_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_dao_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), mandibular branch",
+  "source": "loyola_dao_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

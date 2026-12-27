@@ -1,0 +1,122 @@
+{
+ "id": "superficial_part_of_masseter",
+ "name": {
+  "value": "Superficial part of masseter",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Pars superficialis masseteris",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "masseter",
+  "source": "ta2_p57"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "zygomatic process of the maxilla",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "By a thick tendon sheet off that process.",
+    "source": "gray1918_p385_l29942"
+   }
+  },
+  {
+   "bone": {
+    "value": "zygomatic",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "zygomatic arch",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "Lower edge of the arch along its front part, about two parts in three.",
+    "source": "gray1918_p385_l29942"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "angle",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "Outer face of the jaw angle.",
+    "source": "gray1918_p385_l29942"
+   }
+  },
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "lower ramus",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "Outer face of the upright part in its lower half.",
+    "source": "gray1918_p385_l29942"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p387_l30019"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p387_l30019"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2101141"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "wikipedia_masseter_muscle_1314488567_infobox"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "wikipedia_masseter_muscle_1314488567_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_masseter_muscle_1314488567_infobox"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "masseter",
+  "source": "ta2_p57"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,46 @@
+joint,movement,at,stretch_999,shrink_001,torn_percent,inside_percent,worst_inside_muscle,least_volume,least_volume_muscle
+hip,extension,start,1.00,1.00,0.00,0.00,,1.00,
+hip,extension,middle,1.35,0.81,0.00,0.00,,0.84,right quadratus femoris
+hip,extension,end,1.79,0.69,0.00,0.00,,0.67,right quadratus femoris
+knee,extension,start,8.52,0.33,0.80,0.21,medial head of right gastrocnemius,0.08,left popliteus
+knee,extension,middle,4.58,0.44,0.24,0.02,right plantaris,0.31,right popliteus
+knee,extension,end,1.00,1.00,0.00,0.00,,1.00,
+elbow,flexion,start,1.00,1.00,0.00,0.00,,1.00,
+elbow,flexion,middle,3.17,0.51,0.07,0.00,,0.43,humeral head of right pronator teres
+elbow,flexion,end,5.87,0.43,0.68,0.00,,0.13,humeral head of right pronator teres
+elbow,extension,start,5.87,0.43,0.68,0.00,,0.13,humeral head of right pronator teres
+elbow,extension,middle,3.17,0.51,0.07,0.00,,0.43,humeral head of right pronator teres
+elbow,extension,end,1.00,1.00,0.00,0.00,,1.00,
+glenohumeral,horizontal_abduction,start,7.87,0.33,0.98,0.04,ascending part of right trapezius,0.18,short head of right biceps brachii
+glenohumeral,horizontal_abduction,middle,7.85,0.33,0.97,0.04,ascending part of right trapezius,0.41,right iliocostalis thoracis
+glenohumeral,horizontal_abduction,end,7.87,0.33,1.01,0.04,ascending part of right trapezius,0.41,right iliocostalis thoracis
+glenohumeral,extension,start,1.00,1.00,0.00,0.00,,1.00,
+glenohumeral,extension,middle,2.27,0.59,0.01,0.00,,0.72,long head of right triceps brachii
+glenohumeral,extension,end,3.80,0.49,0.16,0.00,,0.44,long head of right triceps brachii
+glenohumeral,abduction,start,1.00,1.00,0.00,0.00,,1.00,
+glenohumeral,abduction,middle,5.41,0.34,0.38,0.03,ascending part of right trapezius,0.48,right iliocostalis thoracis
+glenohumeral,abduction,end,10.29,0.31,1.91,0.03,ascending part of left trapezius,0.38,descending part of left trapezius
+scapulothoracic,retraction,start,1.00,1.00,0.00,0.00,,1.00,
+scapulothoracic,retraction,middle,2.12,0.55,0.00,0.03,ascending part of right trapezius,0.85,right rhomboid major
+scapulothoracic,retraction,end,3.58,0.37,0.10,0.04,ascending part of left trapezius,0.70,right rhomboid major
+scapulothoracic,elevation,start,1.00,1.00,0.00,0.00,,1.00,
+scapulothoracic,elevation,middle,5.28,0.55,0.30,0.01,descending part of right trapezius,0.75,left teres major
+scapulothoracic,elevation,end,10.08,0.46,1.13,0.02,clavicular part of left pectoralis major,0.51,left teres major
+lumbar_spine,extension,start,1.00,1.00,0.00,0.00,,1.00,
+lumbar_spine,extension,middle,1.70,0.67,0.00,0.00,right psoas major,0.86,right quadratus lumborum
+lumbar_spine,extension,end,2.51,0.47,0.01,0.00,left psoas major,0.73,right quadratus lumborum
+ankle,plantarflexion,start,1.00,1.00,0.00,0.00,,1.00,
+ankle,plantarflexion,middle,2.35,0.46,0.00,0.00,,0.96,left flexor digitorum longus
+ankle,plantarflexion,end,3.75,0.35,0.06,0.00,,0.93,left flexor digitorum longus
+hip,flexion,start,1.00,1.00,0.00,0.00,,1.00,
+hip,flexion,middle,4.66,0.35,0.21,0.00,,0.55,right pectineus
+hip,flexion,end,9.11,0.30,1.52,0.01,left iliacus,0.08,right pectineus
+knee,flexion,start,1.00,1.00,0.00,0.00,,1.00,
+knee,flexion,middle,4.58,0.44,0.24,0.02,right plantaris,0.31,right popliteus
+knee,flexion,end,8.52,0.33,0.80,0.21,medial head of right gastrocnemius,0.08,left popliteus
+glenohumeral,flexion,start,1.00,1.00,0.00,0.00,,1.00,
+glenohumeral,flexion,middle,5.38,0.34,0.36,0.03,ascending part of right trapezius,0.48,right iliocostalis thoracis
+glenohumeral,flexion,end,10.27,0.33,1.86,0.03,ascending part of left trapezius,0.06,short head of left biceps brachii
+lumbar_spine,flexion,start,1.00,1.00,0.00,0.00,,1.00,
+lumbar_spine,flexion,middle,2.40,0.39,0.01,0.01,left iliocostalis lumborum,0.82,left internal oblique
+lumbar_spine,flexion,end,4.39,0.31,0.13,0.01,left iliocostalis lumborum,0.70,left rectus abdominis

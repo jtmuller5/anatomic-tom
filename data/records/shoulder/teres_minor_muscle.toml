@@ -1,0 +1,61 @@
+refs = ["uw:teres-minor", "loyola:tmn"]
+training_areas = ["rotator_cuff"]
+
+[nerve]
+text = "Axillary nerve (C5, C6)"
+src = "uw:teres-minor#nerve"
+
+[[origin]]
+bone = "scapula"
+landmark = "lateral border"
+text = "Upper two thirds of the outer border of the scapula, on its back surface."
+src = "gray:441:33205"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = ""
+text = "Two sheets of tendon that separate it from infraspinatus and teres major."
+src = "gray:441:33205"
+
+[[insertion]]
+bone = "humerus"
+landmark = "inferior facet of the greater tuberosity"
+text = "Lowest facet on the greater tubercle and the bone just below it."
+src = "gray:441:33205"
+landmark_src = "uw:teres-minor#insertion"
+
+[[action]]
+joint = "glenohumeral"
+movement = "lateral_rotation"
+role = "unspecified"
+src = "gray:442:33234"
+
+[[action]]
+joint = "glenohumeral"
+movement = "extension"
+role = "synergist"
+src = "gray:442:33234"
+
+[[action]]
+joint = "glenohumeral"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:442:33234"
+
+[[second]]
+src = "openstax:m46495:fs-id2501482"
+action = ["glenohumeral lateral_rotation", "glenohumeral extension"]
+not_claimed = { adduction = "said of the teres major", medial_rotation = "said of the teres major" }
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+origin = ["scapula"]
+action = ["glenohumeral lateral_rotation"]
+
+[[second]]
+src = "openstax:m46495:fs-id2059721"
+action = ["glenohumeral stabilization"]
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"
+origin = ["scapula"]

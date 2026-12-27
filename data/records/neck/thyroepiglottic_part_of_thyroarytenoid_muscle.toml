@@ -1,0 +1,31 @@
+search = ["Thyreoarytaenoideus"]
+refs = ["loyola:thep"]
+training_areas = []
+
+[[origin]]
+bone = "thyroid_cartilage"
+landmark = "posterior surface of the thyroid"
+text = "Lower back surface of the thyroid cartilage."
+src = "loyola:thep#origin"
+
+[[insertion]]
+bone = "epiglottis"
+landmark = "margin of the epiglottis"
+text = "Margin of the epiglottis."
+src = "gray:1083:76225"
+
+[[action]]
+joint = "larynx"
+movement = "closing"
+role = "synergist"
+src = "loyola:thep#action"
+
+[[except]]
+joint = "larynx"
+movement = "relaxation"
+reason = "These fibres run on to the epiglottis, not to the arytenoid that slackens the folds; their page gives only closing the inlet."
+
+[[except]]
+joint = "larynx"
+movement = "closing"
+reason = "Loyola words this part alone as aiding the closure, which is the synergist role."

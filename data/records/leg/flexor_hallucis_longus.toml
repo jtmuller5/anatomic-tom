@@ -1,0 +1,54 @@
+search = ["Flexor hallucis longus"]
+refs = ["uw:flexor-hallucis-longus", "loyola:fhl"]
+training_areas = []
+
+[nerve]
+text = "Tibial nerve (S2, S3)"
+src = "uw:flexor-hallucis-longus#nerve"
+
+[[origin]]
+bone = "fibula"
+landmark = "posterior surface of fibula"
+text = "Lower two thirds of the back of the outer leg bone, stopping just short of its end."
+src = "gray:485:36117"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "Lower part of the sheet between the leg bones."
+src = "gray:485:36117"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septum"
+text = "The partition towards the peroneal muscles."
+src = "gray:485:36117"
+
+[[origin]]
+bone = "fascia"
+landmark = "Tibialis posterior"
+text = "The fascia over tibialis posterior."
+src = "gray:485:36117"
+
+[[insertion]]
+bone = "foot_distal_phalanx_1"
+landmark = "base of the last phalanx"
+text = "Base of the end bone of the big toe."
+src = "gray:485:36117"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "flexion"
+src = "uw:flexor-hallucis-longus#action"
+
+[[action]]
+joint = "ankle"
+movement = "plantarflexion"
+role = "synergist"
+src = "uw:flexor-hallucis-longus#action"
+role_src = "gray:486:36190"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+src = "gray:486:36190"

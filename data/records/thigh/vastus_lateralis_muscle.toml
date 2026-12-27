@@ -1,0 +1,71 @@
+search = ["Vastus lateralis", "Vastus externus"]
+refs = ["uw:vastus-lateralis", "loyola:vasl"]
+training_areas = ["quads"]
+
+[nerve]
+text = "Posterior division of the femoral nerve (L3, L4)"
+src = "loyola:vasl#nerve"
+
+[[origin]]
+bone = "femur"
+landmark = "intertrochanteric line"
+text = "Upper part of the line across the front between the two trochanters."
+src = "gray:470:35106"
+bone_src = "uw:vastus-lateralis#origin"
+
+[[origin]]
+bone = "femur"
+landmark = "greater trochanter"
+text = "Front and lower edges of the big outer knob at the top of the thigh bone."
+src = "gray:470:35106"
+
+[[origin]]
+bone = "femur"
+landmark = "gluteal tuberosity"
+text = "Outer lip of the rough patch where gluteus maximus attaches."
+src = "gray:470:35106"
+
+[[origin]]
+bone = "femur"
+landmark = "linea aspera"
+text = "Outer edge of the ridge down the back, in its upper half."
+src = "gray:470:35106"
+
+[[origin]]
+bone = "fascia"
+landmark = "lateral intermuscular septum"
+text = "The partition between it and the hamstrings."
+src = "gray:470:35106"
+landmark_note = "The scan breaks the word across two lines."
+
+[[insertion]]
+bone = "patella"
+landmark = "lateral border of the patella"
+text = "Outer edge of the kneecap, joining the quadriceps tendon."
+src = "gray:470:35106"
+
+[[insertion]]
+bone = "joint_capsule"
+landmark = "capsule of the knee"
+text = "A spread to the knee capsule."
+src = "gray:470:35106"
+
+[[insertion]]
+bone = "tibia"
+landmark = "tubercle of tibia"
+text = "Through the patellar ligament, to the bump at the top front of the shin bone."
+src = "loyola:vasl#insertion"
+
+[[action]]
+joint = "knee"
+movement = "extension"
+src = "uw:vastus-lateralis#action"
+
+[[second]]
+src = "openstax:m46482:fs-id1748045"
+action = ["extension"]
+
+[[second]]
+src = "openstax:m46482:fs-id2026297"
+origin = ["femur"]
+action = ["extension"]

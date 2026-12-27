@@ -1,0 +1,226 @@
+{
+ "id": "clavicular_head_of_sternocleidomastoid_muscle",
+ "name": {
+  "value": "Clavicular head of sternocleidomastoid muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Caput claviculare musculi sternocleidomastoidei",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "sternocleidomastoid_muscle",
+  "source": "ta2_p58"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "clavicle",
+    "source": "gray1918_p390_l30236"
+   },
+   "landmark": {
+    "value": "medial third of the clavicle",
+    "source": "gray1918_p390_l30236"
+   },
+   "text": {
+    "value": "Clavicular head: top edge and front of the inner third of the clavicle.",
+    "source": "gray1918_p390_l30236"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "gray1918_p390_l30236"
+   },
+   "landmark": {
+    "value": "mastoid process",
+    "source": "gray1918_p390_l30236"
+   },
+   "text": {
+    "value": "Outer face of the mastoid process, up to its top edge.",
+    "source": "gray1918_p390_l30236"
+   }
+  },
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p390_l30236"
+   },
+   "landmark": {
+    "value": "superior nuchal line",
+    "source": "gray1918_p390_l30236"
+   },
+   "text": {
+    "value": "Outer half of the superior nuchal line, by a thin tendon sheet.",
+    "source": "gray1918_p390_l30236"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2455581"
+   },
+   "text": {
+    "value": "One side.",
+    "source": "openstax_m46484_tbl_ch11_05"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p391_l30283"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p391_l30283"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2455581"
+   },
+   "text": {
+    "value": "One side.",
+    "source": "gray1918_p391_l30283"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2455581"
+   },
+   "text": {
+    "value": "One side.",
+    "source": "openstax_m46484_tbl_ch11_05"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p391_l30283"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "gray1918_p391_l30283"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2455581"
+   },
+   "text": {
+    "value": "One side.",
+    "source": "gray1918_p391_l30283"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p391_l30283"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p391_l30283"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p391_l30283"
+   },
+   "text": {
+    "value": "Both sides.",
+    "source": "gray1918_p391_l30283"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "loyola_scm_action"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "loyola_scm_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_scm_action"
+   },
+   "text": {
+    "value": "Both sides.",
+    "source": "loyola_scm_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p391_l30283"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p391_l30283"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p391_l30283"
+   },
+   "text": {
+    "value": "Both sides, head fixed.",
+    "source": "gray1918_p391_l30283"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "study_pmc6023174"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "study_pmc6023174"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "study_pmc6023174"
+   },
+   "text": {
+    "value": "Both sides.",
+    "source": "study_pmc6023174"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "sternocleidomastoid_muscle",
+  "source": "ta2_p58"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,60 @@
+search = ["Abductor pollicis brevis", "Abductor poUicis brevis"]
+refs = ["uw:abductor-pollicis-brevis", "loyola:abpb"]
+training_areas = []
+
+[nerve]
+text = "Recurrent branch of the median nerve (C8, T1), now and then the ulnar nerve"
+src = "loyola:abpb#nerve"
+
+[[origin]]
+bone = "ligament"
+landmark = "transverse carpal ligament"
+text = "The band across the front of the wrist."
+src = "gray:461:34533"
+landmark_note = "The scan breaks the word across two lines."
+
+[[origin]]
+bone = "scaphoid"
+landmark = "tuberosity"
+text = "The bump on the scaphoid, which Gray calls the navicular."
+src = "gray:461:34533"
+bone_src = "uw:abductor-pollicis-brevis#origin"
+
+[[origin]]
+bone = "trapezium"
+landmark = "ridge"
+text = "The ridge of the trapezium, the old greater multangular bone."
+src = "gray:461:34533"
+bone_src = "uw:abductor-pollicis-brevis#origin"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Thumb-side edge of the base of the first thumb bone."
+src = "gray:461:34533"
+
+[[insertion]]
+bone = "joint_capsule"
+landmark = "capsule"
+text = "The capsule of the joint."
+src = "gray:461:34533"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "abduction"
+src = "uw:abductor-pollicis-brevis#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "abduction"
+src = "loyola:abpb#action"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "opposition"
+role = "synergist"
+src = "uw:abductor-pollicis-brevis#action"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+action = ["abduction"]

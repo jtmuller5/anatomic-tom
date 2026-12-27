@@ -1,0 +1,34 @@
+search = ["erector spinae", "Sacrospinalis", "Longissimus cervicis", "Longissimi"]
+refs = ["loyola:long"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:long#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "transverse processes"
+text = "Tips of the side processes of the top four or five thoracic vertebrae, by long thin tendons."
+src = "gray:399:30777"
+
+[[insertion]]
+bone = "cervical_vertebrae"
+landmark = "posterior tubercles of the transverse processes"
+text = "Back tubercles of the side processes of C2 to C6."
+src = "gray:399:30777"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+src = "gray:402:30950"
+
+[[second]]
+src = "openstax:m46484:fs-id2586421"
+action = ["flexion", "extension", "lateral_flexion", "ipsilateral_rotation"]
+
+[[second]]
+src = "openstax:m46484:fs-id2419122"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

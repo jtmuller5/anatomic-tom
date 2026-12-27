@@ -1,0 +1,24 @@
+search = ["Rectus capitis posticus minor", "Rectus capitis posterior minor", "Recti"]
+refs = ["loyola:rpmn"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Suboccipital nerve (posterior ramus of C1)"
+src = "loyola:rpmn#nerve"
+
+[[origin]]
+bone = "cervical_vertebra_1"
+landmark = "tubercle on the posterior arch"
+text = "Small bump on the back arch of the atlas, by a pointed tendon."
+src = "gray:401:30917"
+
+[[insertion]]
+bone = "occipital"
+landmark = "inferior nuchal line"
+text = "Inner part of the lower nuchal line and the bone between it and the foramen magnum."
+src = "gray:401:30917"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+src = "gray:402:30950"

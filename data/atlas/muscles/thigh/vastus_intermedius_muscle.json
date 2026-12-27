@@ -1,0 +1,106 @@
+{
+ "id": "vastus_intermedius_muscle",
+ "name": {
+  "value": "Vastus intermedius muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus vastus intermedius",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p471_l35138"
+   },
+   "landmark": {
+    "value": "lateral surfaces of the body",
+    "source": "gray1918_p471_l35138"
+   },
+   "text": {
+    "value": "Upper two thirds of the front and outer side of the shaft.",
+    "source": "gray1918_p471_l35138"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p471_l35138"
+   },
+   "landmark": {
+    "value": "lateral intermuscular septum",
+    "source": "gray1918_p471_l35138"
+   },
+   "text": {
+    "value": "Lower part of the outer partition of the thigh.",
+    "source": "gray1918_p471_l35138"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "patella",
+    "source": "gray1918_p471_l35138"
+   },
+   "landmark": {
+    "value": "base of the patella",
+    "source": "gray1918_p471_l35138"
+   },
+   "text": {
+    "value": "Upper edge of the kneecap, forming the deep layer of the quadriceps tendon.",
+    "source": "gray1918_p471_l35138"
+   }
+  },
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "loyola_vasi_insertion"
+   },
+   "landmark": {
+    "value": "tubercle of tibia",
+    "source": "loyola_vasi_insertion"
+   },
+   "text": {
+    "value": "Through the patellar ligament, to the bump at the top front of the shin bone.",
+    "source": "loyola_vasi_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_vastus_intermedius_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_vastus_intermedius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_vastus_intermedius_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior division of the femoral nerve (L3, L4)",
+  "source": "loyola_vasi_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "quads"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

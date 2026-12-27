@@ -1,0 +1,146 @@
+{
+ "id": "orbicularis_oculi_muscle",
+ "name": {
+  "value": "Orbicularis oculi muscle",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Musculus orbicularis oculi",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "frontal",
+    "source": "gray1918_p380_l29576"
+   },
+   "landmark": {
+    "value": "nasal part of the frontal bone",
+    "source": "gray1918_p380_l29576"
+   },
+   "text": {
+    "value": "Nasal part of the frontal bone.",
+    "source": "gray1918_p380_l29576"
+   }
+  },
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p380_l29576"
+   },
+   "landmark": {
+    "value": "frontal process of the maxilla",
+    "source": "gray1918_p380_l29576"
+   },
+   "text": {
+    "value": "Maxilla, on the upward bar beside the nose, ahead of the tear groove.",
+    "source": "gray1918_p380_l29576"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p380_l29576"
+   },
+   "landmark": {
+    "value": "medial palpebral ligament",
+    "source": "gray1918_p380_l29576"
+   },
+   "text": {
+    "value": "The short band at the inner corner of the eye, on its front and edges.",
+    "source": "gray1918_p380_l29576"
+   }
+  },
+  {
+   "bone": {
+    "value": "lacrimal",
+    "source": "gray1918_p380_l29576"
+   },
+   "landmark": {
+    "value": "posterior crest of the lacrimal bone",
+    "source": "gray1918_p380_l29576"
+   },
+   "text": {
+    "value": "Lacrimal part: the rear crest of the lacrimal bone and the orbit surface beside it.",
+    "source": "gray1918_p380_l29576"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p380_l29576"
+   },
+   "landmark": {
+    "value": "lateral palpebral raphe",
+    "source": "gray1918_p380_l29576"
+   },
+   "text": {
+    "value": "The seam at the outer corner of the eyelids.",
+    "source": "gray1918_p380_l29576"
+   }
+  },
+  {
+   "bone": {
+    "value": "tarsal_plate",
+    "source": "gray1918_p380_l29576"
+   },
+   "landmark": {
+    "value": "superior tarsus",
+    "source": "gray1918_p380_l29576"
+   },
+   "text": {
+    "value": "Lacrimal part: the inner end of the upper lid plate.",
+    "source": "gray1918_p380_l29576"
+   }
+  },
+  {
+   "bone": {
+    "value": "tarsal_plate",
+    "source": "gray1918_p380_l29576"
+   },
+   "landmark": {
+    "value": "inferior tarsus",
+    "source": "gray1918_p380_l29576"
+   },
+   "text": {
+    "value": "Lacrimal part: the inner end of the lower lid plate.",
+    "source": "gray1918_p380_l29576"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "eyelid",
+    "source": "gray1918_p381_l29660"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "gray1918_p381_l29660"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_tbl_ch11_03"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), temporal and zygomatic branches",
+  "source": "loyola_ooc_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

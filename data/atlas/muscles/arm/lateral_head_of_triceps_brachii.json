@@ -1,0 +1,124 @@
+{
+ "id": "lateral_head_of_triceps_brachii",
+ "name": {
+  "value": "Lateral head of triceps brachii",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Caput laterale musculi tricipitis brachii",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "arm",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "triceps_brachii_muscle",
+  "source": "ta2_p69"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "posterior surface above the radial groove",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Lateral head: back of the humerus between the teres minor insertion and the radial groove.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "lateral border",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Lateral head: outer border of the humerus.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "lateral intermuscular septum",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Lateral head: the outer intermuscular septum.",
+    "source": "gray1918_p444_l33417"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "olecranon",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Top of the olecranon, towards the back.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "deep fascia of the forearm",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "A band down the outer side, over anconeus, into the deep fascia of the forearm.",
+    "source": "gray1918_p444_l33417"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p445_l33471"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p445_l33471"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "gray1918_p445_l33471"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "triceps"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "triceps_brachii_muscle",
+  "source": "ta2_p69"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

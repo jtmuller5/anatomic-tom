@@ -1,0 +1,62 @@
+search = ["Flexor digitorum sublimis", "Flexor digitorum subhmis"]
+part_label = "radial"
+training_areas = ["forearms"]
+
+[[origin]]
+bone = "radius"
+landmark = "oblique line of the radius"
+text = "Radial head: a slanting line on the front of the radius below its knob."
+src = "gray:448:33623"
+
+[[insertion]]
+bone = "hand_middle_phalanx_2"
+landmark = "middle phalanges"
+text = "Each of four tendons splits and ends on the sides of the middle bone of one finger."
+src = "uw:flexor-digitorum-superficialis#insertion"
+landmark_src = "uw:flexor-digitorum-superficialis#insertion"
+text_src = "gray:448:33623"
+
+[[insertion]]
+bone = "hand_middle_phalanx_3"
+landmark = "middle phalanges"
+text = "Each of four tendons splits and ends on the sides of the middle bone of one finger."
+src = "uw:flexor-digitorum-superficialis#insertion"
+landmark_src = "uw:flexor-digitorum-superficialis#insertion"
+text_src = "gray:448:33623"
+
+[[insertion]]
+bone = "hand_middle_phalanx_4"
+landmark = "middle phalanges"
+text = "Each of four tendons splits and ends on the sides of the middle bone of one finger."
+src = "uw:flexor-digitorum-superficialis#insertion"
+landmark_src = "uw:flexor-digitorum-superficialis#insertion"
+text_src = "gray:448:33623"
+
+[[insertion]]
+bone = "hand_middle_phalanx_5"
+landmark = "middle phalanges"
+text = "Each of four tendons splits and ends on the sides of the middle bone of one finger."
+src = "uw:flexor-digitorum-superficialis#insertion"
+landmark_src = "uw:flexor-digitorum-superficialis#insertion"
+text_src = "gray:448:33623"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "flexion"
+src = "uw:flexor-digitorum-superficialis#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "uw:flexor-digitorum-superficialis#action"
+
+[[action]]
+joint = "wrist"
+movement = "flexion"
+role = "synergist"
+src = "gray:450:33803"
+
+[[except]]
+joint = "elbow"
+movement = "flexion"
+reason = "This head arises from the radius, below the elbow, so it does not cross the joint."

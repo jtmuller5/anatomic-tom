@@ -1,0 +1,104 @@
+{
+ "id": "quadratus_plantae_muscle",
+ "name": {
+  "value": "Quadratus plantae muscle",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Musculus quadratus plantae",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p493_l36678"
+   },
+   "landmark": {
+    "value": "medial concave surface",
+    "source": "gray1918_p493_l36678"
+   },
+   "text": {
+    "value": "Inner head: the hollow inner face of the heel bone.",
+    "source": "gray1918_p493_l36678"
+   }
+  },
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p493_l36678"
+   },
+   "landmark": {
+    "value": "inferior surface of the calcaneus",
+    "source": "gray1918_p493_l36678"
+   },
+   "text": {
+    "value": "Outer head: outer edge of the underside, in front of the outer knob.",
+    "source": "gray1918_p493_l36678"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p493_l36678"
+   },
+   "landmark": {
+    "value": "long plantar ligament",
+    "source": "gray1918_p493_l36678"
+   },
+   "text": {
+    "value": "Outer head: the long ligament of the sole.",
+    "source": "gray1918_p493_l36678"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p493_l36678"
+   },
+   "landmark": {
+    "value": "Flexor digitorum longus",
+    "source": "gray1918_p493_l36678"
+   },
+   "text": {
+    "value": "The side, top and underside of the long toe flexor tendon.",
+    "source": "gray1918_p493_l36678"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_foot",
+    "source": "loyola_qp_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_qp_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p495_l36822"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Lateral plantar nerve (S2, S3)",
+  "source": "loyola_qp_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

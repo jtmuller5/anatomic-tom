@@ -1,0 +1,72 @@
+refs = ["uw:subscapularis", "loyola:subs"]
+training_areas = ["rotator_cuff"]
+
+[nerve]
+text = "Upper and lower subscapular nerves (C5, C6, C7)"
+src = "uw:subscapularis#nerve"
+
+[[origin]]
+bone = "scapula"
+landmark = "subscapular fossa"
+text = "Inner two thirds of the subscapular fossa."
+src = "gray:440:33146"
+
+[[origin]]
+bone = "scapula"
+landmark = "axillary border"
+text = "Lower two thirds of the groove along the outer border."
+src = "gray:440:33146"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = ""
+text = "Tendon sheet dividing it from teres major and triceps (long head)."
+src = "gray:440:33146"
+
+[[insertion]]
+bone = "humerus"
+landmark = "lesser tubercle"
+text = "Lesser tubercle of the humerus."
+src = "gray:440:33146"
+
+[[insertion]]
+bone = "joint_capsule"
+landmark = "front of the shoulder joint capsule"
+text = "Shoulder joint capsule, at the front."
+src = "gray:440:33146"
+
+[[action]]
+joint = "glenohumeral"
+movement = "medial_rotation"
+role = "unspecified"
+src = "gray:440:33161"
+
+[[action]]
+joint = "glenohumeral"
+movement = "adduction"
+role = "unspecified"
+src = "uw:subscapularis#action"
+
+[[action]]
+joint = "glenohumeral"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:440:33161"
+
+[[second]]
+src = "openstax:m46495:fs-id2501482"
+action = ["glenohumeral medial_rotation"]
+origin = ["scapula"]
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+origin = ["scapula"]
+action = ["glenohumeral adduction", "glenohumeral stabilization"]
+
+[[second]]
+src = "openstax:m46495:fs-id2059721"
+action = ["glenohumeral stabilization"]
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"
+origin = ["scapula"]

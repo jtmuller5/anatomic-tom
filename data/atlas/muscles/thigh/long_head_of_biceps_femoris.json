@@ -1,0 +1,152 @@
+{
+ "id": "long_head_of_biceps_femoris",
+ "name": {
+  "value": "Long head of biceps femoris",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Caput longum musculi bicipitis femoris",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "biceps_femoris_muscle",
+  "source": "ta2_p75"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "tuberosity",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "Long head: lower inner mark on the back of the sitting bone, by a tendon shared with semitendinosus.",
+    "source": "gray1918_p478_l35700"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "sacrotuberous ligament",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "Long head: also the lower part of the ligament from sacrum to sitting bone.",
+    "source": "gray1918_p478_l35700"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "head of the fibula",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "The tendon splits around the knee side ligament onto the top of the outer shin bone.",
+    "source": "gray1918_p478_l35700"
+   }
+  },
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "lateral condyle",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "A small slip to the outer top of the shin bone.",
+    "source": "gray1918_p478_l35700"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_biceps_femoris_long_head_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_biceps_femoris_long_head_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_biceps_femoris_long_head_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "openstax_m46482_fs_id2026297"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "openstax_m46482_fs_id2026297"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46482_fs_id2026297"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial portion of the sciatic nerve (L5, S1)",
+  "source": "loyola_bfem_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "hamstrings"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

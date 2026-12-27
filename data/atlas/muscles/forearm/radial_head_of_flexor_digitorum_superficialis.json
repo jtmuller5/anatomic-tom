@@ -1,0 +1,152 @@
+{
+ "id": "radial_head_of_flexor_digitorum_superficialis",
+ "name": {
+  "value": "Radial head of flexor digitorum superficialis",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Caput radiale flexoris superficialis digitorum",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "flexor_digitorum_superficialis",
+  "source": "ta2_p70"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p448_l33623"
+   },
+   "landmark": {
+    "value": "oblique line of the radius",
+    "source": "gray1918_p448_l33623"
+   },
+   "text": {
+    "value": "Radial head: a slanting line on the front of the radius below its knob.",
+    "source": "gray1918_p448_l33623"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_2",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "landmark": {
+    "value": "middle phalanges",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "text": {
+    "value": "Each of four tendons splits and ends on the sides of the middle bone of one finger.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_3",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "landmark": {
+    "value": "middle phalanges",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "text": {
+    "value": "Each of four tendons splits and ends on the sides of the middle bone of one finger.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_4",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "landmark": {
+    "value": "middle phalanges",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "text": {
+    "value": "Each of four tendons splits and ends on the sides of the middle bone of one finger.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_5",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "landmark": {
+    "value": "middle phalanges",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "text": {
+    "value": "Each of four tendons splits and ends on the sides of the middle bone of one finger.",
+    "source": "gray1918_p448_l33623"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "gray1918_p450_l33803"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p450_l33803"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p450_l33803"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "flexor_digitorum_superficialis",
+  "source": "ta2_p70"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

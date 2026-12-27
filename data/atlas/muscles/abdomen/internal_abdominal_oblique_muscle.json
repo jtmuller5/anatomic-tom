@@ -1,0 +1,244 @@
+{
+ "id": "internal_abdominal_oblique_muscle",
+ "name": {
+  "value": "Internal abdominal oblique muscle",
+  "source": "ta2_p66"
+ },
+ "latin_name": {
+  "value": "Musculus obliquus internus abdominis",
+  "source": "ta2_p66"
+ },
+ "region": {
+  "value": "abdomen",
+  "source": "ta2_p66"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p412_l31605"
+   },
+   "landmark": {
+    "value": "inguinal ligament",
+    "source": "gray1918_p412_l31605"
+   },
+   "text": {
+    "value": "Outer half of the inguinal ligament.",
+    "source": "gray1918_p412_l31605"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p412_l31605"
+   },
+   "landmark": {
+    "value": "iliac crest",
+    "source": "gray1918_p412_l31605"
+   },
+   "text": {
+    "value": "Middle lip of the iliac crest, along its front two thirds.",
+    "source": "gray1918_p412_l31605"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p412_l31605"
+   },
+   "landmark": {
+    "value": "lumbodorsal fascia",
+    "source": "gray1918_p412_l31605"
+   },
+   "text": {
+    "value": "Back layer of the thoracolumbar fascia.",
+    "source": "gray1918_p412_l31605"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p412_l31605"
+   },
+   "landmark": {
+    "value": "crest of the pubis",
+    "source": "gray1918_p412_l31605"
+   },
+   "text": {
+    "value": "Pubic crest, by a tendon shared with transversus abdominis.",
+    "source": "gray1918_p412_l31605"
+   }
+  },
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p412_l31605"
+   },
+   "landmark": {
+    "value": "pectineal line",
+    "source": "gray1918_p412_l31605"
+   },
+   "text": {
+    "value": "Pectineal line, by the same shared tendon.",
+    "source": "gray1918_p412_l31605"
+   }
+  },
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p412_l31605"
+   },
+   "landmark": {
+    "value": "linea alba",
+    "source": "gray1918_p412_l31605"
+   },
+   "text": {
+    "value": "Linea alba, through a tendon sheet that splits around rectus abdominis.",
+    "source": "gray1918_p412_l31605"
+   }
+  },
+  {
+   "bone": {
+    "value": "costal_cartilage",
+    "source": "gray1918_p412_l31605"
+   },
+   "landmark": {
+    "value": "seventh, eighth, and ninth ribs",
+    "source": "gray1918_p412_l31605"
+   },
+   "text": {
+    "value": "Cartilages of ribs 7 to 9, by the back leaf of that sheet.",
+    "source": "gray1918_p412_l31605"
+   }
+  },
+  {
+   "bone": {
+    "value": "costal_cartilage",
+    "source": "gray1918_p412_l31605"
+   },
+   "landmark": {
+    "value": "three lower ribs",
+    "source": "gray1918_p412_l31605"
+   },
+   "text": {
+    "value": "Lower edges of the last three rib cartilages.",
+    "source": "gray1918_p412_l31605"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "loyola_inab_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_inab_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_inab_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "loyola_inab_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_inab_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_inab_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "abdominal_wall",
+    "source": "loyola_inab_action"
+   },
+   "movement": {
+    "value": "compression",
+    "source": "loyola_inab_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_inab_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p417_l31875"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p417_l31875"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p417_l31875"
+   },
+   "text": {
+    "value": "Both sides, pelvis fixed.",
+    "source": "gray1918_p417_l31875"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p417_l31875"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p417_l31875"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p417_l31875"
+   },
+   "text": {
+    "value": "Both sides, pelvis fixed.",
+    "source": "gray1918_p417_l31875"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "study_pmc4793016"
+   },
+   "movement": {
+    "value": "ipsilateral_rotation",
+    "source": "study_pmc4793016"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "study_pmc4793016"
+   },
+   "text": {
+    "value": "One side.",
+    "source": "study_pmc4793016"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior rami of T7 to T12; the iliohypogastric and sometimes the ilioinguinal nerve also supply it",
+  "source": "nerve_internal_abdominal_oblique_muscle"
+ },
+ "training_areas": {
+  "value": [
+   "obliques"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

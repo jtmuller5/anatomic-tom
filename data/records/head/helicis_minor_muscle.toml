@@ -1,0 +1,19 @@
+search = ["Helicis minor"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII)"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "auricular_cartilage"
+landmark = "base of the helical crus"
+text = "Root of the ridge that the rim starts from."
+src = "wiki:Helicis minor@1206240710#infobox"
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "front of the helical crus"
+text = "Further forward on the same ridge."
+src = "wiki:Helicis minor@1206240710#infobox"
+landmark_note = "Wikipedia writes anterior aspect."

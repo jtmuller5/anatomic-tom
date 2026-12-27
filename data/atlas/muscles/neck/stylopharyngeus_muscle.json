@@ -1,0 +1,118 @@
+{
+ "id": "stylopharyngeus_muscle",
+ "name": {
+  "value": "Stylopharyngeus muscle",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Musculus stylopharyngeus",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "wikipedia_stylopharyngeus_muscle_1302607408_infobox"
+   },
+   "landmark": {
+    "value": "styloid process",
+    "source": "gray1918_p1143_l80423"
+   },
+   "text": {
+    "value": "Base of the styloid process, on its inner side.",
+    "source": "gray1918_p1143_l80423"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p1143_l80423"
+   },
+   "landmark": {
+    "value": "constrictors",
+    "source": "gray1918_p1143_l80423"
+   },
+   "text": {
+    "value": "Some fibres lose themselves in the constrictors.",
+    "source": "gray1918_p1143_l80423"
+   }
+  },
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "gray1918_p1143_l80423"
+   },
+   "landmark": {
+    "value": "posterior border",
+    "source": "gray1918_p1143_l80423"
+   },
+   "text": {
+    "value": "Posterior border of the thyroid cartilage, joined with palatopharyngeus.",
+    "source": "gray1918_p1143_l80423"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1143_l80440"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p1143_l80440"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1143_l80440"
+   }
+  },
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1143_l80440"
+   },
+   "movement": {
+    "value": "dilation",
+    "source": "gray1918_p1143_l80440"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1143_l80440"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "loyola_styp_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "loyola_styp_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_styp_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Glossopharyngeal nerve.",
+  "source": "loyola_styp_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

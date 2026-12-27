@@ -1,0 +1,61 @@
+{
+ "id": "tragicus_muscle",
+ "name": {
+  "value": "Tragicus muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus tragicus",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "wikipedia_tragicus_1206242017_infobox"
+   },
+   "landmark": {
+    "value": "base of the tragus",
+    "source": "wikipedia_tragicus_1206242017_infobox"
+   },
+   "text": {
+    "value": "Lower end of the flap in front of the ear canal.",
+    "source": "wikipedia_tragicus_1206242017_infobox"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "wikipedia_tragicus_1206242017_infobox"
+   },
+   "landmark": {
+    "value": "apex of the tragus",
+    "source": "wikipedia_tragicus_1206242017_infobox"
+   },
+   "text": {
+    "value": "Top of the same flap.",
+    "source": "wikipedia_tragicus_1206242017_infobox"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Facial nerve (VII), temporal branch",
+  "source": "gray1918_p1035_l72794"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,25 @@
+search = ["Caninus"]
+refs = ["loyola:lao"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), buccal branch"
+src = "loyola:lao#nerve"
+
+[[origin]]
+bone = "maxilla"
+landmark = "canine fossa"
+text = "Canine fossa, right under the infraorbital foramen."
+src = "gray:383:29765"
+bone_src = "loyola:lao#origin"
+
+[[insertion]]
+bone = "muscle"
+landmark = "angle of the mouth"
+text = "Mouth corner, mixing with the other muscles there."
+src = "gray:383:29765"
+
+[[action]]
+joint = "mouth"
+movement = "elevation"
+src = "loyola:lao#action"

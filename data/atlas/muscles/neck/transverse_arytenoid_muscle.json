@@ -1,0 +1,76 @@
+{
+ "id": "transverse_arytenoid_muscle",
+ "name": {
+  "value": "Transverse arytenoid muscle",
+  "source": "ta2_p60"
+ },
+ "latin_name": {
+  "value": "Musculus arytenoideus transversus",
+  "source": "ta2_p60"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p60"
+ },
+ "paired": {
+  "value": false,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "arytenoid_cartilage",
+    "source": "gray1918_p1082_l76162"
+   },
+   "landmark": {
+    "value": "posterior surface and lateral border",
+    "source": "gray1918_p1082_l76162"
+   },
+   "text": {
+    "value": "Back surface and side border of one arytenoid.",
+    "source": "gray1918_p1082_l76162"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "arytenoid_cartilage",
+    "source": "loyola_tary_origin"
+   },
+   "landmark": {
+    "value": "corresponding surfaces of the opposite cartilage",
+    "source": "loyola_tary_insertion"
+   },
+   "text": {
+    "value": "Matching parts of the other arytenoid.",
+    "source": "gray1918_p1082_l76162"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76263"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "gray1918_p1083_l76263"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76263"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Recurrent laryngeal branch of the vagus.",
+  "source": "loyola_tary_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

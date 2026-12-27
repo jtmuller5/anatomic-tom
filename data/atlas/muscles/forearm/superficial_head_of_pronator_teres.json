@@ -1,0 +1,110 @@
+{
+ "id": "superficial_head_of_pronator_teres",
+ "name": {
+  "value": "Superficial head of pronator teres",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Caput superficiale pronatoris teretis",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "pronator_teres",
+  "source": "ta2_p70"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p446_l33527"
+   },
+   "landmark": {
+    "value": "medial epicondyle",
+    "source": "gray1918_p446_l33527"
+   },
+   "text": {
+    "value": "Humeral head: just above the inner elbow knob, from the common flexor tendon.",
+    "source": "gray1918_p446_l33527"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p446_l33527"
+   },
+   "landmark": {
+    "value": "intermuscular septum",
+    "source": "gray1918_p446_l33527"
+   },
+   "text": {
+    "value": "Humeral head: the neighbouring partition and the forearm fascia.",
+    "source": "gray1918_p446_l33527"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p446_l33527"
+   },
+   "landmark": {
+    "value": "lateral surface",
+    "source": "gray1918_p446_l33527"
+   },
+   "text": {
+    "value": "A rough patch halfway down the outer side of the radius.",
+    "source": "gray1918_p446_l33527"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "radioulnar",
+    "source": "uw_pronator_teres_action"
+   },
+   "movement": {
+    "value": "pronation",
+    "source": "uw_pronator_teres_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pronator_teres_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "uw_pronator_teres_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_pronator_teres_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pronator_teres_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "pronator_teres",
+  "source": "ta2_p70"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

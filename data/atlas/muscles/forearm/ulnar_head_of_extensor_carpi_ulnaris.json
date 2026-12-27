@@ -1,0 +1,110 @@
+{
+ "id": "ulnar_head_of_extensor_carpi_ulnaris",
+ "name": {
+  "value": "Ulnar head of extensor carpi ulnaris",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Caput ulnare extensoris ulnaris carpi",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "extensor_carpi_ulnaris",
+  "source": "ta2_p71"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p454_l34054"
+   },
+   "landmark": {
+    "value": "dorsal border",
+    "source": "gray1918_p454_l34054"
+   },
+   "text": {
+    "value": "Ulnar head: by a sheet from the back edge of the ulna.",
+    "source": "gray1918_p454_l34054"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p454_l34054"
+   },
+   "landmark": {
+    "value": "deep fascia",
+    "source": "gray1918_p454_l34054"
+   },
+   "text": {
+    "value": "Ulnar head: the forearm fascia.",
+    "source": "gray1918_p454_l34054"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "metacarpal_5",
+    "source": "gray1918_p454_l34054"
+   },
+   "landmark": {
+    "value": "base of the fifth metacarpal",
+    "source": "gray1918_p454_l34054"
+   },
+   "text": {
+    "value": "A bump on the base of the little finger's hand bone, on the side away from the thumb.",
+    "source": "gray1918_p454_l34054"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   },
+   "movement": {
+    "value": "ulnar_deviation",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "extensor_carpi_ulnaris",
+  "source": "ta2_p71"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

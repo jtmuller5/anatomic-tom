@@ -1,0 +1,108 @@
+{
+ "id": "costal_part_of_diaphragm",
+ "name": {
+  "value": "Costal part of diaphragm",
+  "source": "ta2_p64"
+ },
+ "latin_name": {
+  "value": "Pars costalis diaphragmatis",
+  "source": "ta2_p64"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p64"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "diaphragm",
+  "source": "ta2_p64"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p404_l31122"
+   },
+   "landmark": {
+    "value": "lower six ribs",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Inner side of ribs 7 to 12.",
+    "source": "gray1918_p404_l31122"
+   }
+  },
+  {
+   "bone": {
+    "value": "costal_cartilage",
+    "source": "wikipedia_thoracic_diaphragm_1388110927_infobox"
+   },
+   "landmark": {
+    "value": "inner surfaces",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Inner side of the cartilages of those ribs, meshing with transversus abdominis.",
+    "source": "gray1918_p404_l31122"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p404_l31122"
+   },
+   "landmark": {
+    "value": "central tendon",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Central tendon of the diaphragm.",
+    "source": "gray1918_p404_l31122"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "diaphragm",
+    "source": "gray1918_p406_l31246"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p406_l31246"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "gray1918_p406_l31246"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p406_l31246"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p406_l31246"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p406_l31246"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "diaphragm",
+  "source": "ta2_p64"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

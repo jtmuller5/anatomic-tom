@@ -1,0 +1,54 @@
+search = ["Flexor carpi ulnaris"]
+training_areas = ["forearms"]
+
+[[origin]]
+bone = "humerus"
+landmark = "medial epicondyle"
+text = "Humeral head: the common flexor tendon at the inner elbow knob."
+src = "gray:447:33590"
+
+[[insertion]]
+bone = "pisiform"
+landmark = "pisiform bone"
+text = "The small pea-shaped wrist bone."
+src = "gray:447:33590"
+
+[[insertion]]
+bone = "hamate"
+landmark = "hamate"
+text = "Carried on by a ligament to the hooked wrist bone."
+src = "gray:447:33590"
+
+[[insertion]]
+bone = "metacarpal_5"
+landmark = "fifth metacarpal"
+text = "Carried on by a ligament to the little finger's hand bone."
+src = "gray:447:33590"
+
+[[insertion]]
+bone = "ligament"
+landmark = "transverse carpal ligament"
+text = "A few fibres to the band across the front of the wrist."
+src = "gray:447:33590"
+
+[[action]]
+joint = "wrist"
+movement = "flexion"
+src = "uw:flexor-carpi-ulnaris#action"
+
+[[action]]
+joint = "wrist"
+movement = "ulnar_deviation"
+src = "uw:flexor-carpi-ulnaris#action"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+role = "synergist"
+src = "gray:450:33803"
+
+[[action]]
+joint = "wrist"
+movement = "stabilization"
+role = "stabiliser"
+src = "openstax:m46495:fs-id1908413"

@@ -1,0 +1,33 @@
+search = ["intercostal muscles", "Intercostales", "Intercostales externi"]
+refs = ["loyola:exin"]
+training_areas = []
+
+[nerve]
+text = "Intercostal nerves (muscular branches)"
+src = "loyola:exin#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "lower border"
+text = "Lower edge of each rib, from the tubercle round to the rib cartilage, in eleven spaces."
+src = "gray:403:31012"
+
+[[insertion]]
+bone = "ribs"
+landmark = "upper border"
+text = "Upper edge of the rib underneath, fibres running down and forward."
+src = "gray:403:31012"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "openstax:m46485:fs-id2586421"
+
+[[second]]
+src = "openstax:m46485:fs-id2586421"
+origin = ["ribs"]
+action = ["elevation"]
+not_claimed = { depression = "that sentence is about the internal intercostals" }
+
+[[second]]
+src = "openstax:m46485:fs-id2135747"

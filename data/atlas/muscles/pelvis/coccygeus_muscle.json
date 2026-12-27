@@ -1,0 +1,104 @@
+{
+ "id": "coccygeus_muscle",
+ "name": {
+  "value": "Coccygeus muscle",
+  "source": "ta2_p67"
+ },
+ "latin_name": {
+  "value": "Musculus coccygeus",
+  "source": "ta2_p67"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p67"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p424_l32269"
+   },
+   "landmark": {
+    "value": "ischial spine",
+    "source": "gray1918_p424_l32269"
+   },
+   "text": {
+    "value": "Ischial spine, at the narrow end.",
+    "source": "gray1918_p424_l32269"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p424_l32269"
+   },
+   "landmark": {
+    "value": "sacrospinous ligament",
+    "source": "gray1918_p424_l32269"
+   },
+   "text": {
+    "value": "Sacrospinous ligament.",
+    "source": "gray1918_p424_l32269"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "coccyx",
+    "source": "gray1918_p424_l32269"
+   },
+   "landmark": {
+    "value": "margin of the coccyx",
+    "source": "gray1918_p424_l32269"
+   },
+   "text": {
+    "value": "Edge of the coccyx.",
+    "source": "gray1918_p424_l32269"
+   }
+  },
+  {
+   "bone": {
+    "value": "sacrum",
+    "source": "gray1918_p424_l32269"
+   },
+   "landmark": {
+    "value": "side of the lowest piece",
+    "source": "gray1918_p424_l32269"
+   },
+   "text": {
+    "value": "Side of the lowest sacral segment.",
+    "source": "gray1918_p424_l32269"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "coccyx",
+    "source": "gray1918_p424_l32277"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "gray1918_p424_l32277"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p424_l32277"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior rami of S4 and S5 (perineal branches)",
+  "source": "loyola_coc_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

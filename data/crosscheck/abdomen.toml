@@ -1,0 +1,56 @@
+# Reasons for the disagreements.
+
+[cremaster]
+origin_Loyola_unread = "Means the lower edges of the two deeper flat muscles in the groin, which the record gives as the inguinal ligament beside internal oblique."
+
+[external_abdominal_oblique_muscle]
+action_Wikipedia = "Wikipedia words the turn as rotation to the other side, which the reader also takes for a limb rotation."
+action_Loyola = "Loyola's abducting and rotating the trunk is side bending and turning with no side named."
+action = "Turning to the opposite side is Gray's and Wikipedia's, side bending Loyola's and OpenStax's, bracing Loyola's. Each gives only part."
+insertion_OpenStax = "The table row is shared with internal oblique, so its ribs belong to that muscle."
+insertion = "The pubic tubercle is Gray's."
+origin_OpenStax = "The table row is shared with internal oblique, so the ilium belongs to that muscle."
+
+[internal_abdominal_oblique_muscle]
+action = "Side bending and bracing are OpenStax's and Loyola's. Kept."
+action_Wikipedia = "Wikipedia turns the trunk to the same side, as the muscle activity study does."
+action_Loyola_unread = "Describes the inguinal canal wall, which moves no joint."
+insertion_OpenStax = "The table row is shared, so its ilium is the external oblique's insertion."
+insertion = "Ribs are Gray's, the pubis Gray's and Loyola's. Loyola's costal margin is the same place in other words."
+origin_OpenStax = "The table row is shared with external oblique, so its ribs belong to that muscle."
+insertion_Wikipedia = "Rib cartilage, which the page files under ribs."
+action_Loyola = "Loyola speaks of pulling the trunk away, with the other side's muscles, which names no movement in our list. Ours are Gray's, OpenStax's and the study's."
+
+[pyramidalis_muscle]
+action_Loyola_unread = "Strengthening the rectus sheath moves no joint."
+insertion_Wikipedia_unread = "Means the linea alba, recorded."
+insertion_Loyola_unread = "Means the linea alba, recorded."
+
+[quadratus_lumborum_muscle]
+action = "Lowering the last rib is Gray's, and steadying the trunk OpenStax's. Kept."
+insertion = "The lumbar transverse processes are Gray's and Wikipedia's and OpenStax's. Loyola counts them as origin."
+origin_OpenStax = "OpenStax's table gives ribs five to ten as an origin, which no other source does. The record keeps the pelvis."
+origin_Loyola = "Loyola and others count the lumbar transverse processes as origin. Gray's counts them as the insertion, where the record has them."
+
+[rectus_abdominis_muscle]
+action = "Bracing the abdomen is Loyola's. Sources that leave it out add nothing."
+insertion_Wikipedia = "Wikipedia writes the cartilages in a way that reads as ribs."
+insertion_OpenStax = "OpenStax writes the cartilages as ribs."
+insertion = "The xiphoid is Gray's, OpenStax's and Wikipedia's. Loyola's list of cartilages agrees."
+
+[transversus_abdominis_muscle]
+action_Loyola_unread = "Describes the inguinal canal wall, which moves no joint."
+insertion_OpenStax = "OpenStax alone gives the sternum, and Gray's does not. It is left out."
+origin_OpenStax = "The cartilages of the lower ribs, which the passage calls ribs."
+origin = "Gray's and Wikipedia give the rib cartilages. Loyola names the costal margin."
+
+[notes]
+"external_abdominal_oblique_muscle flexion" = "Gray's has the flat muscles bend the trunk forward only with the pelvis fixed. The unconditional flexion for this muscle is Wikipedia's, so it rests on Wikipedia."
+"internal_abdominal_oblique_muscle rotation" = "Same side turning rests on a surface EMG study of 11 men (PMC4793016), at the lumbar levels only. Its one electrode site also picks up transversus. A fine-wire study of 6 people (Urquhart and Hodges 2005, PMID 15940481, abstract read) records the two apart and has the lower internal oblique turning the same way, with no difference in the middle. Gray's gives the abdominal group as a whole the opposite side and names no muscle, so it is not used."
+"internal_abdominal_oblique_muscle flexion" = "Only Gray's gives it, with the pelvis fixed, so it is not recorded."
+"transversus_abdominis_muscle rotation" = "Sources conflict, so none is recorded. PMC4793016 finds same side activity on one electrode site shared with internal oblique, so it can't speak for this muscle alone. A fine-wire study that records it alone (PMID 15940481, abstract read) has its upper fibres turn the opposite way to its middle and lower ones, which gives the whole muscle no one side. Wikipedia says same side, and Gray's group sentence says opposite."
+"rectus_abdominis_muscle positions" = "Gray's lowers the chest or tilts the pelvis according to which end is fixed. Both are recorded, the pelvis tilt as the lumbar flexion."
+"quadratus_lumborum_muscle positions" = "Gray's lifts the pelvis with the chest fixed, noted on the side bend."
+"quadratus_lumborum_muscle flexion" = "The sources disagree: Gray's has both sides bend the trunk forward, Wikipedia and Kenhub (not counted) say they extend it. Gray's is the one counted source that commits, so flexion is recorded."
+"cremaster action" = "It draws up the testis, which is no joint of this atlas, and the head rule would also give that action to internal oblique. No action is recorded."
+"pyramidalis_muscle action" = "It only tenses the linea alba, which moves no joint."

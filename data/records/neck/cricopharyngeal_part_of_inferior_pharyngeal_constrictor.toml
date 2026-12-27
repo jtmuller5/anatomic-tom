@@ -1,0 +1,20 @@
+search = ["Constrictor"]
+refs = ["loyola:icon"]
+training_areas = []
+
+[[origin]]
+bone = "cricoid_cartilage"
+landmark = "arch of cricoid"
+text = "Side of the arch of the cricoid."
+src = "loyola:icon#origin"
+
+[[insertion]]
+bone = "muscle"
+landmark = "opposite side behind the pharynx"
+text = "Runs into its fellow of the other side behind the pharynx."
+src = "loyola:icon#insertion"
+
+[[action]]
+joint = "pharynx"
+movement = "constriction"
+src = "gray:1143:80440"

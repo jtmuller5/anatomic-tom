@@ -1,0 +1,28 @@
+search = ["Rotatores"]
+refs = ["loyola:rota"]
+training_areas = []
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:rota#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "transverse process"
+text = "Upper back part of a thoracic side process."
+src = "gray:400:30849"
+
+[[insertion]]
+bone = "thoracic_vertebrae"
+landmark = "lamina"
+text = "Lower edge and outer face of the lamina of a higher vertebra, as far as the base of its spine."
+src = "gray:400:30849"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "contralateral_rotation"
+role = "synergist"
+src = "gray:402:30981"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

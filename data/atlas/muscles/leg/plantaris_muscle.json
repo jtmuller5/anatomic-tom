@@ -1,0 +1,106 @@
+{
+ "id": "plantaris_muscle",
+ "name": {
+  "value": "Plantaris muscle",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Musculus plantaris",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p483_l36007"
+   },
+   "landmark": {
+    "value": "lateral prolongation of the linea aspera",
+    "source": "gray1918_p483_l36007"
+   },
+   "text": {
+    "value": "Lower end of the outer line that continues the ridge at the back of the thigh bone.",
+    "source": "gray1918_p483_l36007"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p483_l36007"
+   },
+   "landmark": {
+    "value": "oblique popliteal ligament",
+    "source": "gray1918_p483_l36007"
+   },
+   "text": {
+    "value": "Also the slanting ligament at the back of the knee.",
+    "source": "gray1918_p483_l36007"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p483_l36007"
+   },
+   "landmark": {
+    "value": "posterior part of the calcaneus",
+    "source": "gray1918_p483_l36007"
+   },
+   "text": {
+    "value": "A long thin tendon to the back of the heel bone, beside the Achilles tendon.",
+    "source": "gray1918_p483_l36007"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_plantaris_action"
+   },
+   "movement": {
+    "value": "plantarflexion",
+    "source": "uw_plantaris_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p483_l36019"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_plantaris_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_plantaris_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_plantaris_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial nerve (L5, S1, S2)",
+  "source": "uw_plantaris_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "calves"
+  ],
+  "source": "area_mapping_plantaris_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

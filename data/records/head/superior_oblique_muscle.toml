@@ -1,0 +1,41 @@
+search = ["Obliquus oculi superior"]
+refs = ["loyola:so"]
+training_areas = []
+
+[nerve]
+text = "Trochlear nerve (IV)"
+src = "loyola:so#nerve"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "margin of the optic foramen"
+text = "Just above the edge of the optic canal, above and inside the superior rectus."
+src = "gray:1022:71912"
+bone_src = "loyola:so#origin"
+
+[[insertion]]
+bone = "eyeball"
+landmark = "sclera"
+text = "Upper outer back quarter of the eyeball, after the tendon turns through its pulley on the frontal bone."
+src = "gray:1022:71912"
+
+[[action]]
+joint = "eyeball"
+movement = "intorsion"
+src = "wiki:Superior oblique muscle@1387367350#infobox"
+
+[[action]]
+joint = "eyeball"
+movement = "depression"
+src = "openstax:m46484:tbl-ch11_03"
+
+[[action]]
+joint = "eyeball"
+movement = "abduction"
+src = "openstax:m46484:tbl-ch11_03"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_03"
+action = ["eyeball depression", "eyeball abduction"]
+origin = ["sphenoid"]
+insertion = ["eyeball"]

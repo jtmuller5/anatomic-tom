@@ -1,0 +1,52 @@
+search = ["Sternohyoideus"]
+refs = ["loyola:steh"]
+training_areas = []
+
+[nerve]
+text = "Ansa cervicalis (C1, C2, C3)"
+src = "loyola:steh#nerve"
+
+[[origin]]
+bone = "clavicle"
+landmark = "medial end of the clavicle"
+text = "Back of the inner end of the collarbone."
+src = "gray:393:30418"
+
+[[origin]]
+bone = "sternum"
+landmark = "manubrium sterni"
+text = "Upper back part of the manubrium."
+src = "gray:393:30418"
+
+[[origin]]
+bone = "ligament"
+landmark = "posterior sternoclavicular ligament"
+text = "The band behind the joint of collarbone and breastbone."
+src = "gray:393:30418"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "lower border of the hyoid body"
+text = "Short tendon fibres into the bottom edge of the hyoid body."
+src = "gray:393:30418"
+
+[[action]]
+joint = "hyoid"
+movement = "depression"
+src = "gray:394:30479"
+
+[[action]]
+joint = "larynx"
+movement = "depression"
+src = "gray:394:30479"
+
+[[second]]
+src = "openstax:m46484:fs-id1531116"
+action = ["depression"]
+not_claimed = { elevation = "from the sentences on other muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["hyoid depression"]
+origin = ["clavicle"]
+not_claimed = { elevation = "from the sentences on other muscles", opening = "from the sentences on other muscles", protrusion = "from the sentences on other muscles", shape_change = "from the sentences on other muscles", lateral_flexion = "from the sentences on other muscles", flexion = "from the sentences on other muscles", retraction = "from the sentences on other muscles", mandible = "from the sentences on other muscles", temporal = "from the sentences on other muscles", sternum = "from the sentences on other muscles" }

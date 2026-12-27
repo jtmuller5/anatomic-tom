@@ -1,0 +1,40 @@
+refs = ["loyola:styp"]
+training_areas = []
+
+[nerve]
+text = "Glossopharyngeal nerve."
+src = "loyola:styp#nerve"
+
+[[origin]]
+bone = "temporal"
+landmark = "styloid process"
+text = "Base of the styloid process, on its inner side."
+src = "gray:1143:80423"
+bone_src = "wiki:Stylopharyngeus muscle@1302607408#infobox"
+
+[[insertion]]
+bone = "muscle"
+landmark = "constrictors"
+text = "Some fibres lose themselves in the constrictors."
+src = "gray:1143:80423"
+
+[[insertion]]
+bone = "thyroid_cartilage"
+landmark = "posterior border"
+text = "Posterior border of the thyroid cartilage, joined with palatopharyngeus."
+src = "gray:1143:80423"
+
+[[action]]
+joint = "pharynx"
+movement = "elevation"
+src = "gray:1143:80440"
+
+[[action]]
+joint = "pharynx"
+movement = "dilation"
+src = "gray:1143:80440"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "loyola:styp#action"

@@ -1,0 +1,86 @@
+search = ["lumbar part", "Crura", "Diaphragm"]
+refs = ["loyola:dph"]
+training_areas = []
+
+[[origin]]
+bone = "lumbar_vertebra_1"
+landmark = "bodies"
+text = "Front of the body of L1."
+src = "gray:405:31156"
+
+[[origin]]
+bone = "intervertebral_disc"
+landmark = "intervertebral"
+text = "The discs between these vertebrae."
+src = "gray:405:31156"
+
+[[origin]]
+bone = "lumbar_vertebra_2"
+landmark = "bodies"
+text = "Front of the body of L2."
+src = "gray:405:31156"
+
+[[origin]]
+bone = "lumbar_vertebra_3"
+landmark = "bodies"
+text = "Right side only: front of the body of L3."
+src = "gray:405:31156"
+
+[[origin]]
+bone = "ligament"
+landmark = "lumbocostal arches"
+text = "Medial and lateral arches over psoas and quadratus lumborum."
+src = "gray:404:31122"
+
+[[action]]
+joint = "diaphragm"
+movement = "depression"
+role = "prime_mover"
+src = "gray:406:31246"
+
+[[except]]
+joint = "costovertebral"
+movement = "elevation"
+reason = "The lower ribs are lifted by the fibres that attach to them, which are the costal part."
+
+[[insertion]]
+bone = "tendon"
+landmark = "central tendon"
+text = "Central tendon of the diaphragm."
+src = "gray:404:31122"
+
+[[second]]
+src = "openstax:m46485:tbl-ch11_07"
+origin = ["sternum", "ribs", "vertebrae"]
+insertion = ["tendon"]
+not_claimed = { elevation = "the table row is about the whole diaphragm" }
+
+[[second]]
+src = "openstax:m46485:fs-id2304478"
+origin = ["sternum", "ribs", "vertebrae"]
+insertion = ["tendon"]
+
+[[second]]
+src = "openstax:m46492:fs-id2826019"
+not_claimed = { relaxation = "the muscle letting go, not a movement it produces" }
+
+[[second]]
+src = "openstax:m46487:fs-id2640365"
+not_claimed = { elevation = "said there of the muscles of the face", relaxation = "the muscle letting go, not a movement it produces" }
+
+[[second]]
+src = "openstax:m46485:fs-id2974297"
+not_claimed = { elevation = "the word describes the shape of the chest floor, not a movement of the ribs", relaxation = "the muscle letting go, not a movement it produces" }
+
+[[second]]
+src = "openstax:m46485:fs-id2072110"
+action = ["stabilization"]
+
+[[second]]
+src = "openstax:m46485:fs-id2135747"
+
+[[second]]
+src = "openstax:m46485:fs-id2336693"
+
+[[second]]
+src = "openstax:m46485:fs-id2143601"

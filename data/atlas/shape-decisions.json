@@ -1,0 +1,154 @@
+{
+ "rows": {
+  "superior_oblique_muscle": {
+   "shapes": [],
+   "reason": "An eye muscle that only release 4.0 has. The suggestion is part of longus colli, a neck muscle."
+  },
+  "inferior_oblique_muscle": {
+   "shapes": [],
+   "reason": "An eye muscle that only release 4.0 has. The suggestion is part of longus colli, a neck muscle."
+  },
+  "oblique_part_of_cricothyroid_muscle": {
+   "shapes": [],
+   "reason": "A larynx muscle that only release 4.0 has. The suggestion is part of longus colli."
+  },
+  "longus_colli_muscle": {
+   "shapes": [
+    "superior oblique part of longus colli",
+    "vertical intermediate part of longus colli",
+    "inferior oblique part of longus colli"
+   ],
+   "reason": "The source's composite list gives FMA13370, the row's own id, as exactly these three parts."
+  },
+  "medial_posterior_intertransversarii_colli_muscles": {
+   "shapes": [],
+   "reason": "The source has one set of posterior cervical intertransversarii, matched by FMA id to the lateral posterior row. Which of its meshes are medial is not said."
+  },
+  "multifidus_lumborum_muscle": {
+   "shapes": [
+    "multifidus"
+   ],
+   "reason": "The source has one multifidus mesh per side, which runs the length of the spine and so includes this region.",
+   "covers_more": "the whole multifidus"
+  },
+  "multifidus_thoracis_muscle": {
+   "shapes": [
+    "multifidus"
+   ],
+   "reason": "The source has one multifidus mesh per side, which runs the length of the spine and so includes this region.",
+   "covers_more": "the whole multifidus"
+  },
+  "multifidus_colli_muscle": {
+   "shapes": [
+    "multifidus"
+   ],
+   "reason": "The source has one multifidus mesh per side, which runs the length of the spine and so includes this region.",
+   "covers_more": "the whole multifidus"
+  },
+  "long_rotatores": {
+   "shapes": [],
+   "reason": "The list splits rotatores by length, the source by level of the spine. Neither contains the other."
+  },
+  "short_rotatores": {
+   "shapes": [],
+   "reason": "The list splits rotatores by length, the source by level of the spine. Neither contains the other."
+  },
+  "pectoralis_major_muscle": {
+   "shapes": [
+    "clavicular part of pectoralis major",
+    "sternocostal part of pectoralis major",
+    "abdominal part of pectoralis major"
+   ],
+   "reason": "The source's composite list gives FMA9627, the row's own id, as exactly these three parts."
+  },
+  "clavicular_head_of_pectoralis_major_muscle": {
+   "shapes": [
+    "clavicular part of pectoralis major"
+   ],
+   "reason": "The source calls the clavicular head the clavicular part."
+  },
+  "sternocostal_head_of_pectoralis_major_muscle": {
+   "shapes": [
+    "sternocostal part of pectoralis major"
+   ],
+   "reason": "The source calls the sternocostal head the sternocostal part. It keeps the abdominal part separate, so that one is only in the whole muscle."
+  },
+  "levatores_longi_costarum": {
+   "shapes": [
+    "set of levatores costarum longi"
+   ],
+   "reason": "Same name with the Latin words in another order."
+  },
+  "levatores_breves_costarum": {
+   "shapes": [
+    "set of levatores costarum breves"
+   ],
+   "reason": "Same name with the Latin words in another order."
+  },
+  "external_intercostal_muscles": {
+   "shapes": [
+    "external intercostal"
+   ],
+   "reason": "The source has this set as one mesh for both sides."
+  },
+  "internal_intercostal_muscles": {
+   "shapes": [
+    "internal intercostal"
+   ],
+   "reason": "The source has this set as one mesh for both sides."
+  },
+  "innermost_intercostal_muscles": {
+   "shapes": [
+    "innermost intercostal"
+   ],
+   "reason": "The source has this set as one mesh for both sides."
+  },
+  "lumbrical_muscles_of_hand": {
+   "shapes": [
+    "set of lumbricals of hand"
+   ],
+   "reason": "The same set under another word order."
+  },
+  "dorsal_interossei_muscles_of_hand": {
+   "shapes": [
+    "set of dorsal interossei of hand"
+   ],
+   "reason": "The same set under another word order."
+  },
+  "palmar_interossei_muscles": {
+   "shapes": [
+    "set of palmar interossei of hand"
+   ],
+   "reason": "Palmar interossei exist only in the hand."
+  },
+  "lumbrical_muscles_of_foot": {
+   "shapes": [
+    "first lumbrical of foot",
+    "second lumbrical of foot",
+    "third lumbrical of foot",
+    "fourth lumbrical of foot"
+   ],
+   "reason": "The source has the set as its four muscles."
+  },
+  "dorsal_interossei_muscles_of_foot": {
+   "shapes": [
+    "set of dorsal interossei of foot"
+   ],
+   "reason": "The same set under another word order."
+  },
+  "plantar_interossei_muscles": {
+   "shapes": [
+    "first plantar interosseous of foot",
+    "second plantar interosseous of foot",
+    "third plantar interosseous of foot"
+   ],
+   "reason": "The source has the set as its three muscles. Plantar interossei exist only in the foot."
+  }
+ },
+ "shapes_left_unlinked": {
+  "adductor minimus": "The list has no row for it, and no source here says which part of adductor magnus it is.",
+  "opponens digiti minimi of foot": "The list has no row for it.",
+  "cervical rotator": "The list has rows for thoracic rotatores only, and by length for the others.",
+  "lumbar rotator": "The list has rows for thoracic rotatores only, and by length for the others."
+ }
+}

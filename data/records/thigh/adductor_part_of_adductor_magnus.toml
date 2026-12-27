@@ -1,0 +1,42 @@
+search = ["Adductor magnus"]
+part_label = "adductor"
+training_areas = ["adductors"]
+
+[nerve]
+text = "Posterior division of the obturator nerve (L2 to L4)"
+src = "loyola:admg#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "inferior ramus of the pubis"
+text = "A small part of the lower branch of the pubis."
+src = "gray:473:35318"
+
+[[origin]]
+bone = "ischium"
+landmark = "inferior ramus of the ischium"
+text = "The lower branch of the ischium."
+src = "gray:473:35318"
+
+[[insertion]]
+bone = "femur"
+landmark = "linea aspera"
+text = "Along the thigh bone from beside gluteus maximus down the ridge at the back, and onto the start of its inner continuation."
+src = "gray:473:35318"
+bone_src = "uw:adductor-magnus#insertion"
+
+[[action]]
+joint = "hip"
+movement = "adduction"
+src = "uw:adductor-magnus#action"
+
+[[action]]
+joint = "hip"
+movement = "flexion"
+role = "synergist"
+src = "uw:adductor-magnus#action"
+
+[[except]]
+joint = "hip"
+movement = "extension"
+reason = "Loyola gives extension to the hamstring portion, and Washington to the upright fibres that come from the sitting bone."

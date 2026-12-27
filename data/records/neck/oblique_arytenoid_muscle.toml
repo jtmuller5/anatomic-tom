@@ -1,0 +1,26 @@
+search = ["Arytsenoideus", "Arytmnoideus"]
+refs = ["loyola:oary"]
+training_areas = []
+
+[nerve]
+text = "Recurrent laryngeal branch of the vagus."
+src = "loyola:oary#nerve"
+
+[[origin]]
+bone = "arytenoid_cartilage"
+landmark = "base of the cartilage"
+text = "Base of one arytenoid cartilage."
+src = "gray:1082:76203"
+bone_src = "loyola:oary#origin"
+
+[[insertion]]
+bone = "arytenoid_cartilage"
+landmark = "apex of the opposite cartilage"
+text = "Apex of the other arytenoid, crossing its partner."
+src = "gray:1082:76203"
+bone_src = "loyola:oary#insertion"
+
+[[action]]
+joint = "larynx"
+movement = "closing"
+src = "gray:1083:76263"

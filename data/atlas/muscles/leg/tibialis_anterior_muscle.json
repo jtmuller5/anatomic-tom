@@ -1,0 +1,146 @@
+{
+ "id": "tibialis_anterior_muscle",
+ "name": {
+  "value": "Tibialis anterior muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus tibialis anterior",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p480_l35813"
+   },
+   "landmark": {
+    "value": "lateral condyle",
+    "source": "gray1918_p480_l35813"
+   },
+   "text": {
+    "value": "The outer knob at the top of the shin bone and the upper half to two thirds of the shaft's outer face.",
+    "source": "gray1918_p480_l35813"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p480_l35813"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p480_l35813"
+   },
+   "text": {
+    "value": "The neighbouring part of the sheet between the two leg bones.",
+    "source": "gray1918_p480_l35813"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p480_l35813"
+   },
+   "landmark": {
+    "value": "intermuscular septum",
+    "source": "gray1918_p480_l35813"
+   },
+   "text": {
+    "value": "The partition next to extensor digitorum longus.",
+    "source": "gray1918_p480_l35813"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p480_l35813"
+   },
+   "landmark": {
+    "value": "deep fascia",
+    "source": "gray1918_p480_l35813"
+   },
+   "text": {
+    "value": "The deep face of the leg fascia.",
+    "source": "gray1918_p480_l35813"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "medial_cuneiform",
+    "source": "gray1918_p480_l35813"
+   },
+   "landmark": {
+    "value": "first cuneiform",
+    "source": "gray1918_p480_l35813"
+   },
+   "text": {
+    "value": "Inner side and underside of the inner wedge bone of the midfoot.",
+    "source": "gray1918_p480_l35813"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_1",
+    "source": "gray1918_p480_l35813"
+   },
+   "landmark": {
+    "value": "base of the first metatarsal",
+    "source": "gray1918_p480_l35813"
+   },
+   "text": {
+    "value": "Base of the long bone behind the big toe.",
+    "source": "gray1918_p480_l35813"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_tibialis_anterior_action"
+   },
+   "movement": {
+    "value": "dorsiflexion",
+    "source": "uw_tibialis_anterior_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_tibialis_anterior_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "uw_tibialis_anterior_action"
+   },
+   "movement": {
+    "value": "inversion",
+    "source": "uw_tibialis_anterior_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_tibialis_anterior_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Deep peroneal nerve (L4, L5, S1)",
+  "source": "uw_tibialis_anterior_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

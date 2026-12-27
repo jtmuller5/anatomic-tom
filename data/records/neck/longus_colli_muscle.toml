@@ -1,0 +1,49 @@
+search = ["Longus colli"]
+refs = ["loyola:lncl"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Front branches of the spinal nerves C2 to C6."
+src = "loyola:lncl#nerve"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "anterior tubercles of the transverse processes"
+text = "Upper slanting part: C3 to C5."
+src = "gray:394:30496"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "bodies of the lower cervical vertebrae"
+text = "Vertical part: bodies of the lower three neck vertebrae."
+src = "gray:394:30496"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "bodies of the upper thoracic vertebrae"
+text = "Front of the bodies of T1 to T3."
+src = "gray:394:30496"
+
+[[insertion]]
+bone = "cervical_vertebra_1"
+landmark = "anterior arch of the atlas"
+text = "Bump on the front arch of the first neck vertebra."
+src = "gray:394:30496"
+bone_src = "loyola:lncl#insertion"
+
+[[insertion]]
+bone = "cervical_vertebrae"
+landmark = "bodies of C2 to C4"
+text = "Front of the bodies of C2 to C4."
+src = "gray:394:30496"
+
+[[insertion]]
+bone = "cervical_vertebrae"
+landmark = "anterior tubercles of the transverse processes"
+text = "Front bumps of the side processes of C5 and C6."
+src = "gray:394:30496"
+
+[[action]]
+joint = "cervical_spine"
+movement = "flexion"
+src = "gray:396:30547"

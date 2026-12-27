@@ -1,0 +1,17 @@
+search = ["Hyoglossus"]
+training_areas = []
+
+[[action]]
+joint = "tongue"
+movement = "depression"
+src = "gray:1131:79603"
+
+[[action]]
+joint = "tongue"
+movement = "shape_change"
+src = "openstax:m46484:fs-id2253683"
+
+[[action]]
+joint = "tongue"
+movement = "retraction"
+src = "wiki:Hyoglossus@1387369507#infobox"

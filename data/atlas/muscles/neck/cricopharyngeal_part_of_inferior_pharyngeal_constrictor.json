@@ -1,0 +1,80 @@
+{
+ "id": "cricopharyngeal_part_of_inferior_pharyngeal_constrictor",
+ "name": {
+  "value": "Cricopharyngeal part of inferior pharyngeal constrictor",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Pars cricopharyngea constrictoris inferioris pharyngis",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "inferior_pharyngeal_constrictor",
+  "source": "ta2_p59"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cricoid_cartilage",
+    "source": "loyola_icon_origin"
+   },
+   "landmark": {
+    "value": "arch of cricoid",
+    "source": "loyola_icon_origin"
+   },
+   "text": {
+    "value": "Side of the arch of the cricoid.",
+    "source": "loyola_icon_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "loyola_icon_insertion"
+   },
+   "landmark": {
+    "value": "opposite side behind the pharynx",
+    "source": "loyola_icon_insertion"
+   },
+   "text": {
+    "value": "Runs into its fellow of the other side behind the pharynx.",
+    "source": "loyola_icon_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1143_l80440"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p1143_l80440"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1143_l80440"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "inferior_pharyngeal_constrictor",
+  "source": "ta2_p59"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

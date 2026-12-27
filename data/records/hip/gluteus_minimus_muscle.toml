@@ -1,0 +1,59 @@
+search = ["Glutaeus minimus", "Gluteus minimus", "Glutei medius"]
+refs = ["uw:gluteus-minimus", "loyola:glmn"]
+training_areas = ["glutes", "abductors"]
+training_areas_why = "Hip abduction exercises are aimed at it, and it is one of the buttock muscles."
+
+[nerve]
+text = "Superior gluteal nerve (L4, L5, S1)"
+src = "uw:gluteus-minimus#nerve"
+
+[[origin]]
+bone = "ilium"
+landmark = "inferior gluteal line"
+text = "Outer face of the ilium, in the band from the anterior to the inferior gluteal line."
+src = "gray:475:35466"
+bone_src = "uw:gluteus-minimus#origin"
+
+[[origin]]
+bone = "ilium"
+landmark = "greater sciatic notch"
+text = "Behind, the edge of the greater sciatic notch."
+src = "gray:475:35466"
+bone_src = "uw:gluteus-minimus#origin"
+
+[[insertion]]
+bone = "femur"
+landmark = "anterior border of the greater trochanter"
+text = "Front edge of the greater trochanter, with a slip to the hip capsule."
+src = "gray:475:35466"
+
+[[action]]
+joint = "hip"
+movement = "abduction"
+src = "uw:gluteus-minimus#action"
+
+[[action]]
+joint = "hip"
+movement = "medial_rotation"
+src = "uw:gluteus-minimus#action"
+
+[[action]]
+joint = "hip"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:478:35674"
+
+[[second]]
+src = "openstax:m46498:fs-id1290061"
+
+[[second]]
+src = "openstax:m46482:fs-id2105968"
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+action = ["extension", "abduction"]
+
+[[second]]
+src = "openstax:m46482:fs-id2786015"
+origin = ["ilium"]
+action = ["adduction"]

@@ -1,0 +1,118 @@
+{
+ "id": "bulbospongiosus_muscle",
+ "name": {
+  "value": "Bulbospongiosus muscle",
+  "source": "ta2_p67"
+ },
+ "latin_name": {
+  "value": "Musculus bulbospongiosus",
+  "source": "ta2_p67"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p67"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p428_l32457"
+   },
+   "landmark": {
+    "value": "central tendinous point of the perineum",
+    "source": "gray1918_p428_l32457"
+   },
+   "text": {
+    "value": "Middle of the perineum, where the muscles meet.",
+    "source": "gray1918_p428_l32457"
+   }
+  },
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p428_l32457"
+   },
+   "landmark": {
+    "value": "median raphe",
+    "source": "gray1918_p428_l32457"
+   },
+   "text": {
+    "value": "In males, the median raphe in front of it.",
+    "source": "gray1918_p428_l32457"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p428_l32457"
+   },
+   "landmark": {
+    "value": "inferior fascia of the urogenital diaphragm",
+    "source": "gray1918_p428_l32457"
+   },
+   "text": {
+    "value": "Back fibres: lower fascia of the urogenital diaphragm.",
+    "source": "gray1918_p428_l32457"
+   }
+  },
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p428_l32457"
+   },
+   "landmark": {
+    "value": "corpus cavernosum",
+    "source": "gray1918_p428_l32457"
+   },
+   "text": {
+    "value": "In males, round the bulb and into the erectile bodies of the penis.",
+    "source": "gray1918_p428_l32457"
+   }
+  },
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p430_l32607"
+   },
+   "landmark": {
+    "value": "corpora cavernosa clitoridis",
+    "source": "gray1918_p430_l32607"
+   },
+   "text": {
+    "value": "In females, past each side of the vagina into the erectile bodies of the clitoris.",
+    "source": "gray1918_p430_l32607"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "sphincter",
+    "source": "gray1918_p430_l32614"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p430_l32614"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p430_l32614"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Perineal branch of the pudendal nerve (S2, S3, S4)",
+  "source": "loyola_bulb_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

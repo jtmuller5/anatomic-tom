@@ -1,0 +1,126 @@
+{
+ "id": "inferior_head_of_lateral_pterygoid_muscle",
+ "name": {
+  "value": "Inferior head of lateral pterygoid muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Caput inferius musculi pterygoidei lateralis",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "lateral_pterygoid_muscle",
+  "source": "ta2_p57"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sphenoid",
+    "source": "gray1918_p386_l29989"
+   },
+   "landmark": {
+    "value": "lateral pterygoid plate",
+    "source": "gray1918_p386_l29989"
+   },
+   "text": {
+    "value": "Side face of the outer pterygoid plate.",
+    "source": "gray1918_p386_l29989"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p386_l29989"
+   },
+   "landmark": {
+    "value": "neck of the condyle",
+    "source": "gray1918_p386_l29989"
+   },
+   "text": {
+    "value": "A pit on the front, just under the jaw joint head.",
+    "source": "gray1918_p386_l29989"
+   }
+  },
+  {
+   "bone": {
+    "value": "joint_capsule",
+    "source": "gray1918_p386_l29989"
+   },
+   "landmark": {
+    "value": "articular disk",
+    "source": "gray1918_p386_l29989"
+   },
+   "text": {
+    "value": "Front edge of the disc inside the jaw joint.",
+    "source": "gray1918_p386_l29989"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p387_l30019"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p387_l30019"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_tbl_ch11_04"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p387_l30019"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "gray1918_p387_l30019"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_tbl_ch11_04"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p387_l30019"
+   },
+   "movement": {
+    "value": "lateral_excursion",
+    "source": "gray1918_p387_l30019"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_tbl_ch11_04"
+   },
+   "text": {
+    "value": "One side.",
+    "source": "gray1918_p387_l30019"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "lateral_pterygoid_muscle",
+  "source": "ta2_p57"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

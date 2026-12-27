@@ -1,0 +1,60 @@
+also_called = ["buccinator"]
+refs = ["loyola:buc"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), buccal branch"
+src = "loyola:buc#nerve"
+
+[[origin]]
+bone = "maxilla"
+landmark = "alveolar processes"
+text = "Outer face of the tooth-bearing ridge, beside the three molars."
+src = "gray:384:29821"
+
+[[origin]]
+bone = "mandible"
+landmark = "alveolar processes"
+text = "Outer face of the lower tooth ridge, beside the molars."
+src = "gray:384:29821"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "pterygoid hamulus"
+text = "The small hook of the sphenoid at the back of the upper tooth ridge."
+src = "loyola:buc#origin"
+
+[[origin]]
+bone = "raphe"
+landmark = "pterygomandibular raphe"
+text = "Front edge of the seam it shares with the upper pharyngeal constrictor."
+src = "gray:384:29821"
+
+[[insertion]]
+bone = "muscle"
+landmark = "angle of the mouth"
+text = "Runs on into the upper and lower lips as part of the ring muscle of the mouth."
+src = "gray:384:29821"
+
+[[action]]
+joint = "mouth"
+movement = "compression"
+role = "prime_mover"
+src = "gray:385:29917"
+role_src = "openstax:m46484:fs-id2319967"
+
+[[action]]
+joint = "mouth"
+movement = "closing"
+src = "loyola:buc#action"
+
+[[second]]
+src = "openstax:m46484:fs-id2500664"
+action = ["compression"]
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["compression"]
+origin = ["maxilla", "mandible", "sphenoid", "raphe"]
+insertion = ["muscle"]
+not_claimed = { depression = "from a sentence in the table about another muscle", retraction = "from a sentence in the table about another muscle", protrusion = "from a sentence in the table about another muscle", protraction = "from a sentence in the table about another muscle", elevation = "from a sentence in the table about another muscle" }

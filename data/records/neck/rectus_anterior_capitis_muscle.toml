@@ -1,0 +1,32 @@
+search = ["Rectus capitis anterior"]
+refs = ["loyola:rca"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Front branch of spinal nerve C1"
+src = "loyola:rca#nerve"
+
+[[origin]]
+bone = "cervical_vertebra_1"
+landmark = "lateral mass of the atlas"
+text = "Front of the side mass of C1."
+src = "gray:395:30527"
+bone_src = "loyola:rca#origin"
+
+[[origin]]
+bone = "cervical_vertebra_1"
+landmark = "root of its transverse process"
+text = "Root of the side process of C1."
+src = "gray:395:30527"
+bone_src = "loyola:rca#origin"
+
+[[insertion]]
+bone = "occipital"
+landmark = "basilar part of the occipital bone"
+text = "Just ahead of the foramen magnum."
+src = "gray:395:30527"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "flexion"
+src = "gray:396:30547"

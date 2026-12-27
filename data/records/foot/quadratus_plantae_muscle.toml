@@ -1,0 +1,43 @@
+search = ["Quadratus plantae", "Flexor accessorius"]
+refs = ["loyola:qp"]
+training_areas = []
+
+[nerve]
+text = "Lateral plantar nerve (S2, S3)"
+src = "loyola:qp#nerve"
+
+[[origin]]
+bone = "calcaneus"
+landmark = "medial concave surface"
+text = "Inner head: the hollow inner face of the heel bone."
+src = "gray:493:36678"
+
+[[origin]]
+bone = "calcaneus"
+landmark = "inferior surface of the calcaneus"
+text = "Outer head: outer edge of the underside, in front of the outer knob."
+src = "gray:493:36678"
+
+[[origin]]
+bone = "ligament"
+landmark = "long plantar ligament"
+text = "Outer head: the long ligament of the sole."
+src = "gray:493:36678"
+
+[[insertion]]
+bone = "tendon"
+landmark = "Flexor digitorum longus"
+text = "The side, top and underside of the long toe flexor tendon."
+src = "gray:493:36678"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "flexion"
+role = "synergist"
+src = "loyola:qp#action"
+role_src = "gray:495:36822"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+origin = ["calcaneus"]
+action = ["flexion"]

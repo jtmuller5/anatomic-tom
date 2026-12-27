@@ -1,0 +1,260 @@
+{
+ "id": "longissimus_thoracis_muscle",
+ "name": {
+  "value": "Longissimus thoracis muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus longissimus thoracis",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sacrum",
+    "source": "gray1918_p399_l30733"
+   },
+   "landmark": {
+    "value": "medial sacral crest",
+    "source": "gray1918_p399_l30733"
+   },
+   "text": {
+    "value": "Via the common erector tendon: the middle ridge on the back of the sacrum.",
+    "source": "gray1918_p399_l30733"
+   }
+  },
+  {
+   "bone": {
+    "value": "sacrum",
+    "source": "gray1918_p399_l30733"
+   },
+   "landmark": {
+    "value": "lateral crests",
+    "source": "gray1918_p399_l30733"
+   },
+   "text": {
+    "value": "Via the common erector tendon: the side ridges on the back of the sacrum.",
+    "source": "gray1918_p399_l30733"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebrae",
+    "source": "gray1918_p399_l30733"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p399_l30733"
+   },
+   "text": {
+    "value": "Via the common erector tendon: lumbar spines.",
+    "source": "gray1918_p399_l30733"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p399_l30733"
+   },
+   "landmark": {
+    "value": "supraspinous ligament",
+    "source": "gray1918_p399_l30733"
+   },
+   "text": {
+    "value": "Via the common erector tendon: the supraspinous ligament.",
+    "source": "gray1918_p399_l30733"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_11",
+    "source": "gray1918_p399_l30733"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p399_l30733"
+   },
+   "text": {
+    "value": "Via the common erector tendon: spine of T11.",
+    "source": "gray1918_p399_l30733"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_12",
+    "source": "gray1918_p399_l30733"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p399_l30733"
+   },
+   "text": {
+    "value": "Via the common erector tendon: spine of T12.",
+    "source": "gray1918_p399_l30733"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p399_l30733"
+   },
+   "landmark": {
+    "value": "iliac crest",
+    "source": "gray1918_p399_l30733"
+   },
+   "text": {
+    "value": "Via the common erector tendon: inner lip of the iliac crest, towards the back.",
+    "source": "gray1918_p399_l30733"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "lumbar_vertebrae",
+    "source": "gray1918_p399_l30768"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p399_l30768"
+   },
+   "text": {
+    "value": "Back surface of the lumbar side processes.",
+    "source": "gray1918_p399_l30768"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebrae",
+    "source": "gray1918_p399_l30768"
+   },
+   "landmark": {
+    "value": "accessory process",
+    "source": "gray1918_p399_l30768"
+   },
+   "text": {
+    "value": "Accessory processes of the lumbar vertebrae.",
+    "source": "gray1918_p399_l30768"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p399_l30768"
+   },
+   "landmark": {
+    "value": "thoracolumbar fascia",
+    "source": "gray1918_p399_l30768"
+   },
+   "text": {
+    "value": "Front layer of the thoracolumbar fascia.",
+    "source": "gray1918_p399_l30768"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p399_l30768"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p399_l30768"
+   },
+   "text": {
+    "value": "Tips of the side processes of all twelve thoracic vertebrae, by rounded tendons.",
+    "source": "gray1918_p399_l30768"
+   }
+  },
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p399_l30768"
+   },
+   "landmark": {
+    "value": "between their tubercles and angles",
+    "source": "gray1918_p399_l30768"
+   },
+   "text": {
+    "value": "Lower nine or ten ribs, between the tubercle and the angle of each.",
+    "source": "gray1918_p399_l30768"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2586421"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2586421"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_long_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "erectors"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,24 @@
+search = ["Compressor naris"]
+training_areas = []
+
+[[origin]]
+bone = "maxilla"
+landmark = "maxilla"
+text = "Above and to the side of the hollow over the front teeth."
+src = "gray:382:29699"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "aponeurosis"
+text = "Thin tendon sheet over the bridge of the nose."
+src = "gray:382:29699"
+
+[[action]]
+joint = "nose"
+movement = "constriction"
+src = "gray:382:29725"
+
+[[except]]
+joint = "nose"
+movement = "dilation"
+reason = "Wikipedia gives flaring to the alar part; this part squeezes the nostril."

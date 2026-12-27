@@ -1,0 +1,76 @@
+{
+ "id": "innermost_intercostal_muscles",
+ "name": {
+  "value": "Innermost intercostal muscles",
+  "source": "ta2_p64"
+ },
+ "latin_name": {
+  "value": "Musculi intercostales intimi",
+  "source": "ta2_p64"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p64"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "loyola_inms_origin"
+   },
+   "landmark": {
+    "value": "inner surfaces",
+    "source": "loyola_inms_origin"
+   },
+   "text": {
+    "value": "Inner faces of neighbouring ribs, upper one.",
+    "source": "loyola_inms_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "loyola_inms_insertion"
+   },
+   "landmark": {
+    "value": "inner surfaces",
+    "source": "loyola_inms_insertion"
+   },
+   "text": {
+    "value": "Inner faces of neighbouring ribs, lower one.",
+    "source": "loyola_inms_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "openstax_m46485_fs_id2586421"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "openstax_m46485_fs_id2586421"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "openstax_m46485_fs_id2586421"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Intercostal nerves (muscular branches)",
+  "source": "loyola_inms_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,246 @@
+{
+ "id": "extensor_digitorum",
+ "name": {
+  "value": "Extensor digitorum",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Extensor digitorum",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "lateral epicondyle",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "By the common extensor tendon.",
+    "source": "gray1918_p452_l33981"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "The partitions and forearm fascia.",
+    "source": "gray1918_p452_l33981"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_2",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "second and third phalanges",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "Each of four tendons forms a sheet over the back of a finger; its middle slip ends on the middle bone.",
+    "source": "gray1918_p452_l33981"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_3",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "second and third phalanges",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "Each of four tendons forms a sheet over the back of a finger; its middle slip ends on the middle bone.",
+    "source": "gray1918_p452_l33981"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_4",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "second and third phalanges",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "Each of four tendons forms a sheet over the back of a finger; its middle slip ends on the middle bone.",
+    "source": "gray1918_p452_l33981"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_5",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "second and third phalanges",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "Each of four tendons forms a sheet over the back of a finger; its middle slip ends on the middle bone.",
+    "source": "gray1918_p452_l33981"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_2",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "second and third phalanges",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "The two side slips of each sheet join and end on the end bone.",
+    "source": "gray1918_p452_l33981"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_3",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "second and third phalanges",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "The two side slips of each sheet join and end on the end bone.",
+    "source": "gray1918_p452_l33981"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_4",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "second and third phalanges",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "The two side slips of each sheet join and end on the end bone.",
+    "source": "gray1918_p452_l33981"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_5",
+    "source": "gray1918_p452_l33981"
+   },
+   "landmark": {
+    "value": "second and third phalanges",
+    "source": "gray1918_p452_l33981"
+   },
+   "text": {
+    "value": "The two side slips of each sheet join and end on the end bone.",
+    "source": "gray1918_p452_l33981"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "uw_extensor_digitorum_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_digitorum_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_digitorum_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "loyola_edh_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_edh_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_edh_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_extensor_digitorum_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_digitorum_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_digitorum_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p456_l34215"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p456_l34215"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p456_l34215"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "gray1918_p456_l34215"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "gray1918_p456_l34215"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p456_l34215"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior interosseous nerve (C7, C8), from the deep radial nerve",
+  "source": "uw_extensor_digitorum_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

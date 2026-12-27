@@ -1,0 +1,24 @@
+search = ["Subcostales", "Infracostales", "Infracostaks"]
+refs = ["loyola:sbc"]
+training_areas = []
+
+[nerve]
+text = "Intercostal nerves (muscular branches)"
+src = "loyola:sbc#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "inner surface"
+text = "Inner face of a rib near its angle, mostly in the lower chest."
+src = "gray:403:31036"
+
+[[insertion]]
+bone = "ribs"
+landmark = "inner surface"
+text = "Inner face of the second or third rib further down."
+src = "gray:403:31036"
+
+[[action]]
+joint = "costovertebral"
+movement = "depression"
+src = "loyola:sbc#action"

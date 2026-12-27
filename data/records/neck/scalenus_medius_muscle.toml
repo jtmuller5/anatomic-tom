@@ -1,0 +1,38 @@
+search = ["Scalenus medius"]
+refs = ["loyola:sm"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Front branches of the spinal nerves C3 to C8"
+src = "loyola:sm#nerve"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "posterior tubercles of the transverse processes"
+text = "Back bumps of the side processes of the lower six neck vertebrae."
+src = "gray:396:30572"
+
+[[insertion]]
+bone = "rib_1"
+landmark = "upper surface of the first rib"
+text = "Broad hold between the rib tubercle and the groove for the artery."
+src = "gray:396:30572"
+bone_src = "loyola:sm#insertion"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:396:30593"
+text = "Acting from above."
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "gray:396:30593"
+text = "One side, acting from below. OpenStax says the head."
+
+[[action]]
+joint = "cervical_spine"
+movement = "flexion"
+src = "gray:396:30593"
+text = "Both sides, acting from below. Slight. OpenStax says the head."

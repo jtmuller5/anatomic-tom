@@ -1,0 +1,31 @@
+search = ["Depressor septi"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII)"
+src = "gray:382:29723"
+
+[[origin]]
+bone = "maxilla"
+landmark = "incisive fossa"
+text = "Hollow of the maxilla above the incisor teeth."
+src = "gray:382:29707"
+
+[[insertion]]
+bone = "nasal_cartilage"
+landmark = "septum of the nose"
+text = "Upwards into the nasal septum."
+src = "gray:382:29707"
+bone_src = "wiki:Depressor septi nasi muscle@1292092954#infobox"
+
+[[insertion]]
+bone = "nasal_cartilage"
+landmark = "back part of the ala"
+text = "Rear of the nostril wing."
+src = "gray:382:29707"
+bone_src = "wiki:Depressor septi nasi muscle@1292092954#infobox"
+
+[[action]]
+joint = "nose"
+movement = "constriction"
+src = "gray:382:29725"

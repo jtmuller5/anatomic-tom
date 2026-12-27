@@ -1,0 +1,62 @@
+search = ["Extensor digitorum brevis"]
+refs = ["loyola:edbf"]
+training_areas = []
+
+[nerve]
+text = "Deep peroneal nerve (L5, S1)"
+src = "loyola:edbf#nerve"
+
+[[origin]]
+bone = "calcaneus"
+landmark = "surfaces of the calcaneus"
+text = "The front part of the top and outer faces of the heel bone, shared with the other toe extensor on the top of the foot."
+src = "gray:490:36499"
+
+[[origin]]
+bone = "ligament"
+landmark = "talocalcanean ligament"
+text = "The outer ligament between the ankle bone and heel bone."
+src = "gray:490:36499"
+
+[[origin]]
+bone = "ligament"
+landmark = "cruciate crural ligament"
+text = "The crossed band in front of the ankle."
+src = "gray:490:36499"
+
+[[insertion]]
+bone = "tendon"
+landmark = "Extensor digitorum longus"
+text = "Toe 2: the outer side of the long extensor tendon."
+src = "gray:490:36499"
+
+[[insertion]]
+bone = "tendon"
+landmark = "Extensor digitorum longus"
+text = "Toe 3: the outer side of the long extensor tendon."
+src = "gray:490:36499"
+
+[[insertion]]
+bone = "tendon"
+landmark = "Extensor digitorum longus"
+text = "Toe 4: the outer side of the long extensor tendon."
+src = "gray:490:36499"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "extension"
+role = "synergist"
+src = "gray:490:36519"
+role_src = "gray:495:36822"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "extension"
+role = "synergist"
+src = "gray:490:36519"
+role_src = "gray:495:36822"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+origin = ["calcaneus"]
+action = ["extension"]

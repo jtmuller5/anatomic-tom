@@ -1,0 +1,37 @@
+# Reasons for the disagreements in shoulder.md.
+
+[deltoid_muscle]
+action = "Wikipedia's infobox gives only the three main movements. Rotation in both directions is from OpenStax, Washington and Loyola. Kept."
+
+[clavicular_part_of_deltoid_muscle]
+action = "Abduction by the front fibres is OpenStax's. Medial rotation is Washington's and Loyola's. Each source lists only some of these. Kept."
+
+[scapular_spinal_part_of_deltoid_muscle]
+action = "Lateral rotation is Washington's and Loyola's. Wikipedia's infobox is silent. Kept."
+
+[supraspinatus_muscle]
+action = "Stabilisation is Gray's and Loyola's. Washington says it acts with the other cuff muscles without naming the movement. Kept."
+action_OpenStax = "OpenStax contradicts itself: one passage says it abducts the arm, and its figure description says it turns the elbow outwards. We follow the abduction, as every other source does."
+
+[infraspinatus_muscle]
+action = "Gray's also has it help carry the arm backward (extension). The others are silent. Kept."
+
+[teres_minor_muscle]
+action = "Extension is Gray's and OpenStax's. Washington, Loyola and Wikipedia are silent. Kept."
+
+[teres_major_muscle]
+action = "Extension is OpenStax's and Wikipedia's, stabilisation is Loyola's. Washington lists neither. Kept."
+action_Loyola = "Loyola is silent on extension, which OpenStax gives. Kept."
+
+[subscapularis_muscle]
+action = "Adduction is Washington's and Wikipedia's. Loyola is silent on it. Kept."
+
+[notes]
+"clavicular_part_of_deltoid_muscle abduction" = "Washington gives abduction to the middle part. OpenStax says stimulating the front part alone abducts and flexes the arm, so the front part keeps it, with the whole muscle's role."
+"subscapularis_muscle positions" = "Gray's has it draw the humerus forward and down when the arm is raised. That holds only in that position, so it is not recorded. No other source gives flexion."
+"teres_major_muscle positions" = "Gray's has it help draw the raised arm down and back. The plain actions are recorded from OpenStax."
+"teres_major_muscle nerve" = "Gray's gives C5 and C6, Washington C6 and C7, Loyola C5 and C6. We take Washington's."
+"teres_minor_muscle nerve" = "Gray's gives C5. Washington and Loyola give C5 and C6."
+"supraspinatus_muscle nerve" = "Washington gives C4 to C6, Loyola and Gray's C5 and C6. We take Washington's."
+"subscapularis_muscle nerve" = "Washington gives C5 to C7, Loyola and Gray's C5 and C6. We take Washington's."
+"supraspinatus_muscle origin" = "Gray's gives the inner two thirds of the fossa, Loyola three quarters. Washington gives no fraction. We keep Gray's, and the same for infraspinatus."

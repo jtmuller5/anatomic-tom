@@ -1,0 +1,180 @@
+{
+ "id": "latissimus_dorsi_muscle",
+ "name": {
+  "value": "Latissimus dorsi muscle",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Musculus latissimus dorsi",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p432_l32743"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p432_l32743"
+   },
+   "text": {
+    "value": "Spinous processes of the lowest six thoracic vertebrae.",
+    "source": "gray1918_p432_l32743"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p432_l32743"
+   },
+   "landmark": {
+    "value": "thoracolumbar fascia",
+    "source": "uw_latissimus_dorsi_origin"
+   },
+   "text": {
+    "value": "Back layer of the thoracolumbar fascia, which ties it to the lumbar and sacral spines.",
+    "source": "gray1918_p432_l32743"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p432_l32743"
+   },
+   "landmark": {
+    "value": "iliac crest",
+    "source": "uw_latissimus_dorsi_origin"
+   },
+   "text": {
+    "value": "Back part of the iliac crest, including its outer lip beside the erector spinae.",
+    "source": "gray1918_p432_l32743"
+   }
+  },
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p432_l32743"
+   },
+   "landmark": {
+    "value": null,
+    "source": "gray1918_p432_l32743"
+   },
+   "text": {
+    "value": "Lowest three or four ribs, by fleshy slips that interlock with the external oblique.",
+    "source": "gray1918_p432_l32743"
+   }
+  },
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "loyola_lat_origin"
+   },
+   "landmark": {
+    "value": "inferior angle",
+    "source": "gray1918_p432_l32743"
+   },
+   "text": {
+    "value": "A few fibres usually join from the lower tip of the scapula.",
+    "source": "gray1918_p432_l32743"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p432_l32743"
+   },
+   "landmark": {
+    "value": "intertubercular groove",
+    "source": "gray1918_p432_l32743"
+   },
+   "text": {
+    "value": "Floor of the intertubercular groove, by a flat tendon that twists and passes in front of teres major.",
+    "source": "gray1918_p432_l32743"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "uw_latissimus_dorsi_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_latissimus_dorsi_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_latissimus_dorsi_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "uw_latissimus_dorsi_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_latissimus_dorsi_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_latissimus_dorsi_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   },
+   "text": {
+    "value": "Arm fixed: lifts the lower ribs.",
+    "source": "gray1918_p435_l32860"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Thoracodorsal nerve (C6, C7, C8)",
+  "source": "uw_latissimus_dorsi_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "lats"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

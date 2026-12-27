@@ -1,0 +1,46 @@
+search = ["Palmaris longus"]
+refs = ["uw:palmaris-longus", "loyola:pl"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Median nerve (C7, C8)"
+src = "uw:palmaris-longus#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "medial epicondyle"
+text = "By the common flexor tendon."
+src = "gray:446:33562"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The partitions around it and the forearm fascia."
+src = "gray:446:33562"
+
+[[insertion]]
+bone = "ligament"
+landmark = "transverse carpal ligament"
+text = "Middle of the band across the front of the wrist."
+src = "gray:446:33562"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "palmar aponeurosis"
+text = "Lower part of the fibrous sheet of the palm."
+src = "gray:446:33562"
+
+[[action]]
+joint = "wrist"
+movement = "flexion"
+src = "uw:palmaris-longus#action"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+role = "synergist"
+src = "gray:450:33803"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["humerus"]

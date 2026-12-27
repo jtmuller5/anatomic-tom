@@ -1,0 +1,78 @@
+refs = ["uw:latissimus-dorsi", "loyola:lat"]
+training_areas = ["lats"]
+
+[nerve]
+text = "Thoracodorsal nerve (C6, C7, C8)"
+src = "uw:latissimus-dorsi#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Spinous processes of the lowest six thoracic vertebrae."
+src = "gray:432:32743"
+
+[[origin]]
+bone = "fascia"
+landmark = "thoracolumbar fascia"
+text = "Back layer of the thoracolumbar fascia, which ties it to the lumbar and sacral spines."
+src = "gray:432:32743"
+landmark_src = "uw:latissimus-dorsi#origin"
+
+[[origin]]
+bone = "ilium"
+landmark = "iliac crest"
+text = "Back part of the iliac crest, including its outer lip beside the erector spinae."
+src = "gray:432:32743"
+landmark_src = "uw:latissimus-dorsi#origin"
+
+[[origin]]
+bone = "ribs"
+landmark = ""
+text = "Lowest three or four ribs, by fleshy slips that interlock with the external oblique."
+src = "gray:432:32743"
+
+[[origin]]
+bone = "scapula"
+landmark = "inferior angle"
+text = "A few fibres usually join from the lower tip of the scapula."
+src = "gray:432:32743"
+bone_src = "loyola:lat#origin"
+
+[[insertion]]
+bone = "humerus"
+landmark = "intertubercular groove"
+text = "Floor of the intertubercular groove, by a flat tendon that twists and passes in front of teres major."
+src = "gray:432:32743"
+
+[[action]]
+joint = "glenohumeral"
+movement = "extension"
+src = "uw:latissimus-dorsi#action"
+
+[[action]]
+joint = "glenohumeral"
+movement = "adduction"
+src = "uw:latissimus-dorsi#action"
+
+[[action]]
+joint = "glenohumeral"
+movement = "medial_rotation"
+src = "gray:435:32860"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:435:32860"
+text = "Arm fixed: lifts the lower ribs."
+
+[[second]]
+src = "openstax:m46495:fs-id2008704"
+insertion = ["aponeurosis"]
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+origin = ["vertebrae", "ribs", "ilium"]
+action = ["glenohumeral extension"]

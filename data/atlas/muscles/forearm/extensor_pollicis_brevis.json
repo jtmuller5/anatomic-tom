@@ -1,0 +1,134 @@
+{
+ "id": "extensor_pollicis_brevis",
+ "name": {
+  "value": "Extensor pollicis brevis",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Extensor brevis pollicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p455_l34144"
+   },
+   "landmark": {
+    "value": "dorsal surface",
+    "source": "gray1918_p455_l34144"
+   },
+   "text": {
+    "value": "Back of the radius below abductor pollicis longus.",
+    "source": "gray1918_p455_l34144"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p455_l34144"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p455_l34144"
+   },
+   "text": {
+    "value": "The neighbouring part of the forearm sheet.",
+    "source": "gray1918_p455_l34144"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_1",
+    "source": "gray1918_p455_l34144"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p455_l34144"
+   },
+   "text": {
+    "value": "Base of the first bone of the thumb.",
+    "source": "gray1918_p455_l34144"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "loyola_epb_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_epb_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_epb_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "uw_extensor_pollicis_brevis_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_pollicis_brevis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_pollicis_brevis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "gray1918_p456_l34215"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p456_l34215"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p456_l34215"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "gray1918_p456_l34215"
+   },
+   "movement": {
+    "value": "radial_deviation",
+    "source": "gray1918_p456_l34215"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p456_l34215"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior interosseous nerve (C7, C8), from the deep radial nerve",
+  "source": "uw_extensor_pollicis_brevis_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

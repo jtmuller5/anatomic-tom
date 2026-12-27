@@ -1,0 +1,134 @@
+{
+ "id": "longus_colli_muscle",
+ "name": {
+  "value": "Longus colli muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Musculus longus colli",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p394_l30496"
+   },
+   "landmark": {
+    "value": "anterior tubercles of the transverse processes",
+    "source": "gray1918_p394_l30496"
+   },
+   "text": {
+    "value": "Upper slanting part: C3 to C5.",
+    "source": "gray1918_p394_l30496"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p394_l30496"
+   },
+   "landmark": {
+    "value": "bodies of the lower cervical vertebrae",
+    "source": "gray1918_p394_l30496"
+   },
+   "text": {
+    "value": "Vertical part: bodies of the lower three neck vertebrae.",
+    "source": "gray1918_p394_l30496"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p394_l30496"
+   },
+   "landmark": {
+    "value": "bodies of the upper thoracic vertebrae",
+    "source": "gray1918_p394_l30496"
+   },
+   "text": {
+    "value": "Front of the bodies of T1 to T3.",
+    "source": "gray1918_p394_l30496"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "cervical_vertebra_1",
+    "source": "loyola_lncl_insertion"
+   },
+   "landmark": {
+    "value": "anterior arch of the atlas",
+    "source": "gray1918_p394_l30496"
+   },
+   "text": {
+    "value": "Bump on the front arch of the first neck vertebra.",
+    "source": "gray1918_p394_l30496"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p394_l30496"
+   },
+   "landmark": {
+    "value": "bodies of C2 to C4",
+    "source": "gray1918_p394_l30496"
+   },
+   "text": {
+    "value": "Front of the bodies of C2 to C4.",
+    "source": "gray1918_p394_l30496"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p394_l30496"
+   },
+   "landmark": {
+    "value": "anterior tubercles of the transverse processes",
+    "source": "gray1918_p394_l30496"
+   },
+   "text": {
+    "value": "Front bumps of the side processes of C5 and C6.",
+    "source": "gray1918_p394_l30496"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p396_l30547"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p396_l30547"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30547"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Front branches of the spinal nerves C2 to C6.",
+  "source": "loyola_lncl_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,80 @@
+{
+ "id": "transverse_part_of_nasalis_muscle",
+ "name": {
+  "value": "Transverse part of nasalis muscle",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Pars transversa musculi nasalis",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "nasalis_muscle",
+  "source": "ta2_p55"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p382_l29699"
+   },
+   "landmark": {
+    "value": "maxilla",
+    "source": "gray1918_p382_l29699"
+   },
+   "text": {
+    "value": "Above and to the side of the hollow over the front teeth.",
+    "source": "gray1918_p382_l29699"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p382_l29699"
+   },
+   "landmark": {
+    "value": "aponeurosis",
+    "source": "gray1918_p382_l29699"
+   },
+   "text": {
+    "value": "Thin tendon sheet over the bridge of the nose.",
+    "source": "gray1918_p382_l29699"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "nose",
+    "source": "gray1918_p382_l29725"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p382_l29725"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p382_l29725"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "nasalis_muscle",
+  "source": "ta2_p55"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

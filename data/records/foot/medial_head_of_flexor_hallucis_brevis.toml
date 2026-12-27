@@ -1,0 +1,33 @@
+search = ["Flexor hallucis brevis"]
+part_label = "medial"
+training_areas = []
+
+[[origin]]
+bone = "cuboid"
+landmark = "cuboid bone"
+text = "Inner part of the underside of the cuboid."
+src = "gray:493:36712"
+
+[[origin]]
+bone = "lateral_cuneiform"
+landmark = "third cuneiform"
+text = "The neighbouring part of the outer wedge bone."
+src = "gray:493:36712"
+bone_src = "loyola:fhbf#origin"
+
+[[origin]]
+bone = "tendon"
+landmark = "Tibialis posterior"
+text = "The slip of the tibialis posterior tendon to that bone."
+src = "gray:493:36712"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Inner head: inner side of the base of the big toe's first bone, with a sesamoid bone in the tendon."
+src = "gray:493:36712"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+src = "loyola:fhbf#action"

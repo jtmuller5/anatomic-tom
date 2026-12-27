@@ -1,0 +1,198 @@
+{
+ "id": "quadratus_lumborum_muscle",
+ "name": {
+  "value": "Quadratus lumborum muscle",
+  "source": "ta2_p66"
+ },
+ "latin_name": {
+  "value": "Musculus quadratus lumborum",
+  "source": "ta2_p66"
+ },
+ "region": {
+  "value": "abdomen",
+  "source": "ta2_p66"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p420_l32016"
+   },
+   "landmark": {
+    "value": "iliolumbar ligament",
+    "source": "gray1918_p420_l32016"
+   },
+   "text": {
+    "value": "Iliolumbar ligament.",
+    "source": "gray1918_p420_l32016"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p420_l32016"
+   },
+   "landmark": {
+    "value": "iliac crest",
+    "source": "gray1918_p420_l32016"
+   },
+   "text": {
+    "value": "About 5 cm of the iliac crest next to that ligament.",
+    "source": "gray1918_p420_l32016"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "rib_12",
+    "source": "gray1918_p420_l32016"
+   },
+   "landmark": {
+    "value": "lower border",
+    "source": "gray1918_p420_l32016"
+   },
+   "text": {
+    "value": "Lower edge of the last rib, about half its length.",
+    "source": "gray1918_p420_l32016"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_1",
+    "source": "gray1918_p420_l32016"
+   },
+   "landmark": {
+    "value": "transverse process",
+    "source": "gray1918_p420_l32016"
+   },
+   "text": {
+    "value": "Tip of the side process of L1.",
+    "source": "gray1918_p420_l32016"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_2",
+    "source": "gray1918_p420_l32016"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p420_l32016"
+   },
+   "text": {
+    "value": "Tip of the side process of L2.",
+    "source": "gray1918_p420_l32016"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_3",
+    "source": "gray1918_p420_l32016"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p420_l32016"
+   },
+   "text": {
+    "value": "Tip of the side process of L3.",
+    "source": "gray1918_p420_l32016"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_4",
+    "source": "gray1918_p420_l32016"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p420_l32016"
+   },
+   "text": {
+    "value": "Tip of the side process of L4.",
+    "source": "gray1918_p420_l32016"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "loyola_ql_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_ql_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_ql_action"
+   },
+   "text": {
+    "value": "With the chest fixed, one side hitches up the pelvis.",
+    "source": "loyola_ql_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p420_l32033"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p420_l32033"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p420_l32033"
+   },
+   "text": {
+    "value": "Both sides together, acting from below or above.",
+    "source": "gray1918_p420_l32033"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p420_l32033"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p420_l32033"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p420_l32033"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "openstax_m46485_fs_id2738851"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "openstax_m46485_fs_id2738851"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "openstax_m46485_fs_id2738851"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior rami of T12 to L3",
+  "source": "loyola_ql_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "obliques"
+  ],
+  "source": "area_mapping_quadratus_lumborum_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

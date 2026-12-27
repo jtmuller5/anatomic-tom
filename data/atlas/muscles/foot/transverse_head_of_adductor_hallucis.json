@@ -1,0 +1,108 @@
+{
+ "id": "transverse_head_of_adductor_hallucis",
+ "name": {
+  "value": "Transverse head of adductor hallucis",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Caput transversum adductoris hallucis",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "adductor_hallucis",
+  "source": "ta2_p76"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p493_l36727"
+   },
+   "landmark": {
+    "value": "metatarsophalangeal ligaments",
+    "source": "gray1918_p493_l36727"
+   },
+   "text": {
+    "value": "Transverse head: the ligaments under the toe joints three to five, sometimes only three and four.",
+    "source": "gray1918_p493_l36727"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p493_l36727"
+   },
+   "landmark": {
+    "value": "transverse ligament",
+    "source": "gray1918_p493_l36727"
+   },
+   "text": {
+    "value": "Transverse head: the band joining the heads of the long foot bones.",
+    "source": "gray1918_p493_l36727"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_1",
+    "source": "gray1918_p493_l36727"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p493_l36727"
+   },
+   "text": {
+    "value": "Transverse head: outer side of the base of the big toe's first bone.",
+    "source": "gray1918_p493_l36727"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_adhf_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "loyola_adhf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_adhf_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_adhf_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_adhf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_adhf_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "adductor_hallucis",
+  "source": "ta2_p76"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

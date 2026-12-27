@@ -1,0 +1,110 @@
+{
+ "id": "lateral_head_of_gastrocnemius",
+ "name": {
+  "value": "Lateral head of gastrocnemius",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Caput laterale musculi gastrocnemii",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "gastrocnemius_muscle",
+  "source": "ta2_p76"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p482_l35955"
+   },
+   "landmark": {
+    "value": "lateral condyle",
+    "source": "gray1918_p482_l35955"
+   },
+   "text": {
+    "value": "Lateral head: a mark on the side of the outer knob and the back of the thigh bone just above.",
+    "source": "gray1918_p482_l35955"
+   }
+  },
+  {
+   "bone": {
+    "value": "joint_capsule",
+    "source": "gray1918_p482_l35955"
+   },
+   "landmark": {
+    "value": "capsule of the knee",
+    "source": "gray1918_p482_l35955"
+   },
+   "text": {
+    "value": "Both heads also take fibres from the knee capsule beneath them.",
+    "source": "gray1918_p482_l35955"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p483_l35992"
+   },
+   "landmark": {
+    "value": "posterior surface of the calcaneus",
+    "source": "gray1918_p483_l35992"
+   },
+   "text": {
+    "value": "Through the Achilles tendon, shared with soleus, to the heel bone, midway down its rear face.",
+    "source": "gray1918_p483_l35992"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_gastrocnemius_action"
+   },
+   "movement": {
+    "value": "plantarflexion",
+    "source": "uw_gastrocnemius_action"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "gray1918_p483_l36019"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "loyola_gast_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_gast_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_gast_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "calves"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "gastrocnemius_muscle",
+  "source": "ta2_p76"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

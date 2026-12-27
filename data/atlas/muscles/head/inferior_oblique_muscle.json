@@ -1,0 +1,104 @@
+{
+ "id": "inferior_oblique_muscle",
+ "name": {
+  "value": "Inferior oblique muscle",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Musculus obliquus inferior bulbi oculi",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p1023_l71934"
+   },
+   "landmark": {
+    "value": "lateral to the lacrimal groove",
+    "source": "gray1918_p1023_l71934"
+   },
+   "text": {
+    "value": "Orbital face of the maxilla, on the outer side of the tear groove.",
+    "source": "gray1918_p1023_l71934"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "eyeball",
+    "source": "gray1918_p1023_l71934"
+   },
+   "landmark": {
+    "value": "sclera",
+    "source": "gray1918_p1023_l71934"
+   },
+   "text": {
+    "value": "Outer side of the eyeball, behind its equator.",
+    "source": "gray1918_p1023_l71934"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "eyeball",
+    "source": "openstax_m46484_tbl_ch11_03"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "openstax_m46484_tbl_ch11_03"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_tbl_ch11_03"
+   }
+  },
+  {
+   "joint": {
+    "value": "eyeball",
+    "source": "wikipedia_inferior_oblique_muscle_1387367657_infobox"
+   },
+   "movement": {
+    "value": "extorsion",
+    "source": "wikipedia_inferior_oblique_muscle_1387367657_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_inferior_oblique_muscle_1387367657_infobox"
+   }
+  },
+  {
+   "joint": {
+    "value": "eyeball",
+    "source": "openstax_m46484_tbl_ch11_03"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "openstax_m46484_tbl_ch11_03"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_tbl_ch11_03"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Oculomotor nerve (III), inferior division",
+  "source": "loyola_io_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

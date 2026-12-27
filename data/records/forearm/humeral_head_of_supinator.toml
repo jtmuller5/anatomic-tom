@@ -1,0 +1,34 @@
+search = ["Supinator"]
+part_label = "superficial"
+training_areas = ["forearms"]
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral epicondyle"
+text = "The outer elbow knob."
+src = "gray:454:34084"
+
+[[origin]]
+bone = "ligament"
+landmark = "radial collateral ligament"
+text = "The outer side ligament of the elbow."
+src = "gray:454:34084"
+
+[[origin]]
+bone = "ligament"
+landmark = "annular ligament"
+text = "The ring around the head of the radius."
+src = "gray:454:34084"
+
+[[insertion]]
+bone = "radius"
+landmark = "radial tuberosity"
+text = "Wraps the upper third of the radius: outer edge of its knob, its neck and shaft down to the slanting line."
+src = "gray:454:34084"
+
+[[action]]
+joint = "radioulnar"
+movement = "supination"
+role = "synergist"
+src = "uw:supinator#action"
+role_src = "gray:456:34215"

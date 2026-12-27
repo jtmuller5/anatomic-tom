@@ -1,0 +1,117 @@
+search = ["Tibialis posterior", "Tibialis posticus"]
+refs = ["uw:tibialis-posterior", "loyola:tibp"]
+training_areas = []
+
+[nerve]
+text = "Tibial nerve (L4, L5)"
+src = "uw:tibialis-posterior#nerve"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "Back of the sheet between the leg bones, all but its lowest part."
+src = "gray:485:36161"
+
+[[origin]]
+bone = "tibia"
+landmark = "posterior surface of tibia"
+text = "Outer part of the back of the shin bone, from the slanting line down."
+src = "gray:485:36161"
+
+[[origin]]
+bone = "fibula"
+landmark = "medial surface of the fibula"
+text = "Upper two thirds of the inner face of the outer leg bone."
+src = "gray:485:36161"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The neighbouring partitions."
+src = "gray:485:36161"
+
+[[origin]]
+bone = "fascia"
+landmark = "deep transverse fascia"
+text = "The deep transverse fascia."
+src = "gray:485:36161"
+
+[[insertion]]
+bone = "navicular"
+landmark = "tuberosity of the navicular"
+text = "Main end: the knob on the inner midfoot bone."
+src = "gray:485:36161"
+
+[[insertion]]
+bone = "calcaneus"
+landmark = "sustentaculum tali"
+text = "A slip back to the shelf of the heel bone."
+src = "gray:485:36161"
+
+[[insertion]]
+bone = "medial_cuneiform"
+landmark = "cuneiforms"
+text = "Slip to the inner wedge bone."
+src = "gray:485:36161"
+bone_src = "uw:tibialis-posterior#insertion"
+
+[[insertion]]
+bone = "intermediate_cuneiform"
+landmark = "cuneiforms"
+text = "Slip to the middle wedge bone."
+src = "gray:485:36161"
+bone_src = "uw:tibialis-posterior#insertion"
+
+[[insertion]]
+bone = "lateral_cuneiform"
+landmark = "cuneiforms"
+text = "Slip to the outer wedge bone."
+src = "gray:485:36161"
+
+[[insertion]]
+bone = "cuboid"
+landmark = "cuboid"
+text = "Slip to the outer midfoot bone."
+src = "gray:485:36161"
+
+[[insertion]]
+bone = "metatarsal_2"
+landmark = "bases"
+text = "A slip for the second metatarsal, at its base."
+src = "gray:485:36161"
+bone_src = "uw:tibialis-posterior#insertion"
+
+[[insertion]]
+bone = "metatarsal_3"
+landmark = "bases"
+text = "A slip for the third metatarsal, at its base."
+src = "gray:485:36161"
+bone_src = "uw:tibialis-posterior#insertion"
+
+[[insertion]]
+bone = "metatarsal_4"
+landmark = "bases"
+text = "A slip for the fourth metatarsal, at its base."
+src = "gray:485:36161"
+bone_src = "uw:tibialis-posterior#insertion"
+
+[[action]]
+joint = "subtalar"
+movement = "inversion"
+role = "prime_mover"
+src = "uw:tibialis-posterior#action"
+
+[[action]]
+joint = "subtalar"
+movement = "adduction"
+src = "uw:tibialis-posterior#action"
+
+[[action]]
+joint = "ankle"
+movement = "plantarflexion"
+src = "uw:tibialis-posterior#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["fibula", "tibia"]
+action = ["plantarflexion"]

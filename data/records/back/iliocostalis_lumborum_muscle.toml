@@ -1,0 +1,92 @@
+search = ["erector spinae", "Sacrospinalis"]
+refs = ["loyola:ili"]
+training_areas = ["erectors"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:ili#nerve"
+
+[[origin]]
+bone = "sacrum"
+landmark = "medial sacral crest"
+text = "Via the common erector tendon: the middle ridge on the back of the sacrum."
+src = "gray:399:30733"
+landmark_note = "Gray writes medial crest and lateral crests of the sacrum."
+
+[[origin]]
+bone = "sacrum"
+landmark = "lateral crests"
+text = "Via the common erector tendon: the side ridges on the back of the sacrum."
+src = "gray:399:30733"
+
+[[origin]]
+bone = "lumbar_vertebrae"
+landmark = "spinous processes"
+text = "Via the common erector tendon: lumbar spines."
+src = "gray:399:30733"
+
+[[origin]]
+bone = "ligament"
+landmark = "supraspinous ligament"
+text = "Via the common erector tendon: the supraspinous ligament."
+src = "gray:399:30733"
+
+[[origin]]
+bone = "thoracic_vertebra_11"
+landmark = "spinous process"
+text = "Via the common erector tendon: spine of T11."
+src = "gray:399:30733"
+landmark_note = "Gray names the eleventh and twelfth thoracic together."
+
+[[origin]]
+bone = "thoracic_vertebra_12"
+landmark = "spinous process"
+text = "Via the common erector tendon: spine of T12."
+src = "gray:399:30733"
+landmark_note = "Gray names the eleventh and twelfth thoracic together."
+
+[[origin]]
+bone = "ilium"
+landmark = "iliac crest"
+text = "Via the common erector tendon: inner lip of the iliac crest, towards the back."
+src = "gray:399:30733"
+
+[[insertion]]
+bone = "ribs"
+landmark = "inferior borders"
+text = "Lower edges of the angles of the last six or seven ribs, by flat tendons."
+src = "gray:399:30754"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "extension"
+role = "prime_mover"
+src = "gray:402:30950"
+role_src = "openstax:m46484:fs-id2586421"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "lateral_flexion"
+src = "gray:402:30950"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "extension"
+role = "prime_mover"
+src = "gray:402:30950"
+role_src = "openstax:m46484:fs-id2586421"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+src = "gray:402:30950"
+
+[[second]]
+src = "openstax:m46484:fs-id2586421"
+action = ["flexion", "extension", "lateral_flexion", "ipsilateral_rotation"]
+
+[[second]]
+src = "openstax:m46484:fs-id2419122"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

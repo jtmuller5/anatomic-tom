@@ -1,0 +1,92 @@
+{
+ "id": "longus_capitis_muscle",
+ "name": {
+  "value": "Longus capitis muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Musculus longus capitis",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p395_l30517"
+   },
+   "landmark": {
+    "value": "anterior tubercles of the transverse processes",
+    "source": "gray1918_p395_l30517"
+   },
+   "text": {
+    "value": "Four tendon slips from C3 to C6.",
+    "source": "gray1918_p395_l30517"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p395_l30517"
+   },
+   "landmark": {
+    "value": "basilar part of the occipital bone",
+    "source": "gray1918_p395_l30517"
+   },
+   "text": {
+    "value": "Under side of the base part, in front of the large opening.",
+    "source": "gray1918_p395_l30517"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p396_l30547"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p396_l30547"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30547"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_lonc_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_lonc_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_lonc_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Front branches of the spinal nerves C1 to C3",
+  "source": "loyola_lonc_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

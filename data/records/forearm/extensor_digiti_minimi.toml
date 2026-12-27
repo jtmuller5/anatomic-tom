@@ -1,0 +1,48 @@
+search = ["Extensor digiti quinti proprius", "Extensor minimi digiti"]
+refs = ["uw:extensor-digiti-minimi", "loyola:edm"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Posterior interosseous nerve (C7, C8), from the deep radial nerve"
+src = "uw:extensor-digiti-minimi#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral epicondyle"
+text = "By a thin slip from the common extensor tendon, at the lateral epicondyle."
+src = "gray:454:34041"
+bone_src = "uw:extensor-digiti-minimi#origin"
+landmark_src = "uw:extensor-digiti-minimi#origin"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "Partitions between it and the muscles beside it."
+src = "gray:454:34041"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_5"
+landmark = "first phalanx of the little finger"
+text = "Two tendon slips joining the extensor expansion on the back of the little finger."
+src = "gray:454:34041"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "extension"
+src = "uw:extensor-digiti-minimi#action"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "extension"
+src = "uw:extensor-digiti-minimi#action"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+role = "synergist"
+src = "gray:456:34215"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["humerus"]
+action = ["extension"]

@@ -1,0 +1,39 @@
+search = ["Masseter"]
+training_areas = []
+
+[[origin]]
+bone = "maxilla"
+landmark = "zygomatic process of the maxilla"
+text = "By a thick tendon sheet off that process."
+src = "gray:385:29942"
+
+[[origin]]
+bone = "zygomatic"
+landmark = "zygomatic arch"
+text = "Lower edge of the arch along its front part, about two parts in three."
+src = "gray:385:29942"
+
+[[insertion]]
+bone = "mandible"
+landmark = "angle"
+text = "Outer face of the jaw angle."
+src = "gray:385:29942"
+
+[[insertion]]
+bone = "mandible"
+landmark = "lower ramus"
+text = "Outer face of the upright part in its lower half."
+src = "gray:385:29942"
+landmark_note = "Gray says the lower half of the ramus."
+
+[[action]]
+joint = "temporomandibular"
+movement = "elevation"
+role = "prime_mover"
+src = "gray:387:30019"
+role_src = "openstax:m46484:fs-id2101141"
+
+[[action]]
+joint = "temporomandibular"
+movement = "protrusion"
+src = "wiki:Masseter muscle@1314488567#infobox"

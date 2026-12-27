@@ -1,0 +1,106 @@
+{
+ "id": "supraspinatus_muscle",
+ "name": {
+  "value": "Supraspinatus muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus supraspinatus",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "uw_supraspinatus_origin"
+   },
+   "landmark": {
+    "value": "supraspinous fossa",
+    "source": "uw_supraspinatus_origin"
+   },
+   "text": {
+    "value": "Inner two thirds of the supraspinous fossa.",
+    "source": "gray1918_p440_l33170"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p440_l33170"
+   },
+   "landmark": {
+    "value": "supraspinous fascia",
+    "source": "gray1918_p440_l33170"
+   },
+   "text": {
+    "value": "The strong fascia covering the fossa.",
+    "source": "gray1918_p440_l33170"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p440_l33170"
+   },
+   "landmark": {
+    "value": "superior facet of the greater tuberosity",
+    "source": "uw_supraspinatus_insertion"
+   },
+   "text": {
+    "value": "Highest of the three facets on the greater tubercle; the tendon is fused with the shoulder joint capsule.",
+    "source": "gray1918_p440_l33170"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p442_l33234"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "gray1918_p442_l33234"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p442_l33234"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p442_l33234"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p442_l33234"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p442_l33234"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Suprascapular nerve (C4, C5, C6)",
+  "source": "uw_supraspinatus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "rotator_cuff"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

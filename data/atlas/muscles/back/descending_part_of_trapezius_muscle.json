@@ -1,0 +1,206 @@
+{
+ "id": "descending_part_of_trapezius_muscle",
+ "name": {
+  "value": "Descending part of trapezius muscle",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Pars descendens musculi trapezii",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "trapezius_muscle",
+  "source": "ta2_p61"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "external occipital protuberance",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "External occipital protuberance.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "superior nuchal line",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Inner third of the superior nuchal line.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "nuchal ligament",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Nuchal ligament.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of C7.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "clavicle",
+    "source": "gray1918_p432_l32713"
+   },
+   "landmark": {
+    "value": "lateral third",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "Back border of the outer third of the clavicle.",
+    "source": "gray1918_p432_l32713"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_trapezius_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "uw_trapezius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_trapezius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_trapezius_action"
+   },
+   "movement": {
+    "value": "upward_rotation",
+    "source": "uw_trapezius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_trapezius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_trap_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_trap_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_trap_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   },
+   "text": {
+    "value": "Both sides, shoulders fixed.",
+    "source": "gray1918_p435_l32860"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_trap_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_trap_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_trap_action"
+   },
+   "text": {
+    "value": "One side, shoulders fixed.",
+    "source": "loyola_trap_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   },
+   "text": {
+    "value": "One side, shoulders fixed.",
+    "source": "gray1918_p435_l32860"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "traps_upper"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "trapezius_muscle",
+  "source": "ta2_p61"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

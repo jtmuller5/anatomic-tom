@@ -1,0 +1,52 @@
+search = ["Extensor pollicis brevis", "Extensor primi internodii pollicis", "Extensor brevis pollicis"]
+refs = ["uw:extensor-pollicis-brevis", "loyola:epb"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Posterior interosseous nerve (C7, C8), from the deep radial nerve"
+src = "uw:extensor-pollicis-brevis#nerve"
+
+[[origin]]
+bone = "radius"
+landmark = "dorsal surface"
+text = "Back of the radius below abductor pollicis longus."
+src = "gray:455:34144"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "The neighbouring part of the forearm sheet."
+src = "gray:455:34144"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Base of the first bone of the thumb."
+src = "gray:455:34144"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "extension"
+src = "loyola:epb#action"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "extension"
+src = "uw:extensor-pollicis-brevis#action"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+role = "synergist"
+src = "gray:456:34215"
+
+[[action]]
+joint = "wrist"
+movement = "radial_deviation"
+role = "synergist"
+src = "gray:456:34215"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["radius", "ulna"]
+action = ["extension"]

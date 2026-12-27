@@ -1,0 +1,120 @@
+{
+ "id": "pectineus_muscle",
+ "name": {
+  "value": "Pectineus muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus pectineus",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "uw_pectineus_origin"
+   },
+   "landmark": {
+    "value": "pectineal line",
+    "source": "gray1918_p472_l35280"
+   },
+   "text": {
+    "value": "The sharp line on top of the pubis, plus a strip in front of it running from the iliopectineal eminence to the pubic tubercle.",
+    "source": "gray1918_p472_l35280"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p472_l35280"
+   },
+   "landmark": {
+    "value": null,
+    "source": "gray1918_p472_l35280"
+   },
+   "text": {
+    "value": "Also from the sheet of fascia that covers its front.",
+    "source": "gray1918_p472_l35280"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p472_l35280"
+   },
+   "landmark": {
+    "value": "lesser trochanter",
+    "source": "gray1918_p472_l35280"
+   },
+   "text": {
+    "value": "A rough line running from the lesser trochanter down to the linea aspera.",
+    "source": "gray1918_p472_l35280"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_pectineus_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_pectineus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pectineus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_pectineus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_pectineus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p474_l35379"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "loyola_pect_action"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "loyola_pect_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_pect_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior division of the femoral nerve (L2, L3); now and then a twig from the obturator nerve, and Gray also names the accessory obturator nerve when there is one",
+  "source": "nerve_pectineus_muscle"
+ },
+ "training_areas": {
+  "value": [
+   "adductors"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

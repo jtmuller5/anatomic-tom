@@ -1,0 +1,61 @@
+{
+ "id": "helicis_minor_muscle",
+ "name": {
+  "value": "Helicis minor muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus minor helicis",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "wikipedia_helicis_minor_1206240710_infobox"
+   },
+   "landmark": {
+    "value": "base of the helical crus",
+    "source": "wikipedia_helicis_minor_1206240710_infobox"
+   },
+   "text": {
+    "value": "Root of the ridge that the rim starts from.",
+    "source": "wikipedia_helicis_minor_1206240710_infobox"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "wikipedia_helicis_minor_1206240710_infobox"
+   },
+   "landmark": {
+    "value": "front of the helical crus",
+    "source": "wikipedia_helicis_minor_1206240710_infobox"
+   },
+   "text": {
+    "value": "Further forward on the same ridge.",
+    "source": "wikipedia_helicis_minor_1206240710_infobox"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Facial nerve (VII)",
+  "source": "gray1918_p1035_l72794"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

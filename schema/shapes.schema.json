@@ -1,0 +1,96 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Muscle shapes with no record yet",
+ "description": "One entry per mesh, written by tools/import_bp3d.py. name and fma are the source's own. Lengths are metres in the atlas frame; release is a source id.",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "file": {
+    "type": "string",
+    "minLength": 1
+   },
+   "fma": {
+    "type": "string",
+    "pattern": "^(FMA|BP)[0-9]+$"
+   },
+   "name": {
+    "type": "string",
+    "minLength": 1
+   },
+   "kind": {
+    "const": "muscle"
+   },
+   "side": {
+    "enum": [
+     "left",
+     "right",
+     "mid"
+    ]
+   },
+   "side_from": {
+    "enum": [
+     "name",
+     "geometry"
+    ]
+   },
+   "release": {
+    "type": "string",
+    "minLength": 1
+   },
+   "mesh": {
+    "type": "string",
+    "pattern": "^[A-Za-z0-9_./-]+\\.glb$"
+   },
+   "triangles_before": {
+    "type": "integer",
+    "minimum": 1
+   },
+   "triangles_after": {
+    "type": "integer",
+    "minimum": 1
+   },
+   "error_mm": {
+    "type": "number",
+    "minimum": 0
+   },
+   "centre": {
+    "type": "array",
+    "items": {
+     "type": "number"
+    },
+    "minItems": 3,
+    "maxItems": 3
+   },
+   "bbox": {
+    "type": "array",
+    "items": {
+     "type": "array",
+     "items": {
+      "type": "number"
+     },
+     "minItems": 3,
+     "maxItems": 3
+    },
+    "minItems": 2,
+    "maxItems": 2
+   }
+  },
+  "required": [
+   "file",
+   "fma",
+   "name",
+   "kind",
+   "side",
+   "side_from",
+   "release",
+   "mesh",
+   "triangles_before",
+   "triangles_after",
+   "error_mm",
+   "centre",
+   "bbox"
+  ],
+  "additionalProperties": false
+ }
+}

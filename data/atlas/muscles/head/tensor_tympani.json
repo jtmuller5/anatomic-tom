@@ -1,0 +1,104 @@
+{
+ "id": "tensor_tympani",
+ "name": {
+  "value": "Tensor tympani",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Tensor tympani",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "auditory_tube_cartilage",
+    "source": "gray1918_p1046_l73612"
+   },
+   "landmark": {
+    "value": "cartilaginous part of the auditory tube",
+    "source": "gray1918_p1046_l73612"
+   },
+   "text": {
+    "value": "Cartilage part of the tube that links ear and throat.",
+    "source": "gray1918_p1046_l73612"
+   }
+  },
+  {
+   "bone": {
+    "value": "sphenoid",
+    "source": "gray1918_p1046_l73612"
+   },
+   "landmark": {
+    "value": "great wing of the sphenoid",
+    "source": "gray1918_p1046_l73612"
+   },
+   "text": {
+    "value": "Great wing of the sphenoid next to that tube.",
+    "source": "gray1918_p1046_l73612"
+   }
+  },
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "gray1918_p139_l13307"
+   },
+   "landmark": {
+    "value": "osseous canal",
+    "source": "gray1918_p1046_l73612"
+   },
+   "text": {
+    "value": "The bony canal that holds it.",
+    "source": "gray1918_p1046_l73612"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "malleus",
+    "source": "gray1918_p1046_l73612"
+   },
+   "landmark": {
+    "value": "manubrium of the malleus",
+    "source": "gray1918_p1046_l73612"
+   },
+   "text": {
+    "value": "Handle of the malleus close to its root, after a sharp turn.",
+    "source": "gray1918_p1046_l73612"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "middle_ear",
+    "source": "loyola_tt_action"
+   },
+   "movement": {
+    "value": "damping",
+    "source": "loyola_tt_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_tt_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Nerve to medial pterygoid, from the mandibular nerve (V3), by way of the otic ganglion",
+  "source": "nerve_tensor_tympani"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

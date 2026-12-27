@@ -1,0 +1,57 @@
+search = ["coracobra chialis", "Coracobrachiahs"]
+also_called = ["coracobra chialis"]
+refs = ["uw:coracobrachialis", "loyola:cora"]
+training_areas = []
+
+[nerve]
+text = "Musculocutaneous nerve (C5, C6, C7)"
+src = "uw:coracobrachialis#nerve"
+
+[[origin]]
+bone = "scapula"
+landmark = "coracoid process"
+text = "Tip of the coracoid process, together with the short head of biceps."
+src = "gray:443:33288"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septum"
+text = "The partition between it and biceps."
+src = "gray:443:33288"
+
+[[insertion]]
+bone = "humerus"
+landmark = "middle of the medial surface"
+text = "Middle of the inner surface and border of the humeral shaft."
+src = "gray:443:33288"
+
+[[action]]
+joint = "glenohumeral"
+movement = "flexion"
+role = "unspecified"
+src = "gray:444:33409"
+
+[[action]]
+joint = "glenohumeral"
+movement = "adduction"
+role = "unspecified"
+src = "gray:444:33409"
+
+[[action]]
+joint = "glenohumeral"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:444:33409"
+
+[[second]]
+src = "openstax:m46495:fs-id2501482"
+action = ["glenohumeral flexion", "glenohumeral adduction"]
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+origin = ["scapula"]
+action = ["glenohumeral flexion", "glenohumeral adduction"]
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"
+origin = ["scapula"]

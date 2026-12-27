@@ -1,0 +1,14 @@
+search = ["Sphincter ani externus"]
+refs = ["loyola:spha"]
+training_areas = []
+
+[[insertion]]
+bone = "tendon"
+landmark = "central point of the perineum"
+text = "A full ring round the anal canal, mingling in front with its neighbours at the middle of the perineum."
+src = "gray:425:32347"
+
+[[action]]
+joint = "sphincter"
+movement = "constriction"
+src = "gray:426:32373"

@@ -1,0 +1,26 @@
+search = ["Superior pharyngeal constrictor", "Constrictor"]
+training_areas = []
+
+[[origin]]
+bone = "raphe"
+landmark = "pterygomandibular raphe"
+text = "The pterygomandibular raphe."
+src = "wiki:Superior pharyngeal constrictor muscle@1379296747#Origin"
+
+[[insertion]]
+bone = "raphe"
+landmark = "median raphe"
+text = "Median raphe at the back of the pharynx."
+src = "gray:1143:80403"
+
+[[insertion]]
+bone = "occipital"
+landmark = "pharyngeal spine"
+text = "Pharyngeal spine on the basilar occipital, through an aponeurosis."
+src = "gray:1143:80403"
+bone_src = "wiki:Superior pharyngeal constrictor muscle@1379296747#Insertion"
+
+[[action]]
+joint = "pharynx"
+movement = "constriction"
+src = "gray:1143:80440"

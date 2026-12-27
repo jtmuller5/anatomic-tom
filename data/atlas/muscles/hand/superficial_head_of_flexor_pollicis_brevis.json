@@ -1,0 +1,122 @@
+{
+ "id": "superficial_head_of_flexor_pollicis_brevis",
+ "name": {
+  "value": "Superficial head of flexor pollicis brevis",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Caput superficiale flexoris brevis pollicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "flexor_pollicis_brevis",
+  "source": "ta2_p71"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p461_l34545"
+   },
+   "landmark": {
+    "value": "transverse carpal ligament",
+    "source": "gray1918_p461_l34545"
+   },
+   "text": {
+    "value": "Superficial part: lower edge of the band across the front of the wrist.",
+    "source": "gray1918_p461_l34545"
+   }
+  },
+  {
+   "bone": {
+    "value": "trapezium",
+    "source": "uw_flexor_pollicis_brevis_origin"
+   },
+   "landmark": {
+    "value": "ridge",
+    "source": "gray1918_p461_l34545"
+   },
+   "text": {
+    "value": "Superficial part: lower part of the ridge of the trapezium.",
+    "source": "gray1918_p461_l34545"
+   }
+  },
+  {
+   "bone": {
+    "value": "scaphoid",
+    "source": "uw_flexor_pollicis_brevis_origin"
+   },
+   "landmark": {
+    "value": "scaphoid",
+    "source": "uw_flexor_pollicis_brevis_origin"
+   },
+   "text": {
+    "value": "Also the scaphoid wrist bone, with the ridge of the trapezium.",
+    "source": "uw_flexor_pollicis_brevis_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_1",
+    "source": "uw_flexor_pollicis_brevis_insertion"
+   },
+   "landmark": {
+    "value": "radial side of the base",
+    "source": "gray1918_p461_l34545"
+   },
+   "text": {
+    "value": "Superficial part: thumb-side edge of the base of the first thumb bone, with a small sesamoid bone in the tendon.",
+    "source": "gray1918_p461_l34545"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "loyola_fpb_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_fpb_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_fpb_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "gray1918_p462_l34599"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "gray1918_p462_l34599"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p462_l34599"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Median nerve",
+  "source": "gray1918_p462_l34595"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "pyramidalis_muscle",
+ "name": {
+  "value": "Pyramidalis muscle",
+  "source": "ta2_p65"
+ },
+ "latin_name": {
+  "value": "Musculus pyramidalis",
+  "source": "ta2_p65"
+ },
+ "region": {
+  "value": "abdomen",
+  "source": "ta2_p65"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p416_l31810"
+   },
+   "landmark": {
+    "value": "front of the pubis",
+    "source": "gray1918_p416_l31810"
+   },
+   "text": {
+    "value": "The front of the pubic bone.",
+    "source": "gray1918_p416_l31810"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p416_l31810"
+   },
+   "landmark": {
+    "value": "anterior pubic ligament",
+    "source": "gray1918_p416_l31810"
+   },
+   "text": {
+    "value": "The anterior pubic ligament.",
+    "source": "gray1918_p416_l31810"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p416_l31810"
+   },
+   "landmark": {
+    "value": "linea alba",
+    "source": "gray1918_p416_l31810"
+   },
+   "text": {
+    "value": "Linea alba, about halfway from the pubis to the navel.",
+    "source": "gray1918_p416_l31810"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Subcostal nerve (T12)",
+  "source": "loyola_pyr_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

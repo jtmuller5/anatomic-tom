@@ -1,0 +1,204 @@
+{
+ "id": "flexor_digitorum_superficialis",
+ "name": {
+  "value": "Flexor digitorum superficialis",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Flexor superficialis digitorum",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p448_l33623"
+   },
+   "landmark": {
+    "value": "medial epicondyle",
+    "source": "gray1918_p448_l33623"
+   },
+   "text": {
+    "value": "Humeral head: the common flexor tendon at the inner elbow knob.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p448_l33623"
+   },
+   "landmark": {
+    "value": "ulnar collateral ligament",
+    "source": "gray1918_p448_l33623"
+   },
+   "text": {
+    "value": "Humeral head: the inner side ligament of the elbow.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p448_l33623"
+   },
+   "landmark": {
+    "value": "coronoid process",
+    "source": "gray1918_p448_l33623"
+   },
+   "text": {
+    "value": "Ulnar head: inner side of the beak of the ulna.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p448_l33623"
+   },
+   "landmark": {
+    "value": "oblique line of the radius",
+    "source": "gray1918_p448_l33623"
+   },
+   "text": {
+    "value": "Radial head: a slanting line on the front of the radius below its knob.",
+    "source": "gray1918_p448_l33623"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_2",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "landmark": {
+    "value": "middle phalanges",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "text": {
+    "value": "Each of four tendons splits and ends on the sides of the middle bone of one finger.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_3",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "landmark": {
+    "value": "middle phalanges",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "text": {
+    "value": "Each of four tendons splits and ends on the sides of the middle bone of one finger.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_4",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "landmark": {
+    "value": "middle phalanges",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "text": {
+    "value": "Each of four tendons splits and ends on the sides of the middle bone of one finger.",
+    "source": "gray1918_p448_l33623"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_middle_phalanx_5",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "landmark": {
+    "value": "middle phalanges",
+    "source": "uw_flexor_digitorum_superficialis_insertion"
+   },
+   "text": {
+    "value": "Each of four tendons splits and ends on the sides of the middle bone of one finger.",
+    "source": "gray1918_p448_l33623"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_digitorum_superficialis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "gray1918_p450_l33803"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p450_l33803"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p450_l33803"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p450_l33803"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p450_l33803"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p450_l33803"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Median nerve (C7, C8, T1)",
+  "source": "uw_flexor_digitorum_superficialis_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

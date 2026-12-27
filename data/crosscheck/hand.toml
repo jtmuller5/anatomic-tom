@@ -1,0 +1,79 @@
+# Reasons for the disagreements in hand.md.
+
+[abductor_digiti_minimi_of_hand]
+insertion_Loyola = "The word ulnar names a side of the digit here, not an attachment to the ulna bone."
+insertion_Wikipedia = "The word ulnar names a side of the digit here, not an attachment to the ulna bone."
+action = "Only Gray's adds that it helps bend the first bone."
+
+[adductor_pollicis]
+insertion_Loyola = "The word ulnar names a side of the digit here, not an attachment to the ulna bone."
+insertion_Wikipedia = "The word ulnar names a side of the digit here, not an attachment to the ulna bone."
+action_UW = "Washington's action text for this muscle repeats that of opponens pollicis, a page error. Loyola and Gray's say it draws the thumb in."
+origin = "Washington says adjacent wrist bones without naming the trapezoid; Loyola names it."
+
+[dorsal_interossei_muscles_of_hand]
+insertion_Loyola = "The word ulnar names a side of the digit here, not an attachment to the ulna bone."
+action_Wikipedia = "Its infobox names only the spreading."
+
+[flexor_digiti_minimi_of_hand]
+insertion_Loyola = "The word ulnar names a side of the digit here, not an attachment to the ulna bone."
+action = "Only Gray's adds that it helps draw the finger away."
+
+[opponens_digiti_minimi_muscle_of_hand]
+insertion_Loyola = "The word ulnar names a side of the digit here, not an attachment to the ulna bone."
+action = "Gray's and Loyola add bending; the others say less."
+action_Loyola = "Turning outward is part of opposition; our list has no separate rotation at this joint."
+
+[palmar_interossei_muscles]
+insertion_Loyola = "The word ulnar names a side of the digit here, not an attachment to the ulna bone."
+
+[abductor_pollicis_brevis]
+origin = "Loyola names fewer wrist bones."
+action = "Only Washington says it helps oppose the thumb."
+action_Wikipedia = "Wikipedia adds straightening the thumb. No university page or Gray's says so."
+insertion_Loyola = "The sesamoid is a small bone inside the tendon; we record the thumb bone the tendon reaches."
+
+[oblique_head_of_adductor_pollicis]
+action_UW = "Washington's action text for this muscle repeats that of opponens pollicis, a page error. Loyola and Gray's say it draws the thumb in."
+origin = "Washington says adjacent wrist bones without naming the trapezoid; Loyola names it."
+
+[transverse_head_of_adductor_pollicis]
+action_UW = "Washington's action text for this muscle repeats that of opponens pollicis, a page error. Loyola and Gray's say it draws the thumb in."
+
+[flexor_pollicis_brevis]
+action = "Only Gray's adds drawing the first bone in."
+origin = "Gray's adds a deep part from the first metacarpal, and Washington the scaphoid; the other pages say less."
+insertion_Loyola = "The sesamoid is a small bone inside the tendon; we record the thumb bone the tendon reaches."
+
+[superficial_head_of_flexor_pollicis_brevis]
+action = "Only Gray's adds drawing the first bone in."
+origin = "Washington adds the scaphoid; the others name the trapezium only."
+
+[deep_head_of_flexor_pollicis_brevis]
+action = "Only Gray's adds drawing the first bone in."
+origin_UW = "The page gives the whole muscle one wrist origin and no deep part. Gray's puts the deep part on the first metacarpal."
+origin_Loyola = "The page gives the whole muscle one wrist origin and no deep part. Gray's puts the deep part on the first metacarpal."
+origin_Wikipedia = "The page gives the whole muscle one wrist origin and no deep part. Gray's puts the deep part on the first metacarpal."
+
+[lumbrical_muscles_of_hand]
+origin_Loyola_unread = "Says which sides of the tendons the first two arise from; our text says the same."
+origin_Loyola = "The word radial names a side here, not a bone: the origin is on tendons only."
+origin_Wikipedia_unread = "Names the tendons of the deep finger flexor, which we record."
+
+[opponens_pollicis_muscle]
+action = "Gray's and Loyola add bending; Washington and OpenStax say less."
+action_Loyola = "Turning the thumb bone inward is part of opposition; our list has no separate rotation at this joint."
+origin = "Washington adds the scaphoid; the others name the trapezium only."
+
+[palmaris_brevis_muscle]
+insertion_Wikipedia_unread = "The palm, whose skin we record."
+action_Wikipedia_unread = "It moves skin and no joint."
+
+[notes]
+"adductor_digiti opposition joint" = "The little finger's carpometacarpal joint is added to our list for opponens digiti minimi."
+"palmaris_brevis_muscle action" = "It wrinkles the palm skin and moves no joint, so it has no action."
+"hand interossei and lumbricals" = "One record per set; each attachment text says which finger or which muscle of the set."
+"hand nerve levels" = "Modern pages give the eighth cervical and first thoracic where Gray's gives sixth and seventh; the modern ones are used."
+"thumb muscles positions" = "Gray's describes thumb movements against the plane of the palm; we use abduction, adduction, flexion and opposition."
+"opponens joints" = "Both opponens muscles end on a metacarpal, yet Loyola has them flex the joint at the base of the digit too. Recorded as Loyola says; treat with care."
+"scaphoid origin" = "Washington adds the scaphoid to the thumb's short flexor and opponens."

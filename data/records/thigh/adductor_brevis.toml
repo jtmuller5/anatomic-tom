@@ -1,0 +1,56 @@
+search = ["Adductor brevis"]
+refs = ["uw:adductor-brevis", "loyola:adbr"]
+training_areas = ["adductors"]
+
+[nerve]
+text = "Anterior or posterior division of the obturator nerve"
+src = "uw:adductor-brevis#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "rami of the pubis"
+text = "A narrow patch on the outer face of both branches of the pubis, between gracilis and obturator externus."
+src = "gray:473:35304"
+
+[[insertion]]
+bone = "femur"
+landmark = "linea aspera"
+text = "The line down from the lesser trochanter and the upper linea aspera, behind pectineus and adductor longus."
+src = "gray:473:35304"
+bone_src = "uw:adductor-brevis#insertion"
+
+[[action]]
+joint = "hip"
+movement = "adduction"
+src = "uw:adductor-brevis#action"
+
+[[action]]
+joint = "hip"
+movement = "flexion"
+role = "synergist"
+src = "uw:adductor-brevis#action"
+role_src = "gray:474:35379"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+role = "synergist"
+src = "uw:adductor-brevis#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2875826"
+action = ["lateral_rotation", "medial_rotation"]
+
+[[second]]
+src = "openstax:m46482:fs-id2252429"
+action = ["adduction"]
+not_claimed = { flexion = "said of the gracilis, which flexes the leg at the knee" }
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+action = ["adduction", "medial_rotation"]
+
+[[second]]
+src = "openstax:m46482:fs-id2786015"
+origin = ["pubis"]
+action = ["adduction", "flexion"]

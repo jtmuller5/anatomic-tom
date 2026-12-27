@@ -1,0 +1,41 @@
+search = ["Intertransversarii", "Intertransversales"]
+refs = ["loyola:intt"]
+training_areas = []
+
+[nerve]
+text = "Anterior rami of the spinal nerves (Gray's); Loyola gives posterior rami for the group"
+src = "gray:401:30898"
+also_src = "loyola:intt#nerve"
+
+[[origin]]
+bone = "lumbar_vertebrae"
+landmark = "transverse processes"
+text = "Fill the gap between neighbouring lumbar side processes."
+src = "gray:401:30880"
+
+[[insertion]]
+bone = "lumbar_vertebrae"
+landmark = "transverse processes"
+text = "The next lumbar side process."
+src = "gray:401:30880"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "lateral_flexion"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "stabilization"
+role = "stabiliser"
+src = "openstax:m46484:fs-id2080091"
+
+[[second]]
+src = "openstax:m46484:fs-id2080091"
+origin = ["vertebrae"]
+action = ["stabilization"]
+not_claimed = { flexion = "that sentence is about the scalene muscles", lateral_flexion = "that sentence is about the scalene muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

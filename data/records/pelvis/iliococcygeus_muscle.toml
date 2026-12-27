@@ -1,0 +1,55 @@
+search = ["Levator ani", "Levatores ani"]
+refs = ["loyola:ilco"]
+training_areas = []
+
+[nerve]
+text = "Perineal branches of the anterior rami of S3 and S4; Gray's also has a branch from the pudendal nerve"
+src = "loyola:ilco#nerve"
+also_src = "gray:424:32250"
+
+[[origin]]
+bone = "ischium"
+landmark = "ischial spine"
+text = "Ischial spine."
+src = "gray:424:32250"
+
+[[origin]]
+bone = "fascia"
+landmark = "tendinous arch"
+text = "Rear of the fibrous arch in the fascia of the pelvis."
+src = "gray:424:32250"
+
+[[insertion]]
+bone = "coccyx"
+landmark = "coccyx"
+text = "Coccyx."
+src = "gray:424:32250"
+
+[[insertion]]
+bone = "raphe"
+landmark = "anococcygeal"
+text = "Anococcygeal raphe."
+src = "gray:424:32250"
+
+[[action]]
+joint = "pelvic_floor"
+movement = "elevation"
+src = "gray:424:32277"
+
+[[action]]
+joint = "pelvic_floor"
+movement = "constriction"
+src = "gray:424:32277"
+
+[[second]]
+src = "openstax:m46485:fs-id1916039"
+
+[[second]]
+src = "openstax:m46485:fs-id1990564"
+origin = ["pubis", "ischium"]
+
+[[second]]
+src = "openstax:m46485:fs-id2240978"
+
+[[second]]
+src = "openstax:m46485:fs-id2336693"

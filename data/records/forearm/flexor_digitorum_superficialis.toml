@@ -1,0 +1,94 @@
+search = ["Flexor digitorum sublimis", "Flexor digitorum subhmis"]
+refs = ["uw:flexor-digitorum-superficialis", "loyola:fds"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Median nerve (C7, C8, T1)"
+src = "uw:flexor-digitorum-superficialis#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "medial epicondyle"
+text = "Humeral head: the common flexor tendon at the inner elbow knob."
+src = "gray:448:33623"
+
+[[origin]]
+bone = "ligament"
+landmark = "ulnar collateral ligament"
+text = "Humeral head: the inner side ligament of the elbow."
+src = "gray:448:33623"
+
+[[origin]]
+bone = "ulna"
+landmark = "coronoid process"
+text = "Ulnar head: inner side of the beak of the ulna."
+src = "gray:448:33623"
+
+[[origin]]
+bone = "radius"
+landmark = "oblique line of the radius"
+text = "Radial head: a slanting line on the front of the radius below its knob."
+src = "gray:448:33623"
+
+[[insertion]]
+bone = "hand_middle_phalanx_2"
+landmark = "middle phalanges"
+text = "Each of four tendons splits and ends on the sides of the middle bone of one finger."
+src = "uw:flexor-digitorum-superficialis#insertion"
+landmark_src = "uw:flexor-digitorum-superficialis#insertion"
+text_src = "gray:448:33623"
+
+[[insertion]]
+bone = "hand_middle_phalanx_3"
+landmark = "middle phalanges"
+text = "Each of four tendons splits and ends on the sides of the middle bone of one finger."
+src = "uw:flexor-digitorum-superficialis#insertion"
+landmark_src = "uw:flexor-digitorum-superficialis#insertion"
+text_src = "gray:448:33623"
+
+[[insertion]]
+bone = "hand_middle_phalanx_4"
+landmark = "middle phalanges"
+text = "Each of four tendons splits and ends on the sides of the middle bone of one finger."
+src = "uw:flexor-digitorum-superficialis#insertion"
+landmark_src = "uw:flexor-digitorum-superficialis#insertion"
+text_src = "gray:448:33623"
+
+[[insertion]]
+bone = "hand_middle_phalanx_5"
+landmark = "middle phalanges"
+text = "Each of four tendons splits and ends on the sides of the middle bone of one finger."
+src = "uw:flexor-digitorum-superficialis#insertion"
+landmark_src = "uw:flexor-digitorum-superficialis#insertion"
+text_src = "gray:448:33623"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "flexion"
+src = "uw:flexor-digitorum-superficialis#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "uw:flexor-digitorum-superficialis#action"
+
+[[action]]
+joint = "wrist"
+movement = "flexion"
+role = "synergist"
+src = "gray:450:33803"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+role = "synergist"
+src = "gray:450:33803"
+
+[[second]]
+src = "openstax:m46495:fs-id3304716"
+action = ["flexion"]
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["humerus", "radius", "ulna"]
+action = ["flexion"]

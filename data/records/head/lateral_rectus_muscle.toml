@@ -1,0 +1,30 @@
+search = ["Rectus lateralis", "Levator palpebrse superioris"]
+refs = ["loyola:lr"]
+training_areas = []
+
+[nerve]
+text = "Abducent nerve (VI)"
+src = "loyola:lr#nerve"
+
+[[origin]]
+bone = "tendon"
+landmark = "fibrous ring"
+text = "The two heads, one on each band of the fibrous ring that surrounds the optic canal opening at the back of the orbit."
+src = "gray:1021:71860"
+
+[[insertion]]
+bone = "eyeball"
+landmark = "sclera"
+text = "Outer side of the white of the eye, a few millimetres behind the edge of the cornea."
+src = "gray:1021:71860"
+
+[[action]]
+joint = "eyeball"
+movement = "abduction"
+src = "gray:1023:71969"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_03"
+action = ["eyeball abduction"]
+insertion = ["eyeball"]
+not_claimed = { depression = "from the row of another muscle, which names this one as a neighbour", elevation = "from the row of another muscle, which names this one as a neighbour" }

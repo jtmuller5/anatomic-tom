@@ -1,0 +1,80 @@
+{
+ "id": "aryepiglottic_part_of_oblique_arytenoid_muscle",
+ "name": {
+  "value": "Aryepiglottic part of oblique arytenoid muscle",
+  "source": "ta2_p60"
+ },
+ "latin_name": {
+  "value": "Pars aryepiglottica musculi arytenoidei obliqui",
+  "source": "ta2_p60"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p60"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "oblique_arytenoid_muscle",
+  "source": "ta2_p60"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "arytenoid_cartilage",
+    "source": "loyola_ary_origin"
+   },
+   "landmark": {
+    "value": "apex of arytenoid",
+    "source": "loyola_ary_origin"
+   },
+   "text": {
+    "value": "Apex of the arytenoid cartilage.",
+    "source": "loyola_ary_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "epiglottis",
+    "source": "loyola_ary_insertion"
+   },
+   "landmark": {
+    "value": "lateral border",
+    "source": "loyola_ary_insertion"
+   },
+   "text": {
+    "value": "Side border of the epiglottis.",
+    "source": "loyola_ary_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "loyola_ary_action"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "loyola_ary_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "loyola_ary_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "oblique_arytenoid_muscle",
+  "source": "ta2_p60"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

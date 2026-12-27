@@ -1,0 +1,52 @@
+search = ["Flexor pollicis longus"]
+refs = ["uw:flexor-pollicis-longus", "loyola:fpl"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Anterior interosseous nerve, from the median nerve (C8, T1)"
+src = "uw:flexor-pollicis-longus#nerve"
+
+[[origin]]
+bone = "radius"
+landmark = "volar surface"
+text = "Front of the radius from below its knob to near pronator quadratus."
+src = "gray:449:33708"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "The neighbouring part of the forearm sheet."
+src = "gray:449:33708"
+
+[[origin]]
+bone = "ulna"
+landmark = "coronoid process"
+text = "Variant, often present: a fleshy slip from the inner edge of the beak of the ulna. Variant: the slip starts at the inner elbow knob instead."
+src = "gray:449:33708"
+
+[[insertion]]
+bone = "hand_distal_phalanx_1"
+landmark = "base of the distal phalanx"
+text = "Base of the end bone of the thumb."
+src = "gray:449:33708"
+
+[[action]]
+joint = "wrist"
+movement = "flexion"
+role = "synergist"
+text = "Thumb held still."
+src = "gray:450:33803"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "flexion"
+src = "uw:flexor-pollicis-longus#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "gray:450:33803"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["radius"]

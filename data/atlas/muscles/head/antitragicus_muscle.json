@@ -1,0 +1,75 @@
+{
+ "id": "antitragicus_muscle",
+ "name": {
+  "value": "Antitragicus muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus antitragicus",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "gray1918_p1035_l72784"
+   },
+   "landmark": {
+    "value": "antitragus",
+    "source": "gray1918_p1035_l72784"
+   },
+   "text": {
+    "value": "Outer part of the bump opposite the tragus.",
+    "source": "gray1918_p1035_l72784"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "gray1918_p1035_l72784"
+   },
+   "landmark": {
+    "value": "cauda helicis",
+    "source": "gray1918_p1035_l72784"
+   },
+   "text": {
+    "value": "Tail of the rim of the ear.",
+    "source": "gray1918_p1035_l72784"
+   }
+  },
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "gray1918_p1035_l72784"
+   },
+   "landmark": {
+    "value": "antihelix",
+    "source": "gray1918_p1035_l72784"
+   },
+   "text": {
+    "value": "Inner ridge of the ear.",
+    "source": "gray1918_p1035_l72784"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Facial nerve (VII)",
+  "source": "gray1918_p1035_l72794"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,10 @@
+training_areas = []
+
+[[action]]
+joint = "sphincter"
+movement = "constriction"
+src = "openstax:m46485:fs-id2570487"
+
+[[second]]
+src = "openstax:m46485:fs-id2570487"
+action = ["constriction"]

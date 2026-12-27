@@ -1,0 +1,178 @@
+{
+ "area_mapping": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "A judgement by name and position, not taken from an anatomy source."
+ },
+ "area_mapping_teres_major_muscle": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "Our own judgement. Teres major adducts, extends and medially rotates the arm as latissimus dorsi does, so rows and pull-downs train it."
+ },
+ "atlas_list": {
+  "title": "anatomic-tom canonical list: left and right",
+  "licence": "Our own",
+  "note": "Paired where BodyParts3D or Z-Anatomy has left and right shapes, otherwise assumed. See data/canonical/muscles.csv."
+ },
+ "gray1918_p439_l33104": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 439",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33104 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p440_l33137": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 440",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33137 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p440_l33146": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 440",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33146 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p440_l33161": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 440",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33161 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p440_l33170": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 440",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33170 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p441_l33194": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 441",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33194 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p441_l33205": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 441",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33205 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p442_l33221": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 442",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33221 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p442_l33234": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 442",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33234 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "loyola_tmj_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, tmj, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/tmj.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "openstax_m46487_fs_id2360657": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46487, element fs-id2360657",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46487/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "openstax_m46487_fs_id2434368": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46487, element fs-id2434368",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46487/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "openstax_m46495_fs_id2501482": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46495, element fs-id2501482",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46495/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "ta2_p69": {
+  "title": "FIPAT, Terminologia Anatomica 2 (2.07), Part 2, PDF page 69",
+  "licence": "Individual terms are public domain (FIPAT)",
+  "note": "Term numbers are in data/canonical/muscles.csv. Regions are our grouping of its sections."
+ },
+ "uw_deltoid_action": {
+  "title": "University of Washington, Muscle Atlas, deltoid, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/deltoid",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_deltoid_nerve": {
+  "title": "University of Washington, Muscle Atlas, deltoid, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/deltoid",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_infraspinatus_insertion": {
+  "title": "University of Washington, Muscle Atlas, infraspinatus, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/infraspinatus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_infraspinatus_nerve": {
+  "title": "University of Washington, Muscle Atlas, infraspinatus, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/infraspinatus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_infraspinatus_origin": {
+  "title": "University of Washington, Muscle Atlas, infraspinatus, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/infraspinatus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_subscapularis_action": {
+  "title": "University of Washington, Muscle Atlas, subscapularis, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/subscapularis",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_subscapularis_nerve": {
+  "title": "University of Washington, Muscle Atlas, subscapularis, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/subscapularis",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_supraspinatus_insertion": {
+  "title": "University of Washington, Muscle Atlas, supraspinatus, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/supraspinatus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_supraspinatus_nerve": {
+  "title": "University of Washington, Muscle Atlas, supraspinatus, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/supraspinatus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_supraspinatus_origin": {
+  "title": "University of Washington, Muscle Atlas, supraspinatus, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/supraspinatus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_teres_major_nerve": {
+  "title": "University of Washington, Muscle Atlas, teres-major, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/teres-major",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_teres_minor_insertion": {
+  "title": "University of Washington, Muscle Atlas, teres-minor, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/teres-minor",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_teres_minor_nerve": {
+  "title": "University of Washington, Muscle Atlas, teres-minor, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/teres-minor",
+  "note": "Bare fact only, restated in our own words."
+ }
+}

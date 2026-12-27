@@ -1,0 +1,102 @@
+# Reasons for the disagreements.
+
+[bulbospongiosus_muscle]
+insertion_Loyola = "Gray's goes further into the erectile bodies. Loyola's perineal membrane matches the lower sheet of Gray's diaphragm, and its dorsal sheet over penis or clitoris is the expansion over the corpora."
+origin = "The raphe is shared. The central point of the perineum, which Gray's words as tendinous, is Gray's and is kept."
+action_Loyola_unread = "Emptying the urethra and narrowing the vaginal opening. Only the second closes an opening the record lists."
+action_Wikipedia_unread = "Same two effects, emptying the urethra and clenching the vagina."
+
+[coccygeus_muscle]
+origin = "Loyola names only the sacrospinous ligament. Gray's adds the ischial spine."
+insertion = "Loyola names the coccyx and anococcygeal body. Gray's adds the lowest sacrum, kept."
+action_Loyola_unread = "Support of the pelvic organs, which moves no joint."
+action_Wikipedia_unread = "Pulls the coccyx forward, the movement recorded from Gray's."
+
+[external_anal_sphincter]
+insertion_Loyola = "Loyola lists layers. The subcutaneous one is a layer's name and not an attachment to the skin."
+origin_Loyola_unread = "Says only that it is a ring-shaped sphincter, so there is no origin to compare."
+action_Loyola_unread = "Faecal continence, which is what closing the anal canal does."
+action_Wikipedia_unread = "Keeping the canal closed, the constriction recorded."
+
+[subcutaneous_part_of_external_anal_sphincter]
+origin_Loyola_unread = "Says only that it is a ring-shaped sphincter, so there is no origin to compare."
+action_Loyola_unread = "Faecal continence, which is what closing the anal canal does."
+action_Wikipedia_unread = "Keeping the canal closed, the constriction recorded."
+
+[superficial_part_of_external_anal_sphincter]
+insertion_Loyola = "Loyola lists layers. The subcutaneous one is a layer's name and not an attachment to the skin."
+origin_Loyola_unread = "Says only that it is a ring-shaped sphincter, so there is no origin to compare."
+action_Loyola_unread = "Faecal continence, which is what closing the anal canal does."
+action_Wikipedia_unread = "Keeping the canal closed, the constriction recorded."
+
+[deep_part_of_external_anal_sphincter]
+insertion_Loyola = "Loyola lists layers. The subcutaneous one is a layer's name and not an attachment to the skin."
+origin_Loyola_unread = "Says only that it is a ring-shaped sphincter, so there is no origin to compare."
+action_Loyola_unread = "Faecal continence, which is what closing the anal canal does."
+action_Wikipedia_unread = "Keeping the canal closed, the constriction recorded."
+
+[male_external_urethral_sphincter]
+insertion_Wikipedia = "Wikipedia's ischiopubic rami are where Gray's has the fibres start, not where they end. Gray's raphe is kept."
+origin_Loyola_unread = "Says only that it is a ring-shaped sphincter, so there is no origin to compare."
+insertion_Loyola_unread = "Says it merges with deep transverse perineal, which is not a bony or raphe insertion."
+action_Loyola_unread = "Urinary continence, which is what closing the urethra does."
+
+[female_external_urethral_sphincter]
+origin_OpenStax = "OpenStax gives ischial and pubic rami for the sphincter of either sex. Gray's female account names only the pubic ramus."
+origin_Loyola_unread = "Says only that it is a ring-shaped sphincter, so there is no origin to compare."
+insertion_Loyola_unread = "Says it merges with deep transverse perineal, which is not a bony or raphe insertion."
+action_Loyola_unread = "Urinary continence, which is what closing the urethra does."
+
+[deep_transverse_perineal_muscle]
+origin = "The pubic share of the ischiopubic ramus is Loyola's. Gray's and Wikipedia name the ischium only."
+insertion_Wikipedia = "Both mean the meeting with the partner muscle: Gray's names the seam there, Wikipedia the muscle."
+action_Loyola_unread = "Fixing the perineal body and support, which move no listed joint."
+
+[superficial_transverse_perineal_muscle]
+insertion_Wikipedia = "Each means where it meets its partner, in the middle of the perineum."
+insertion_Loyola_unread = "The perineal body is another name for the central point recorded."
+action_Loyola_unread = "Steadying the perineal body, which moves no joint."
+
+[iliococcygeus_muscle]
+origin_Wikipedia_unread = "The infobox is for all of levator ani and names no bone for this part."
+origin_OpenStax = "The pubis in OpenStax's sentence is shared with pubococcygeus. Gray's and Loyola give this part the ischial spine and fascia."
+action_Loyola_unread = "Support of the pelvic organs or continence, neither of which names a movement beyond those recorded."
+action_Wikipedia_unread = "Support of the pelvic organs, which moves no joint."
+insertion_Loyola_unread = "The anococcygeal body, the fibrous seam in front of the coccyx."
+
+[pubococcygeus_muscle]
+origin_OpenStax = "The ischium in OpenStax's sentence is shared with iliococcygeus."
+origin_Wikipedia_unread = "The infobox is for all of levator ani and names no bone for this part."
+insertion = "Gray's adds the lowest sacrum, kept with its own doubt noted."
+action_Loyola_unread = "Support of the pelvic organs or continence, neither of which names a movement beyond those recorded."
+action_Wikipedia_unread = "Support of the pelvic organs, which moves no joint."
+insertion_Loyola_unread = "The anococcygeal body, the fibrous seam in front of the coccyx."
+
+[puboanalis_muscle]
+origin_Wikipedia_unread = "The infobox is for all of levator ani and names no bone for this part."
+insertion_Wikipedia = "The infobox is for all of levator ani. The coccyx belongs to the other two parts; this one is a sling behind the rectum."
+insertion_Loyola_unread = "A sling behind the rectum, the same as recorded."
+action_Loyola_unread = "Support of the pelvic organs or continence, neither of which names a movement beyond those recorded."
+action_Wikipedia_unread = "Support of the pelvic organs, which moves no joint."
+
+[pubovaginalis_muscle]
+insertion_Wikipedia_unread = "The side wall of the vagina, where Loyola has a midline seam behind it. Loyola is the university source and is kept."
+action_Loyola_unread = "Support of the front pelvic organs, which moves no joint."
+action_Wikipedia_unread = "Support of the vaginal wall, which moves no joint."
+
+[ischiocavernosus_muscle]
+origin = "Loyola and Wikipedia's infobox leave out the pubic ramus that Gray's and Wikipedia's own text give."
+insertion_Wikipedia_unread = "The crus, as recorded."
+action_Wikipedia_unread = "Keeping the erection, which moves no listed joint."
+
+[puboprostaticus_muscle]
+action_Loyola_unread = "Support of the front pelvic organs, which moves no joint."
+
+[notes]
+puboperinealis_muscle = "No saved source gives its attachments or action, only that it is a part of pubococcygeus. Origin and insertion are empty; actions and nerve are those of levator ani."
+compressor_urethrae = "No saved source gives this muscle its own attachments or nerve. Wikipedia only names it on the page about the female external urethral sphincter. The only action is OpenStax's, that it closes the vagina."
+sphincter_urethrovaginalis = "No saved source gives this muscle its own attachments or nerve. Wikipedia only names it on the page about the female external urethral sphincter. The only action is OpenStax's, that it closes the vagina."
+ischiocavernosus_muscle = "Keeping the erection is not a movement in the vocabulary, so no action is recorded."
+superficial_transverse_perineal_muscle = "It fixes the central point of the perineum, which moves no joint, so no action is recorded."
+deep_transverse_perineal_muscle = "Fixing the perineal body moves no joint, so no action is recorded."
+pubovaginalis_muscle = "Its movements are those Gray's gives levator ani as a whole."

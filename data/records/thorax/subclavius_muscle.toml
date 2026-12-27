@@ -1,0 +1,59 @@
+refs = ["loyola:subc"]
+training_areas = []
+
+[nerve]
+text = "Nerve to subclavius (C5, C6)"
+src = "loyola:subc#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "first rib"
+text = "First rib at its junction with its cartilage, in front of the costoclavicular ligament."
+src = "gray:438:33023"
+
+[[origin]]
+bone = "costal_cartilage"
+landmark = "first rib"
+text = "The cartilage of the first rib, at the same junction."
+src = "gray:438:33023"
+bone_src = "loyola:subc#origin"
+
+[[insertion]]
+bone = "clavicle"
+landmark = "groove on the under surface"
+text = "Underside of the clavicle, in a groove that runs from the costoclavicular ligament to the conoid ligament."
+src = "gray:438:33023"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "depression"
+src = "gray:439:33067"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "protraction"
+src = "gray:439:33067"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "stabilization"
+role = "stabiliser"
+src = "loyola:subc#action"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:439:33067"
+text = "Arms fixed."
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_08"
+origin = ["ribs"]
+insertion = ["clavicle"]
+action = ["depression", "stabilization"]
+
+[[second]]
+src = "openstax:m46495:fs-id2129930"
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"

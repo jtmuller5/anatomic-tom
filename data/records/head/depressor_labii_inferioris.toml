@@ -1,0 +1,30 @@
+search = ["Quadratus labii inferioris"]
+refs = ["loyola:dli"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), mandibular branch"
+src = "loyola:dli#nerve"
+
+[[origin]]
+bone = "mandible"
+landmark = "oblique line"
+text = "On the oblique ridge, in the stretch from the chin midline out to the mental foramen."
+src = "gray:383:29789"
+
+[[insertion]]
+bone = "skin"
+landmark = "skin of the lower lip"
+text = "Skin of the lower lip, mixing with the ring muscle of the mouth."
+src = "gray:383:29789"
+landmark_note = "Gray writes integument for skin."
+
+[[action]]
+joint = "mouth"
+movement = "depression"
+src = "gray:383:29807"
+
+[[action]]
+joint = "mouth"
+movement = "retraction"
+src = "gray:383:29807"

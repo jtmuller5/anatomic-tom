@@ -1,0 +1,61 @@
+{
+ "id": "helicis_major_muscle",
+ "name": {
+  "value": "Helicis major muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus major helicis",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "gray1918_p1035_l72775"
+   },
+   "landmark": {
+    "value": "spina helicis",
+    "source": "gray1918_p1035_l72775"
+   },
+   "text": {
+    "value": "The spine at the start of the ear rim, below.",
+    "source": "gray1918_p1035_l72775"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "gray1918_p1035_l72775"
+   },
+   "landmark": {
+    "value": "anterior border of the helix",
+    "source": "gray1918_p1035_l72775"
+   },
+   "text": {
+    "value": "Front edge of the rim, where it starts to turn back.",
+    "source": "gray1918_p1035_l72775"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Facial nerve (VII)",
+  "source": "gray1918_p1035_l72794"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

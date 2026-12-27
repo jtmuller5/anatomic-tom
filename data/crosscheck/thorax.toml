@@ -1,0 +1,111 @@
+# Reasons for the disagreements.
+
+[pectoralis_major_muscle]
+origin_OpenStax = "The figure text writes the rib cartilages in a way that reads as ribs, and the sternocostal list includes the clavicle of the other head."
+action_Wikipedia = "Wikipedia's abduction is of the shoulder blade, not the arm, and no other source gives it."
+action_Loyola_unread = "Helping breathing in is an effect that depends on fixed arms, so no rib movement is recorded."
+action = "The clavicular and sternocostal fibres split flexion and extension. Each source lists only some of the whole muscle's movements, and we keep the union: horizontal adduction is Gray's and OpenStax's, the shoulder blade movements Washington's."
+action_UW_unread = "Drawing the shoulder blade forward and down is recorded as protraction and depression."
+
+[clavicular_head_of_pectoralis_major_muscle]
+action = "The clavicular and sternocostal fibres split flexion and extension. Each source lists only some of the whole muscle's movements, and we keep the union: horizontal adduction is Gray's and OpenStax's, the shoulder blade movements Washington's."
+action_UW_unread = "Drawing the shoulder blade forward and down is recorded as protraction and depression."
+
+[sternocostal_head_of_pectoralis_major_muscle]
+action_OpenStax = "The figure text speaks of the whole muscle. Raising the elbows is flexion, which belongs to the clavicular head."
+action_Wikipedia = "Wikipedia's abduction is of the shoulder blade, and no other source gives it."
+action = "The clavicular and sternocostal fibres split flexion and extension. Each source lists only some of the whole muscle's movements, and we keep the union: horizontal adduction is Gray's and OpenStax's, the shoulder blade movements Washington's."
+action_UW_unread = "Drawing the shoulder blade forward and down is recorded as protraction and depression."
+
+[diaphragm]
+origin_Loyola = "The cartilage and sternum are Gray's and OpenStax's."
+origin = "Each source lists a different selection of the three parts. The record holds all of them from Gray's."
+action_OpenStax = "OpenStax's steadying is of the abdominal cavity during straining, not of a joint, so it is not recorded."
+action = "Raising the lower ribs is Gray's. Wikipedia words it as pulling the cartilages down, which is not used."
+origin_Loyola_unread = "Means two slips off the rear of the xiphoid process, the sternal part, as recorded."
+action_Loyola_unread = "Breathing in is the diaphragm's lowering, which is recorded. Raising abdominal pressure moves no joint."
+
+[costal_part_of_diaphragm]
+origin_OpenStax = "OpenStax describes the whole diaphragm, so its sternum and vertebrae belong to other parts."
+origin_Loyola = "The page describes the whole diaphragm, so its vertebral origins belong to the lumbar part."
+action_OpenStax = "OpenStax's steadying is of the abdominal cavity during straining, not of a joint, so it is not recorded."
+action = "Raising the lower ribs is Gray's. Wikipedia words it as pulling the cartilages down, which is not used."
+origin_Loyola_unread = "Means two slips off the rear of the xiphoid process, the sternal part, as recorded."
+action_Loyola_unread = "Breathing in is the diaphragm's lowering, which is recorded. Raising abdominal pressure moves no joint."
+
+[crus_of_diaphragm]
+origin_Loyola = "The page covers the whole diaphragm, so ribs and breastbone belong to other parts. The discs are Gray's."
+origin_OpenStax = "The page covers the whole diaphragm, so ribs and breastbone belong to other parts. The discs are Gray's."
+action_OpenStax = "OpenStax's steadying is of the abdominal cavity during straining, not of a joint, so it is not recorded."
+origin_Loyola_unread = "Means two slips off the rear of the xiphoid process, the sternal part, as recorded."
+action_Loyola_unread = "Breathing in is the diaphragm's lowering, which is recorded. Raising abdominal pressure moves no joint."
+
+[lumbar_part_of_diaphragm]
+origin_Loyola = "The page covers the whole diaphragm, so ribs and breastbone belong to other parts. The discs are Gray's."
+origin_OpenStax = "The page covers the whole diaphragm, so ribs and breastbone belong to other parts. The discs are Gray's."
+origin_Wikipedia = "The infobox covers the whole diaphragm, so its ribs belong to the costal part."
+action_OpenStax = "OpenStax's steadying is of the abdominal cavity during straining, not of a joint, so it is not recorded."
+origin_Loyola_unread = "Means two slips off the rear of the xiphoid process, the sternal part, as recorded."
+action_Loyola_unread = "Breathing in is the diaphragm's lowering, which is recorded. Raising abdominal pressure moves no joint."
+
+[sternal_part_of_diaphragm]
+origin_Wikipedia = "The infobox covers the whole diaphragm, so its ribs and cartilages belong to the costal part."
+origin_Loyola = "The page's ribs and vertebrae belong to other parts."
+action_OpenStax = "OpenStax's steadying is of the abdominal cavity during straining, not of a joint, so it is not recorded."
+origin_Loyola_unread = "Means two slips off the rear of the xiphoid process, the sternal part, as recorded."
+action_Loyola_unread = "Breathing in is the diaphragm's lowering, which is recorded. Raising abdominal pressure moves no joint."
+
+[external_intercostal_muscles]
+action_Wikipedia_unread = "Breathing in is the rib raising already recorded."
+action_Loyola_unread = "Holding the rib spaces rigid moves no joint."
+
+[innermost_intercostal_muscles]
+action_Wikipedia = "Wikipedia calls it drawing the upper ribs to the lower, the same movement as the depression recorded."
+action_Loyola_unread = "Holding the rib spaces rigid moves no joint."
+
+[internal_intercostal_muscles]
+action_Loyola = "Loyola raises the ribs, against OpenStax. Wikipedia sides with OpenStax, so lowering is kept."
+origin = "The rib cartilage is Gray's. Sources that leave it out add nothing."
+action_Wikipedia_unread = "Holding the ribs steady moves no joint."
+action_Loyola_unread = "Holding the rib spaces rigid moves no joint."
+
+[levatores_breves_costarum]
+action = "Side bending of the spine is Gray's. Loyola speaks only of the ribs."
+
+[levatores_longi_costarum]
+action = "Side bending of the spine is Gray's. Loyola speaks only of the ribs."
+
+[pectoralis_minor_muscle]
+origin_Wikipedia = "Cartilage marks where on the ribs it starts; the origin itself is rib bone."
+action = "Each source lists only some of these. Depression is Gray's and OpenStax's, protraction Washington's and Loyola's, rib raising OpenStax's."
+origin_UW = "Washington says the rib origins are near the cartilages, which is a place and not a second bone."
+
+[serratus_anterior_muscle]
+action = "Upward rotation is Gray's, elevation and fixing the blade Washington's, rib raising OpenStax's. Each source lists only some."
+action_Loyola = "Its lateral rotation of the shoulder blade is upward rotation, which we record under that name."
+action_UW = "Washington's abduction of the scapula is its word for protraction, and its rotation is upward rotation by Gray's."
+action_UW_unread = "Drawing the shoulder blade forward and upward is protraction and elevation, as recorded."
+insertion_Loyola_unread = "Gives which slips reach which part of the inner border, all on the scapula."
+insertion_UW = "The vertebral border named is that of the scapula, not a vertebra."
+origin_Loyola_unread = "The lower four slips meshing with the external oblique are among the rib slips recorded."
+
+[subclavius_muscle]
+origin = "Gray's and Loyola add the cartilage of the first rib; these sources name the rib alone."
+action_Wikipedia = "Raising the first rib is Wikipedia's alone, and Gray's has it only with the arm fixed, so it is not recorded."
+action = "Drawing the shoulder forward is Gray's. Sources that leave it out add nothing."
+
+[transversus_thoracis_muscle]
+insertion_Wikipedia = "Ribs or cartilages: Gray's and Loyola give the cartilages."
+origin_Wikipedia = "Wikipedia writes the rib cartilages in a way that reads as ribs."
+origin_Loyola = "The cartilage ends are Gray's. Loyola speaks of the joints at the sternum."
+
+[notes]
+"innermost_intercostal_muscles action" = "OpenStax lowers the ribs and Loyola raises them, one each. Wikipedia breaks the tie, so lowering is recorded. Gray's doubts that the muscle moves the ribs at all."
+"internal_intercostal_muscles action" = "OpenStax lowers the ribs and Loyola raises them, one each. Wikipedia breaks the tie, so lowering is recorded. Gray's doubts that the muscle moves the ribs at all."
+"pectoralis_major_muscle insertion" = "Loyola adds the front lip of the deltoid tuberosity. Gray's says only that the tendon joins the deltoid's, so it is not listed as a separate insertion."
+"pectoralis_major_muscle positions" = "Gray's has it help pull the raised arm down, which is the adduction recorded. Rib raising with fixed arms is recorded with that in the text."
+"external_intercostal_muscles action" = "Gray's says the intercostals probably move no ribs. OpenStax and Loyola give a movement, and the modern sources are followed."
+"levatores_breves_costarum action" = "Gray's says they can have little effect on the ribs and turn the spine without naming a side. Rib raising is Loyola's, and no rotation is recorded."
+"levatores_longi_costarum nerve" = "Loyola gives the posterior rami, Gray's the intercostal nerves for the whole chest group. Both are kept."
+"pectoralis_minor_muscle positions" = "Loyola has it raise the ribs when the scapula is fixed. Rib raising is recorded from OpenStax, which gives no condition."
+"serratus_anterior_muscle positions" = "Gray's doubts that it raises the ribs, and Wikipedia has it do so with the shoulder girdle fixed. OpenStax states it plainly, so it is recorded."

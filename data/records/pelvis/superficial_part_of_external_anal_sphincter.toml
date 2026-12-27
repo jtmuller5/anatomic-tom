@@ -1,0 +1,20 @@
+search = ["Sphincter ani externus"]
+refs = ["loyola:spha"]
+training_areas = []
+
+[[origin]]
+bone = "raphe"
+landmark = "anococcygeal raphe"
+text = "Anococcygeal raphe, from the coccyx tip."
+src = "gray:425:32347"
+
+[[insertion]]
+bone = "tendon"
+landmark = "central tendinous point of the perineum"
+text = "Two flat bands go round the anus and end at the middle of the perineum."
+src = "gray:425:32347"
+
+[[action]]
+joint = "sphincter"
+movement = "constriction"
+src = "gray:426:32373"

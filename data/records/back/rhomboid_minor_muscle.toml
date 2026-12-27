@@ -1,0 +1,60 @@
+refs = ["uw:rhomboid-major-and-minor", "loyola:rhmn"]
+training_areas = ["rhomboids"]
+
+[nerve]
+text = "Dorsal scapular nerve (C4, C5)"
+src = "uw:rhomboid-major-and-minor#nerve"
+
+[[origin]]
+bone = "ligament"
+landmark = "nuchal ligament"
+text = "Lower part of the nuchal ligament."
+src = "gray:434:32827"
+landmark_src = "uw:rhomboid-major-and-minor#origin"
+
+[[origin]]
+bone = "cervical_vertebra_7"
+landmark = "spinous process"
+text = "Spinous process of C7."
+src = "gray:434:32827"
+
+[[origin]]
+bone = "thoracic_vertebra_1"
+landmark = "spinous process"
+text = "Spinous process of T1."
+src = "gray:434:32827"
+
+[[insertion]]
+bone = "scapula"
+landmark = "root of the spine"
+text = "Base of the smooth triangle at the root of the spine."
+src = "gray:434:32827"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "retraction"
+src = "uw:rhomboid-major-and-minor#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "downward_rotation"
+src = "uw:rhomboid-major-and-minor#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "stabilization"
+role = "stabiliser"
+src = "uw:rhomboid-major-and-minor#action"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_08"
+origin = ["vertebrae"]
+insertion = ["scapula"]
+action = ["scapulothoracic stabilization", "scapulothoracic retraction", "scapulothoracic downward_rotation"]
+
+[[second]]
+src = "openstax:m46495:fs-id2129930"
+action = ["scapulothoracic retraction"]
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"

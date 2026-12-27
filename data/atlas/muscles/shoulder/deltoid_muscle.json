@@ -1,0 +1,164 @@
+{
+ "id": "deltoid_muscle",
+ "name": {
+  "value": "Deltoid muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus deltoideus",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "clavicle",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "lateral third",
+    "source": "gray1918_p439_l33104"
+   },
+   "text": {
+    "value": "Outer third of the clavicle: its front edge and top.",
+    "source": "gray1918_p439_l33104"
+   }
+  },
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "acromion",
+    "source": "gray1918_p439_l33104"
+   },
+   "text": {
+    "value": "Outer edge and upper surface of the acromion.",
+    "source": "gray1918_p439_l33104"
+   }
+  },
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "spine of the scapula",
+    "source": "gray1918_p439_l33104"
+   },
+   "text": {
+    "value": "Spine of the scapula, lower edge of its crest, reaching inwards to the small smooth triangle.",
+    "source": "gray1918_p439_l33104"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p439_l33104"
+   },
+   "landmark": {
+    "value": "deltoid tuberosity",
+    "source": "openstax_m46487_fs_id2434368"
+   },
+   "text": {
+    "value": "Deltoid tuberosity, halfway down the outer side of the shaft of the humerus.",
+    "source": "gray1918_p439_l33104"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p440_l33137"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "gray1918_p440_l33137"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46495_fs_id2501482"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p440_l33137"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p440_l33137"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p440_l33137"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p440_l33137"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p440_l33137"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p440_l33137"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46495_fs_id2501482"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "openstax_m46495_fs_id2501482"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46495_fs_id2501482"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Axillary nerve (C5, C6)",
+  "source": "uw_deltoid_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "delts_front",
+   "delts_side",
+   "delts_rear"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

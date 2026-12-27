@@ -1,0 +1,61 @@
+refs = ["uw:teres-major", "loyola:tmj"]
+training_areas = ["lats"]
+training_areas_why = "Teres major adducts, extends and medially rotates the arm as latissimus dorsi does, so rows and pull-downs train it."
+
+[nerve]
+text = "Lower subscapular nerve (C6, C7)"
+src = "uw:teres-major#nerve"
+
+[[origin]]
+bone = "scapula"
+landmark = "inferior angle"
+text = "Oval area on the back of the lower angle of the scapula."
+src = "gray:442:33221"
+
+[[origin]]
+bone = "fascia"
+landmark = "fibrous septa"
+text = "Fibrous partitions shared with teres minor and infraspinatus."
+src = "gray:442:33221"
+
+[[insertion]]
+bone = "humerus"
+landmark = "crest of the lesser tubercle"
+text = "Crest running down from the lesser tubercle of the humerus."
+src = "gray:442:33221"
+
+[[action]]
+joint = "glenohumeral"
+movement = "extension"
+src = "openstax:m46495:fs-id2501482"
+
+[[action]]
+joint = "glenohumeral"
+movement = "adduction"
+role = "synergist"
+src = "openstax:m46495:fs-id2501482"
+
+[[action]]
+joint = "glenohumeral"
+movement = "medial_rotation"
+role = "synergist"
+src = "openstax:m46495:fs-id2501482"
+
+[[action]]
+joint = "glenohumeral"
+movement = "stabilization"
+role = "stabiliser"
+src = "loyola:tmj#action"
+
+[[second]]
+src = "openstax:m46495:fs-id2501482"
+action = ["glenohumeral extension", "glenohumeral adduction", "glenohumeral medial_rotation"]
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+origin = ["scapula"]
+action = ["glenohumeral medial_rotation"]
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"
+origin = ["scapula"]

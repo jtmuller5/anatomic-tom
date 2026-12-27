@@ -1,0 +1,7 @@
+{
+ "joints": {
+  "glenohumeral": ["stabilization"],
+  "elbow": ["stabilization"],
+  "elbow_capsule": ["retraction"]
+ }
+}

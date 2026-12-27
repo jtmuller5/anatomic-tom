@@ -1,0 +1,46 @@
+search = ["Coccygei", "Ischiococcygeus", "ischiococcygeus"]
+refs = ["loyola:coc"]
+training_areas = []
+
+[nerve]
+text = "Anterior rami of S4 and S5 (perineal branches)"
+src = "loyola:coc#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "spine of the ischium"
+text = "Ischial spine, at the narrow end."
+src = "gray:424:32269"
+
+[[origin]]
+bone = "ligament"
+landmark = "sacrospinous ligament"
+text = "Sacrospinous ligament."
+src = "gray:424:32269"
+
+[[insertion]]
+bone = "coccyx"
+landmark = "margin of the coccyx"
+text = "Edge of the coccyx."
+src = "gray:424:32269"
+
+[[insertion]]
+bone = "sacrum"
+landmark = "side of the lowest piece"
+text = "Side of the lowest sacral segment."
+src = "gray:424:32269"
+
+[[action]]
+joint = "coccyx"
+movement = "protraction"
+src = "gray:424:32277"
+
+[[second]]
+src = "openstax:m46485:fs-id2240978"
+
+[[second]]
+src = "openstax:m46485:fs-id1916039"
+action = ["protraction"]
+
+[[second]]
+src = "openstax:m46485:fs-id2336693"

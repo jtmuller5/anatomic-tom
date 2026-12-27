@@ -1,0 +1,40 @@
+{
+  "name": "anatomic-tom",
+  "version": "0.2.0",
+  "private": true,
+  "author": "Joe Muller",
+  "license": "MIT AND CC-BY-4.0",
+  "description": "An open body model: muscles, attachments, skeleton and movements.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "data": "npm run data:fixtures && npm run data:atlas",
+    "data:fixtures": "uv run python -m atlas build data/fixtures data/fixtures/canonical.csv --fixtures --out web/public/data/fixtures",
+    "data:atlas": "uv run python -m atlas build data/atlas data/canonical/muscles.csv --partial --out web/public/data/atlas",
+    "dev": "npm run data && vite --config web/vite.config.ts",
+    "site": "npm run data && npm run build",
+    "serve": "vite preview --config web/vite.config.ts",
+    "typecheck": "tsc --noEmit",
+    "import": "uv run --group mesh python tools/import_bp3d.py --fetch",
+    "build": "npm run typecheck && vite build --config web/vite.config.ts",
+    "check:browser": "npm run data && npm run build && playwright test",
+    "test": "uv run --group mesh pytest -q && npm run check:browser"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "@playwright/test": "1.63.0",
+    "@types/node": "22.19.1",
+    "@types/three": "0.188.0",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "meshoptimizer": "1.3.0",
+    "typescript": "7.1.2",
+    "vite": "8.4.6"
+  }
+}

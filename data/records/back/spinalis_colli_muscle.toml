@@ -1,0 +1,64 @@
+search = ["erector spinae", "Sacrospinalis", "Spinalis cervicis", "Spinales"]
+refs = ["loyola:spin"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:spin#nerve"
+
+[[origin]]
+bone = "ligament"
+landmark = "nuchal ligament"
+text = "Lower part of the nuchal ligament."
+src = "gray:400:30803"
+landmark_note = "Gray calls it the ligamentum nuchae."
+
+[[origin]]
+bone = "cervical_vertebra_7"
+landmark = "spinous process"
+text = "Spine of C7."
+src = "gray:400:30803"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Sometimes also the spines of T1 and T2."
+src = "gray:400:30803"
+
+[[insertion]]
+bone = "cervical_vertebra_2"
+landmark = "spinous process"
+text = "Spine of the axis."
+src = "gray:400:30803"
+
+[[insertion]]
+bone = "cervical_vertebra_3"
+landmark = "spinous process"
+text = "Variant: now and then also the spine of C3."
+src = "gray:400:30803"
+
+[[insertion]]
+bone = "cervical_vertebra_4"
+landmark = "spinous process"
+text = "Variant: now and then also the spine of C4."
+src = "gray:400:30803"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+src = "gray:402:30950"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "loyola:spin#action"
+
+[[second]]
+src = "openstax:m46484:fs-id2586421"
+action = ["flexion", "extension", "lateral_flexion", "ipsilateral_rotation"]
+
+[[second]]
+src = "openstax:m46484:fs-id2419122"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

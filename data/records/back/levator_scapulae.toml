@@ -1,0 +1,63 @@
+refs = ["uw:levator-scapulae", "loyola:ls"]
+training_areas = ["traps_upper"]
+training_areas_why = "It lifts the shoulder blade, so shrugging exercises load it along with the upper trapezius."
+
+[nerve]
+text = "Dorsal scapular nerve (C5) and cervical nerves C3 and C4"
+src = "uw:levator-scapulae#nerve"
+
+[[origin]]
+bone = "cervical_vertebra_1"
+landmark = "transverse process"
+text = "Transverse process of the atlas."
+src = "gray:435:32843"
+
+[[origin]]
+bone = "cervical_vertebra_2"
+landmark = "transverse process"
+text = "Transverse process of the axis."
+src = "gray:435:32843"
+
+[[origin]]
+bone = "cervical_vertebra_3"
+landmark = "posterior tubercle of the transverse process"
+text = "Back tubercle of the C3 transverse process."
+src = "gray:435:32843"
+
+[[origin]]
+bone = "cervical_vertebra_4"
+landmark = "posterior tubercle of the transverse process"
+text = "Back tubercle of the C4 transverse process."
+src = "gray:435:32843"
+
+[[insertion]]
+bone = "scapula"
+landmark = "medial border"
+text = "Inner border, from the upper inner angle down to the smooth triangle at the root of the spine."
+src = "gray:435:32843"
+landmark_src = "uw:levator-scapulae#insertion"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "elevation"
+src = "uw:levator-scapulae#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "downward_rotation"
+src = "uw:levator-scapulae#action"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "gray:435:32860"
+text = "Shoulder fixed."
+
+[[action]]
+joint = "cervical_spine"
+movement = "ipsilateral_rotation"
+src = "gray:435:32860"
+text = "Shoulder fixed."
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"

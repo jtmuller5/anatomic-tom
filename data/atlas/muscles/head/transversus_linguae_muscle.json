@@ -1,0 +1,76 @@
+{
+ "id": "transversus_linguae_muscle",
+ "name": {
+  "value": "Transversus linguae muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus transversus linguae",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p1130_l79583"
+   },
+   "landmark": {
+    "value": "median fibrous septum",
+    "source": "gray1918_p1130_l79583"
+   },
+   "text": {
+    "value": "The midline partition.",
+    "source": "gray1918_p1130_l79583"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "mucosa",
+    "source": "gray1918_p1130_l79583"
+   },
+   "landmark": {
+    "value": "submucous fibrous tissue at the sides",
+    "source": "gray1918_p1130_l79583"
+   },
+   "text": {
+    "value": "Fibrous tissue under the lining on each side.",
+    "source": "gray1918_p1130_l79583"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "shape_change",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Hypoglossal nerve (XII)",
+  "source": "gray1918_p1131_l79601"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

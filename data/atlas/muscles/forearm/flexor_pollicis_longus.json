@@ -1,0 +1,138 @@
+{
+ "id": "flexor_pollicis_longus",
+ "name": {
+  "value": "Flexor pollicis longus",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Flexor longus pollicis",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p449_l33708"
+   },
+   "landmark": {
+    "value": "volar surface",
+    "source": "gray1918_p449_l33708"
+   },
+   "text": {
+    "value": "Front of the radius from below its knob to near pronator quadratus.",
+    "source": "gray1918_p449_l33708"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p449_l33708"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p449_l33708"
+   },
+   "text": {
+    "value": "The neighbouring part of the forearm sheet.",
+    "source": "gray1918_p449_l33708"
+   }
+  },
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p449_l33708"
+   },
+   "landmark": {
+    "value": "coronoid process",
+    "source": "gray1918_p449_l33708"
+   },
+   "text": {
+    "value": "Variant, often present: a fleshy slip from the inner edge of the beak of the ulna. Variant: the slip starts at the inner elbow knob instead.",
+    "source": "gray1918_p449_l33708"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_1",
+    "source": "gray1918_p449_l33708"
+   },
+   "landmark": {
+    "value": "base of the distal phalanx",
+    "source": "gray1918_p449_l33708"
+   },
+   "text": {
+    "value": "Base of the end bone of the thumb.",
+    "source": "gray1918_p449_l33708"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "gray1918_p450_l33803"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p450_l33803"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p450_l33803"
+   },
+   "text": {
+    "value": "Thumb held still.",
+    "source": "gray1918_p450_l33803"
+   }
+  },
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "uw_flexor_pollicis_longus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_pollicis_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_pollicis_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "gray1918_p450_l33803"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p450_l33803"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p450_l33803"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior interosseous nerve, from the median nerve (C8, T1)",
+  "source": "uw_flexor_pollicis_longus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

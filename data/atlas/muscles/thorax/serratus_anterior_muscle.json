@@ -1,0 +1,146 @@
+{
+ "id": "serratus_anterior_muscle",
+ "name": {
+  "value": "Serratus anterior muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculus serratus anterior",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p438_l33034"
+   },
+   "landmark": {
+    "value": "outer surfaces and superior borders",
+    "source": "gray1918_p438_l33034"
+   },
+   "text": {
+    "value": "Fleshy slips from the outer faces and top edges of the first eight or nine ribs.",
+    "source": "gray1918_p438_l33034"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p438_l33034"
+   },
+   "landmark": {
+    "value": "Intercostales",
+    "source": "gray1918_p438_l33034"
+   },
+   "text": {
+    "value": "Sheets covering the intercostal muscles between those ribs.",
+    "source": "gray1918_p438_l33034"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p438_l33034"
+   },
+   "landmark": {
+    "value": "medial border",
+    "source": "uw_serratus_anterior_insertion"
+   },
+   "text": {
+    "value": "Rib-facing side of the inner border, from the upper angle to the lower angle, where most slips gather.",
+    "source": "gray1918_p438_l33034"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "upward_rotation",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_serratus_anterior_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "uw_serratus_anterior_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_serratus_anterior_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_serratus_anterior_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "uw_serratus_anterior_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "uw_serratus_anterior_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "openstax_m46495_tbl_ch11_08"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "openstax_m46495_tbl_ch11_08"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46495_tbl_ch11_08"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Long thoracic nerve (C5, C6, C7)",
+  "source": "uw_serratus_anterior_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

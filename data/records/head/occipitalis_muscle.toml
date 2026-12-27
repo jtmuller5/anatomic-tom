@@ -1,0 +1,39 @@
+search = ["Occipitalis", "Orbicularis oris"]
+also_called = ["occipitofrontalis occipital belly"]
+refs = ["loyola:fron"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), posterior auricular branch"
+src = "loyola:fron#nerve"
+
+[[origin]]
+bone = "occipital"
+landmark = "highest nuchal line"
+text = "Tendon fibres from the highest of the neck lines on the back of the skull."
+src = "loyola:fron#origin"
+
+[[origin]]
+bone = "temporal"
+landmark = "mastoid"
+text = "A second hold on the temporal bone, at its mastoid part."
+src = "gray:379:29503"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "galea aponeurotica"
+text = "Ends in the sheet of tendon over the skull."
+src = "gray:379:29503"
+
+[[action]]
+joint = "scalp"
+movement = "retraction"
+role = "prime_mover"
+src = "gray:380:29553"
+role_src = "openstax:m46484:fs-id2319967"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["scalp retraction", "retraction", "tension"]
+origin = ["occipital", "temporal"]
+insertion = ["aponeurosis"]

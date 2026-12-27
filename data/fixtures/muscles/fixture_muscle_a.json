@@ -1,0 +1,129 @@
+{
+ "id": "fixture_muscle_a",
+ "fixture": true,
+ "name": {
+  "value": "Fixture muscle A",
+  "source": "fixture_source"
+ },
+ "latin_name": {
+  "value": "Musculus fixturae A",
+  "source": "fixture_source"
+ },
+ "region": {
+  "value": "arm",
+  "source": "fixture_source"
+ },
+ "paired": {
+  "value": true,
+  "source": "fixture_source"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "fixture_source"
+   },
+   "landmark": {
+    "value": "Fixture landmark A1",
+    "source": "fixture_source"
+   },
+   "text": {
+    "value": "Made-up attachment A1, here to test the viewer.",
+    "source": "fixture_source"
+   },
+   "coordinates": {
+    "value": {
+     "left": [
+      0.19,
+      1.39,
+      0.03
+     ],
+     "right": [
+      -0.19,
+      1.39,
+      0.03
+     ]
+    },
+    "source": "fixture_source"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "fixture_source"
+   },
+   "landmark": {
+    "value": "Fixture landmark A2",
+    "source": "fixture_source"
+   },
+   "text": {
+    "value": "Made-up attachment A2, here to test the viewer.",
+    "source": "fixture_source"
+   },
+   "coordinates": {
+    "value": {
+     "left": [
+      0.245,
+      1.06,
+      0.025
+     ],
+     "right": [
+      -0.245,
+      1.06,
+      0.025
+     ]
+    },
+    "source": "fixture_source"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "fixture_source"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "fixture_source"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "fixture_source"
+   }
+  },
+  {
+   "joint": {
+    "value": "radioulnar",
+    "source": "fixture_source"
+   },
+   "movement": {
+    "value": "supination",
+    "source": "fixture_source"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "fixture_source"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "biceps"
+  ],
+  "source": "fixture_source"
+ },
+ "nerve": {
+  "value": "Fixture nerve",
+  "source": "fixture_source"
+ },
+ "mesh": {
+  "value": {
+   "left": "meshes/muscle_a_left.glb",
+   "right": "meshes/muscle_a_right.glb"
+  },
+  "source": "fixture_source"
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "abductor_pollicis_brevis",
+ "name": {
+  "value": "Abductor pollicis brevis",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Abductor brevis pollicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p461_l34533"
+   },
+   "landmark": {
+    "value": "transverse carpal ligament",
+    "source": "gray1918_p461_l34533"
+   },
+   "text": {
+    "value": "The band across the front of the wrist.",
+    "source": "gray1918_p461_l34533"
+   }
+  },
+  {
+   "bone": {
+    "value": "scaphoid",
+    "source": "uw_abductor_pollicis_brevis_origin"
+   },
+   "landmark": {
+    "value": "tuberosity",
+    "source": "gray1918_p461_l34533"
+   },
+   "text": {
+    "value": "The bump on the scaphoid, which Gray calls the navicular.",
+    "source": "gray1918_p461_l34533"
+   }
+  },
+  {
+   "bone": {
+    "value": "trapezium",
+    "source": "uw_abductor_pollicis_brevis_origin"
+   },
+   "landmark": {
+    "value": "ridge",
+    "source": "gray1918_p461_l34533"
+   },
+   "text": {
+    "value": "The ridge of the trapezium, the old greater multangular bone.",
+    "source": "gray1918_p461_l34533"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_1",
+    "source": "gray1918_p461_l34533"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p461_l34533"
+   },
+   "text": {
+    "value": "Thumb-side edge of the base of the first thumb bone.",
+    "source": "gray1918_p461_l34533"
+   }
+  },
+  {
+   "bone": {
+    "value": "joint_capsule",
+    "source": "gray1918_p461_l34533"
+   },
+   "landmark": {
+    "value": "capsule",
+    "source": "gray1918_p461_l34533"
+   },
+   "text": {
+    "value": "The capsule of the joint.",
+    "source": "gray1918_p461_l34533"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "uw_abductor_pollicis_brevis_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "uw_abductor_pollicis_brevis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_abductor_pollicis_brevis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "loyola_abpb_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "loyola_abpb_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_abpb_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "uw_abductor_pollicis_brevis_action"
+   },
+   "movement": {
+    "value": "opposition",
+    "source": "uw_abductor_pollicis_brevis_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_abductor_pollicis_brevis_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Recurrent branch of the median nerve (C8, T1), now and then the ulnar nerve",
+  "source": "loyola_abpb_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

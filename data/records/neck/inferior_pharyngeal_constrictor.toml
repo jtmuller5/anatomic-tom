@@ -1,0 +1,43 @@
+search = ["Constrictor"]
+refs = ["loyola:icon"]
+training_areas = []
+
+[nerve]
+text = "Pharyngeal plexus (vagus, carrying cranial accessory fibres), with branches of the external and recurrent laryngeal nerves."
+src = "loyola:icon#nerve"
+also_src = "gray:1143:80436"
+
+[[origin]]
+bone = "cricoid_cartilage"
+landmark = "side of the cricoid"
+text = "Side of the cricoid, behind cricothyroid."
+src = "gray:1142:80369"
+
+[[origin]]
+bone = "thyroid_cartilage"
+landmark = "oblique line of the lamina"
+text = "Oblique line of the thyroid lamina and the surface behind it."
+src = "gray:1142:80369"
+
+[[origin]]
+bone = "thyroid_cartilage"
+landmark = "inferior cornu"
+text = "Lower horn of the thyroid cartilage."
+src = "gray:1142:80369"
+
+[[origin]]
+bone = "ligament"
+landmark = "fibrous cricothyroid arch"
+text = "Also from the fibrous arch between the cricoid and the thyroid cartilage."
+src = "loyola:icon#origin"
+
+[[insertion]]
+bone = "raphe"
+landmark = "posterior median raphe"
+text = "Posterior median raphe of the pharynx."
+src = "gray:1142:80369"
+
+[[action]]
+joint = "pharynx"
+movement = "constriction"
+src = "gray:1143:80440"

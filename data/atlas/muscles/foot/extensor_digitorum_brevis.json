@@ -1,0 +1,146 @@
+{
+ "id": "extensor_digitorum_brevis",
+ "name": {
+  "value": "Extensor digitorum brevis",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Extensor brevis digitorum",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p490_l36499"
+   },
+   "landmark": {
+    "value": "surfaces of the calcaneus",
+    "source": "gray1918_p490_l36499"
+   },
+   "text": {
+    "value": "The front part of the top and outer faces of the heel bone, shared with the other toe extensor on the top of the foot.",
+    "source": "gray1918_p490_l36499"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p490_l36499"
+   },
+   "landmark": {
+    "value": "talocalcanean ligament",
+    "source": "gray1918_p490_l36499"
+   },
+   "text": {
+    "value": "The outer ligament between the ankle bone and heel bone.",
+    "source": "gray1918_p490_l36499"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p490_l36499"
+   },
+   "landmark": {
+    "value": "cruciate crural ligament",
+    "source": "gray1918_p490_l36499"
+   },
+   "text": {
+    "value": "The crossed band in front of the ankle.",
+    "source": "gray1918_p490_l36499"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p490_l36499"
+   },
+   "landmark": {
+    "value": "Extensor digitorum longus",
+    "source": "gray1918_p490_l36499"
+   },
+   "text": {
+    "value": "Toe 2: the outer side of the long extensor tendon.",
+    "source": "gray1918_p490_l36499"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p490_l36499"
+   },
+   "landmark": {
+    "value": "Extensor digitorum longus",
+    "source": "gray1918_p490_l36499"
+   },
+   "text": {
+    "value": "Toe 3: the outer side of the long extensor tendon.",
+    "source": "gray1918_p490_l36499"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p490_l36499"
+   },
+   "landmark": {
+    "value": "Extensor digitorum longus",
+    "source": "gray1918_p490_l36499"
+   },
+   "text": {
+    "value": "Toe 4: the outer side of the long extensor tendon.",
+    "source": "gray1918_p490_l36499"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "gray1918_p490_l36519"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p490_l36519"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p495_l36822"
+   }
+  },
+  {
+   "joint": {
+    "value": "interphalangeal_foot",
+    "source": "gray1918_p490_l36519"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p490_l36519"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p495_l36822"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Deep peroneal nerve (L5, S1)",
+  "source": "loyola_edbf_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

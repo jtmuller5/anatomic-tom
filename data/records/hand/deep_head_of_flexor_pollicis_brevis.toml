@@ -1,0 +1,30 @@
+search = ["Flexor pollicis brevis", "Flexor poUicis brevis", "Flexor brevis pollicis"]
+part_label = "deep"
+training_areas = []
+
+[nerve]
+text = "Ulnar nerve"
+src = "gray:462:34595"
+
+[[origin]]
+bone = "metacarpal_1"
+landmark = "ulnar side of the first metacarpal"
+text = "Deep part: inner side of the thumb's hand bone."
+src = "gray:461:34545"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_1"
+landmark = "ulnar side of the base"
+text = "Deep part: inner edge of the base of the first thumb bone, with adductor pollicis."
+src = "gray:461:34545"
+bone_src = "uw:flexor-pollicis-brevis#insertion"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "loyola:fpb#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "adduction"
+src = "gray:462:34599"

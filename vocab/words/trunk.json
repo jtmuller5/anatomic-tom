@@ -1,0 +1,25 @@
+{
+ "bones": {
+  "sacral": "sacrum",
+  "coccygeal": "coccyx",
+  "spinous process": "vertebrae",
+  "spinous processes": "vertebrae",
+  "spines of t": "vertebrae",
+  "spines of c": "vertebrae",
+  "tibial tract": "fascia",
+  "iliotibial": "fascia",
+  "intervertebral fibrocartilage": "intervertebral_disc",
+  "costochondral": "costal_cartilage",
+  "cartilages of the seventh": "costal_cartilage",
+  "cartilages of the lower": "costal_cartilage",
+  "cartilages of the three lower": "costal_cartilage"
+ },
+ "movements": {
+  "\\bsuperior rotation": "upward_rotation",
+  "depress (?:the )?glenoid|downwardly rotat|to rest position|back to rest": "downward_rotation",
+  "\\bfix(?:es)? (?:the )?scapula": "stabilization",
+  "rotat\\w+ (?:the )?(?:thigh|hip) laterally": "lateral_rotation",
+  "rotat\\w+ (?:the )?(?:thigh|hip) medially": "medial_rotation",
+  "\\bcompresses (?:the )?abdom|^compression$": "compression"
+ }
+}

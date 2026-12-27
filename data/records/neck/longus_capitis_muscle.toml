@@ -1,0 +1,29 @@
+search = ["Longus capitis"]
+refs = ["loyola:lonc"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Front branches of the spinal nerves C1 to C3"
+src = "loyola:lonc#nerve"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "anterior tubercles of the transverse processes"
+text = "Four tendon slips from C3 to C6."
+src = "gray:395:30517"
+
+[[insertion]]
+bone = "occipital"
+landmark = "basilar part of the occipital bone"
+text = "Under side of the base part, in front of the large opening."
+src = "gray:395:30517"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "flexion"
+src = "gray:396:30547"
+
+[[action]]
+joint = "cervical_spine"
+movement = "flexion"
+src = "loyola:lonc#action"

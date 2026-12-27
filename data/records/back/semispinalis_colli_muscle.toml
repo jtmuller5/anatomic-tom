@@ -1,0 +1,41 @@
+search = ["Semispinalis cervicis", "Semispinales"]
+refs = ["loyola:ssps"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:ssps#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "transverse processes"
+text = "Side processes of T1 down to T5 or T6."
+src = "gray:400:30818"
+
+[[insertion]]
+bone = "cervical_vertebrae"
+landmark = "spinous processes"
+text = "Spines of C2 to C5; the slip to the axis is the biggest."
+src = "gray:400:30818"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "loyola:ssps#action"
+
+[[action]]
+joint = "cervical_spine"
+movement = "contralateral_rotation"
+src = "gray:402:30950"
+
+[[second]]
+src = "openstax:m46484:fs-id2808964"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

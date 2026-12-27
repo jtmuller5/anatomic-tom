@@ -1,0 +1,424 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Atlas muscle",
+ "description": "One muscle, or one head or part of a muscle. Every data field is {value, source}; source is an id in sources.json. Coordinates are metres in the reference body: Y up, +Z front, +X the body's left, origin on the floor between the heels. Allowed bones, joints, movements, roles, regions and training area ids are in vocab/.",
+ "type": "object",
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9_]*$"
+  },
+  "fixture": {
+   "type": "boolean"
+  },
+  "name": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": "string",
+     "minLength": 1
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "latin_name": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "minLength": 1
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "region": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": "string",
+     "minLength": 1
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "paired": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": "boolean"
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "parent": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": "string",
+     "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "origins": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/attachment"
+   }
+  },
+  "insertions": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/attachment"
+   }
+  },
+  "actions": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "properties": {
+     "joint": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string",
+        "minLength": 1
+       },
+       "source": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "required": [
+       "value",
+       "source"
+      ],
+      "additionalProperties": false
+     },
+     "movement": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string",
+        "minLength": 1
+       },
+       "source": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "required": [
+       "value",
+       "source"
+      ],
+      "additionalProperties": false
+     },
+     "role": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string",
+        "minLength": 1
+       },
+       "source": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "required": [
+       "value",
+       "source"
+      ],
+      "additionalProperties": false
+     },
+      "text": {
+      "type": "object",
+      "properties": {
+       "value": {
+        "type": "string",
+        "minLength": 1
+       },
+       "source": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "required": [
+       "value",
+       "source"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "required": [
+     "joint",
+     "movement",
+     "role"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "nerve": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": "string",
+     "minLength": 1
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "nerve_of": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": "string",
+     "minLength": 1
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "mesh": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": "object",
+     "properties": {
+      "left": {
+       "type": "string",
+       "pattern": "^[A-Za-z0-9_./-]+\\.glb$"
+      },
+      "right": {
+       "type": "string",
+       "pattern": "^[A-Za-z0-9_./-]+\\.glb$"
+      },
+      "mid": {
+       "type": "string",
+       "pattern": "^[A-Za-z0-9_./-]+\\.glb$"
+      }
+     },
+     "additionalProperties": false,
+     "minProperties": 1
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  },
+  "licence": {"type": "string"},
+  "training_areas": {
+   "type": "object",
+   "properties": {
+    "value": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "uniqueItems": true
+    },
+    "source": {
+     "type": "string",
+     "minLength": 1
+    }
+   },
+   "required": [
+    "value",
+    "source"
+   ],
+   "additionalProperties": false
+  }
+ },
+ "required": [
+  "id",
+  "name",
+  "latin_name",
+  "region",
+  "paired",
+  "origins",
+  "insertions",
+  "actions",
+  "training_areas"
+ ],
+ "additionalProperties": false,
+ "$defs": {
+  "attachment": {
+   "type": "object",
+   "properties": {
+    "bone": {
+     "type": "object",
+     "properties": {
+      "value": {
+       "type": "string",
+       "minLength": 1
+      },
+      "source": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "required": [
+      "value",
+      "source"
+     ],
+     "additionalProperties": false
+    },
+    "landmark": {
+     "type": "object",
+     "properties": {
+      "value": {
+       "type": [
+        "string",
+        "null"
+       ],
+       "minLength": 1
+      },
+      "source": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "required": [
+      "value",
+      "source"
+     ],
+     "additionalProperties": false
+    },
+    "text": {
+     "type": "object",
+     "properties": {
+      "value": {
+       "type": "string",
+       "minLength": 1
+      },
+      "source": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "required": [
+      "value",
+      "source"
+     ],
+     "additionalProperties": false
+    },
+    "coordinates": {
+     "type": "object",
+     "properties": {
+      "value": {
+       "type": "object",
+       "properties": {
+        "left": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         },
+         "minItems": 3,
+         "maxItems": 3
+        },
+        "right": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         },
+         "minItems": 3,
+         "maxItems": 3
+        },
+        "mid": {
+         "type": "array",
+         "items": {
+          "type": "number"
+         },
+         "minItems": 3,
+         "maxItems": 3
+        }
+       },
+       "additionalProperties": false,
+       "minProperties": 1
+      },
+      "source": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "required": [
+      "value",
+      "source"
+     ],
+     "additionalProperties": false
+    }
+   },
+   "required": [
+    "bone",
+    "landmark",
+    "text"
+   ],
+   "additionalProperties": false
+  }
+ }
+}

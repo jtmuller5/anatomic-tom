@@ -1,0 +1,111 @@
+{
+ "id": "straight_head_of_rectus_femoris",
+ "name": {
+  "value": "Straight head of rectus femoris",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Caput rectum musculi recti femoris",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "rectus_femoris_muscle",
+  "source": "ta2_p74"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p470_l35095"
+   },
+   "landmark": {
+    "value": "anterior inferior iliac spine",
+    "source": "gray1918_p470_l35095"
+   },
+   "text": {
+    "value": "Straight head: the lower front point of the hip bone.",
+    "source": "gray1918_p470_l35095"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "patella",
+    "source": "gray1918_p470_l35095"
+   },
+   "landmark": {
+    "value": "base of the patella",
+    "source": "gray1918_p470_l35095"
+   },
+   "text": {
+    "value": "Upper edge of the kneecap, as the middle of the quadriceps tendon.",
+    "source": "gray1918_p470_l35095"
+   }
+  },
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "loyola_recf_insertion"
+   },
+   "landmark": {
+    "value": "tubercle of tibia",
+    "source": "loyola_recf_insertion"
+   },
+   "text": {
+    "value": "Through the patellar ligament, to the bump at the top front of the shin bone.",
+    "source": "loyola_recf_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_rectus_femoris_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_rectus_femoris_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_rectus_femoris_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p471_l35163"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p471_l35163"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p471_l35163"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "quads",
+   "hip_flexors"
+  ],
+  "source": "area_mapping_straight_head_of_rectus_femoris"
+ },
+ "nerve_of": {
+  "value": "rectus_femoris_muscle",
+  "source": "ta2_p74"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

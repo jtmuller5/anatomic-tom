@@ -1,0 +1,90 @@
+search = ["Interossei dorsales", "Dorsal interossei"]
+also_called = ["Dorsal interossei"]
+refs = ["uw:interosseous-muscles-dorsal", "loyola:dih"]
+training_areas = []
+
+[nerve]
+text = "Deep branch of the ulnar nerve (C8, T1)"
+src = "uw:interosseous-muscles-dorsal#nerve"
+
+[[origin]]
+bone = "metacarpal_1"
+landmark = "metacarpal"
+text = "First muscle: thumb bone side."
+src = "gray:464:34687"
+bone_src = "loyola:dih#origin"
+
+[[origin]]
+bone = "metacarpal_2"
+landmark = "metacarpal"
+text = "First and second muscles: sides of the index hand bone."
+src = "gray:464:34687"
+bone_src = "loyola:dih#origin"
+
+[[origin]]
+bone = "metacarpal_3"
+landmark = "metacarpal"
+text = "Second and third muscles: both sides of the middle hand bone."
+src = "gray:464:34687"
+bone_src = "loyola:dih#origin"
+
+[[origin]]
+bone = "metacarpal_4"
+landmark = "metacarpal"
+text = "Third and fourth muscles: sides of the ring hand bone."
+src = "gray:464:34687"
+bone_src = "loyola:dih#origin"
+
+[[origin]]
+bone = "metacarpal_5"
+landmark = "metacarpal"
+text = "Fourth muscle: little finger hand bone."
+src = "gray:464:34687"
+bone_src = "loyola:dih#origin"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_2"
+landmark = "index finger"
+text = "First muscle: thumb side of the index finger, at the base of its first bone and the extensor sheet."
+src = "gray:464:34687"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_3"
+landmark = "middle finger"
+text = "Second and third muscles: the two sides of the middle finger, at the base of its first bone and the extensor sheet."
+src = "gray:464:34687"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_4"
+landmark = "ring finger"
+text = "Fourth muscle: little finger side of the ring finger, at the base of its first bone and the extensor sheet."
+src = "gray:464:34687"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "aponeurosis"
+text = "Every muscle of the set also reaches the extensor sheet of its digit."
+src = "gray:464:34687"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "abduction"
+src = "uw:interosseous-muscles-dorsal#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "uw:interosseous-muscles-dorsal#action"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "extension"
+src = "uw:interosseous-muscles-dorsal#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+not_claimed = { metatarsals = "the sentence is about the muscles of the foot with a similar name", abduction = "the sentence is about the muscles of the foot with a similar name", flexion = "the sentence is about the muscles of the foot with a similar name", extension = "the sentence is about the muscles of the foot with a similar name" }
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+action = ["abduction", "extension", "flexion"]

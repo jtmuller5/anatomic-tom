@@ -1,0 +1,318 @@
+{
+ "area_mapping": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "A judgement by name and position, not taken from an anatomy source."
+ },
+ "area_mapping_gluteus_medius_muscle": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "Our own judgement. Hip abduction exercises are aimed at it, and it is one of the buttock muscles."
+ },
+ "area_mapping_gluteus_minimus_muscle": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "Our own judgement. Hip abduction exercises are aimed at it, and it is one of the buttock muscles."
+ },
+ "area_mapping_iliacus_muscle": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "Our own judgement. It bends the hip, which is what leg raises and knee raises train."
+ },
+ "area_mapping_psoas_major": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "Our own judgement. It bends the hip, which is what leg raises and knee raises train."
+ },
+ "area_mapping_tensor_fasciae_latae": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "Our own judgement. It lifts the leg out to the side, so abduction exercises load it."
+ },
+ "atlas_list": {
+  "title": "anatomic-tom canonical list: left and right",
+  "licence": "Our own",
+  "note": "Paired where BodyParts3D or Z-Anatomy has left and right shapes, otherwise assumed. See data/canonical/muscles.csv."
+ },
+ "gray1918_p466_l34892": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 466",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 34892 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p466_l34915": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 466",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 34915 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p466_l34931": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 466",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 34931 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p474_l35403": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 474",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35403 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p474_l35426": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 474",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35426 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p475_l35466": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 475",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35466 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p476_l35534": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 476",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35534 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p476_l35541": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 476",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35541 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p477_l35586": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 477",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35586 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p477_l35612": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 477",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35612 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p477_l35617": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 477",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35617 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p477_l35622": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 477",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35622 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p478_l35674": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 478",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 35674 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "loyola_gemi_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, gemi, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/gemi.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_gems_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, gems, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/gems.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_ilia_insertion": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, ilia, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/ilia.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_ilia_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, ilia, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/ilia.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_obi_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, obi, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/obi.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_pirf_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, pirf, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/pirf.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_psmj_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, psmj, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/psmj.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_psmj_origin": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, psmj, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/psmj.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_qf_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, qf, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/qf.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "openstax_m46482_fs_id2472929": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46482, element fs-id2472929",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46482/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "ta2_p74": {
+  "title": "FIPAT, Terminologia Anatomica 2 (2.07), Part 2, PDF page 74",
+  "licence": "Individual terms are public domain (FIPAT)",
+  "note": "Term numbers are in data/canonical/muscles.csv. Regions are our grouping of its sections."
+ },
+ "uw_gluteus_maximus_action": {
+  "title": "University of Washington, Muscle Atlas, gluteus-maximus, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/gluteus-maximus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_gluteus_maximus_nerve": {
+  "title": "University of Washington, Muscle Atlas, gluteus-maximus, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/gluteus-maximus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_gluteus_medius_action": {
+  "title": "University of Washington, Muscle Atlas, gluteus-medius, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/gluteus-medius",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_gluteus_medius_nerve": {
+  "title": "University of Washington, Muscle Atlas, gluteus-medius, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/gluteus-medius",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_gluteus_minimus_action": {
+  "title": "University of Washington, Muscle Atlas, gluteus-minimus, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/gluteus-minimus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_gluteus_minimus_nerve": {
+  "title": "University of Washington, Muscle Atlas, gluteus-minimus, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/gluteus-minimus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_gluteus_minimus_origin": {
+  "title": "University of Washington, Muscle Atlas, gluteus-minimus, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/gluteus-minimus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_inferior_gemellus_insertion": {
+  "title": "University of Washington, Muscle Atlas, inferior-gemellus, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/inferior-gemellus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_inferior_gemellus_nerve": {
+  "title": "University of Washington, Muscle Atlas, inferior-gemellus, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/inferior-gemellus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_obturator_internus_insertion": {
+  "title": "University of Washington, Muscle Atlas, obturator-internus, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/obturator-internus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_obturator_internus_nerve": {
+  "title": "University of Washington, Muscle Atlas, obturator-internus, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/obturator-internus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_piriformis_insertion": {
+  "title": "University of Washington, Muscle Atlas, piriformis, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/piriformis",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_piriformis_nerve": {
+  "title": "University of Washington, Muscle Atlas, piriformis, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/piriformis",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_piriformis_origin": {
+  "title": "University of Washington, Muscle Atlas, piriformis, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/piriformis",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_psoas_nerve": {
+  "title": "University of Washington, Muscle Atlas, psoas, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/psoas",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_psoas_origin": {
+  "title": "University of Washington, Muscle Atlas, psoas, origin",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/psoas",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_quadratus_femoris_action": {
+  "title": "University of Washington, Muscle Atlas, quadratus-femoris, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/quadratus-femoris",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_quadratus_femoris_insertion": {
+  "title": "University of Washington, Muscle Atlas, quadratus-femoris, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/quadratus-femoris",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_quadratus_femoris_nerve": {
+  "title": "University of Washington, Muscle Atlas, quadratus-femoris, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/quadratus-femoris",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_superior_gemellus_insertion": {
+  "title": "University of Washington, Muscle Atlas, superior-gemellus, insertion",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/superior-gemellus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_superior_gemellus_nerve": {
+  "title": "University of Washington, Muscle Atlas, superior-gemellus, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/superior-gemellus",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_tensor_fascia_lata_action": {
+  "title": "University of Washington, Muscle Atlas, tensor-fascia-lata, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/tensor-fascia-lata",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_tensor_fascia_lata_nerve": {
+  "title": "University of Washington, Muscle Atlas, tensor-fascia-lata, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/tensor-fascia-lata",
+  "note": "Bare fact only, restated in our own words."
+ }
+}

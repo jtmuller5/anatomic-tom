@@ -1,0 +1,104 @@
+{
+ "id": "quadratus_femoris_muscle",
+ "name": {
+  "value": "Quadratus femoris muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus quadratus femoris",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p477_l35622"
+   },
+   "landmark": {
+    "value": "tuberosity",
+    "source": "gray1918_p477_l35622"
+   },
+   "text": {
+    "value": "Outer edge of the ischial tuberosity, towards the top.",
+    "source": "gray1918_p477_l35622"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_quadratus_femoris_insertion"
+   },
+   "landmark": {
+    "value": "linea quadrata",
+    "source": "gray1918_p477_l35622"
+   },
+   "text": {
+    "value": "Upper part of the line running down from the intertrochanteric crest.",
+    "source": "gray1918_p477_l35622"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p478_l35674"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "loyola_qf_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "loyola_qf_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "loyola_qf_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_quadratus_femoris_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_quadratus_femoris_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_quadratus_femoris_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Nerve to quadratus femoris (L5, S1)",
+  "source": "uw_quadratus_femoris_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

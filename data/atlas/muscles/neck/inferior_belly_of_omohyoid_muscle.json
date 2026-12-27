@@ -1,0 +1,122 @@
+{
+ "id": "inferior_belly_of_omohyoid_muscle",
+ "name": {
+  "value": "Inferior belly of omohyoid muscle",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Venter inferior musculi omohyoidei",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "omohyoid_muscle",
+  "source": "ta2_p59"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p394_l30451"
+   },
+   "landmark": {
+    "value": "upper border of the scapula",
+    "source": "gray1918_p394_l30451"
+   },
+   "text": {
+    "value": "Top edge of the shoulder blade, sometimes also over its notch.",
+    "source": "gray1918_p394_l30451"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p394_l30451"
+   },
+   "landmark": {
+    "value": "superior transverse ligament",
+    "source": "gray1918_p394_l30451"
+   },
+   "text": {
+    "value": "The band across the scapular notch, at times.",
+    "source": "gray1918_p394_l30451"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p394_l30451"
+   },
+   "landmark": {
+    "value": "intermediate tendon",
+    "source": "gray1918_p394_l30451"
+   },
+   "text": {
+    "value": "Becomes a tendon behind the sternocleidomastoid.",
+    "source": "gray1918_p394_l30451"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p394_l30479"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p394_l30479"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p394_l30479"
+   }
+  },
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p394_l30479"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p394_l30479"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p394_l30479"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p394_l30479"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p394_l30479"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p394_l30479"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "omohyoid_muscle",
+  "source": "ta2_p59"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

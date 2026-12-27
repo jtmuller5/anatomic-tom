@@ -1,0 +1,25 @@
+{
+ "joints": {
+  "scapulothoracic": [
+   "stabilization"
+  ],
+  "cervical_spine": [
+   "stabilization"
+  ],
+  "thoracic_spine": [
+   "stabilization"
+  ],
+  "lumbar_spine": [
+   "stabilization"
+  ],
+  "hip": [
+   "stabilization"
+  ],
+  "coccyx": [
+   "protraction"
+  ],
+  "costovertebral": [
+   "stabilization"
+  ]
+ }
+}

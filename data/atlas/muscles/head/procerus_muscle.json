@@ -1,0 +1,104 @@
+{
+ "id": "procerus_muscle",
+ "name": {
+  "value": "Procerus muscle",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Musculus procerus",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "nasal",
+    "source": "gray1918_p382_l29693"
+   },
+   "landmark": {
+    "value": "nasal bone",
+    "source": "gray1918_p382_l29693"
+   },
+   "text": {
+    "value": "Tendon fibres out of the sheet that covers the nasal bone low down.",
+    "source": "gray1918_p382_l29693"
+   }
+  },
+  {
+   "bone": {
+    "value": "nasal_cartilage",
+    "source": "gray1918_p382_l29693"
+   },
+   "landmark": {
+    "value": "lateral nasal cartilage",
+    "source": "gray1918_p382_l29693"
+   },
+   "text": {
+    "value": "Upper part of the side cartilage of the nose.",
+    "source": "gray1918_p382_l29693"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p382_l29693"
+   },
+   "landmark": {
+    "value": "between the two eyebrows",
+    "source": "gray1918_p382_l29693"
+   },
+   "text": {
+    "value": "Skin of the low forehead in the midline, mingling with the frontalis.",
+    "source": "gray1918_p382_l29693"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "brow",
+    "source": "gray1918_p382_l29725"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p382_l29725"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p382_l29725"
+   }
+  },
+  {
+   "joint": {
+    "value": "nose",
+    "source": "gray1918_p382_l29725"
+   },
+   "movement": {
+    "value": "wrinkling",
+    "source": "gray1918_p382_l29725"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p382_l29725"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), temporal branch",
+  "source": "loyola_pro_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

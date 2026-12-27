@@ -1,0 +1,25 @@
+search = ["Pyramidalis"]
+refs = ["loyola:pyr"]
+training_areas = []
+
+[nerve]
+text = "Subcostal nerve (T12)"
+src = "loyola:pyr#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "front of the pubis"
+text = "The front of the pubic bone."
+src = "gray:416:31810"
+
+[[origin]]
+bone = "ligament"
+landmark = "anterior pubic ligament"
+text = "The anterior pubic ligament."
+src = "gray:416:31810"
+
+[[insertion]]
+bone = "raphe"
+landmark = "linea alba"
+text = "Linea alba, about halfway from the pubis to the navel."
+src = "gray:416:31810"

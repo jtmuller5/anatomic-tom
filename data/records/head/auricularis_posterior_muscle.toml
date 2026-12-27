@@ -1,0 +1,23 @@
+refs = ["loyola:aur"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), posterior auricular branch"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "temporal"
+landmark = "mastoid portion of the temporal bone"
+text = "Short tendon fibres off the mastoid region of the temporal."
+src = "gray:1035:72744"
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "cranial surface of the concha"
+text = "Head side of the bowl of the ear, low down."
+src = "gray:1035:72744"
+
+[[action]]
+joint = "ear"
+movement = "retraction"
+src = "gray:1035:72752"

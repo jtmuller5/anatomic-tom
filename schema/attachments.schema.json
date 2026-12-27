@@ -1,0 +1,107 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "type": "object",
+ "required": [
+  "schema",
+  "note",
+  "source",
+  "patches"
+ ],
+ "properties": {
+  "schema": {
+   "const": 1
+  },
+  "note": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source": {
+   "type": "string",
+   "minLength": 1
+  },
+  "patches": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "muscle",
+     "side",
+     "role",
+     "bone",
+     "method",
+     "confidence",
+     "point",
+     "vertices",
+     "triangles",
+     "area_mm2"
+    ],
+    "properties": {
+     "muscle": {
+      "type": "string",
+      "minLength": 1
+     },
+     "side": {
+      "enum": [
+       "left",
+       "right",
+       "mid"
+      ]
+     },
+     "role": {
+      "enum": [
+       "origin",
+       "insertion"
+      ]
+     },
+     "bone": {
+      "type": "string",
+      "minLength": 1
+     },
+     "confidence": {
+      "enum": [
+       "high",
+       "medium",
+       "low"
+      ]
+     },
+     "point": {
+      "type": "array",
+      "items": {
+       "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+     },
+     "vertices": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "number"
+       },
+       "minItems": 3,
+       "maxItems": 3
+      }
+     },
+     "triangles": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "integer",
+        "minimum": 0
+       },
+       "minItems": 3,
+       "maxItems": 3
+      }
+     },
+     "area_mm2": {
+      "type": "number",
+      "minimum": 0
+     }
+    }
+   }
+  }
+ },
+ "title": "Computed attachment areas"
+}

@@ -1,0 +1,28 @@
+search = ["Transversus perinaei profundus"]
+refs = ["loyola:dtp"]
+training_areas = []
+
+[nerve]
+text = "Perineal branch of the pudendal nerve (S2, S3, S4)"
+src = "loyola:dtp#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "inferior rami"
+text = "Lower ramus of the ischium."
+src = "gray:429:32565"
+
+[[origin]]
+bone = "pubis"
+landmark = "ischiopubic ramus"
+text = "The strip of bone joining pubis and ischium, on its inner face."
+src = "loyola:dtp#origin"
+
+[[insertion]]
+bone = "raphe"
+landmark = "median line"
+text = "Midline, woven with its partner in a tendinous seam."
+src = "gray:429:32565"
+
+[[second]]
+src = "openstax:m46485:fs-id2570487"

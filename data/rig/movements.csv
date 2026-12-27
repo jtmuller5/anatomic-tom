@@ -1,0 +1,135 @@
+joint,movement,show,value,unit,rig_degrees,degrees_source,axis_source,centre_source,axis_right,axis_left
+temporomandibular,elevation,reverse,34,deg,,TMJ1,own,own,-1 0 0,-1 0 0
+temporomandibular,depression,rotate,34,deg,34,TMJ1,own,own,1 0 0,1 0 0
+temporomandibular,protrusion,slide,9.3,mm,,TMJP,own,own,0 0 1,0 0 1
+temporomandibular,retrusion,reverse,not found,mm,,,own,own,0 0 -1,0 0 -1
+temporomandibular,lateral_excursion,slide,11.2,mm,,TMJP,own,own,1 0 0,-1 0 0
+atlanto_occipital,flexion,rotate,17.9,deg,9,AOB,ISB2,AOB,1 0 0,1 0 0
+atlanto_occipital,extension,rotate,17.9,deg,9,AOB,ISB2,AOB,-1 0 0,-1 0 0
+atlanto_occipital,lateral_flexion,rotate,9.0,deg,4.5,AOB,ISB2,AOB,0 0 -1,0 0 -1
+atlanto_occipital,ipsilateral_rotation,rotate,4.2,deg,2,AOB,ISB2,AOB,0 -1 0,0 1 0
+atlanto_occipital,contralateral_rotation,rotate,4.2,deg,2,AOB,ISB2,AOB,0 1 0,0 -1 0
+cervical_spine,flexion,rotate,45,deg,45,VA71a,ISB2,own,1 0 0,1 0 0
+cervical_spine,extension,rotate,45,deg,45,VA71a,ISB2,own,-1 0 0,-1 0 0
+cervical_spine,lateral_flexion,rotate,45,deg,45,VA71a,ISB2,own,0 0 -1,0 0 -1
+cervical_spine,ipsilateral_rotation,rotate,80,deg,80,VA71a,ISB2,own,0 -1 0,0 1 0
+cervical_spine,contralateral_rotation,rotate,80,deg,80,VA71a,ISB2,own,0 1 0,0 -1 0
+thoracic_spine,flexion,highlight,not found,deg,,,ISB2,own,1 0 0,1 0 0
+thoracic_spine,extension,highlight,not found,deg,,,ISB2,own,-1 0 0,-1 0 0
+thoracic_spine,lateral_flexion,rotate,15.6,deg,15.6,FUJL,ISB2,own,0 0 -1,0 0 -1
+thoracic_spine,ipsilateral_rotation,rotate,24.9,deg,24.9,FUJR,ISB2,own,0 -1 0,0 1 0
+thoracic_spine,contralateral_rotation,rotate,24.9,deg,24.9,FUJR,ISB2,own,0 1 0,0 -1 0
+lumbar_spine,flexion,rotate,73,deg,73,TROKE,ISB2,own,1 0 0,1 0 0
+lumbar_spine,extension,rotate,29,deg,29,TROKE,ISB2,own,-1 0 0,-1 0 0
+lumbar_spine,lateral_flexion,rotate,28,deg,28,TROKE,ISB2,own,0 0 -1,0 0 -1
+lumbar_spine,ipsilateral_rotation,rotate,7,deg,7,TROKE,ISB2,own,0 -1 0,0 1 0
+lumbar_spine,contralateral_rotation,rotate,7,deg,7,TROKE,ISB2,own,0 1 0,0 -1 0
+costovertebral,elevation,highlight,not found,deg,,,own,own,,
+costovertebral,depression,highlight,not found,deg,,,own,own,,
+scapulothoracic,elevation,rotate,25,deg,25,CADSH,own,ISB5,0 0 -1,0 0 1
+scapulothoracic,depression,highlight,not found,deg,,,own,ISB5,0 0 1,0 0 -1
+scapulothoracic,protraction,rotate,10,deg,10,CADSH,own,ISB5,0 1 0,0 -1 0
+scapulothoracic,retraction,rotate,9,deg,9,CADSH,own,ISB5,0 -1 0,0 1 0
+scapulothoracic,upward_rotation,rotate,39,deg,39,LUD,ISB5,ISB5,0 0 -1,0 0 1
+scapulothoracic,downward_rotation,reverse,39,deg,,LUD,ISB5,ISB5,0 0 1,0 0 -1
+glenohumeral,flexion,rotate,168.8,deg,85,CDC,ISB5,own,-1 0 0,-1 0 0
+glenohumeral,extension,rotate,50.2,deg,50.2,SH6635,ISB5,own,1 0 0,1 0 0
+glenohumeral,abduction,rotate,177.8,deg,75,SH6635,own,own,0 0 -1,0 0 1
+glenohumeral,adduction,reverse,180,deg,,VA71,own,own,0 0 1,0 0 -1
+glenohumeral,medial_rotation,rotate,66.6,deg,66.6,SH6635,ISB5,own,0 1 0,0 -1 0
+glenohumeral,lateral_rotation,rotate,94.9,deg,94.9,SH6635,ISB5,own,0 -1 0,0 1 0
+glenohumeral,horizontal_abduction,highlight,39.3,deg,39.3,SH6635,own,own,0 -1 0,0 1 0
+glenohumeral,horizontal_adduction,highlight,not found,deg,,,own,own,0 1 0,0 -1 0
+elbow,flexion,rotate,144.6,deg,129,CDC,ISB5,ISB5,-1 0 0,-1 0 0
+elbow,extension,reverse,0.8,deg,,CDC,ISB5,ISB5,1 0 0,1 0 0
+radioulnar,pronation,rotate,76.9,deg,162,CDC,ISB5,ISB5,0 1 0,0 -1 0
+radioulnar,supination,reverse,85.0,deg,,CDC,ISB5,ISB5,0 -1 0,0 1 0
+wrist,flexion,rotate,80,deg,80,VA71,ISB5,own,-1 0 0,-1 0 0
+wrist,extension,rotate,70,deg,70,VA71,ISB5,own,1 0 0,1 0 0
+wrist,radial_deviation,rotate,20,deg,20,VA71,ISB5,own,0 0 -1,0 0 1
+wrist,ulnar_deviation,rotate,45,deg,45,VA71,ISB5,own,0 0 1,0 0 -1
+thumb_carpometacarpal,flexion,highlight,21.7,deg,,CMCP,ISB5,ISB5,,
+thumb_carpometacarpal,extension,highlight,19.5,deg,,CMCP,ISB5,ISB5,,
+thumb_carpometacarpal,abduction,highlight,51.1,deg,,CMCP,ISB5,ISB5,,
+thumb_carpometacarpal,adduction,highlight,51,deg,,CMCA,ISB5,ISB5,,
+thumb_carpometacarpal,opposition,highlight,not found,deg,,,ISB5,ISB5,,
+thumb_carpometacarpal,reposition,highlight,not found,deg,,,ISB5,ISB5,,
+metacarpophalangeal,flexion,highlight,90,deg,90,VA71a,ISB5,ISB5,-1 0 0,-1 0 0
+metacarpophalangeal,extension,highlight,25.7,deg,25.7,INDIA,ISB5,ISB5,1 0 0,1 0 0
+metacarpophalangeal,abduction,highlight,41.9,deg,,MCPAB,ISB5,ISB5,,
+metacarpophalangeal,adduction,highlight,41.9,deg,,MCPAB,ISB5,ISB5,,
+interphalangeal_hand,flexion,highlight,100,deg,,VA71a,ISB5,ISB5,,
+interphalangeal_hand,extension,highlight,13.7,deg,,INDIA,ISB5,ISB5,,
+hip,flexion,rotate,130.4,deg,130.4,CDC,ISB2,ISB2,-1 0 0,-1 0 0
+hip,extension,rotate,17.4,deg,17.4,CDC,ISB2,ISB2,1 0 0,1 0 0
+hip,abduction,rotate,45,deg,45,VA71,ISB2,ISB2,0 0 -1,0 0 1
+hip,adduction,rotate,26.8,deg,26.8,NUSS,ISB2,ISB2,0 0 1,0 0 -1
+hip,medial_rotation,rotate,36,deg,36,SIMON,ISB2,ISB2,0 1 0,0 -1 0
+hip,lateral_rotation,rotate,45,deg,45,SIMON,ISB2,ISB2,0 -1 0,0 1 0
+knee,flexion,rotate,137.7,deg,135,CDC,own,own,1 0 0,1 0 0
+knee,extension,reverse,1.0,deg,,CDC,own,own,-1 0 0,-1 0 0
+knee,medial_rotation,highlight,40,deg,13,MOSS,ISB2,own,0 1 0,0 -1 0
+knee,lateral_rotation,highlight,40,deg,27,MOSS,ISB2,own,0 -1 0,0 1 0
+ankle,dorsiflexion,rotate,12.7,deg,12.7,CDC,GAIT,ISB2,-0.979 -0.174 -0.105,-0.979 0.174 0.105
+ankle,plantarflexion,rotate,54.6,deg,54.6,CDC,GAIT,ISB2,0.979 0.174 0.105,0.979 -0.174 -0.105
+subtalar,inversion,rotate,37.3,deg,18,SUBCT,GAIT,GAIT,0.121 0.605 0.787,0.121 -0.605 -0.787
+subtalar,eversion,rotate,37.3,deg,18,SUBCT,GAIT,GAIT,-0.121 -0.605 -0.787,-0.121 0.605 0.787
+metatarsophalangeal,flexion,highlight,not found,deg,,,GAIT,own,0.814 0 0.581,0.814 0 -0.581
+metatarsophalangeal,extension,rotate,65,deg,65,MTP65,GAIT,own,-0.814 0 -0.581,-0.814 0 0.581
+metatarsophalangeal,abduction,highlight,not found,deg,,,GAIT,own,,
+metatarsophalangeal,adduction,highlight,not found,deg,,,GAIT,own,,
+interphalangeal_foot,flexion,highlight,not found,deg,,,own,own,,
+interphalangeal_foot,extension,highlight,1.17,deg,,HIPJ,own,own,,
+eyeball,elevation,rotate,37.6,deg,37.6,DUCT,own,own,-1 0 0,-1 0 0
+eyeball,depression,rotate,58.0,deg,58.0,DUCT,own,own,1 0 0,1 0 0
+eyeball,abduction,rotate,48.7,deg,48.7,DUCT,own,own,0 -1 0,0 1 0
+eyeball,adduction,rotate,51.6,deg,51.6,DUCT,own,own,0 1 0,0 -1 0
+eyeball,intorsion,rotate,10.9,deg,10.9,OCR,own,own,0 0 -1,0 0 1
+eyeball,extorsion,rotate,10.9,deg,10.9,OCR,own,own,0 0 1,0 0 -1
+eyelid,opening,slide,14.4,mm,,PERI,own,own,,
+eyelid,closing,slide,9.7,mm,,PERI,own,own,,
+brow,elevation,highlight,not found,mm,,,own,own,,
+brow,depression,highlight,not found,mm,,,own,own,,
+brow,adduction,highlight,not found,mm,,,own,own,,
+brow,wrinkling,highlight,not found,mm,,,own,own,,
+nose,dilation,highlight,not found,mm,,,own,own,,
+nose,constriction,highlight,not found,mm,,,own,own,,
+nose,wrinkling,highlight,not found,mm,,,own,own,,
+mouth,opening,rotate,35,mm,34,VA150,own,own,1 0 0,1 0 0
+mouth,closing,reverse,35,mm,,VA150,own,own,,
+mouth,elevation,highlight,not found,mm,,,own,own,,
+mouth,depression,highlight,not found,mm,,,own,own,,
+mouth,retraction,highlight,not found,mm,,,own,own,,
+mouth,protrusion,highlight,not found,mm,,,own,own,,
+mouth,compression,highlight,not found,mm,,,own,own,,
+ear,elevation,highlight,not found,mm,,,own,own,,
+ear,protraction,highlight,not found,mm,,,own,own,,
+ear,retraction,highlight,not found,mm,,,own,own,,
+scalp,protraction,highlight,not found,mm,,,own,own,,
+scalp,retraction,highlight,not found,mm,,,own,own,,
+tongue,elevation,highlight,not found,mm,,,own,own,,
+tongue,depression,highlight,not found,mm,,,own,own,,
+tongue,protrusion,highlight,not found,mm,,,own,own,,
+tongue,retraction,highlight,not found,mm,,,own,own,,
+tongue,shape_change,highlight,not found,mm,,,own,own,,
+hyoid,elevation,highlight,not found,mm,,,own,own,,
+hyoid,depression,highlight,not found,mm,,,own,own,,
+hyoid,protraction,highlight,not found,mm,,,own,own,,
+hyoid,retraction,highlight,not found,mm,,,own,own,,
+larynx,elevation,highlight,not found,mm,,,own,own,,
+larynx,depression,highlight,not found,mm,,,own,own,,
+larynx,opening,highlight,51,deg,,VOCAL,own,own,,
+larynx,closing,highlight,51,deg,,VOCAL,own,own,,
+larynx,tension,highlight,not found,mm,,,own,own,,
+larynx,relaxation,highlight,not found,mm,,,own,own,,
+soft_palate,elevation,highlight,not found,mm,,,own,own,,
+soft_palate,depression,highlight,not found,mm,,,own,own,,
+soft_palate,tension,highlight,not found,mm,,,own,own,,
+pharynx,elevation,highlight,not found,mm,,,own,own,,
+pharynx,constriction,highlight,not found,mm,,,own,own,,
+middle_ear,damping,none,not found,mm,,,own,own,,
+diaphragm,depression,slide,47,mm,,DIA,own,own,,
+abdominal_wall,compression,highlight,not found,mm,,,own,own,,
+pelvic_floor,elevation,highlight,not found,mm,,,own,own,,
+pelvic_floor,constriction,highlight,not found,mm,,,own,own,,
+sphincter,constriction,highlight,not found,mm,,,own,own,,

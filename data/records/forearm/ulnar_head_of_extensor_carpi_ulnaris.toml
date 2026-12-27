@@ -1,0 +1,35 @@
+search = ["Extensor carpi ulnaris"]
+training_areas = ["forearms"]
+
+[[origin]]
+bone = "ulna"
+landmark = "dorsal border of the ulna"
+text = "Ulnar head: by a sheet from the back edge of the ulna."
+src = "gray:454:34054"
+
+[[origin]]
+bone = "fascia"
+landmark = "deep fascia"
+text = "Ulnar head: the forearm fascia."
+src = "gray:454:34054"
+
+[[insertion]]
+bone = "metacarpal_5"
+landmark = "base of the fifth metacarpal"
+text = "A bump on the base of the little finger's hand bone, on the side away from the thumb."
+src = "gray:454:34054"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+src = "uw:extensor-carpi-ulnaris#action"
+
+[[action]]
+joint = "wrist"
+movement = "ulnar_deviation"
+src = "uw:extensor-carpi-ulnaris#action"
+
+[[except]]
+joint = "elbow"
+movement = "extension"
+reason = "This head arises from the ulna, below the elbow, so it does not cross the joint."

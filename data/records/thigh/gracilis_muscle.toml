@@ -1,0 +1,58 @@
+search = ["Gracilis"]
+refs = ["uw:gracilis", "loyola:grac"]
+training_areas = ["adductors"]
+
+[nerve]
+text = "Anterior division of the obturator nerve (L2, L3)"
+src = "loyola:grac#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "symphysis pubis"
+text = "A thin sheet from the lower half of the pubic joint in the midline."
+src = "gray:471:35178"
+
+[[origin]]
+bone = "pubis"
+landmark = "pubic arch"
+text = "Upper half of the arch under the pubic joint."
+src = "gray:471:35178"
+
+[[origin]]
+bone = "ischium"
+landmark = "ramus of ischium"
+text = "The neighbouring branch of the ischium."
+src = "uw:gracilis#origin"
+
+[[insertion]]
+bone = "tibia"
+landmark = "medial surface of the tibia"
+text = "Upper inner face of the shin bone below the knob, between sartorius and semitendinosus."
+src = "gray:471:35178"
+
+[[action]]
+joint = "hip"
+movement = "adduction"
+src = "uw:gracilis#action"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+role = "synergist"
+src = "uw:gracilis#action"
+role_src = "gray:474:35379"
+
+[[action]]
+joint = "knee"
+movement = "medial_rotation"
+role = "synergist"
+src = "uw:gracilis#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2252429"
+action = ["adduction", "flexion"]
+
+[[second]]
+src = "openstax:m46482:fs-id2026297"
+origin = ["ischium", "pubis"]
+action = ["abduction", "flexion"]

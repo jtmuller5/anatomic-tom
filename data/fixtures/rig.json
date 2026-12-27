@@ -1,0 +1,73 @@
+{
+ "chains": {
+  "forearm": {
+   "value": [
+    "radius"
+   ],
+   "source": "fixture_source"
+  }
+ },
+ "movements": [
+  {
+   "joint": "elbow",
+   "movement": "flexion",
+   "range": {
+    "value": 90,
+    "unit": "deg",
+    "source": "fixture_source"
+   },
+   "plays": {
+    "value": 90,
+    "unit": "deg",
+    "source": "fixture_source"
+   },
+   "sides": "bone",
+   "steps": [
+    {
+     "chain": "forearm",
+     "turn": {
+      "value": 90,
+      "source": "fixture_source"
+     },
+     "pivot": {
+      "value": {
+       "left": [
+        0.24,
+        1.095,
+        0
+       ],
+       "right": [
+        -0.24,
+        1.095,
+        0
+       ]
+      },
+      "source": "fixture_source"
+     },
+     "axis": {
+      "value": {
+       "left": [
+        -1,
+        0,
+        0
+       ],
+       "right": [
+        -1,
+        0,
+        0
+       ]
+      },
+      "source": "fixture_source"
+     }
+    }
+   ]
+  }
+ ],
+ "unplayed": [
+  {
+   "joint": "elbow",
+   "movement": "extension",
+   "reason": "Made up: nothing to show."
+  }
+ ]
+}

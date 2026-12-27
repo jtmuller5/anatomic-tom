@@ -1,0 +1,132 @@
+{
+ "id": "opponens_pollicis_muscle",
+ "name": {
+  "value": "Opponens pollicis muscle",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Musculus opponens pollicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "trapezium",
+    "source": "uw_opponens_pollicis_origin"
+   },
+   "landmark": {
+    "value": "ridge",
+    "source": "gray1918_p461_l34540"
+   },
+   "text": {
+    "value": "The ridge of the trapezium.",
+    "source": "gray1918_p461_l34540"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p461_l34540"
+   },
+   "landmark": {
+    "value": "transverse carpal ligament",
+    "source": "gray1918_p461_l34540"
+   },
+   "text": {
+    "value": "The band across the front of the wrist.",
+    "source": "gray1918_p461_l34540"
+   }
+  },
+  {
+   "bone": {
+    "value": "scaphoid",
+    "source": "uw_opponens_pollicis_origin"
+   },
+   "landmark": {
+    "value": "scaphoid",
+    "source": "uw_opponens_pollicis_origin"
+   },
+   "text": {
+    "value": "Also the scaphoid wrist bone, with the ridge of the trapezium.",
+    "source": "uw_opponens_pollicis_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "metacarpal_1",
+    "source": "gray1918_p461_l34540"
+   },
+   "landmark": {
+    "value": "radial side",
+    "source": "gray1918_p461_l34540"
+   },
+   "text": {
+    "value": "The whole thumb-side edge of the thumb's hand bone.",
+    "source": "gray1918_p461_l34540"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "uw_opponens_pollicis_action"
+   },
+   "movement": {
+    "value": "opposition",
+    "source": "uw_opponens_pollicis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_opponens_pollicis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "gray1918_p462_l34599"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p462_l34599"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p462_l34599"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "loyola_op_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_op_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_op_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Median nerve, recurrent branch (C8, T1), sometimes helped by the ulnar nerve's deep branch",
+  "source": "loyola_op_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

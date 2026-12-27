@@ -1,0 +1,74 @@
+search = ["Lumbricales", "Lumbricals"]
+also_called = ["Lumbricals"]
+refs = ["loyola:lumh"]
+training_areas = []
+
+[nerve]
+text = "Median nerve for the two on the thumb side, ulnar nerve (deep branch) for the other two (C8, T1)"
+src = "loyola:lumh#nerve"
+
+[[origin]]
+bone = "tendon"
+landmark = "Flexor digitorum profundus"
+text = "For the index finger. From the thumb side of the deep flexor tendon to the index finger."
+src = "gray:464:34671"
+
+[[origin]]
+bone = "tendon"
+landmark = "Flexor digitorum profundus"
+text = "For the middle finger. From the thumb side of the deep flexor tendon to the middle finger."
+src = "gray:464:34671"
+
+[[origin]]
+bone = "tendon"
+landmark = "Flexor digitorum profundus"
+text = "For the ring finger. From the facing sides of the deep flexor tendons to the middle and ring fingers."
+src = "gray:464:34671"
+
+[[origin]]
+bone = "tendon"
+landmark = "Flexor digitorum profundus"
+text = "For the little finger. From the facing sides of the deep flexor tendons to the ring and little fingers."
+src = "gray:464:34671"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_2"
+landmark = "expansion"
+text = "On the index finger: the thumb side of the extensor sheet, over the back of the first bone."
+src = "loyola:lumh#insertion"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_3"
+landmark = "expansion"
+text = "On the middle finger: the thumb side of the extensor sheet, over the back of the first bone."
+src = "loyola:lumh#insertion"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_4"
+landmark = "expansion"
+text = "On the ring finger: the thumb side of the extensor sheet, over the back of the first bone."
+src = "loyola:lumh#insertion"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_5"
+landmark = "expansion"
+text = "On the little finger: the thumb side of the extensor sheet, over the back of the first bone."
+src = "loyola:lumh#insertion"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "loyola:lumh#action"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "extension"
+src = "loyola:lumh#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+not_claimed = { flexion = "the sentence is about the lumbricals of the foot", extension = "the sentence is about the lumbricals of the foot" }
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+action = ["extension", "flexion"]

@@ -1,0 +1,57 @@
+search = ["Geniohyoideus"]
+refs = ["loyola:genh"]
+training_areas = []
+
+[nerve]
+text = "C1 fibres carried by the hypoglossal nerve (XII)"
+src = "loyola:genh#nerve"
+
+[[origin]]
+bone = "mandible"
+landmark = "inferior mental spine"
+text = "Small lower spine on the back of the chin."
+src = "gray:393:30388"
+bone_src = "loyola:genh#origin"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "body of the hyoid bone"
+text = "Front face of the hyoid body."
+src = "gray:393:30388"
+
+[[action]]
+joint = "hyoid"
+movement = "elevation"
+src = "gray:393:30401"
+
+[[action]]
+joint = "hyoid"
+movement = "protraction"
+src = "gray:393:30401"
+
+[[action]]
+joint = "temporomandibular"
+movement = "depression"
+src = "gray:393:30401"
+text = "Hyoid held by the muscles below it."
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "openstax:m46484:fs-id2522796"
+
+[[action]]
+joint = "pharynx"
+movement = "dilation"
+src = "openstax:m46484:fs-id1917122"
+
+[[second]]
+src = "openstax:m46484:fs-id2522796"
+action = ["larynx elevation"]
+not_claimed = { elevation = "from the sentences on other muscles", depression = "from the sentences on other muscles", retraction = "from the sentences on other muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["hyoid elevation", "hyoid protraction", "pharynx dilation"]
+origin = ["mandible"]
+not_claimed = { depression = "from the sentences on other muscles", opening = "from the sentences on other muscles", protrusion = "from the sentences on other muscles", shape_change = "from the sentences on other muscles", lateral_flexion = "from the sentences on other muscles", flexion = "from the sentences on other muscles", retraction = "from the sentences on other muscles", temporal = "from the sentences on other muscles" }

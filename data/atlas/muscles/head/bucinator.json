@@ -1,0 +1,132 @@
+{
+ "id": "bucinator",
+ "name": {
+  "value": "Bucinator",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Bucinator",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p384_l29821"
+   },
+   "landmark": {
+    "value": "alveolar processes",
+    "source": "gray1918_p384_l29821"
+   },
+   "text": {
+    "value": "Outer face of the tooth-bearing ridge, beside the three molars.",
+    "source": "gray1918_p384_l29821"
+   }
+  },
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p384_l29821"
+   },
+   "landmark": {
+    "value": "alveolar processes",
+    "source": "gray1918_p384_l29821"
+   },
+   "text": {
+    "value": "Outer face of the lower tooth ridge, beside the molars.",
+    "source": "gray1918_p384_l29821"
+   }
+  },
+  {
+   "bone": {
+    "value": "sphenoid",
+    "source": "loyola_buc_origin"
+   },
+   "landmark": {
+    "value": "pterygoid hamulus",
+    "source": "loyola_buc_origin"
+   },
+   "text": {
+    "value": "The small hook of the sphenoid at the back of the upper tooth ridge.",
+    "source": "loyola_buc_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p384_l29821"
+   },
+   "landmark": {
+    "value": "pterygomandibular raphe",
+    "source": "gray1918_p384_l29821"
+   },
+   "text": {
+    "value": "Front edge of the seam it shares with the upper pharyngeal constrictor.",
+    "source": "gray1918_p384_l29821"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p384_l29821"
+   },
+   "landmark": {
+    "value": "angle of the mouth",
+    "source": "gray1918_p384_l29821"
+   },
+   "text": {
+    "value": "Runs on into the upper and lower lips as part of the ring muscle of the mouth.",
+    "source": "gray1918_p384_l29821"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "compression",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2319967"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "loyola_buc_action"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "loyola_buc_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_buc_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), buccal branch",
+  "source": "loyola_buc_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

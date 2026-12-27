@@ -1,0 +1,136 @@
+{
+ "id": "subclavius_muscle",
+ "name": {
+  "value": "Subclavius muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculus subclavius",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p438_l33023"
+   },
+   "landmark": {
+    "value": "first rib",
+    "source": "gray1918_p438_l33023"
+   },
+   "text": {
+    "value": "First rib at its junction with its cartilage, in front of the costoclavicular ligament.",
+    "source": "gray1918_p438_l33023"
+   }
+  },
+  {
+   "bone": {
+    "value": "costal_cartilage",
+    "source": "loyola_subc_origin"
+   },
+   "landmark": {
+    "value": "first rib",
+    "source": "gray1918_p438_l33023"
+   },
+   "text": {
+    "value": "The cartilage of the first rib, at the same junction.",
+    "source": "gray1918_p438_l33023"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "clavicle",
+    "source": "gray1918_p438_l33023"
+   },
+   "landmark": {
+    "value": "groove on the under surface",
+    "source": "gray1918_p438_l33023"
+   },
+   "text": {
+    "value": "Underside of the clavicle, in a groove that runs from the costoclavicular ligament to the conoid ligament.",
+    "source": "gray1918_p438_l33023"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "loyola_subc_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "loyola_subc_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "loyola_subc_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   },
+   "text": {
+    "value": "Arms fixed.",
+    "source": "gray1918_p439_l33067"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Nerve to subclavius (C5, C6)",
+  "source": "loyola_subc_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

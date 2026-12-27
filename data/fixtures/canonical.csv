@@ -1,0 +1,5 @@
+id,english_name,latin_name,region,paired,parent,source
+fixture_muscle_a,"Fixture muscle A",Musculus fixturae A,arm,true,,fixture_source
+fixture_muscle_b,"Fixture muscle B",Musculus fixturae B,arm,true,,fixture_source
+fixture_muscle_b_head,"Fixture muscle B, first head",Musculus fixturae B, first head,arm,true,fixture_muscle_b,fixture_source
+fixture_muscle_c,"Fixture muscle C with a deliberately very long name",,abdomen,false,,fixture_source

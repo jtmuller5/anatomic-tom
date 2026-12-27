@@ -1,0 +1,109 @@
+search = ["Extensor digitorum longus"]
+refs = ["uw:extensor-digitorum-longus", "loyola:exdl"]
+training_areas = []
+
+[nerve]
+text = "Deep peroneal nerve (L4, L5, S1)"
+src = "uw:extensor-digitorum-longus#nerve"
+
+[[origin]]
+bone = "tibia"
+landmark = "lateral condyle of the tibia"
+text = "Outer knob at the top of the shin bone."
+src = "gray:481:35868"
+
+[[origin]]
+bone = "fibula"
+landmark = "anterior surface"
+text = "Upper three quarters of the front of the outer leg bone."
+src = "gray:481:35868"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "Upper part of the sheet between the leg bones."
+src = "gray:481:35868"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The partitions on both sides of it."
+src = "gray:481:35868"
+
+[[origin]]
+bone = "fascia"
+landmark = "deep fascia"
+text = "The deep fascia."
+src = "gray:481:35868"
+
+[[insertion]]
+bone = "foot_middle_phalanx_2"
+landmark = "middle and distal phalanges"
+text = "By one of four tendons to the top of toes two to five, through the extensor expansion."
+src = "uw:extensor-digitorum-longus#insertion"
+
+[[insertion]]
+bone = "foot_middle_phalanx_3"
+landmark = "middle and distal phalanges"
+text = "By one of four tendons to the top of toes two to five, through the extensor expansion."
+src = "uw:extensor-digitorum-longus#insertion"
+
+[[insertion]]
+bone = "foot_middle_phalanx_4"
+landmark = "middle and distal phalanges"
+text = "By one of four tendons to the top of toes two to five, through the extensor expansion."
+src = "uw:extensor-digitorum-longus#insertion"
+
+[[insertion]]
+bone = "foot_middle_phalanx_5"
+landmark = "middle and distal phalanges"
+text = "By one of four tendons to the top of toes two to five, through the extensor expansion."
+src = "uw:extensor-digitorum-longus#insertion"
+
+[[insertion]]
+bone = "foot_distal_phalanx_2"
+landmark = "middle and distal phalanges"
+text = "By one of four tendons to the top of toes two to five, through the extensor expansion."
+src = "uw:extensor-digitorum-longus#insertion"
+
+[[insertion]]
+bone = "foot_distal_phalanx_3"
+landmark = "middle and distal phalanges"
+text = "By one of four tendons to the top of toes two to five, through the extensor expansion."
+src = "uw:extensor-digitorum-longus#insertion"
+
+[[insertion]]
+bone = "foot_distal_phalanx_4"
+landmark = "middle and distal phalanges"
+text = "By one of four tendons to the top of toes two to five, through the extensor expansion."
+src = "uw:extensor-digitorum-longus#insertion"
+
+[[insertion]]
+bone = "foot_distal_phalanx_5"
+landmark = "middle and distal phalanges"
+text = "By one of four tendons to the top of toes two to five, through the extensor expansion."
+src = "uw:extensor-digitorum-longus#insertion"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "extension"
+src = "uw:extensor-digitorum-longus#action"
+
+[[action]]
+joint = "ankle"
+movement = "dorsiflexion"
+src = "uw:extensor-digitorum-longus#action"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "extension"
+src = "gray:482:35934"
+
+[[second]]
+src = "openstax:m46482:fs-id2415928"
+origin = ["fibula"]
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["fibula", "tibia"]
+action = ["dorsiflexion", "extension"]

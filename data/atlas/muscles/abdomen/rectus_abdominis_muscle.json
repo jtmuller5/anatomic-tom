@@ -1,0 +1,152 @@
+{
+ "id": "rectus_abdominis_muscle",
+ "name": {
+  "value": "Rectus abdominis muscle",
+  "source": "ta2_p65"
+ },
+ "latin_name": {
+  "value": "Musculus rectus abdominis",
+  "source": "ta2_p65"
+ },
+ "region": {
+  "value": "abdomen",
+  "source": "ta2_p65"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p415_l31735"
+   },
+   "landmark": {
+    "value": "crest of the pubis",
+    "source": "gray1918_p415_l31735"
+   },
+   "text": {
+    "value": "Outer, larger tendon from the pubic crest.",
+    "source": "gray1918_p415_l31735"
+   }
+  },
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p415_l31735"
+   },
+   "landmark": {
+    "value": "symphysis pubis",
+    "source": "gray1918_p415_l31735"
+   },
+   "text": {
+    "value": "Inner tendon from the ligaments on the front of the pubic symphysis.",
+    "source": "gray1918_p415_l31735"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "costal_cartilage",
+    "source": "loyola_reca_insertion"
+   },
+   "landmark": {
+    "value": "fifth, sixth, and seventh ribs",
+    "source": "gray1918_p415_l31735"
+   },
+   "text": {
+    "value": "Cartilages of ribs 5 to 7, sometimes with fibres on the end of rib 5.",
+    "source": "gray1918_p415_l31735"
+   }
+  },
+  {
+   "bone": {
+    "value": "sternum",
+    "source": "openstax_m46485_tbl_ch11_06"
+   },
+   "landmark": {
+    "value": "xiphoid process",
+    "source": "loyola_reca_insertion"
+   },
+   "text": {
+    "value": "A few fibres to the side of the xiphoid process.",
+    "source": "gray1918_p415_l31735"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "loyola_reca_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_reca_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_reca_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "loyola_reca_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_reca_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_reca_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "abdominal_wall",
+    "source": "loyola_reca_action"
+   },
+   "movement": {
+    "value": "compression",
+    "source": "loyola_reca_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_reca_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p417_l31875"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p417_l31875"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p417_l31875"
+   },
+   "text": {
+    "value": "Acting from below: draws the chest down.",
+    "source": "gray1918_p417_l31875"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior rami of T7 to T12",
+  "source": "loyola_reca_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "abs"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

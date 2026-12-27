@@ -1,0 +1,39 @@
+search = ["Intercostales", "Intercostales interni"]
+refs = ["loyola:inin"]
+training_areas = []
+
+[nerve]
+text = "Intercostal nerves (muscular branches)"
+src = "loyola:inin#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "ridge on the inner surface"
+text = "Ridge on the inner face of each rib, from the sternum back to the angle."
+src = "gray:403:31026"
+
+[[origin]]
+bone = "costal_cartilage"
+landmark = "inner surface"
+text = "The matching rib cartilage."
+src = "gray:403:31026"
+
+[[insertion]]
+bone = "ribs"
+landmark = "upper border"
+text = "Upper edge of the rib underneath, fibres crossing those of the external layer."
+src = "gray:403:31026"
+
+[[action]]
+joint = "costovertebral"
+movement = "depression"
+src = "openstax:m46485:fs-id2586421"
+
+[[second]]
+src = "openstax:m46485:fs-id2586421"
+origin = ["ribs"]
+action = ["depression"]
+not_claimed = { elevation = "that sentence is about the external intercostals", constriction = "it describes the rib cage getting smaller, the same claim as the depression listed" }
+
+[[second]]
+src = "openstax:m46485:fs-id2135747"

@@ -1,0 +1,120 @@
+also_called = []
+refs = ["uw:trapezius", "loyola:trap"]
+training_areas = ["traps_upper", "traps_mid"]
+
+[nerve]
+text = "Accessory nerve (CN XI) for movement, with branches from C3 and C4"
+src = "uw:trapezius#nerve"
+
+[[origin]]
+bone = "occipital"
+landmark = "external occipital protuberance"
+text = "External occipital protuberance."
+src = "gray:432:32713"
+
+[[origin]]
+bone = "occipital"
+landmark = "superior nuchal line"
+text = "Inner third of the superior nuchal line."
+src = "gray:432:32713"
+
+[[origin]]
+bone = "ligament"
+landmark = "nuchal ligament"
+text = "Nuchal ligament."
+src = "uw:trapezius#origin"
+
+[[origin]]
+bone = "cervical_vertebra_7"
+landmark = "spinous process"
+text = "Spinous process of C7."
+src = "gray:432:32713"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Spinous processes of T1 to T12."
+src = "gray:432:32713"
+bone_src = "uw:trapezius#origin"
+landmark_src = "uw:trapezius#origin"
+
+[[origin]]
+bone = "ligament"
+landmark = "supraspinous ligament"
+text = "The supraspinous ligament, from C7 down the thoracic spines."
+src = "gray:432:32713"
+
+[[insertion]]
+bone = "clavicle"
+landmark = "lateral third"
+text = "Descending fibres: back border of the outer third of the clavicle."
+src = "gray:432:32713"
+
+[[insertion]]
+bone = "scapula"
+landmark = "acromion"
+text = "Middle fibres: inner margin of the acromion."
+src = "gray:432:32713"
+bone_src = "uw:trapezius#insertion"
+
+[[insertion]]
+bone = "scapula"
+landmark = "spine of the scapula"
+text = "Upper lip of the spine; the ascending fibres end on a small tubercle near its inner end."
+src = "gray:432:32713"
+bone_src = "uw:trapezius#insertion"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "elevation"
+src = "uw:trapezius#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "retraction"
+src = "gray:435:32860"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "depression"
+role = "synergist"
+src = "uw:trapezius#action"
+role_src = "gray:435:32860"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "upward_rotation"
+src = "uw:trapezius#action"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+src = "loyola:trap#action"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+src = "gray:435:32860"
+text = "Both sides, shoulders fixed."
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "loyola:trap#action"
+text = "One side, shoulders fixed."
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+src = "gray:435:32860"
+text = "One side, shoulders fixed."
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_08"
+origin = []
+insertion = ["scapula", "clavicle"]
+action = ["scapulothoracic elevation", "scapulothoracic retraction", "scapulothoracic depression", "cervical_spine extension"]
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+not_claimed = { clavicle = "the figure text names the trapezius as a place the deltoid attaches", scapula = "the figure text is about the deltoid and subscapularis" }

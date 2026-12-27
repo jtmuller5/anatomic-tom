@@ -1,0 +1,125 @@
+{
+ "area_mapping": {
+  "title": "anatomic-tom: our matching of muscles to common training areas",
+  "licence": "Our own",
+  "note": "A judgement by name and position, not taken from an anatomy source."
+ },
+ "atlas_list": {
+  "title": "anatomic-tom canonical list: left and right",
+  "licence": "Our own",
+  "note": "Paired where BodyParts3D or Z-Anatomy has left and right shapes, otherwise assumed. See data/canonical/muscles.csv."
+ },
+ "gray1918_p443_l33288": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 443",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33288 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p443_l33350": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 443",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33350 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p444_l33391": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 444",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33391 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p444_l33409": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 444",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33409 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p444_l33417": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 444",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33417 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p445_l33464": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 445",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33464 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p445_l33471": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 445",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33471 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "gray1918_p445_l33475": {
+  "title": "Gray, Anatomy of the Human Body, 20th US edition (1918), p. 445",
+  "licence": "Public domain in the United States",
+  "url": "https://archive.org/details/anatomyofhumanbo1918gray",
+  "note": "Passage from line 33475 of the archive.org OCR text. Facts restated in our own words."
+ },
+ "loyola_artc_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, artc, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/artc.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_brac_nerve": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, brac, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/brac.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "loyola_tric_action": {
+  "title": "Loyola University Chicago, LUMEN Master Muscle List, tric, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://www.meddean.luc.edu/lumen/meded/grossanatomy/dissector/mml/tric.htm",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "openstax_m46495_fs_id2515826": {
+  "title": "OpenStax, Anatomy and Physiology 2e, module m46495, element fs-id2515826",
+  "licence": "CC BY 4.0",
+  "url": "https://github.com/openstax/osbooks-anatomy-physiology/blob/b0058a743bdd2cc08196abaaa7d5469970c0d80c/modules/m46495/index.cnxml",
+  "note": "Restated in our own words."
+ },
+ "ta2_p69": {
+  "title": "FIPAT, Terminologia Anatomica 2 (2.07), Part 2, PDF page 69",
+  "licence": "Individual terms are public domain (FIPAT)",
+  "note": "Term numbers are in data/canonical/muscles.csv. Regions are our grouping of its sections."
+ },
+ "uw_biceps_brachii_nerve": {
+  "title": "University of Washington, Muscle Atlas, biceps-brachii, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/biceps-brachii",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_brachialis_action": {
+  "title": "University of Washington, Muscle Atlas, brachialis, action",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/brachialis",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_coracobrachialis_nerve": {
+  "title": "University of Washington, Muscle Atlas, coracobrachialis, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/coracobrachialis",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "uw_triceps_brachii_nerve": {
+  "title": "University of Washington, Muscle Atlas, triceps-brachii, nerve",
+  "licence": "Copyright of the university; bare facts only",
+  "url": "https://rad.uw.edu/muscle-atlas/triceps-brachii",
+  "note": "Bare fact only, restated in our own words."
+ },
+ "wikipedia_biceps_1383126595_function": {
+  "title": "Wikipedia, Biceps, Function (revision 1383126595)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1383126595",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ },
+ "wikipedia_triceps_1380879033_infobox": {
+  "title": "Wikipedia, Triceps, infobox (revision 1380879033)",
+  "licence": "CC BY-SA 4.0",
+  "url": "https://en.wikipedia.org/w/index.php?oldid=1380879033",
+  "note": "Bare fact only, restated in our own words. Replace when a freer source covers it."
+ }
+}

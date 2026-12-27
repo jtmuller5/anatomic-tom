@@ -1,0 +1,174 @@
+{
+ "id": "palmar_interossei_muscles",
+ "name": {
+  "value": "Palmar interossei muscles",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Musculi interossei palmares",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "metacarpal_2",
+    "source": "uw_interosseous_muscles_palmar_origin"
+   },
+   "landmark": {
+    "value": "metacarpal",
+    "source": "gray1918_p465_l34710"
+   },
+   "text": {
+    "value": "First muscle: inner side of the index hand bone.",
+    "source": "gray1918_p465_l34710"
+   }
+  },
+  {
+   "bone": {
+    "value": "metacarpal_4",
+    "source": "uw_interosseous_muscles_palmar_origin"
+   },
+   "landmark": {
+    "value": "metacarpal",
+    "source": "gray1918_p465_l34710"
+   },
+   "text": {
+    "value": "Second muscle: thumb side of the ring hand bone.",
+    "source": "gray1918_p465_l34710"
+   }
+  },
+  {
+   "bone": {
+    "value": "metacarpal_5",
+    "source": "uw_interosseous_muscles_palmar_origin"
+   },
+   "landmark": {
+    "value": "metacarpal",
+    "source": "gray1918_p465_l34710"
+   },
+   "text": {
+    "value": "Third muscle: thumb side of the little finger hand bone.",
+    "source": "gray1918_p465_l34710"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_2",
+    "source": "gray1918_p465_l34710"
+   },
+   "landmark": {
+    "value": "first phalanx",
+    "source": "gray1918_p465_l34710"
+   },
+   "text": {
+    "value": "First muscle: the same side of the index finger's first bone and the extensor sheet.",
+    "source": "gray1918_p465_l34710"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_4",
+    "source": "gray1918_p465_l34710"
+   },
+   "landmark": {
+    "value": "first phalanx",
+    "source": "gray1918_p465_l34710"
+   },
+   "text": {
+    "value": "Second muscle: thumb side of the ring finger's first bone and the extensor sheet.",
+    "source": "gray1918_p465_l34710"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_5",
+    "source": "gray1918_p465_l34710"
+   },
+   "landmark": {
+    "value": "first phalanx",
+    "source": "gray1918_p465_l34710"
+   },
+   "text": {
+    "value": "Third muscle: thumb side of the little finger's first bone and the extensor sheet.",
+    "source": "gray1918_p465_l34710"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p465_l34710"
+   },
+   "landmark": {
+    "value": "aponeurosis",
+    "source": "gray1918_p465_l34710"
+   },
+   "text": {
+    "value": "Every muscle of the set also reaches the extensor sheet of its digit.",
+    "source": "gray1918_p465_l34710"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "uw_interosseous_muscles_palmar_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_interosseous_muscles_palmar_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_interosseous_muscles_palmar_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "uw_interosseous_muscles_palmar_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_interosseous_muscles_palmar_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_interosseous_muscles_palmar_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "uw_interosseous_muscles_palmar_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_interosseous_muscles_palmar_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_interosseous_muscles_palmar_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Deep branch of the ulnar nerve (C8, T1)",
+  "source": "uw_interosseous_muscles_palmar_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,75 @@
+{
+ "id": "palmaris_brevis_muscle",
+ "name": {
+  "value": "Palmaris brevis muscle",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Musculus palmaris brevis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p463_l34621"
+   },
+   "landmark": {
+    "value": "transverse carpal ligament",
+    "source": "gray1918_p463_l34621"
+   },
+   "text": {
+    "value": "Small tendon bundles from the band across the front of the wrist.",
+    "source": "gray1918_p463_l34621"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p463_l34621"
+   },
+   "landmark": {
+    "value": "palmar aponeurosis",
+    "source": "gray1918_p463_l34621"
+   },
+   "text": {
+    "value": "The fibrous sheet of the palm.",
+    "source": "gray1918_p463_l34621"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p463_l34621"
+   },
+   "landmark": {
+    "value": "skin",
+    "source": "gray1918_p463_l34621"
+   },
+   "text": {
+    "value": "Skin along the little finger edge of the palm.",
+    "source": "gray1918_p463_l34621"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Superficial branch of the ulnar nerve (C8, T1)",
+  "source": "loyola_pb_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

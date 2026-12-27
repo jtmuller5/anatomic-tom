@@ -1,0 +1,80 @@
+search = ["Trapezius"]
+training_areas = ["traps_mid"]
+
+[[origin]]
+bone = "cervical_vertebra_7"
+landmark = "spinous process"
+text = "Spinous process of C7."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_1"
+landmark = "spinous process"
+text = "Spinous process of T1."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_2"
+landmark = "spinous process"
+text = "Spinous process of T2."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_3"
+landmark = "spinous process"
+text = "Spinous process of T3."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[insertion]]
+bone = "scapula"
+landmark = "acromion"
+text = "Inner margin of the acromion."
+src = "gray:432:32713"
+bone_src = "uw:trapezius#insertion"
+
+[[insertion]]
+bone = "scapula"
+landmark = "spine of the scapula"
+text = "Upper lip of the back border of the scapular spine."
+src = "gray:432:32713"
+bone_src = "uw:trapezius#insertion"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "retraction"
+src = "uw:trapezius#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "upward_rotation"
+src = "gray:435:32860"
+
+[[except]]
+joint = "scapulothoracic"
+movement = "elevation"
+reason = "Washington gives elevation to the upper fibres."
+
+[[except]]
+joint = "scapulothoracic"
+movement = "depression"
+reason = "Washington and Gray give depression to the lower fibres."
+
+[[except]]
+joint = "cervical_spine"
+movement = "extension"
+reason = "Arising at C7 and below, this part has no hold on the head or upper neck."
+
+[[except]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+reason = "Gray's side bend is said of the muscle as a whole with the shoulders fixed; it is kept on the muscle and its upper fibres."
+
+[[except]]
+joint = "atlanto_occipital"
+movement = "extension"
+reason = "This part has no hold on the skull."
+
+[[except]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+reason = "This part has no hold on the skull."

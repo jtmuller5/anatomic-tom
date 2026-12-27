@@ -1,0 +1,41 @@
+search = ["Opponens digiti quinti", "Opponens minimi digiti"]
+refs = ["uw:opponens-digiti-minimi", "loyola:odmh"]
+training_areas = []
+
+[nerve]
+text = "Deep branch of the ulnar nerve (C8, T1)"
+src = "uw:opponens-digiti-minimi#nerve"
+
+[[origin]]
+bone = "hamate"
+landmark = "hamulus of the hamate"
+text = "The hook of the hamate."
+src = "gray:464:34647"
+
+[[origin]]
+bone = "ligament"
+landmark = "transverse carpal ligament"
+text = "The band across the front of the wrist."
+src = "gray:464:34647"
+
+[[insertion]]
+bone = "metacarpal_5"
+landmark = "ulnar margin"
+text = "Along the whole edge of the little finger's hand bone that faces away from the thumb."
+src = "gray:464:34647"
+bone_src = "uw:opponens-digiti-minimi#insertion"
+
+[[action]]
+joint = "carpometacarpal_5"
+movement = "opposition"
+src = "uw:opponens-digiti-minimi#action"
+
+[[action]]
+joint = "carpometacarpal_5"
+movement = "flexion"
+src = "loyola:odmh#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "loyola:odmh#action"

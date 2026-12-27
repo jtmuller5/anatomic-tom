@@ -1,0 +1,78 @@
+{
+ "id": "labial_part_of_orbicularis_oris_muscle",
+ "name": {
+  "value": "Labial part of orbicularis oris muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Pars labialis musculi orbicularis oris",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "orbicularis_oris_muscle",
+  "source": "ta2_p56"
+ },
+ "origins": [],
+ "insertions": [],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "compression",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "orbicularis_oris_muscle",
+  "source": "ta2_p56"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

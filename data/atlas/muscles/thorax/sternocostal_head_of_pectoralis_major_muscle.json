@@ -1,0 +1,199 @@
+{
+ "id": "sternocostal_head_of_pectoralis_major_muscle",
+ "name": {
+  "value": "Sternocostal head of pectoralis major muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Pars sternocostalis musculi pectoralis majoris",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "pectoralis_major_muscle",
+  "source": "ta2_p63"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sternum",
+    "source": "gray1918_p436_l32928"
+   },
+   "landmark": {
+    "value": "anterior surface",
+    "source": "uw_pectoralis_major_origin"
+   },
+   "text": {
+    "value": "Front of the sternum, down to the sixth or seventh cartilage.",
+    "source": "gray1918_p436_l32928"
+   }
+  },
+  {
+   "bone": {
+    "value": "costal_cartilage",
+    "source": "gray1918_p436_l32928"
+   },
+   "landmark": {
+    "value": "superior six costal cartilages",
+    "source": "uw_pectoralis_major_origin"
+   },
+   "text": {
+    "value": "Cartilages of the upper ribs.",
+    "source": "gray1918_p436_l32928"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p436_l32928"
+   },
+   "landmark": {
+    "value": "aponeurosis of the external oblique",
+    "source": "uw_pectoralis_major_origin"
+   },
+   "text": {
+    "value": "Tendon sheet of the external oblique.",
+    "source": "gray1918_p436_l32928"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "uw_pectoralis_major_insertion"
+   },
+   "landmark": {
+    "value": "lateral lip of the intertubercular groove",
+    "source": "uw_pectoralis_major_insertion"
+   },
+   "text": {
+    "value": "Outer lip of the intertubercular groove, in the tendon shared with the other head.",
+    "source": "gray1918_p436_l32928"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "horizontal_adduction",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "uw_pectoralis_major_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_pectoralis_major_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pectoralis_major_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_pectoralis_major_action"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "uw_pectoralis_major_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pectoralis_major_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_pectoralis_major_action"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "uw_pectoralis_major_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pectoralis_major_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   },
+   "text": {
+    "value": "Arms fixed.",
+    "source": "gray1918_p439_l33067"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Lateral and medial pectoral nerves (C7, C8 and T1)",
+  "source": "uw_pectoralis_major_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "chest_mid",
+   "chest_lower"
+  ],
+  "source": "area_mapping_sternocostal_head_of_pectoralis_major_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

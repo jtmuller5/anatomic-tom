@@ -1,0 +1,60 @@
+refs = ["uw:pectoralis-minor", "loyola:pcmn"]
+training_areas = []
+
+[nerve]
+text = "Medial pectoral nerve (C8, T1)"
+src = "uw:pectoralis-minor#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "near their costal cartilages"
+text = "Ribs 3 to 5, upper edge and outer face near the cartilages."
+src = "gray:438:33005"
+landmark_src = "uw:pectoralis-minor#origin"
+
+[[origin]]
+bone = "fascia"
+landmark = "Intercostales"
+text = "The sheet over the intercostal muscles."
+src = "gray:438:33005"
+
+[[insertion]]
+bone = "scapula"
+landmark = "coracoid process"
+text = "Inner edge and top of the coracoid process, by a flat tendon."
+src = "gray:438:33005"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "depression"
+src = "gray:439:33067"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "protraction"
+role = "synergist"
+src = "uw:pectoralis-minor#action"
+role_src = "loyola:pcmn#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "stabilization"
+role = "stabiliser"
+src = "uw:pectoralis-minor#action"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "openstax:m46495:tbl-ch11_08"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_08"
+origin = ["ribs"]
+insertion = ["scapula"]
+action = ["depression", "elevation"]
+
+[[second]]
+src = "openstax:m46495:fs-id2129930"
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"

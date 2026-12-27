@@ -1,0 +1,36 @@
+search = ["Intercostales", "Triangularis sterni", "Transversus thoracis"]
+refs = ["loyola:tth"]
+training_areas = []
+
+[nerve]
+text = "Intercostal nerves (muscular branches)"
+src = "loyola:tth#nerve"
+
+[[origin]]
+bone = "sternum"
+landmark = "posterior surface"
+text = "Rear face of the sternal body in its lowest third."
+src = "gray:403:31042"
+
+[[origin]]
+bone = "sternum"
+landmark = "xiphoid"
+text = "Rear face of the xiphoid process."
+src = "gray:403:31042"
+
+[[origin]]
+bone = "costal_cartilage"
+landmark = "sternal ends"
+text = "Inner ends of the lowest three or four true rib cartilages."
+src = "gray:403:31042"
+
+[[insertion]]
+bone = "costal_cartilage"
+landmark = "lower borders and inner surfaces"
+text = "Slips to cartilages 2 to 6, on their lower edges and inner faces."
+src = "gray:403:31042"
+
+[[action]]
+joint = "costovertebral"
+movement = "depression"
+src = "gray:407:31299"

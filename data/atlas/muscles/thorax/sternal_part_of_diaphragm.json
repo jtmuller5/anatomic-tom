@@ -1,0 +1,80 @@
+{
+ "id": "sternal_part_of_diaphragm",
+ "name": {
+  "value": "Sternal part of diaphragm",
+  "source": "ta2_p64"
+ },
+ "latin_name": {
+  "value": "Pars sternalis diaphragmatis",
+  "source": "ta2_p64"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p64"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "diaphragm",
+  "source": "ta2_p64"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sternum",
+    "source": "openstax_m46485_fs_id2304478"
+   },
+   "landmark": {
+    "value": "xiphoid process",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Two fleshy slips off the back of the xiphoid process.",
+    "source": "gray1918_p404_l31122"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p404_l31122"
+   },
+   "landmark": {
+    "value": "central tendon",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Central tendon of the diaphragm.",
+    "source": "gray1918_p404_l31122"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "diaphragm",
+    "source": "gray1918_p406_l31246"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p406_l31246"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "gray1918_p406_l31246"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "diaphragm",
+  "source": "ta2_p64"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

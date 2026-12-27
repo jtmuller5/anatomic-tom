@@ -1,0 +1,202 @@
+{
+ "id": "dorsal_interossei_muscles_of_foot",
+ "name": {
+  "value": "Dorsal interossei muscles of foot",
+  "source": "ta2_p77"
+ },
+ "latin_name": {
+  "value": "Musculi interossei dorsales pedis",
+  "source": "ta2_p77"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p77"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "metatarsal_1",
+    "source": "loyola_dif_origin"
+   },
+   "landmark": {
+    "value": "metatarsal",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "First muscle: side of the first long bone.",
+    "source": "gray1918_p495_l36790"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_2",
+    "source": "loyola_dif_origin"
+   },
+   "landmark": {
+    "value": "metatarsal",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "First and second muscles: sides of the second.",
+    "source": "gray1918_p495_l36790"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_3",
+    "source": "loyola_dif_origin"
+   },
+   "landmark": {
+    "value": "metatarsal",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "Second and third muscles: both sides of the third.",
+    "source": "gray1918_p495_l36790"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_4",
+    "source": "loyola_dif_origin"
+   },
+   "landmark": {
+    "value": "metatarsal",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "Third and fourth muscles: sides of the fourth.",
+    "source": "gray1918_p495_l36790"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_5",
+    "source": "loyola_dif_origin"
+   },
+   "landmark": {
+    "value": "metatarsal",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "Fourth muscle: the fifth.",
+    "source": "gray1918_p495_l36790"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_2",
+    "source": "gray1918_p495_l36790"
+   },
+   "landmark": {
+    "value": "bases of the first phalanges",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "First muscle on the inner side and second muscle on the outer side of the second toe, with the extensor sheet.",
+    "source": "gray1918_p495_l36790"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_3",
+    "source": "gray1918_p495_l36790"
+   },
+   "landmark": {
+    "value": "bases of the first phalanges",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "Third muscle: outer side of the third toe and its extensor sheet.",
+    "source": "gray1918_p495_l36790"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_4",
+    "source": "gray1918_p495_l36790"
+   },
+   "landmark": {
+    "value": "bases of the first phalanges",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "Fourth muscle: outer side of the fourth toe and its extensor sheet.",
+    "source": "gray1918_p495_l36790"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p495_l36790"
+   },
+   "landmark": {
+    "value": "aponeurosis",
+    "source": "gray1918_p495_l36790"
+   },
+   "text": {
+    "value": "Every muscle of the set also reaches the extensor sheet of its digit.",
+    "source": "gray1918_p495_l36790"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_dif_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "loyola_dif_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_dif_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_dif_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_dif_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p495_l36822"
+   }
+  },
+  {
+   "joint": {
+    "value": "interphalangeal_foot",
+    "source": "loyola_dif_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_dif_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p495_l36822"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Lateral plantar nerve, deep branch for the first three and superficial branch for the fourth (S2, S3); Gray also gives the first two a twig from the deep peroneal nerve",
+  "source": "nerve_dorsal_interossei_muscles_of_foot"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

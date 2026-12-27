@@ -1,0 +1,30 @@
+search = ["Omohyoid"]
+training_areas = []
+
+[[origin]]
+bone = "tendon"
+landmark = "intermediate tendon"
+text = "Starts from the tendon that joins the two bellies."
+src = "gray:394:30451"
+landmark_note = "Gray calls it the central tendon."
+
+[[insertion]]
+bone = "hyoid"
+landmark = "lower border of the hyoid body"
+text = "Bottom edge of the hyoid body, outside the sternohyoid."
+src = "gray:394:30451"
+
+[[action]]
+joint = "hyoid"
+movement = "depression"
+src = "gray:394:30479"
+
+[[action]]
+joint = "hyoid"
+movement = "retraction"
+src = "gray:394:30479"
+
+[[action]]
+joint = "larynx"
+movement = "depression"
+src = "gray:394:30479"

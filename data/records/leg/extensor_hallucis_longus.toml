@@ -1,0 +1,50 @@
+search = ["Extensor hallucis longus", "Extensor proprius hallucis"]
+refs = ["uw:extensor-hallucis-longus", "loyola:exhl"]
+training_areas = []
+
+[nerve]
+text = "Deep peroneal nerve (L4, L5, S1)"
+src = "uw:extensor-hallucis-longus#nerve"
+
+[[origin]]
+bone = "fibula"
+landmark = "anterior surface of the fibula"
+text = "Middle half of the front of the outer leg bone."
+src = "gray:481:35837"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "The sheet between the leg bones over the same length."
+src = "gray:481:35837"
+
+[[insertion]]
+bone = "foot_distal_phalanx_1"
+landmark = "base of the distal phalanx"
+text = "Base of the end bone of the big toe, often with a slip to the first bone."
+src = "gray:481:35837"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "extension"
+src = "uw:extensor-hallucis-longus#action"
+
+[[action]]
+joint = "ankle"
+movement = "dorsiflexion"
+src = "uw:extensor-hallucis-longus#action"
+
+[[action]]
+joint = "subtalar"
+movement = "inversion"
+src = "loyola:exhl#action"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "extension"
+src = "gray:482:35934"
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["fibula"]
+action = ["dorsiflexion", "extension"]

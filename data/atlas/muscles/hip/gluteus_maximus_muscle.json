@@ -1,0 +1,218 @@
+{
+ "id": "gluteus_maximus_muscle",
+ "name": {
+  "value": "Gluteus maximus muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus gluteus maximus",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p474_l35403"
+   },
+   "landmark": {
+    "value": "posterior gluteal line",
+    "source": "gray1918_p474_l35403"
+   },
+   "text": {
+    "value": "Behind the posterior gluteal line, up to and including the crest.",
+    "source": "gray1918_p474_l35403"
+   }
+  },
+  {
+   "bone": {
+    "value": "sacrum",
+    "source": "gray1918_p474_l35403"
+   },
+   "landmark": {
+    "value": "lower part",
+    "source": "gray1918_p474_l35403"
+   },
+   "text": {
+    "value": "Back of the lower sacrum.",
+    "source": "gray1918_p474_l35403"
+   }
+  },
+  {
+   "bone": {
+    "value": "coccyx",
+    "source": "gray1918_p474_l35403"
+   },
+   "landmark": {
+    "value": "side",
+    "source": "gray1918_p474_l35403"
+   },
+   "text": {
+    "value": "Side of the coccyx.",
+    "source": "gray1918_p474_l35403"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p474_l35403"
+   },
+   "landmark": {
+    "value": "aponeurosis of origin of the Sacrospinalis",
+    "source": "gray1918_p474_l35403"
+   },
+   "text": {
+    "value": "Tendon sheet of the erector spinae.",
+    "source": "gray1918_p474_l35403"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p474_l35403"
+   },
+   "landmark": {
+    "value": "sacrotuberous ligament",
+    "source": "gray1918_p474_l35403"
+   },
+   "text": {
+    "value": "Sacrotuberous ligament.",
+    "source": "gray1918_p474_l35403"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p474_l35403"
+   },
+   "landmark": {
+    "value": "gluteal aponeurosis",
+    "source": "gray1918_p474_l35403"
+   },
+   "text": {
+    "value": "Fascia over gluteus medius.",
+    "source": "gray1918_p474_l35403"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p474_l35403"
+   },
+   "landmark": {
+    "value": "iliotibial band",
+    "source": "gray1918_p474_l35403"
+   },
+   "text": {
+    "value": "Most of the muscle: a thick tendon sheet crossing the greater trochanter into the iliotibial band.",
+    "source": "gray1918_p474_l35403"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p474_l35403"
+   },
+   "landmark": {
+    "value": "gluteal tuberosity",
+    "source": "gray1918_p474_l35403"
+   },
+   "text": {
+    "value": "Deep fibres of the lower part: gluteal tuberosity.",
+    "source": "gray1918_p474_l35403"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gluteus_maximus_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_gluteus_maximus_action"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "uw_gluteus_maximus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gluteus_maximus_action"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "uw_gluteus_maximus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_gluteus_maximus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gluteus_maximus_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "uw_gluteus_maximus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_gluteus_maximus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p478_l35674"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p478_l35674"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Inferior gluteal nerve (L5, S1, S2)",
+  "source": "uw_gluteus_maximus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "glutes"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

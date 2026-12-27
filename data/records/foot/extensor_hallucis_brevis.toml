@@ -1,0 +1,24 @@
+search = ["Extensor hallucis brevis", "Extensor digitorum brevis"]
+refs = ["loyola:ehb"]
+training_areas = []
+
+[nerve]
+text = "Deep peroneal nerve (L5, S1)"
+src = "loyola:ehb#nerve"
+
+[[origin]]
+bone = "calcaneus"
+landmark = "surfaces of the calcaneus"
+text = "The front part of the top and outer faces of the heel bone, shared with the other toe extensor on the top of the foot."
+src = "gray:490:36499"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Top of the base of the first bone of the big toe."
+src = "gray:490:36499"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "extension"
+src = "gray:490:36519"

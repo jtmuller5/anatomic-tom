@@ -1,0 +1,23 @@
+search = ["Verticalis linguae"]
+training_areas = []
+
+[nerve]
+text = "Hypoglossal nerve (XII)"
+src = "gray:1131:79601"
+
+[[origin]]
+bone = "mucosa"
+landmark = "submucosal fibrous layer of the dorsum"
+text = "Fibrous layer under the top lining, near the front edges."
+src = "wiki:Vertical muscle of tongue@1301031965#infobox"
+
+[[insertion]]
+bone = "organ"
+landmark = "inferior surface borders"
+text = "Edges of the underside."
+src = "wiki:Vertical muscle of tongue@1301031965#infobox"
+
+[[action]]
+joint = "tongue"
+movement = "shape_change"
+src = "gray:1131:79603"

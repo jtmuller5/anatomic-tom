@@ -1,0 +1,58 @@
+search = ["Triceps", "medial head"]
+training_areas = ["triceps"]
+
+[[origin]]
+bone = "humerus"
+landmark = "posterior surface below the radial groove"
+text = "Medial head: back of the humerus below the radial groove, from the teres major insertion to just above the trochlea."
+src = "gray:444:33417"
+
+[[origin]]
+bone = "humerus"
+landmark = "medial border"
+text = "Medial head: inner border of the humerus."
+src = "gray:444:33417"
+
+[[origin]]
+bone = "fascia"
+landmark = "medial intermuscular septum"
+text = "Medial head: the whole back of the inner intermuscular septum."
+src = "gray:444:33417"
+
+[[insertion]]
+bone = "ulna"
+landmark = "olecranon"
+text = "Top of the olecranon, towards the back."
+src = "gray:444:33417"
+
+[[insertion]]
+bone = "fascia"
+landmark = "deep fascia of the forearm"
+text = "A band down the outer side, over anconeus, into the deep fascia of the forearm."
+src = "gray:444:33417"
+
+[[action]]
+joint = "elbow"
+movement = "extension"
+role = "prime_mover"
+src = "gray:445:33471"
+
+[[action]]
+joint = "elbow_capsule"
+movement = "retraction"
+src = "loyola:tric#action"
+
+[[except]]
+joint = "glenohumeral"
+movement = "extension"
+reason = "This head arises from the humerus only, so it does not cross the shoulder."
+
+[[except]]
+joint = "glenohumeral"
+movement = "adduction"
+reason = "This head arises from the humerus only, so it does not cross the shoulder."
+
+[[except]]
+joint = "glenohumeral"
+movement = "stabilization"
+reason = "This head arises from the humerus only, so it does not cross the shoulder."

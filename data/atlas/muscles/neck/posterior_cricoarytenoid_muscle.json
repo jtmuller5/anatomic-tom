@@ -1,0 +1,76 @@
+{
+ "id": "posterior_cricoarytenoid_muscle",
+ "name": {
+  "value": "Posterior cricoarytenoid muscle",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Musculus cricoarytenoideus posterior",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cricoid_cartilage",
+    "source": "loyola_pcay_origin"
+   },
+   "landmark": {
+    "value": "posterior surface of the lamina",
+    "source": "gray1918_p1082_l76142"
+   },
+   "text": {
+    "value": "Broad hollow on the back of the cricoid lamina.",
+    "source": "gray1918_p1082_l76142"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "arytenoid_cartilage",
+    "source": "loyola_pcay_insertion"
+   },
+   "landmark": {
+    "value": "muscular process",
+    "source": "gray1918_p1082_l76142"
+   },
+   "text": {
+    "value": "Arytenoid muscular process, rear face.",
+    "source": "gray1918_p1082_l76142"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76255"
+   },
+   "movement": {
+    "value": "opening",
+    "source": "gray1918_p1083_l76255"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76255"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Recurrent laryngeal branch of the vagus.",
+  "source": "loyola_pcay_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,29 @@
+search = ["Rectus medialis", "Levator palpebrse superioris"]
+refs = ["loyola:mr"]
+training_areas = []
+
+[nerve]
+text = "Oculomotor nerve (III), inferior division"
+src = "loyola:mr#nerve"
+
+[[origin]]
+bone = "tendon"
+landmark = "fibrous ring"
+text = "The upper and lower bands of the fibrous ring that surrounds the optic canal opening at the back of the orbit."
+src = "gray:1021:71860"
+
+[[insertion]]
+bone = "eyeball"
+landmark = "sclera"
+text = "Inner side of the white of the eye, a few millimetres behind the edge of the cornea."
+src = "gray:1021:71860"
+
+[[action]]
+joint = "eyeball"
+movement = "adduction"
+src = "gray:1023:71969"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_03"
+action = ["eyeball adduction"]
+insertion = ["eyeball"]

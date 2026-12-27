@@ -1,0 +1,136 @@
+{
+ "id": "lumbar_part_of_diaphragm",
+ "name": {
+  "value": "Lumbar part of diaphragm",
+  "source": "ta2_p64"
+ },
+ "latin_name": {
+  "value": "Pars lumbalis diaphragmatis",
+  "source": "ta2_p64"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p64"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "diaphragm",
+  "source": "ta2_p64"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "lumbar_vertebra_1",
+    "source": "gray1918_p405_l31156"
+   },
+   "landmark": {
+    "value": "bodies",
+    "source": "gray1918_p405_l31156"
+   },
+   "text": {
+    "value": "Front of the body of L1.",
+    "source": "gray1918_p405_l31156"
+   }
+  },
+  {
+   "bone": {
+    "value": "intervertebral_disc",
+    "source": "gray1918_p405_l31156"
+   },
+   "landmark": {
+    "value": "intervertebral discs",
+    "source": "gray1918_p405_l31156"
+   },
+   "text": {
+    "value": "The discs between these vertebrae.",
+    "source": "gray1918_p405_l31156"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_2",
+    "source": "gray1918_p405_l31156"
+   },
+   "landmark": {
+    "value": "bodies",
+    "source": "gray1918_p405_l31156"
+   },
+   "text": {
+    "value": "Front of the body of L2.",
+    "source": "gray1918_p405_l31156"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_3",
+    "source": "gray1918_p405_l31156"
+   },
+   "landmark": {
+    "value": "bodies",
+    "source": "gray1918_p405_l31156"
+   },
+   "text": {
+    "value": "Right side only: front of the body of L3.",
+    "source": "gray1918_p405_l31156"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p404_l31122"
+   },
+   "landmark": {
+    "value": "lumbocostal arches",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Medial and lateral arches over psoas and quadratus lumborum.",
+    "source": "gray1918_p404_l31122"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p404_l31122"
+   },
+   "landmark": {
+    "value": "central tendon",
+    "source": "gray1918_p404_l31122"
+   },
+   "text": {
+    "value": "Central tendon of the diaphragm.",
+    "source": "gray1918_p404_l31122"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "diaphragm",
+    "source": "gray1918_p406_l31246"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p406_l31246"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "gray1918_p406_l31246"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "diaphragm",
+  "source": "ta2_p64"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

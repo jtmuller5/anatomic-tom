@@ -1,0 +1,146 @@
+{
+ "id": "orbicularis_oris_muscle",
+ "name": {
+  "value": "Orbicularis oris muscle",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Musculus orbicularis oris",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "loyola_oor_origin"
+   },
+   "landmark": {
+    "value": "near the midline of the maxilla",
+    "source": "loyola_oor_origin"
+   },
+   "text": {
+    "value": "Front of the maxilla close to the midline, by side bands off the tooth sockets.",
+    "source": "loyola_oor_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "loyola_oor_origin"
+   },
+   "landmark": {
+    "value": "near the midline of the mandible",
+    "source": "loyola_oor_origin"
+   },
+   "text": {
+    "value": "Front of the mandible close to the midline.",
+    "source": "loyola_oor_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "loyola_oor_origin"
+   },
+   "landmark": {
+    "value": "modiolus at the angle of the mouth",
+    "source": "loyola_oor_origin"
+   },
+   "text": {
+    "value": "Fibres carried in from the other face muscles that meet at the corner of the mouth.",
+    "source": "loyola_oor_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "mucosa",
+    "source": "loyola_oor_insertion"
+   },
+   "landmark": {
+    "value": "mucous membrane of the lips",
+    "source": "loyola_oor_insertion"
+   },
+   "text": {
+    "value": "Lining at the edge of the lips.",
+    "source": "loyola_oor_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p384_l29870"
+   },
+   "landmark": {
+    "value": "skin near the midline of the lips",
+    "source": "gray1918_p384_l29870"
+   },
+   "text": {
+    "value": "Skin of the lips close to the middle.",
+    "source": "gray1918_p384_l29870"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "compression",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII)",
+  "source": "gray1918_p385_l29915"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

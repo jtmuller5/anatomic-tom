@@ -1,0 +1,26 @@
+search = ["Constrictor"]
+refs = ["loyola:icon"]
+training_areas = []
+
+[[origin]]
+bone = "thyroid_cartilage"
+landmark = "oblique line"
+text = "Oblique line of the thyroid lamina."
+src = "loyola:icon#origin"
+
+[[origin]]
+bone = "ligament"
+landmark = "fibrous cricothyroid arch"
+text = "Also from the fibrous arch between the cricoid and the thyroid cartilage."
+src = "loyola:icon#origin"
+
+[[insertion]]
+bone = "raphe"
+landmark = "pharyngeal raphe"
+text = "Lower pharyngeal raphe."
+src = "loyola:icon#insertion"
+
+[[action]]
+joint = "pharynx"
+movement = "constriction"
+src = "gray:1143:80440"

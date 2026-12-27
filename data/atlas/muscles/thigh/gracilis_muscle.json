@@ -1,0 +1,134 @@
+{
+ "id": "gracilis_muscle",
+ "name": {
+  "value": "Gracilis muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus gracilis",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p471_l35178"
+   },
+   "landmark": {
+    "value": "symphysis pubis",
+    "source": "gray1918_p471_l35178"
+   },
+   "text": {
+    "value": "A thin sheet from the lower half of the pubic joint in the midline.",
+    "source": "gray1918_p471_l35178"
+   }
+  },
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p471_l35178"
+   },
+   "landmark": {
+    "value": "pubic arch",
+    "source": "gray1918_p471_l35178"
+   },
+   "text": {
+    "value": "Upper half of the arch under the pubic joint.",
+    "source": "gray1918_p471_l35178"
+   }
+  },
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "uw_gracilis_origin"
+   },
+   "landmark": {
+    "value": "ramus of ischium",
+    "source": "uw_gracilis_origin"
+   },
+   "text": {
+    "value": "The neighbouring branch of the ischium.",
+    "source": "uw_gracilis_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p471_l35178"
+   },
+   "landmark": {
+    "value": "medial surface of the tibia",
+    "source": "gray1918_p471_l35178"
+   },
+   "text": {
+    "value": "Upper inner face of the shin bone below the knob, between sartorius and semitendinosus.",
+    "source": "gray1918_p471_l35178"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gracilis_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_gracilis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_gracilis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_gracilis_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_gracilis_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p474_l35379"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_gracilis_action"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "uw_gracilis_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_gracilis_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior division of the obturator nerve (L2, L3)",
+  "source": "loyola_grac_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "adductors"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

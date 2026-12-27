@@ -1,0 +1,52 @@
+search = ["Opponens pollicis", "Opponens poUicis"]
+refs = ["uw:opponens-pollicis", "loyola:op"]
+training_areas = []
+
+[nerve]
+text = "Median nerve, recurrent branch (C8, T1), sometimes helped by the ulnar nerve's deep branch"
+src = "loyola:op#nerve"
+
+[[origin]]
+bone = "trapezium"
+landmark = "ridge"
+text = "The ridge of the trapezium."
+src = "gray:461:34540"
+bone_src = "uw:opponens-pollicis#origin"
+
+[[origin]]
+bone = "ligament"
+landmark = "transverse carpal ligament"
+text = "The band across the front of the wrist."
+src = "gray:461:34540"
+landmark_note = "The scan breaks the word across two lines."
+
+[[origin]]
+bone = "scaphoid"
+landmark = "scaphoid"
+text = "Also the scaphoid wrist bone, with the ridge of the trapezium."
+src = "uw:opponens-pollicis#origin"
+
+[[insertion]]
+bone = "metacarpal_1"
+landmark = "radial side"
+text = "The whole thumb-side edge of the thumb's hand bone."
+src = "gray:461:34540"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "opposition"
+src = "uw:opponens-pollicis#action"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "flexion"
+src = "gray:462:34599"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "loyola:op#action"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+action = ["opposition"]

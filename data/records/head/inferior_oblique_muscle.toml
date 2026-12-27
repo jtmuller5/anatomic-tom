@@ -1,0 +1,40 @@
+search = ["Obliquus oculi inferior"]
+refs = ["loyola:io"]
+training_areas = []
+
+[nerve]
+text = "Oculomotor nerve (III), inferior division"
+src = "loyola:io#nerve"
+
+[[origin]]
+bone = "maxilla"
+landmark = "lateral to the lacrimal groove"
+text = "Orbital face of the maxilla, on the outer side of the tear groove."
+src = "gray:1023:71934"
+
+[[insertion]]
+bone = "eyeball"
+landmark = "sclera"
+text = "Outer side of the eyeball, behind its equator."
+src = "gray:1023:71934"
+
+[[action]]
+joint = "eyeball"
+movement = "elevation"
+src = "openstax:m46484:tbl-ch11_03"
+
+[[action]]
+joint = "eyeball"
+movement = "extorsion"
+src = "wiki:Inferior oblique muscle@1387367657#infobox"
+
+[[action]]
+joint = "eyeball"
+movement = "abduction"
+src = "openstax:m46484:tbl-ch11_03"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_03"
+action = ["eyeball elevation", "eyeball abduction"]
+origin = ["maxilla"]
+insertion = ["eyeball"]

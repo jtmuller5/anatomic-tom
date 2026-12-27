@@ -1,0 +1,77 @@
+{
+ "id": "spinalis_capitis_muscle",
+ "name": {
+  "value": "Spinalis capitis muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus spinalis capitis",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [],
+ "insertions": [
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p400_l30824"
+   },
+   "landmark": {
+    "value": "between the nuchal lines",
+    "source": "gray1918_p400_l30824"
+   },
+   "text": {
+    "value": "As the inner part of semispinalis capitis, with which it is usually fused.",
+    "source": "gray1918_p400_l30824"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_spin_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_spin_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_spin_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_spin_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

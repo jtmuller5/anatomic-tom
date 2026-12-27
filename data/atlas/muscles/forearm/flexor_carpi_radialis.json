@@ -1,0 +1,162 @@
+{
+ "id": "flexor_carpi_radialis",
+ "name": {
+  "value": "Flexor carpi radialis",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Flexor radialis carpi",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "uw_flexor_carpi_radialis_origin"
+   },
+   "landmark": {
+    "value": "medial epicondyle",
+    "source": "gray1918_p446_l33544"
+   },
+   "text": {
+    "value": "By the common flexor tendon at the inner elbow knob.",
+    "source": "gray1918_p446_l33544"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p446_l33544"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p446_l33544"
+   },
+   "text": {
+    "value": "The forearm fascia and partitions.",
+    "source": "gray1918_p446_l33544"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "metacarpal_2",
+    "source": "gray1918_p446_l33544"
+   },
+   "landmark": {
+    "value": "base of the second metacarpal",
+    "source": "gray1918_p446_l33544"
+   },
+   "text": {
+    "value": "Base of the index finger's hand bone.",
+    "source": "gray1918_p446_l33544"
+   }
+  },
+  {
+   "bone": {
+    "value": "metacarpal_3",
+    "source": "gray1918_p446_l33544"
+   },
+   "landmark": {
+    "value": "base of the third metacarpal",
+    "source": "gray1918_p446_l33544"
+   },
+   "text": {
+    "value": "A slip to the base of the middle finger's hand bone.",
+    "source": "gray1918_p446_l33544"
+   }
+  },
+  {
+   "bone": {
+    "value": "scaphoid",
+    "source": "loyola_fcr_insertion"
+   },
+   "landmark": {
+    "value": "scaphoid",
+    "source": "loyola_fcr_insertion"
+   },
+   "text": {
+    "value": "A slip to the boat-shaped wrist bone.",
+    "source": "loyola_fcr_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_flexor_carpi_radialis_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_carpi_radialis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_carpi_radialis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_flexor_carpi_radialis_action"
+   },
+   "movement": {
+    "value": "radial_deviation",
+    "source": "uw_flexor_carpi_radialis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_carpi_radialis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "radioulnar",
+    "source": "gray1918_p450_l33803"
+   },
+   "movement": {
+    "value": "pronation",
+    "source": "gray1918_p450_l33803"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p450_l33803"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p450_l33803"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p450_l33803"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p450_l33803"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Median nerve (C6, C7)",
+  "source": "uw_flexor_carpi_radialis_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,120 @@
+{
+ "id": "pronator_teres",
+ "name": {
+  "value": "Pronator teres",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Pronator teres",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p446_l33527"
+   },
+   "landmark": {
+    "value": "medial epicondyle",
+    "source": "gray1918_p446_l33527"
+   },
+   "text": {
+    "value": "Humeral head: just above the inner elbow knob, from the common flexor tendon.",
+    "source": "gray1918_p446_l33527"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p446_l33527"
+   },
+   "landmark": {
+    "value": "intermuscular septum",
+    "source": "gray1918_p446_l33527"
+   },
+   "text": {
+    "value": "Humeral head: the neighbouring partition and the forearm fascia.",
+    "source": "gray1918_p446_l33527"
+   }
+  },
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p446_l33527"
+   },
+   "landmark": {
+    "value": "coronoid process",
+    "source": "gray1918_p446_l33527"
+   },
+   "text": {
+    "value": "Ulnar head: the inner side of the beak of the ulna.",
+    "source": "gray1918_p446_l33527"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p446_l33527"
+   },
+   "landmark": {
+    "value": "lateral surface",
+    "source": "gray1918_p446_l33527"
+   },
+   "text": {
+    "value": "A rough patch halfway down the outer side of the radius.",
+    "source": "gray1918_p446_l33527"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "radioulnar",
+    "source": "uw_pronator_teres_action"
+   },
+   "movement": {
+    "value": "pronation",
+    "source": "uw_pronator_teres_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pronator_teres_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "uw_pronator_teres_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_pronator_teres_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pronator_teres_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Median nerve (C6, C7)",
+  "source": "uw_pronator_teres_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

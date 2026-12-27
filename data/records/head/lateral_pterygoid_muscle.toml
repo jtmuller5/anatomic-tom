@@ -1,0 +1,70 @@
+search = ["Pterygoideus externus", "Pterygoideus extemus"]
+refs = ["loyola:lpte"]
+training_areas = []
+
+[nerve]
+text = "Nerves to lateral pterygoid, from the mandibular nerve (V3), anterior division"
+src = "loyola:lpte#nerve"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "great wing of the sphenoid"
+text = "Lower part of the side face of the great wing."
+src = "gray:386:29989"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "infratemporal crest"
+text = "The crest below that face."
+src = "gray:386:29989"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "lateral pterygoid plate"
+text = "Side face of the outer pterygoid plate."
+src = "gray:386:29989"
+
+[[insertion]]
+bone = "mandible"
+landmark = "neck of the condyle"
+text = "A pit on the front, just under the jaw joint head."
+src = "gray:386:29989"
+
+[[insertion]]
+bone = "joint_capsule"
+landmark = "articular disk"
+text = "Front edge of the disc inside the jaw joint."
+src = "gray:386:29989"
+
+[[action]]
+joint = "temporomandibular"
+movement = "depression"
+role = "prime_mover"
+src = "gray:387:30019"
+role_src = "openstax:m46484:tbl-ch11_04"
+
+[[action]]
+joint = "temporomandibular"
+movement = "protrusion"
+role = "prime_mover"
+src = "gray:387:30019"
+role_src = "openstax:m46484:tbl-ch11_04"
+
+[[action]]
+joint = "temporomandibular"
+movement = "lateral_excursion"
+role = "prime_mover"
+src = "gray:387:30019"
+role_src = "openstax:m46484:tbl-ch11_04"
+text = "One side."
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_04"
+action = ["depression", "protrusion", "abduction", "adduction", "opening", "protraction"]
+origin = ["sphenoid"]
+insertion = ["mandible"]
+
+[[second]]
+src = "openstax:m46484:fs-id2321650"
+action = []
+not_claimed = { elevation = "raising the jaw is given to the masseter and temporalis there" }

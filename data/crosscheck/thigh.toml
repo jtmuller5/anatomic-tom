@@ -1,0 +1,83 @@
+# Reasons for the disagreements in thigh.md.
+
+[sartorius_muscle]
+action = "Gray's and Loyola give hip abduction and Loyola gives inward turning at the knee without condition; a page that says less does not contradict them."
+
+[rectus_femoris_muscle]
+insertion = "We follow the quadriceps tendon through the kneecap on to the tubercle of the tibia, which Gray's and Loyola give as its true end."
+action = "Washington lists only the knee. Gray's and Loyola also give hip flexion."
+
+[straight_head_of_rectus_femoris]
+insertion = "The head shares the muscle's end, carried through the kneecap to the tibia as Gray's and Loyola describe."
+action = "Washington lists only the knee. Gray's and Loyola also give hip flexion."
+
+[reflected_head_of_rectus_femoris]
+insertion = "The head shares the muscle's end, carried through the kneecap to the tibia as Gray's and Loyola describe."
+action = "Washington lists only the knee. Gray's and Loyola also give hip flexion."
+
+[vastus_lateralis_muscle]
+insertion = "Gray's and Loyola carry the tendon through the kneecap on to the tibia."
+action_Wikipedia = "Its infobox adds steadying the knee. No source from the first three says so for this head (Loyola gives it only to vastus medialis), and Wikipedia alone is not enough."
+
+[vastus_intermedius_muscle]
+insertion = "Gray's and Loyola carry the tendon through the kneecap on to the tibia; Wikipedia names the quadriceps tendon without a bone."
+
+[vastus_medialis_muscle]
+insertion = "Gray's and Loyola carry the tendon through the kneecap on to the tibia; Wikipedia names the quadriceps tendon without a bone."
+action = "Loyola adds that it steadies the kneecap; the others say less."
+
+[articularis_genus_muscle]
+action_Wikipedia = "Its infobox speaks of the knee straightening, during which the muscle pulls the joint lining. Loyola and Gray's attach it to the lining and no bone below, so we record the pull on the lining only."
+
+[pectineus_muscle]
+action = "Loyola and OpenStax turn the thigh inward; Washington is silent on rotation."
+action_Wikipedia = "Wikipedia turns it outward, as does Gray's. Inward wins the count, two against one."
+action_OpenStax = "One OpenStax figure text says the muscle opens the thigh, against every other passage and page that says it draws the thigh in. Read as a slip."
+
+[adductor_longus]
+action_Loyola = "Loyola turns the thigh inward. Washington and Gray's say outward and win the count, two against one."
+action = "Washington and Gray's give flexion and outward turning; Wikipedia says less."
+action_OpenStax = "OpenStax allows both directions, so it counts for neither."
+
+[adductor_brevis]
+action = "Washington and Gray's give flexion and outward turning; the others say less."
+action_OpenStax = "OpenStax allows both directions, so it counts for neither."
+
+[adductor_magnus]
+action_OpenStax = "OpenStax allows both directions of turning, so it counts for neither."
+action_Loyola = "Loyola's inward turning of the adductor portion is left out: sources conflict (see notes)."
+
+[adductor_part_of_adductor_magnus]
+action_Loyola = "Loyola's inward turning of the adductor portion is left out: sources conflict (see notes)."
+
+[gracilis_muscle]
+action_OpenStax = "One figure text says it helps open the thighs, against every other passage, which says it draws the thigh in. Read as a slip."
+
+[semitendinosus_muscle]
+action = "Washington and Loyola give inward turning of the knee; OpenStax gives inward turning of the thigh."
+
+[semimembranosus_muscle]
+insertion = "Gray's sends an offshoot to the outer knob of the femur; the other pages list only the tibia."
+action = "Washington and Loyola give inward turning of the knee; OpenStax gives inward turning of the thigh."
+
+[obturator_externus]
+origin = "Our pubis and ischium rest on Gray's. These pages speak of bone round the opening without naming them."
+action = "Washington and Gray's also give drawing the thigh in."
+action_Wikipedia = "Wikipedia says abduction. Washington, a university page, says it helps adduct, and Gray's speaks of abduction only for other muscles when sitting, excluding this one."
+
+[ischiocondylar_part_of_adductor_magnus]
+action_Loyola = "Loyola's inward turning of the adductor portion is left out: sources conflict (see notes)."
+
+[notes]
+"adductor_magnus nerve" = "Loyola's two nerves with levels are used; Washington names the same two without levels."
+"obturator_externus nerve" = "Washington's nerve field for this muscle repeats the adductor magnus text, a page error, so Loyola's is used."
+"pectineus_muscle nerve" = "Loyola's, with Gray's accessory obturator kept as a second citation."
+"adductor_brevis nerve" = "Washington allows either division of the obturator; Loyola only the anterior."
+"biceps_femoris_muscle positions" = "Gray's limits some turning of the lower leg to a half-bent knee; Washington gives it without condition."
+"hamstrings and adductors positions" = "Gray's actions on the pelvis with the leg fixed are left out."
+"hip rotation of the hamstrings" = "OpenStax figure texts turn the thigh (and lower leg) out for biceps femoris and in for the other two. Recorded at the hip from that source alone."
+"ischiocondylar_part_of_adductor_magnus adduction" = "Loyola gives drawing the thigh in to the adductor portion; this part keeps it because Washington gives it to the whole muscle."
+"adductor_longus rotation" = "Sources count: outward 2 (Washington, Gray's), inward 1 (Loyola); OpenStax gives both and Wikipedia is silent. Outward is recorded."
+"adductor_brevis rotation" = "Sources count: outward 2 (Washington, Gray's), inward 0; OpenStax gives both, Loyola and Wikipedia are silent. Outward is recorded."
+"adductor_magnus rotation" = "sources conflict: outward 1 (Gray's), inward 1 (Loyola, for the adductor portion); OpenStax gives both and Wikipedia is silent, so nothing breaks the tie. Rotation is left out for the muscle and both its parts."
+"pectineus_muscle rotation" = "Sources count: inward 2 (Loyola, OpenStax), outward 1 (Gray's); Washington is silent and Wikipedia only breaks ties. Inward is recorded."

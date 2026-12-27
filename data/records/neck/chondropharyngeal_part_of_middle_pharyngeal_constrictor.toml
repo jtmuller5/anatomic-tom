@@ -1,0 +1,25 @@
+search = ["Middle pharyngeal constrictor", "Constrictor"]
+training_areas = []
+
+[[origin]]
+bone = "hyoid"
+landmark = "lesser cornu"
+text = "Lesser cornu of the hyoid."
+src = "wiki:Middle pharyngeal constrictor muscle@1313572522#Origin"
+
+[[origin]]
+bone = "ligament"
+landmark = "stylohyoid ligament"
+text = "Lower part of the stylohyoid ligament."
+src = "wiki:Middle pharyngeal constrictor muscle@1313572522#Origin"
+
+[[insertion]]
+bone = "raphe"
+landmark = "posterior median raphe"
+text = "Posterior median raphe of the pharynx."
+src = "gray:1143:80390"
+
+[[action]]
+joint = "pharynx"
+movement = "constriction"
+src = "gray:1143:80440"

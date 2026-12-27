@@ -1,0 +1,8 @@
+search = ["Sphincter ani externus"]
+refs = ["loyola:spha"]
+training_areas = []
+
+[[action]]
+joint = "sphincter"
+movement = "constriction"
+src = "gray:426:32373"

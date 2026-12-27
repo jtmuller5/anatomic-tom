@@ -1,0 +1,29 @@
+search = ["Extensor carpi ulnaris"]
+training_areas = ["forearms"]
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral epicondyle"
+text = "Humeral head: the common extensor tendon at the outer elbow knob."
+src = "gray:454:34054"
+
+[[insertion]]
+bone = "metacarpal_5"
+landmark = "base of the fifth metacarpal"
+text = "A bump on the base of the little finger's hand bone, on the side away from the thumb."
+src = "gray:454:34054"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+src = "uw:extensor-carpi-ulnaris#action"
+
+[[action]]
+joint = "wrist"
+movement = "ulnar_deviation"
+src = "uw:extensor-carpi-ulnaris#action"
+
+[[action]]
+joint = "elbow"
+movement = "extension"
+src = "gray:456:34215"

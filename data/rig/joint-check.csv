@@ -1,0 +1,197 @@
+joint,movement,pair,rest_mm,gap_mm,overlap_mm
+temporomandibular,depression,jaw,0.0,0.2,1.9
+temporomandibular,protrusion,jaw,0.0,2.8,1.7
+temporomandibular,lateral_excursion,jaw,0.0,1.1,2.6
+atlanto_occipital,flexion,head on neck,1.3,0.3,0.0
+atlanto_occipital,extension,head on neck,1.3,0.0,0.0
+atlanto_occipital,lateral_flexion,head on neck,1.3,0.3,0.0
+atlanto_occipital,ipsilateral_rotation,head on neck,1.3,0.0,0.0
+atlanto_occipital,contralateral_rotation,head on neck,1.3,0.0,0.0
+cervical_spine,flexion,cervical_vertebra_1 on cervical_vertebra_2,0.0,0.2,0.1
+cervical_spine,flexion,cervical_vertebra_2 on cervical_vertebra_3,1.9,0.6,0.0
+cervical_spine,flexion,cervical_vertebra_3 on cervical_vertebra_4,0.5,0.9,0.0
+cervical_spine,flexion,cervical_vertebra_4 on cervical_vertebra_5,0.2,0.9,0.0
+cervical_spine,flexion,cervical_vertebra_5 on cervical_vertebra_6,0.5,0.9,0.0
+cervical_spine,flexion,cervical_vertebra_6 on cervical_vertebra_7,0.0,1.1,0.0
+cervical_spine,flexion,cervical_vertebra_7 on thoracic_vertebra_1,0.0,0.8,0.0
+cervical_spine,extension,cervical_vertebra_1 on cervical_vertebra_2,0.0,0.0,0.3
+cervical_spine,extension,cervical_vertebra_2 on cervical_vertebra_3,1.9,0.0,0.0
+cervical_spine,extension,cervical_vertebra_3 on cervical_vertebra_4,0.5,0.0,0.9
+cervical_spine,extension,cervical_vertebra_4 on cervical_vertebra_5,0.2,0.0,1.4
+cervical_spine,extension,cervical_vertebra_5 on cervical_vertebra_6,0.5,0.0,0.7
+cervical_spine,extension,cervical_vertebra_6 on cervical_vertebra_7,0.0,0.0,1.5
+cervical_spine,extension,cervical_vertebra_7 on thoracic_vertebra_1,0.0,0.0,1.2
+cervical_spine,lateral_flexion,cervical_vertebra_1 on cervical_vertebra_2,0.0,0.1,0.7
+cervical_spine,lateral_flexion,cervical_vertebra_2 on cervical_vertebra_3,1.9,0.0,0.0
+cervical_spine,lateral_flexion,cervical_vertebra_3 on cervical_vertebra_4,0.5,0.0,0.5
+cervical_spine,lateral_flexion,cervical_vertebra_4 on cervical_vertebra_5,0.2,0.0,1.2
+cervical_spine,lateral_flexion,cervical_vertebra_5 on cervical_vertebra_6,0.5,0.1,1.6
+cervical_spine,lateral_flexion,cervical_vertebra_6 on cervical_vertebra_7,0.0,0.2,1.3
+cervical_spine,lateral_flexion,cervical_vertebra_7 on thoracic_vertebra_1,0.0,0.1,0.7
+cervical_spine,ipsilateral_rotation,cervical_vertebra_1 on cervical_vertebra_2,0.0,0.1,0.2
+cervical_spine,ipsilateral_rotation,cervical_vertebra_2 on cervical_vertebra_3,1.9,0.0,0.3
+cervical_spine,ipsilateral_rotation,cervical_vertebra_3 on cervical_vertebra_4,0.5,0.4,0.9
+cervical_spine,ipsilateral_rotation,cervical_vertebra_4 on cervical_vertebra_5,0.2,0.0,0.7
+cervical_spine,ipsilateral_rotation,cervical_vertebra_5 on cervical_vertebra_6,0.5,0.0,1.4
+cervical_spine,ipsilateral_rotation,cervical_vertebra_6 on cervical_vertebra_7,0.0,0.4,2.0
+cervical_spine,ipsilateral_rotation,cervical_vertebra_7 on thoracic_vertebra_1,0.0,0.4,2.3
+cervical_spine,contralateral_rotation,cervical_vertebra_1 on cervical_vertebra_2,0.0,0.1,0.1
+cervical_spine,contralateral_rotation,cervical_vertebra_2 on cervical_vertebra_3,1.9,0.0,1.5
+cervical_spine,contralateral_rotation,cervical_vertebra_3 on cervical_vertebra_4,0.5,0.3,0.9
+cervical_spine,contralateral_rotation,cervical_vertebra_4 on cervical_vertebra_5,0.2,0.2,0.3
+cervical_spine,contralateral_rotation,cervical_vertebra_5 on cervical_vertebra_6,0.5,0.2,2.3
+cervical_spine,contralateral_rotation,cervical_vertebra_6 on cervical_vertebra_7,0.0,0.3,2.0
+cervical_spine,contralateral_rotation,cervical_vertebra_7 on thoracic_vertebra_1,0.0,0.3,2.1
+thoracic_spine,lateral_flexion,blade on ribs,4.4,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_1 on thoracic_vertebra_2,0.2,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_2 on thoracic_vertebra_3,0.6,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_3 on thoracic_vertebra_4,1.1,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_4 on thoracic_vertebra_5,1.8,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_5 on thoracic_vertebra_6,1.3,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_6 on thoracic_vertebra_7,0.5,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_7 on thoracic_vertebra_8,0.8,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_8 on thoracic_vertebra_9,0.0,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_9 on thoracic_vertebra_10,0.7,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_10 on thoracic_vertebra_11,1.0,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_11 on thoracic_vertebra_12,0.5,0.0,0.0
+thoracic_spine,lateral_flexion,thoracic_vertebra_12 on lumbar_vertebra_1,0.5,0.0,0.0
+thoracic_spine,ipsilateral_rotation,blade on ribs,4.4,1.3,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_1 on thoracic_vertebra_2,0.2,0.0,0.2
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_2 on thoracic_vertebra_3,0.6,0.0,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_3 on thoracic_vertebra_4,1.1,0.0,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_4 on thoracic_vertebra_5,1.8,0.1,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_5 on thoracic_vertebra_6,1.3,0.1,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_6 on thoracic_vertebra_7,0.5,0.0,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_7 on thoracic_vertebra_8,0.8,0.1,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_8 on thoracic_vertebra_9,0.0,0.1,0.1
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_9 on thoracic_vertebra_10,0.7,0.2,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_10 on thoracic_vertebra_11,1.0,0.0,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_11 on thoracic_vertebra_12,0.5,0.0,0.0
+thoracic_spine,ipsilateral_rotation,thoracic_vertebra_12 on lumbar_vertebra_1,0.5,0.0,0.0
+thoracic_spine,contralateral_rotation,blade on ribs,4.4,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_1 on thoracic_vertebra_2,0.2,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_2 on thoracic_vertebra_3,0.6,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_3 on thoracic_vertebra_4,1.1,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_4 on thoracic_vertebra_5,1.8,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_5 on thoracic_vertebra_6,1.3,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_6 on thoracic_vertebra_7,0.5,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_7 on thoracic_vertebra_8,0.8,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_8 on thoracic_vertebra_9,0.0,0.1,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_9 on thoracic_vertebra_10,0.7,0.0,0.2
+thoracic_spine,contralateral_rotation,thoracic_vertebra_10 on thoracic_vertebra_11,1.0,0.1,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_11 on thoracic_vertebra_12,0.5,0.0,0.0
+thoracic_spine,contralateral_rotation,thoracic_vertebra_12 on lumbar_vertebra_1,0.5,0.0,0.0
+lumbar_spine,flexion,lumbar_vertebra_1 on lumbar_vertebra_2,0.1,2.4,0.2
+lumbar_spine,flexion,lumbar_vertebra_2 on lumbar_vertebra_3,0.2,3.0,0.0
+lumbar_spine,flexion,lumbar_vertebra_3 on lumbar_vertebra_4,1.4,3.1,0.0
+lumbar_spine,flexion,lumbar_vertebra_4 on lumbar_vertebra_5,1.4,3.1,0.0
+lumbar_spine,flexion,lumbar_vertebra_5 on sacrum,1.1,2.8,0.0
+lumbar_spine,extension,lumbar_vertebra_1 on lumbar_vertebra_2,0.1,0.0,1.7
+lumbar_spine,extension,lumbar_vertebra_2 on lumbar_vertebra_3,0.2,0.0,2.4
+lumbar_spine,extension,lumbar_vertebra_3 on lumbar_vertebra_4,1.4,0.0,0.0
+lumbar_spine,extension,lumbar_vertebra_4 on lumbar_vertebra_5,1.4,0.0,0.7
+lumbar_spine,extension,lumbar_vertebra_5 on sacrum,1.1,0.0,0.0
+lumbar_spine,lateral_flexion,lumbar_vertebra_1 on lumbar_vertebra_2,0.1,0.2,1.1
+lumbar_spine,lateral_flexion,lumbar_vertebra_2 on lumbar_vertebra_3,0.2,0.4,0.5
+lumbar_spine,lateral_flexion,lumbar_vertebra_3 on lumbar_vertebra_4,1.4,0.1,0.0
+lumbar_spine,lateral_flexion,lumbar_vertebra_4 on lumbar_vertebra_5,1.4,0.0,0.4
+lumbar_spine,lateral_flexion,lumbar_vertebra_5 on sacrum,1.1,0.1,0.0
+lumbar_spine,ipsilateral_rotation,lumbar_vertebra_1 on lumbar_vertebra_2,0.1,0.0,0.7
+lumbar_spine,ipsilateral_rotation,lumbar_vertebra_2 on lumbar_vertebra_3,0.2,0.1,0.6
+lumbar_spine,ipsilateral_rotation,lumbar_vertebra_3 on lumbar_vertebra_4,1.4,0.0,0.0
+lumbar_spine,ipsilateral_rotation,lumbar_vertebra_4 on lumbar_vertebra_5,1.4,0.0,0.0
+lumbar_spine,ipsilateral_rotation,lumbar_vertebra_5 on sacrum,1.1,0.0,0.1
+lumbar_spine,contralateral_rotation,lumbar_vertebra_1 on lumbar_vertebra_2,0.1,0.0,0.3
+lumbar_spine,contralateral_rotation,lumbar_vertebra_2 on lumbar_vertebra_3,0.2,0.0,0.0
+lumbar_spine,contralateral_rotation,lumbar_vertebra_3 on lumbar_vertebra_4,1.4,0.1,0.0
+lumbar_spine,contralateral_rotation,lumbar_vertebra_4 on lumbar_vertebra_5,1.4,0.0,0.0
+lumbar_spine,contralateral_rotation,lumbar_vertebra_5 on sacrum,1.1,0.1,0.0
+scapulothoracic,elevation,sternoclavicular,0.0,0.9,1.9
+scapulothoracic,elevation,blade on ribs,4.4,25.5,0.0
+scapulothoracic,elevation,shoulder,1.8,0.3,0.0
+scapulothoracic,protraction,sternoclavicular,0.0,1.3,0.6
+scapulothoracic,protraction,acromioclavicular,0.4,0.1,0.0
+scapulothoracic,protraction,blade on ribs,4.4,15.8,0.0
+scapulothoracic,retraction,sternoclavicular,0.0,0.1,2.7
+scapulothoracic,retraction,acromioclavicular,0.4,0.0,0.0
+scapulothoracic,retraction,blade on ribs,4.4,0.7,0.0
+scapulothoracic,retraction,shoulder,1.8,0.0,0.0
+scapulothoracic,upward_rotation,sternoclavicular,0.0,0.2,4.8
+scapulothoracic,upward_rotation,acromioclavicular,0.4,0.1,0.0
+scapulothoracic,upward_rotation,blade on ribs,4.4,3.4,3.5
+scapulothoracic,upward_rotation,shoulder,1.8,0.3,4.0
+glenohumeral,flexion,sternoclavicular,0.0,0.1,4.4
+glenohumeral,flexion,acromioclavicular,0.4,0.1,0.0
+glenohumeral,flexion,blade on ribs,4.4,1.8,3.0
+glenohumeral,flexion,shoulder,1.8,0.1,0.0
+glenohumeral,extension,shoulder,1.8,0.5,0.0
+glenohumeral,abduction,sternoclavicular,0.0,0.1,4.4
+glenohumeral,abduction,acromioclavicular,0.4,0.1,0.0
+glenohumeral,abduction,blade on ribs,4.4,1.9,3.1
+glenohumeral,abduction,shoulder,1.8,0.1,0.0
+glenohumeral,medial_rotation,shoulder,1.8,1.7,0.2
+glenohumeral,lateral_rotation,shoulder,1.8,2.1,0.1
+glenohumeral,horizontal_abduction,sternoclavicular,0.0,0.0,3.4
+glenohumeral,horizontal_abduction,acromioclavicular,0.4,0.1,0.0
+glenohumeral,horizontal_abduction,blade on ribs,4.4,0.0,2.6
+glenohumeral,horizontal_abduction,shoulder,1.8,0.2,0.0
+elbow,flexion,"elbow, ulna",0.4,0.9,0.6
+elbow,flexion,"elbow, radius",4.1,0.3,0.0
+radioulnar,pronation,"elbow, ulna",0.4,0.7,0.5
+radioulnar,pronation,"elbow, radius",4.1,1.5,0.0
+radioulnar,pronation,radioulnar,1.7,6.3,2.2
+wrist,flexion,wrist,0.8,0.3,2.8
+wrist,flexion,"wrist, lunate",4.6,0.0,0.4
+wrist,extension,wrist,0.8,0.1,0.6
+wrist,extension,"wrist, lunate",4.6,0.1,0.4
+wrist,radial_deviation,wrist,0.8,0.3,0.2
+wrist,radial_deviation,"wrist, lunate",4.6,4.1,0.0
+wrist,ulnar_deviation,wrist,0.8,1.2,0.0
+wrist,ulnar_deviation,"wrist, lunate",4.6,0.0,5.0
+thumb_carpometacarpal,flexion,thumb base,0.0,0.0,0.2
+thumb_carpometacarpal,extension,thumb base,0.0,0.2,0.5
+thumb_carpometacarpal,abduction,thumb base,0.0,0.3,2.0
+metacarpophalangeal,flexion,finger base 1,0.0,0.2,2.6
+metacarpophalangeal,flexion,finger base 2,0.2,0.0,1.1
+metacarpophalangeal,flexion,finger base 3,0.1,0.0,1.2
+metacarpophalangeal,flexion,finger base 4,0.0,0.0,0.3
+metacarpophalangeal,flexion,finger base 5,0.0,0.1,0.8
+metacarpophalangeal,extension,finger base 1,0.0,0.2,0.5
+metacarpophalangeal,extension,finger base 2,0.2,0.2,0.3
+metacarpophalangeal,extension,finger base 3,0.1,0.1,0.1
+metacarpophalangeal,extension,finger base 4,0.0,0.2,0.5
+metacarpophalangeal,extension,finger base 5,0.0,0.3,0.1
+interphalangeal_hand,flexion,finger middle 2,0.0,1.8,0.5
+interphalangeal_hand,flexion,finger middle 3,0.0,1.6,0.7
+interphalangeal_hand,flexion,finger middle 4,0.0,1.8,0.2
+interphalangeal_hand,flexion,finger middle 5,0.1,2.7,0.3
+interphalangeal_hand,flexion,thumb end,0.0,1.4,0.4
+interphalangeal_hand,extension,finger middle 2,0.0,0.1,0.1
+interphalangeal_hand,extension,finger middle 3,0.0,0.2,0.0
+interphalangeal_hand,extension,finger middle 4,0.0,0.1,0.0
+interphalangeal_hand,extension,finger middle 5,0.1,0.1,0.0
+interphalangeal_hand,extension,thumb end,0.0,0.0,0.3
+hip,flexion,hip,0.5,0.1,6.2
+hip,extension,hip,0.5,0.1,0.4
+hip,abduction,hip,0.5,0.2,0.5
+hip,adduction,hip,0.5,0.3,0.4
+hip,medial_rotation,hip,0.5,0.2,0.3
+hip,lateral_rotation,hip,0.5,0.3,0.3
+knee,flexion,knee,0.3,2.0,9.0
+knee,flexion,kneecap,2.3,4.9,0.0
+knee,medial_rotation,knee,0.3,2.0,4.0
+knee,medial_rotation,kneecap,2.3,1.6,0.0
+knee,lateral_rotation,knee,0.3,2.0,5.8
+knee,lateral_rotation,kneecap,2.3,1.6,0.0
+ankle,dorsiflexion,ankle,0.2,0.0,0.5
+ankle,plantarflexion,ankle,0.2,2.0,0.6
+subtalar,inversion,subtalar,0.0,0.0,2.1
+subtalar,inversion,talonavicular,0.1,0.0,1.9
+subtalar,eversion,subtalar,0.0,1.1,1.0
+subtalar,eversion,talonavicular,0.1,1.5,0.0
+metatarsophalangeal,extension,toe base 1,0.1,0.0,2.5
+metatarsophalangeal,extension,toe base 2,0.1,0.0,1.3
+metatarsophalangeal,extension,toe base 3,0.0,0.0,1.6
+metatarsophalangeal,extension,toe base 4,0.1,0.0,0.6
+metatarsophalangeal,extension,toe base 5,0.0,0.0,0.9
+mouth,opening,jaw,0.0,0.2,1.9

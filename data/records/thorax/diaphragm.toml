@@ -1,0 +1,107 @@
+search = ["Thoracic diaphragm", "Crura"]
+refs = ["loyola:dph"]
+training_areas = []
+
+[nerve]
+text = "Phrenic nerve (C3, C4, C5) for movement; sensation also through the lower intercostal nerves"
+src = "loyola:dph#nerve"
+
+[[origin]]
+bone = "sternum"
+landmark = "xiphoid process"
+text = "Sternal part: two slips off the back of the xiphoid process."
+src = "gray:404:31122"
+bone_src = "openstax:m46485:fs-id2304478"
+
+[[origin]]
+bone = "ribs"
+landmark = "lower six ribs"
+text = "Costal part: inner side of ribs 7 to 12."
+src = "gray:404:31122"
+
+[[origin]]
+bone = "costal_cartilage"
+landmark = "inner surfaces"
+text = "Costal part: inner side of the cartilages of those ribs, meshing with transversus abdominis."
+src = "gray:404:31122"
+bone_src = "wiki:Thoracic diaphragm@1388110927#infobox"
+
+[[origin]]
+bone = "lumbar_vertebra_1"
+landmark = "bodies"
+text = "Lumbar part: front of the body of L1 through the crura."
+src = "gray:405:31156"
+
+[[origin]]
+bone = "lumbar_vertebra_2"
+landmark = "bodies"
+text = "Lumbar part: front of the body of L2 through the crura."
+src = "gray:405:31156"
+
+[[origin]]
+bone = "lumbar_vertebra_3"
+landmark = "bodies"
+text = "Right crus only: front of the body of L3."
+src = "gray:405:31156"
+
+[[origin]]
+bone = "ligament"
+landmark = "lumbocostal arches"
+text = "Lumbar part: medial and lateral arches over psoas and quadratus lumborum."
+src = "gray:404:31122"
+
+[[insertion]]
+bone = "tendon"
+landmark = "central tendon"
+text = "Central tendon of the diaphragm."
+src = "gray:404:31122"
+
+[[action]]
+joint = "diaphragm"
+movement = "depression"
+role = "prime_mover"
+src = "gray:406:31246"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:406:31246"
+
+[[second]]
+src = "openstax:m46485:tbl-ch11_07"
+origin = ["sternum", "ribs", "vertebrae"]
+insertion = ["tendon"]
+
+[[second]]
+src = "openstax:m46485:fs-id2304478"
+origin = ["sternum", "ribs", "vertebrae"]
+insertion = ["tendon"]
+
+[[second]]
+src = "openstax:m46492:fs-id2826019"
+not_claimed = { relaxation = "the muscle letting go, not a movement it produces" }
+
+[[second]]
+src = "openstax:m46487:fs-id2640365"
+not_claimed = { relaxation = "the muscle letting go, not a movement it produces" }
+
+[[second]]
+src = "openstax:m46485:fs-id2974297"
+not_claimed = { elevation = "the word describes the shape of the chest floor, not a movement of the ribs", relaxation = "the muscle letting go, not a movement it produces" }
+
+[[second]]
+src = "openstax:m46485:fs-id2072110"
+action = ["stabilization"]
+
+[[second]]
+src = "openstax:m46485:fs-id2135747"
+
+[[second]]
+src = "openstax:m46485:fs-id2336693"
+
+[[second]]
+src = "openstax:m46485:fs-id2143601"
+
+[[second]]
+src = "openstax:m46484:fs-id2419404"
+not_claimed = { relaxation = "the passage is about the tongue going slack under anaesthetic" }

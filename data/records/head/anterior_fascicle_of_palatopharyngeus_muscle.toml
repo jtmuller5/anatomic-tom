@@ -1,0 +1,24 @@
+search = ["Pharyngopalatinus"]
+training_areas = []
+
+[[origin]]
+bone = "muscle"
+landmark = "soft palate between levator and tensor"
+text = "Thicker bundle, lying deep in the soft palate and meeting its partner in the midline."
+src = "gray:1139:80197"
+
+[[insertion]]
+bone = "thyroid_cartilage"
+landmark = "posterior border of the thyroid cartilage"
+text = "Rear edge of the thyroid cartilage, together with the stylopharyngeus."
+src = "gray:1139:80197"
+
+[[action]]
+joint = "pharynx"
+movement = "elevation"
+src = "gray:1140:80242"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "loyola:palp#action"

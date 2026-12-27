@@ -1,0 +1,258 @@
+{
+ "id": "extensor_digitorum_longus",
+ "name": {
+  "value": "Extensor digitorum longus",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Extensor longus digitorum",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p481_l35868"
+   },
+   "landmark": {
+    "value": "lateral condyle",
+    "source": "gray1918_p481_l35868"
+   },
+   "text": {
+    "value": "Outer knob at the top of the shin bone.",
+    "source": "gray1918_p481_l35868"
+   }
+  },
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p481_l35868"
+   },
+   "landmark": {
+    "value": "anterior surface",
+    "source": "gray1918_p481_l35868"
+   },
+   "text": {
+    "value": "Upper three quarters of the front of the outer leg bone.",
+    "source": "gray1918_p481_l35868"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p481_l35868"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p481_l35868"
+   },
+   "text": {
+    "value": "Upper part of the sheet between the leg bones.",
+    "source": "gray1918_p481_l35868"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p481_l35868"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p481_l35868"
+   },
+   "text": {
+    "value": "The partitions on both sides of it.",
+    "source": "gray1918_p481_l35868"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p481_l35868"
+   },
+   "landmark": {
+    "value": "deep fascia",
+    "source": "gray1918_p481_l35868"
+   },
+   "text": {
+    "value": "The deep fascia.",
+    "source": "gray1918_p481_l35868"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_middle_phalanx_2",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "landmark": {
+    "value": "middle and distal phalanges",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "text": {
+    "value": "By one of four tendons to the top of toes two to five, through the extensor expansion.",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_middle_phalanx_3",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "landmark": {
+    "value": "middle and distal phalanges",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "text": {
+    "value": "By one of four tendons to the top of toes two to five, through the extensor expansion.",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_middle_phalanx_4",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "landmark": {
+    "value": "middle and distal phalanges",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "text": {
+    "value": "By one of four tendons to the top of toes two to five, through the extensor expansion.",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_middle_phalanx_5",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "landmark": {
+    "value": "middle and distal phalanges",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "text": {
+    "value": "By one of four tendons to the top of toes two to five, through the extensor expansion.",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_2",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "landmark": {
+    "value": "middle and distal phalanges",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "text": {
+    "value": "By one of four tendons to the top of toes two to five, through the extensor expansion.",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_3",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "landmark": {
+    "value": "middle and distal phalanges",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "text": {
+    "value": "By one of four tendons to the top of toes two to five, through the extensor expansion.",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_4",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "landmark": {
+    "value": "middle and distal phalanges",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "text": {
+    "value": "By one of four tendons to the top of toes two to five, through the extensor expansion.",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_5",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "landmark": {
+    "value": "middle and distal phalanges",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   },
+   "text": {
+    "value": "By one of four tendons to the top of toes two to five, through the extensor expansion.",
+    "source": "uw_extensor_digitorum_longus_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_foot",
+    "source": "uw_extensor_digitorum_longus_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_digitorum_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_digitorum_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_extensor_digitorum_longus_action"
+   },
+   "movement": {
+    "value": "dorsiflexion",
+    "source": "uw_extensor_digitorum_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_digitorum_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "gray1918_p482_l35934"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p482_l35934"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p482_l35934"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Deep peroneal nerve (L4, L5, S1)",
+  "source": "uw_extensor_digitorum_longus_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

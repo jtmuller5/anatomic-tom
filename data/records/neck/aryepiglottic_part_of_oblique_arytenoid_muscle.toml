@@ -1,0 +1,25 @@
+refs = ["loyola:ary"]
+training_areas = []
+
+[[origin]]
+bone = "arytenoid_cartilage"
+landmark = "apex of arytenoid"
+text = "Apex of the arytenoid cartilage."
+src = "loyola:ary#origin"
+
+[[insertion]]
+bone = "epiglottis"
+landmark = "lateral border"
+text = "Side border of the epiglottis."
+src = "loyola:ary#insertion"
+
+[[action]]
+joint = "larynx"
+movement = "closing"
+role = "synergist"
+src = "loyola:ary#action"
+
+[[except]]
+joint = "larynx"
+movement = "closing"
+reason = "Loyola words this part alone as aiding the closure, which is the synergist role."

@@ -1,0 +1,108 @@
+{
+ "id": "superior_belly_of_omohyoid_muscle",
+ "name": {
+  "value": "Superior belly of omohyoid muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Venter superior musculi omohyoidei",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "omohyoid_muscle",
+  "source": "ta2_p58"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p394_l30451"
+   },
+   "landmark": {
+    "value": "intermediate tendon",
+    "source": "gray1918_p394_l30451"
+   },
+   "text": {
+    "value": "Starts from the tendon that joins the two bellies.",
+    "source": "gray1918_p394_l30451"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p394_l30451"
+   },
+   "landmark": {
+    "value": "lower border of the hyoid body",
+    "source": "gray1918_p394_l30451"
+   },
+   "text": {
+    "value": "Bottom edge of the hyoid body, outside the sternohyoid.",
+    "source": "gray1918_p394_l30451"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p394_l30479"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p394_l30479"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p394_l30479"
+   }
+  },
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p394_l30479"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p394_l30479"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p394_l30479"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p394_l30479"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p394_l30479"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p394_l30479"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "omohyoid_muscle",
+  "source": "ta2_p58"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

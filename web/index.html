@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <title>anatomic-tom</title>
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <header>
+    <div class="titles">
+      <h1>anatomic-tom</h1>
+      <p id="subtitle">Loading</p>
+    </div>
+    <button id="open-find" type="button" aria-haspopup="dialog">Find and filter<span id="badge" hidden></span></button>
+  </header>
+  <main>
+    <section id="stage" aria-label="3D body. Drag to rotate, pinch or scroll to zoom, two fingers or right drag to move.">
+      <p id="stage-message" role="status" hidden></p>
+      <button id="show-all" type="button" hidden>Show all muscles</button>
+      <div id="views" role="group" aria-label="View">
+        <button type="button" data-turn="0">Front</button>
+        <button type="button" data-turn="180">Back</button>
+        <button type="button" data-turn="90" aria-label="The body's left side">L side</button>
+        <button type="button" data-turn="-90" aria-label="The body's right side">R side</button>
+        <button type="button" id="whole-body" aria-label="Whole body">All</button>
+      </div>
+    </section>
+    <aside id="panel" aria-label="Muscle details" hidden></aside>
+  </main>
+  <footer class="credit-line">anatomic-tom by Joe Muller, CC BY 4.0. Contains BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International, changed.</footer>
+  <dialog id="find" aria-labelledby="find-title"></dialog>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

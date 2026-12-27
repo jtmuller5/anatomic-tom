@@ -1,0 +1,190 @@
+{
+ "id": "biceps_femoris_muscle",
+ "name": {
+  "value": "Biceps femoris muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus biceps femoris",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "tuberosity",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "Long head: lower inner mark on the back of the sitting bone, by a tendon shared with semitendinosus.",
+    "source": "gray1918_p478_l35700"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "sacrotuberous ligament",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "Long head: also the lower part of the ligament from sacrum to sitting bone.",
+    "source": "gray1918_p478_l35700"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_biceps_femoris_short_head_origin"
+   },
+   "landmark": {
+    "value": "linea aspera",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "Short head: outer lip of the ridge down the back, between adductor magnus and vastus lateralis.",
+    "source": "gray1918_p478_l35700"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_biceps_femoris_short_head_origin"
+   },
+   "landmark": {
+    "value": "lateral prolongation of the linea aspera",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "Short head: the outer line continuing downwards, to a few centimetres above the knee.",
+    "source": "gray1918_p478_l35700"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "lateral intermuscular septum",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "Short head: the outer partition of the thigh.",
+    "source": "gray1918_p478_l35700"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "head of the fibula",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "The tendon splits around the knee side ligament onto the top of the outer shin bone.",
+    "source": "gray1918_p478_l35700"
+   }
+  },
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p478_l35700"
+   },
+   "landmark": {
+    "value": "lateral condyle",
+    "source": "gray1918_p478_l35700"
+   },
+   "text": {
+    "value": "A small slip to the outer top of the shin bone.",
+    "source": "gray1918_p478_l35700"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_biceps_femoris_long_head_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_biceps_femoris_long_head_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_biceps_femoris_long_head_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_biceps_femoris_long_head_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "openstax_m46482_fs_id2026297"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "openstax_m46482_fs_id2026297"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46482_fs_id2026297"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Long head by the tibial and short head by the common peroneal portion of the sciatic nerve (both L5, S1)",
+  "source": "loyola_bfem_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "hamstrings"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

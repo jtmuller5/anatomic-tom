@@ -1,0 +1,106 @@
+{
+ "id": "adductor_brevis",
+ "name": {
+  "value": "Adductor brevis",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Adductor brevis",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p473_l35304"
+   },
+   "landmark": {
+    "value": "rami of the pubis",
+    "source": "gray1918_p473_l35304"
+   },
+   "text": {
+    "value": "A narrow patch on the outer face of both branches of the pubis, between gracilis and obturator externus.",
+    "source": "gray1918_p473_l35304"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_adductor_brevis_insertion"
+   },
+   "landmark": {
+    "value": "linea aspera",
+    "source": "gray1918_p473_l35304"
+   },
+   "text": {
+    "value": "The line down from the lesser trochanter and the upper linea aspera, behind pectineus and adductor longus.",
+    "source": "gray1918_p473_l35304"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_adductor_brevis_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_adductor_brevis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_adductor_brevis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_adductor_brevis_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_adductor_brevis_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p474_l35379"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_adductor_brevis_action"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "uw_adductor_brevis_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_adductor_brevis_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior or posterior division of the obturator nerve",
+  "source": "uw_adductor_brevis_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "adductors"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

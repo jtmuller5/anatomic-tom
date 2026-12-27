@@ -1,0 +1,53 @@
+search = ["Abductor digiti quinti", "Abductor minimi digiti"]
+refs = ["loyola:admf"]
+training_areas = []
+
+[nerve]
+text = "Lateral plantar nerve (S2, S3)"
+src = "loyola:admf#nerve"
+
+[[origin]]
+bone = "calcaneus"
+landmark = "lateral process of the tuberosity"
+text = "The outer knob under the back of the heel bone, and the bone between the two knobs."
+src = "gray:492:36647"
+
+[[origin]]
+bone = "calcaneus"
+landmark = "medial process of the tuberosity"
+text = "The inner knob under the back of the heel bone."
+src = "gray:492:36647"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "plantar aponeurosis"
+text = "The fibrous sheet of the sole."
+src = "gray:492:36647"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septum"
+text = "The partition next to flexor digitorum brevis."
+src = "gray:492:36647"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_5"
+landmark = "base of the first phalanx"
+text = "Outer side of the base of the little toe's first bone."
+src = "gray:492:36647"
+
+[[insertion]]
+bone = "metatarsal_5"
+landmark = "5th metatarsal"
+text = "Also the fifth long bone of the foot."
+src = "loyola:admf#insertion"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "abduction"
+src = "loyola:admf#action"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+src = "loyola:admf#action"

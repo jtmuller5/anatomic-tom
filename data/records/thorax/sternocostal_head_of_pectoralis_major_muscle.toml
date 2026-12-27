@@ -1,0 +1,98 @@
+search = ["Pectoralis major"]
+refs = ["uw:pectoralis-major", "loyola:pcmj"]
+training_areas = ["chest_mid", "chest_lower"]
+training_areas_why = "Flat and decline presses train the middle and lower chest, which this head fills."
+
+[nerve]
+text = "Lateral and medial pectoral nerves (C7, C8 and T1)"
+src = "uw:pectoralis-major#nerve"
+
+[[origin]]
+bone = "sternum"
+landmark = "anterior surface"
+text = "Front of the sternum, down to the sixth or seventh cartilage."
+src = "gray:436:32928"
+landmark_src = "uw:pectoralis-major#origin"
+
+[[origin]]
+bone = "costal_cartilage"
+landmark = "superior six costal cartilages"
+text = "Cartilages of the upper ribs."
+src = "gray:436:32928"
+landmark_src = "uw:pectoralis-major#origin"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "aponeurosis of the external oblique"
+text = "Tendon sheet of the external oblique."
+src = "gray:436:32928"
+landmark_src = "uw:pectoralis-major#origin"
+
+[[insertion]]
+bone = "humerus"
+landmark = "lateral lip of the intertubercular groove"
+text = "Outer lip of the intertubercular groove, in the tendon shared with the other head."
+src = "gray:436:32928"
+bone_src = "uw:pectoralis-major#insertion"
+landmark_src = "uw:pectoralis-major#insertion"
+
+[[action]]
+joint = "glenohumeral"
+movement = "adduction"
+src = "gray:439:33067"
+
+[[action]]
+joint = "glenohumeral"
+movement = "medial_rotation"
+src = "gray:439:33067"
+
+[[action]]
+joint = "glenohumeral"
+movement = "horizontal_adduction"
+src = "gray:439:33067"
+
+[[action]]
+joint = "glenohumeral"
+movement = "extension"
+src = "uw:pectoralis-major#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "protraction"
+src = "uw:pectoralis-major#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "depression"
+src = "uw:pectoralis-major#action"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:439:33067"
+text = "Arms fixed."
+
+[[except]]
+joint = "glenohumeral"
+movement = "flexion"
+reason = "Washington and Loyola give it to the clavicular head."
+
+[[second]]
+src = "openstax:m46487:fs-id1290061"
+insertion = ["humerus"]
+
+[[second]]
+src = "openstax:m46498:fs-id2592756"
+
+[[second]]
+src = "openstax:m46495:fs-id2008704"
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"
+not_claimed = { scapula = "that passage is about muscles of the shoulder girdle in general", stabilization = "that passage is about muscles of the shoulder girdle in general" }
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+origin = ["clavicle", "sternum", "costal_cartilage", "ribs", "aponeurosis"]
+action = ["horizontal_adduction", "flexion"]
+not_claimed = { ilium = "the figure text is about another muscle", lateral_rotation = "the figure text is about another muscle", medial_rotation = "the figure text is about another muscle", scapula = "the figure text is about another muscle", stabilization = "the figure text is about another muscle", vertebrae = "the figure text is about another muscle", extension = "the figure text gives that to the latissimus dorsi", abduction = "the figure text gives spreading the elbows to the latissimus dorsi" }

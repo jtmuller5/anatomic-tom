@@ -1,0 +1,60 @@
+search = ["Sartorius"]
+refs = ["uw:sartorius", "loyola:sart"]
+training_areas = ["hip_flexors"]
+training_areas_why = "Flexes the hip, so hip flexor training works it."
+
+[nerve]
+text = "Anterior division of the femoral nerve (L3, L4)"
+src = "loyola:sart#nerve"
+
+[[origin]]
+bone = "ilium"
+landmark = "anterior superior iliac spine"
+text = "The front point of the hip bone."
+src = "gray:470:35065"
+
+[[origin]]
+bone = "ilium"
+landmark = "notch below"
+text = "Also the notch below that spine, in its top half."
+src = "gray:470:35065"
+
+[[insertion]]
+bone = "tibia"
+landmark = "medial surface of the tibia"
+text = "A broad sheet on the upper inner face of the shin bone, in front of gracilis and semitendinosus."
+src = "gray:470:35065"
+
+[[action]]
+joint = "hip"
+movement = "flexion"
+src = "uw:sartorius#action"
+
+[[action]]
+joint = "hip"
+movement = "abduction"
+src = "loyola:sart#action"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+src = "uw:sartorius#action"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+src = "uw:sartorius#action"
+
+[[action]]
+joint = "knee"
+movement = "medial_rotation"
+src = "loyola:sart#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2591754"
+not_claimed = { extension = "describes the shape of the muscle, not a movement" }
+
+[[second]]
+src = "openstax:m46482:fs-id2026297"
+origin = ["ilium"]
+action = ["flexion"]

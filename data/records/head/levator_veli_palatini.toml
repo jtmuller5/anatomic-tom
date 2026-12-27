@@ -1,0 +1,30 @@
+refs = ["loyola:lvp"]
+training_areas = []
+
+[nerve]
+text = "Pharyngeal branch of the vagus (X), with motor fibres from the cranial accessory (XI)"
+src = "loyola:lvp#nerve"
+
+[[origin]]
+bone = "temporal"
+landmark = "apex of the petrous part"
+text = "Under side of the tip of the petrous temporal bone."
+src = "gray:1139:80165"
+
+[[origin]]
+bone = "auditory_tube_cartilage"
+landmark = "medial lamina of the tube cartilage"
+text = "Inner plate of the tube cartilage."
+src = "gray:1139:80165"
+bone_src = "loyola:lvp#origin"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "palatine aponeurosis"
+text = "Spreads in the soft palate to meet its partner in the midline."
+src = "loyola:lvp#insertion"
+
+[[action]]
+joint = "soft_palate"
+movement = "elevation"
+src = "gray:1140:80242"

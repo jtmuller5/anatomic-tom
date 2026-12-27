@@ -1,0 +1,65 @@
+refs = ["uw:serratus-anterior", "loyola:sera"]
+training_areas = []
+
+[nerve]
+text = "Long thoracic nerve (C5, C6, C7)"
+src = "uw:serratus-anterior#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "outer surfaces and superior borders"
+text = "Fleshy slips from the outer faces and top edges of the first eight or nine ribs."
+src = "gray:438:33034"
+
+[[origin]]
+bone = "fascia"
+landmark = "intercostales"
+text = "Sheets covering the intercostal muscles between those ribs."
+src = "gray:438:33034"
+landmark_note = "Gray calls them aponeuroses."
+
+[[insertion]]
+bone = "scapula"
+landmark = "vertebral border"
+text = "Rib-facing side of the inner border, from the upper angle to the lower angle, where most slips gather."
+src = "gray:438:33034"
+landmark_src = "uw:serratus-anterior#insertion"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "protraction"
+src = "gray:439:33067"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "upward_rotation"
+role = "synergist"
+src = "gray:439:33067"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "elevation"
+src = "uw:serratus-anterior#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "stabilization"
+role = "stabiliser"
+src = "uw:serratus-anterior#action"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "openstax:m46495:tbl-ch11_08"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_08"
+origin = ["ribs"]
+insertion = ["scapula"]
+action = ["protraction", "elevation"]
+
+[[second]]
+src = "openstax:m46495:fs-id2129930"
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"

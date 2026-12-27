@@ -1,0 +1,132 @@
+{
+ "id": "fibularis_longus_muscle",
+ "name": {
+  "value": "Fibularis longus muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus fibularis longus",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p486_l36211"
+   },
+   "landmark": {
+    "value": "lateral surface",
+    "source": "gray1918_p486_l36211"
+   },
+   "text": {
+    "value": "Outer face of the outer leg bone: its head and most of its upper part (two thirds).",
+    "source": "gray1918_p486_l36211"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p486_l36211"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p486_l36211"
+   },
+   "text": {
+    "value": "The partitions in front and behind.",
+    "source": "gray1918_p486_l36211"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p486_l36211"
+   },
+   "landmark": {
+    "value": "deep fascia",
+    "source": "gray1918_p486_l36211"
+   },
+   "text": {
+    "value": "The deep fascia.",
+    "source": "gray1918_p486_l36211"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "metatarsal_1",
+    "source": "gray1918_p486_l36211"
+   },
+   "landmark": {
+    "value": "base of the first metatarsal",
+    "source": "gray1918_p486_l36211"
+   },
+   "text": {
+    "value": "Crosses the sole to reach the big toe's long bone at its base, on the outer side.",
+    "source": "gray1918_p486_l36211"
+   }
+  },
+  {
+   "bone": {
+    "value": "medial_cuneiform",
+    "source": "gray1918_p486_l36211"
+   },
+   "landmark": {
+    "value": "first cuneiform",
+    "source": "gray1918_p486_l36211"
+   },
+   "text": {
+    "value": "Outer side of the inner wedge bone.",
+    "source": "gray1918_p486_l36211"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "uw_peroneus_longus_action"
+   },
+   "movement": {
+    "value": "eversion",
+    "source": "uw_peroneus_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_peroneus_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_peroneus_longus_action"
+   },
+   "movement": {
+    "value": "plantarflexion",
+    "source": "uw_peroneus_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_peroneus_longus_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Superficial peroneal nerve (L5, S1, S2); now and then also from the common or deep peroneal nerve",
+  "source": "uw_peroneus_longus_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

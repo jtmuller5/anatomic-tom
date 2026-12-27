@@ -1,0 +1,63 @@
+refs = ["loyola:oor"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII)"
+src = "gray:385:29915"
+
+[[origin]]
+bone = "maxilla"
+landmark = "near the midline of the maxilla"
+text = "Front of the maxilla close to the midline, by side bands off the tooth sockets."
+src = "loyola:oor#origin"
+
+[[origin]]
+bone = "mandible"
+landmark = "near the midline of the mandible"
+text = "Front of the mandible close to the midline."
+src = "loyola:oor#origin"
+
+[[origin]]
+bone = "muscle"
+landmark = "modiolus at the angle of the mouth"
+text = "Fibres carried in from the other face muscles that meet at the corner of the mouth."
+src = "loyola:oor#origin"
+
+[[insertion]]
+bone = "mucosa"
+landmark = "mucous membrane of the lips"
+text = "Lining at the edge of the lips."
+src = "loyola:oor#insertion"
+
+[[insertion]]
+bone = "skin"
+landmark = "skin near the midline of the lips"
+text = "Skin of the lips close to the middle."
+src = "gray:384:29870"
+landmark_note = "Gray calls it the median line."
+
+[[action]]
+joint = "mouth"
+movement = "closing"
+src = "gray:385:29917"
+
+[[action]]
+joint = "mouth"
+movement = "protrusion"
+src = "gray:385:29917"
+
+[[action]]
+joint = "mouth"
+movement = "compression"
+src = "gray:385:29917"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = []
+insertion = ["skin"]
+not_claimed = { elevation = "from the sentences on other muscles", mandible = "from the sentences on other muscles", maxilla = "from the sentences on other muscles", sphenoid = "from the sentences on other muscles", zygomatic = "from the sentences on other muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id2361275"
+action = []
+not_claimed = { closing = "the closing in that sentence is the eye muscle's" }

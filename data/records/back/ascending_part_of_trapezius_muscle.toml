@@ -1,0 +1,107 @@
+search = ["Trapezius"]
+training_areas = ["traps_mid"]
+training_areas_why = "These are the lower trapezius fibres, trained by the same rows and raises as the middle ones, and the app has no separate lower trapezius area."
+
+[[origin]]
+bone = "thoracic_vertebra_4"
+landmark = "spinous process"
+text = "Spinous process of T4."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_5"
+landmark = "spinous process"
+text = "Spinous process of T5."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_6"
+landmark = "spinous process"
+text = "Spinous process of T6."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_7"
+landmark = "spinous process"
+text = "Spinous process of T7."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_8"
+landmark = "spinous process"
+text = "Spinous process of T8."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_9"
+landmark = "spinous process"
+text = "Spinous process of T9."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_10"
+landmark = "spinous process"
+text = "Spinous process of T10."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_11"
+landmark = "spinous process"
+text = "Spinous process of T11."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "thoracic_vertebra_12"
+landmark = "spinous process"
+text = "Spinous process of T12."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[insertion]]
+bone = "scapula"
+landmark = "tubercle at the apex of the smooth triangle of the spine"
+text = "By a flat tendon that slides over the smooth triangle at the root of the spine."
+src = "gray:432:32713"
+bone_src = "uw:trapezius#insertion"
+landmark_note = "Gray's words are tubercle, apex and smooth triangular surface."
+
+[[action]]
+joint = "scapulothoracic"
+movement = "depression"
+role = "synergist"
+src = "uw:trapezius#action"
+role_src = "gray:435:32860"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "upward_rotation"
+src = "uw:trapezius#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "retraction"
+src = "gray:435:32860"
+
+[[except]]
+joint = "scapulothoracic"
+movement = "elevation"
+reason = "Washington gives elevation to the upper fibres."
+
+[[except]]
+joint = "cervical_spine"
+movement = "extension"
+reason = "Arising from the thoracic spine, this part does not reach the neck."
+
+[[except]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+reason = "Gray's side bend is said of the muscle as a whole with the shoulders fixed; it is kept on the muscle and its upper fibres."
+
+[[except]]
+joint = "atlanto_occipital"
+movement = "extension"
+reason = "This part has no hold on the skull."
+
+[[except]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+reason = "This part has no hold on the skull."

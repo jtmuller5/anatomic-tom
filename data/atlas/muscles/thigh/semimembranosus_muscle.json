@@ -1,0 +1,148 @@
+{
+ "id": "semimembranosus_muscle",
+ "name": {
+  "value": "Semimembranosus muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus semimembranosus",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p479_l35742"
+   },
+   "landmark": {
+    "value": "tuberosity",
+    "source": "gray1918_p479_l35742"
+   },
+   "text": {
+    "value": "A thick tendon from the upper outer mark on the sitting bone.",
+    "source": "gray1918_p479_l35742"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p479_l35742"
+   },
+   "landmark": {
+    "value": "medial condyle of the tibia",
+    "source": "gray1918_p479_l35742"
+   },
+   "text": {
+    "value": "Mainly a groove on the back of the inner knob at the top of the shin bone.",
+    "source": "gray1918_p479_l35742"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p479_l35742"
+   },
+   "landmark": {
+    "value": "lateral condyle",
+    "source": "gray1918_p479_l35742"
+   },
+   "text": {
+    "value": "An offshoot up to the back of the outer knob of the thigh bone, part of the oblique popliteal ligament.",
+    "source": "gray1918_p479_l35742"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p479_l35742"
+   },
+   "landmark": {
+    "value": "Popliteus muscle",
+    "source": "gray1918_p479_l35742"
+   },
+   "text": {
+    "value": "An offshoot into the fascia over popliteus.",
+    "source": "gray1918_p479_l35742"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_semimembranosus_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_semimembranosus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_semimembranosus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_semimembranosus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_semimembranosus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_semimembranosus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_semimembranosus_action"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "uw_semimembranosus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_semimembranosus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "openstax_m46482_fs_id2026297"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "openstax_m46482_fs_id2026297"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46482_fs_id2026297"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial portion of the sciatic nerve (L5, S1)",
+  "source": "loyola_semm_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "hamstrings"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

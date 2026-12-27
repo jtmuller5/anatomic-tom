@@ -1,0 +1,49 @@
+search = ["Digastric"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII)"
+src = "gray:393:30397"
+
+[[origin]]
+bone = "temporal"
+landmark = "mastoid notch"
+text = "Notch beside the mastoid process."
+src = "gray:391:30307"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "hyoid body"
+text = "The middle tendon is held to the body of the hyoid by a fibrous loop."
+src = "gray:391:30307"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "greater cornu"
+text = "The same loop also holds it to the greater horn."
+src = "gray:391:30307"
+
+[[action]]
+joint = "hyoid"
+movement = "elevation"
+src = "gray:393:30401"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "openstax:m46484:fs-id2522796"
+
+[[action]]
+joint = "hyoid"
+movement = "retraction"
+src = "gray:393:30401"
+
+[[except]]
+joint = "temporomandibular"
+movement = "depression"
+reason = "This belly runs from the temporal bone to the hyoid and never reaches the mandible."
+
+[[except]]
+joint = "hyoid"
+movement = "protraction"
+reason = "Gray gives the forward pull to the front belly."

@@ -1,0 +1,47 @@
+search = ["Extensor indicis proprius", "Extensor indicis"]
+refs = ["uw:extensor-indicis", "loyola:exi"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Posterior interosseous nerve (C7, C8), from the deep radial nerve"
+src = "uw:extensor-indicis#nerve"
+
+[[origin]]
+bone = "ulna"
+landmark = "dorsal surface"
+text = "Back of the ulna below extensor pollicis longus."
+src = "gray:456:34198"
+landmark_note = "The scan breaks the word across two lines."
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "The neighbouring part of the forearm sheet."
+src = "gray:456:34198"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_2"
+landmark = "extensor expansion"
+text = "Joins the index finger tendon of extensor digitorum, on its ulnar side, and so reaches the sheet on the back of that finger."
+src = "uw:extensor-indicis#insertion"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "extension"
+src = "loyola:exi#action"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "extension"
+src = "loyola:exi#action"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+role = "synergist"
+src = "uw:extensor-indicis#action"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["ulna"]
+action = ["extension"]

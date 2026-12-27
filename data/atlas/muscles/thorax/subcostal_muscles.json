@@ -1,0 +1,76 @@
+{
+ "id": "subcostal_muscles",
+ "name": {
+  "value": "Subcostal muscles",
+  "source": "ta2_p64"
+ },
+ "latin_name": {
+  "value": "Musculi subcostales",
+  "source": "ta2_p64"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p64"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p403_l31036"
+   },
+   "landmark": {
+    "value": "inner surfaces",
+    "source": "gray1918_p403_l31036"
+   },
+   "text": {
+    "value": "Inner face of a rib near its angle, mostly in the lower chest.",
+    "source": "gray1918_p403_l31036"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p403_l31036"
+   },
+   "landmark": {
+    "value": "inner surfaces",
+    "source": "gray1918_p403_l31036"
+   },
+   "text": {
+    "value": "Inner face of the second or third rib further down.",
+    "source": "gray1918_p403_l31036"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "loyola_sbc_action"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "loyola_sbc_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_sbc_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Intercostal nerves (muscular branches)",
+  "source": "loyola_sbc_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

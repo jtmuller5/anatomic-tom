@@ -1,0 +1,210 @@
+{
+ "temporomandibular": [
+  "elevation",
+  "depression",
+  "protrusion",
+  "retrusion",
+  "lateral_excursion"
+ ],
+ "atlanto_occipital": [
+  "flexion",
+  "extension",
+  "lateral_flexion",
+  "ipsilateral_rotation",
+  "contralateral_rotation"
+ ],
+ "cervical_spine": [
+  "flexion",
+  "extension",
+  "lateral_flexion",
+  "ipsilateral_rotation",
+  "contralateral_rotation"
+ ],
+ "thoracic_spine": [
+  "flexion",
+  "extension",
+  "lateral_flexion",
+  "ipsilateral_rotation",
+  "contralateral_rotation"
+ ],
+ "lumbar_spine": [
+  "flexion",
+  "extension",
+  "lateral_flexion",
+  "ipsilateral_rotation",
+  "contralateral_rotation"
+ ],
+ "costovertebral": [
+  "elevation",
+  "depression"
+ ],
+ "scapulothoracic": [
+  "elevation",
+  "depression",
+  "protraction",
+  "retraction",
+  "upward_rotation",
+  "downward_rotation"
+ ],
+ "glenohumeral": [
+  "flexion",
+  "extension",
+  "abduction",
+  "adduction",
+  "medial_rotation",
+  "lateral_rotation",
+  "horizontal_abduction",
+  "horizontal_adduction"
+ ],
+ "elbow": [
+  "flexion",
+  "extension"
+ ],
+ "radioulnar": [
+  "pronation",
+  "supination"
+ ],
+ "wrist": [
+  "flexion",
+  "extension",
+  "radial_deviation",
+  "ulnar_deviation"
+ ],
+ "thumb_carpometacarpal": [
+  "flexion",
+  "extension",
+  "abduction",
+  "adduction",
+  "opposition",
+  "reposition"
+ ],
+ "metacarpophalangeal": [
+  "flexion",
+  "extension",
+  "abduction",
+  "adduction"
+ ],
+ "interphalangeal_hand": [
+  "flexion",
+  "extension"
+ ],
+ "hip": [
+  "flexion",
+  "extension",
+  "abduction",
+  "adduction",
+  "medial_rotation",
+  "lateral_rotation"
+ ],
+ "knee": [
+  "flexion",
+  "extension",
+  "medial_rotation",
+  "lateral_rotation"
+ ],
+ "ankle": [
+  "dorsiflexion",
+  "plantarflexion"
+ ],
+ "subtalar": [
+  "inversion",
+  "eversion"
+ ],
+ "metatarsophalangeal": [
+  "flexion",
+  "extension",
+  "abduction",
+  "adduction"
+ ],
+ "interphalangeal_foot": [
+  "flexion",
+  "extension"
+ ],
+ "eyeball": [
+  "elevation",
+  "depression",
+  "abduction",
+  "adduction",
+  "intorsion",
+  "extorsion"
+ ],
+ "eyelid": [
+  "opening",
+  "closing"
+ ],
+ "brow": [
+  "elevation",
+  "depression",
+  "adduction",
+  "wrinkling"
+ ],
+ "nose": [
+  "dilation",
+  "constriction",
+  "wrinkling"
+ ],
+ "mouth": [
+  "opening",
+  "closing",
+  "elevation",
+  "depression",
+  "retraction",
+  "protrusion",
+  "compression"
+ ],
+ "ear": [
+  "elevation",
+  "protraction",
+  "retraction"
+ ],
+ "scalp": [
+  "protraction",
+  "retraction"
+ ],
+ "tongue": [
+  "elevation",
+  "depression",
+  "protrusion",
+  "retraction",
+  "shape_change"
+ ],
+ "hyoid": [
+  "elevation",
+  "depression",
+  "protraction",
+  "retraction"
+ ],
+ "larynx": [
+  "elevation",
+  "depression",
+  "opening",
+  "closing",
+  "tension",
+  "relaxation"
+ ],
+ "soft_palate": [
+  "elevation",
+  "depression",
+  "tension"
+ ],
+ "pharynx": [
+  "elevation",
+  "constriction"
+ ],
+ "middle_ear": [
+  "damping"
+ ],
+ "diaphragm": [
+  "depression"
+ ],
+ "abdominal_wall": [
+  "compression"
+ ],
+ "pelvic_floor": [
+  "elevation",
+  "constriction"
+ ],
+ "sphincter": [
+  "constriction"
+ ]
+}

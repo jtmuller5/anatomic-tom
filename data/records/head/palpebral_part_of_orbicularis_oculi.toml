@@ -1,0 +1,21 @@
+search = ["Orbicularis oculi"]
+training_areas = []
+
+[[origin]]
+bone = "ligament"
+landmark = "medial palpebral ligament"
+text = "From where the inner palpebral ligament forks."
+src = "gray:380:29576"
+
+[[insertion]]
+bone = "raphe"
+landmark = "lateral palpebral raphe"
+text = "The seam at the outer corner of the eyelids."
+src = "gray:380:29576"
+
+[[action]]
+joint = "eyelid"
+movement = "closing"
+role = "prime_mover"
+src = "gray:381:29660"
+role_src = "openstax:m46484:tbl-ch11_03"

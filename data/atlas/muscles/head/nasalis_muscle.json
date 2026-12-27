@@ -1,0 +1,118 @@
+{
+ "id": "nasalis_muscle",
+ "name": {
+  "value": "Nasalis muscle",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Musculus nasalis",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p382_l29699"
+   },
+   "landmark": {
+    "value": "maxilla",
+    "source": "gray1918_p382_l29699"
+   },
+   "text": {
+    "value": "From the maxilla above and to the side of the hollow over the front teeth.",
+    "source": "gray1918_p382_l29699"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p382_l29699"
+   },
+   "landmark": {
+    "value": "aponeurosis",
+    "source": "gray1918_p382_l29699"
+   },
+   "text": {
+    "value": "A thin tendon sheet across the bridge of the nose, shared with the other side.",
+    "source": "gray1918_p382_l29699"
+   }
+  },
+  {
+   "bone": {
+    "value": "nasal_cartilage",
+    "source": "gray1918_p382_l29699"
+   },
+   "landmark": {
+    "value": "greater alar cartilage",
+    "source": "gray1918_p382_l29699"
+   },
+   "text": {
+    "value": "Alar fibres: the large cartilage of the nostril.",
+    "source": "gray1918_p382_l29699"
+   }
+  },
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p382_l29699"
+   },
+   "landmark": {
+    "value": "point of the nose",
+    "source": "gray1918_p382_l29699"
+   },
+   "text": {
+    "value": "Alar fibres: skin at the tip of the nose.",
+    "source": "gray1918_p382_l29699"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "nose",
+    "source": "gray1918_p382_l29725"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p382_l29725"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p382_l29725"
+   }
+  },
+  {
+   "joint": {
+    "value": "nose",
+    "source": "openstax_m46484_fs_id2319967"
+   },
+   "movement": {
+    "value": "dilation",
+    "source": "openstax_m46484_fs_id2319967"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2319967"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII)",
+  "source": "gray1918_p382_l29723"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

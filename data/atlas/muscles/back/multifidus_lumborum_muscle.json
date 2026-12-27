@@ -1,0 +1,162 @@
+{
+ "id": "multifidus_lumborum_muscle",
+ "name": {
+  "value": "Multifidus lumborum muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculus multifidus lumborum",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sacrum",
+    "source": "gray1918_p400_l30835"
+   },
+   "landmark": {
+    "value": "back of the sacrum",
+    "source": "gray1918_p400_l30835"
+   },
+   "text": {
+    "value": "Back of the sacrum down to the fourth foramen.",
+    "source": "gray1918_p400_l30835"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p400_l30835"
+   },
+   "landmark": {
+    "value": "posterior sacroiliac ligaments",
+    "source": "gray1918_p400_l30835"
+   },
+   "text": {
+    "value": "The posterior sacroiliac ligaments.",
+    "source": "gray1918_p400_l30835"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p400_l30835"
+   },
+   "landmark": {
+    "value": "posterior superior iliac spine",
+    "source": "gray1918_p400_l30835"
+   },
+   "text": {
+    "value": "Inner face of the posterior superior iliac spine.",
+    "source": "gray1918_p400_l30835"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p400_l30835"
+   },
+   "landmark": {
+    "value": "aponeurosis of origin of the Sacrospinalis",
+    "source": "gray1918_p400_l30835"
+   },
+   "text": {
+    "value": "Common tendon sheet of the erector spinae.",
+    "source": "gray1918_p400_l30835"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebrae",
+    "source": "gray1918_p400_l30835"
+   },
+   "landmark": {
+    "value": "mamillary processes",
+    "source": "gray1918_p400_l30835"
+   },
+   "text": {
+    "value": "Mammillary processes of every lumbar vertebra.",
+    "source": "gray1918_p400_l30835"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "lumbar_vertebrae",
+    "source": "gray1918_p400_l30835"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p400_l30835"
+   },
+   "text": {
+    "value": "Whole length of the spine of a vertebra two to four levels up, or of the next one for the deepest fibres.",
+    "source": "gray1918_p400_l30835"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "loyola_mult_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_mult_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "openstax_m46484_fs_id2808964"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "openstax_m46484_fs_id2808964"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "openstax_m46484_fs_id2808964"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "openstax_m46484_fs_id2808964"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_mult_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "erectors"
+  ],
+  "source": "area_mapping_multifidus_lumborum_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

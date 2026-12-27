@@ -1,0 +1,39 @@
+search = ["Glossopalatinus", "Styloglossi"]
+refs = ["loyola:palg"]
+training_areas = []
+
+[nerve]
+text = "Pharyngeal branch of the vagus (X), with motor fibres from the cranial accessory (XI)"
+src = "loyola:palg#nerve"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "palatine aponeurosis"
+text = "Front face of the soft palate, continuous across the midline."
+src = "loyola:palg#origin"
+
+[[insertion]]
+bone = "organ"
+landmark = "side of the tongue"
+text = "Down in front of the tonsil into the side of the tongue."
+src = "gray:1139:80188"
+
+[[action]]
+joint = "tongue"
+movement = "elevation"
+src = "gray:1131:79603"
+
+[[second]]
+src = "openstax:m46484:fs-id2367016"
+action = ["tongue elevation"]
+not_claimed = { depression = "from the sentences on other muscles", protrusion = "from the sentences on other muscles", retraction = "from the sentences on other muscles", mandible = "from the sentences on other muscles", temporal = "from the sentences on other muscles", hyoid = "from the sentences on other muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id2253683"
+action = ["tongue elevation"]
+not_claimed = { depression = "from the other muscles in the sentence", protrusion = "from the other muscles in the sentence", retraction = "from the other muscles in the sentence", stabilization = "from the other muscles in the sentence", shape_change = "from the other muscles in the sentence" }
+
+[[second]]
+src = "openstax:m46484:eip-id2585876"
+action = []
+not_claimed = { mandible = "an example of a bone for the group" }

@@ -1,0 +1,104 @@
+{
+ "id": "flexor_digiti_minimi_of_hand",
+ "name": {
+  "value": "Flexor digiti minimi of hand",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Flexor digiti minimi manus",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "hamate",
+    "source": "gray1918_p464_l34639"
+   },
+   "landmark": {
+    "value": "hamulus of the hamate",
+    "source": "gray1918_p464_l34639"
+   },
+   "text": {
+    "value": "The hook of the hamate.",
+    "source": "gray1918_p464_l34639"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p464_l34639"
+   },
+   "landmark": {
+    "value": "transverse carpal ligament",
+    "source": "gray1918_p464_l34639"
+   },
+   "text": {
+    "value": "The band across the front of the wrist.",
+    "source": "gray1918_p464_l34639"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_5",
+    "source": "gray1918_p464_l34639"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p464_l34639"
+   },
+   "text": {
+    "value": "Base of the little finger's first bone, on the side away from the other fingers.",
+    "source": "gray1918_p464_l34639"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "uw_flexor_digiti_minimi_brevis_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_digiti_minimi_brevis_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p464_l34662"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "gray1918_p464_l34662"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "gray1918_p464_l34662"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p464_l34662"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Deep branch of the ulnar nerve (C8, T1)",
+  "source": "uw_flexor_digiti_minimi_brevis_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

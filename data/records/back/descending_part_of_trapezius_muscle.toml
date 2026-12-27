@@ -1,0 +1,75 @@
+search = ["Trapezius"]
+training_areas = ["traps_upper"]
+
+[[origin]]
+bone = "occipital"
+landmark = "external occipital protuberance"
+text = "External occipital protuberance."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "occipital"
+landmark = "superior nuchal line"
+text = "Inner third of the superior nuchal line."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "ligament"
+landmark = "nuchal ligament"
+text = "Nuchal ligament."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[origin]]
+bone = "cervical_vertebra_7"
+landmark = "spinous process"
+text = "Spinous process of C7."
+src = "wiki:Trapezius@1392819148#Structure"
+
+[[insertion]]
+bone = "clavicle"
+landmark = "lateral third"
+text = "Back border of the outer third of the clavicle."
+src = "gray:432:32713"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "elevation"
+src = "uw:trapezius#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "upward_rotation"
+src = "uw:trapezius#action"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+src = "loyola:trap#action"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+src = "gray:435:32860"
+text = "Both sides, shoulders fixed."
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "loyola:trap#action"
+text = "One side, shoulders fixed."
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+src = "gray:435:32860"
+text = "One side, shoulders fixed."
+
+[[except]]
+joint = "scapulothoracic"
+movement = "retraction"
+reason = "Washington gives retraction to the middle fibres."
+
+[[except]]
+joint = "scapulothoracic"
+movement = "depression"
+reason = "Washington and Gray give depression to the lower fibres."

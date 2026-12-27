@@ -1,0 +1,108 @@
+{
+ "id": "chondroglossus_muscle",
+ "name": {
+  "value": "Chondroglossus muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus chondroglossus",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "hyoglossus_muscle",
+  "source": "ta2_p57"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p1130_l79510"
+   },
+   "landmark": {
+    "value": "lesser cornu",
+    "source": "gray1918_p1130_l79510"
+   },
+   "text": {
+    "value": "Inner side and root of the lesser horn.",
+    "source": "gray1918_p1130_l79510"
+   }
+  },
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p1130_l79510"
+   },
+   "landmark": {
+    "value": "body of the hyoid bone",
+    "source": "gray1918_p1130_l79510"
+   },
+   "text": {
+    "value": "The part of the body next to the lesser horn.",
+    "source": "gray1918_p1130_l79510"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p1130_l79510"
+   },
+   "landmark": {
+    "value": "intrinsic fibres of the tongue",
+    "source": "gray1918_p1130_l79510"
+   },
+   "text": {
+    "value": "Runs up into the fibres inside the tongue.",
+    "source": "gray1918_p1130_l79510"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "openstax_m46484_fs_id2253683"
+   },
+   "movement": {
+    "value": "shape_change",
+    "source": "openstax_m46484_fs_id2253683"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_fs_id2253683"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "hyoglossus_muscle",
+  "source": "ta2_p57"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

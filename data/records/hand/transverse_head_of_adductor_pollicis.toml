@@ -1,0 +1,20 @@
+search = ["Adductor pollicis", "Adductor poUicis"]
+part_label = "transverse"
+training_areas = []
+
+[[origin]]
+bone = "metacarpal_3"
+landmark = "volar surface of the third metacarpal"
+text = "Transverse head: lower two thirds of the palm side of the middle finger's hand bone."
+src = "gray:462:34581"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Transverse head: inner edge of the base of the first thumb bone, on a tendon shared with the other head."
+src = "gray:462:34581"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "adduction"
+src = "loyola:adpo#action"

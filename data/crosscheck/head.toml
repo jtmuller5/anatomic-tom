@@ -1,0 +1,360 @@
+# Reasons for the disagreements in head.md.
+
+[superior_rectus_muscle]
+origin_Wikipedia_unread = "The ring Wikipedia names is the fibrous ring recorded."
+insertion_Wikipedia_unread = "Wikipedia gives a distance from the edge of the cornea. It agrees with the scleral insertion recorded."
+action_Loyola = "Loyola's rotation words hold in one eye position or name the torsion by another word. Torsion is recorded as intorsion or extorsion."
+action = "OpenStax gives a clock-face rotation without saying whether it is torsion inward or outward. The torsion is from Wikipedia."
+
+[inferior_rectus_muscle]
+insertion_Wikipedia_unread = "Wikipedia gives a distance from the edge of the cornea. It agrees with the scleral insertion recorded."
+action_Loyola = "Loyola's rotation words hold in one eye position or name the torsion by another word. Torsion is recorded as intorsion or extorsion."
+action = "OpenStax gives a clock-face rotation without saying whether it is torsion inward or outward. The torsion is from Wikipedia."
+
+[medial_rectus_muscle]
+insertion_Wikipedia_unread = "Wikipedia gives a distance from the edge of the cornea. It agrees with the scleral insertion recorded."
+
+[lateral_rectus_muscle]
+insertion_Wikipedia = "\"Temporal\" here means the side of the eye towards the temple, not the temporal bone."
+
+[superior_oblique_muscle]
+action_Loyola = "Loyola's rotation words hold in one eye position or name the torsion by another word. Torsion is recorded as intorsion or extorsion."
+action_Wikipedia = "Wikipedia words the inward torsion as medial rotation too."
+action = "OpenStax gives a clock-face rotation without saying whether it is torsion inward or outward. The torsion is from Wikipedia."
+
+[inferior_oblique_muscle]
+origin_Wikipedia = "The lacrimal groove is a landmark on the maxilla, not the lacrimal bone."
+insertion_Wikipedia = "Wikipedia's tendon is the tendon of the muscle itself."
+action_Loyola = "Loyola's rotation words hold in one eye position or name the torsion by another word. Torsion is recorded as intorsion or extorsion."
+action = "OpenStax gives a clock-face rotation without saying whether it is torsion inward or outward. The torsion is from Wikipedia."
+
+[levator_palpebrae_superioris]
+insertion = "OpenStax names only the lid skin. Gray's, Loyola and Wikipedia add the tarsal plate. Only Gray's takes the deepest sheet on to the conjunctiva."
+action_Loyola = "Raising the upper lid is recorded as opening the eyelid. Retracting it is the same movement."
+action_Wikipedia = "Raising the upper lid is recorded as opening the eyelid."
+action_OpenStax = "OpenStax says both \"opens\" and \"elevates\". Both mean opening the eyelid."
+
+[alar_part_of_nasalis_muscle]
+origin_Loyola = "Loyola and Wikipedia describe the whole nasalis, arising from the maxilla. Gray's gives the alar part its own run from the alar cartilage to the skin, which is recorded here."
+origin_Wikipedia = "Loyola and Wikipedia describe the whole nasalis, arising from the maxilla. Gray's gives the alar part its own run from the alar cartilage to the skin, which is recorded here."
+action_Loyola_unread = "The source's phrase is recorded as dilation and constriction."
+action_Wikipedia = "Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own."
+
+[transverse_part_of_nasalis_muscle]
+action_Loyola_unread = "The source's phrase is recorded as dilation and constriction."
+action_Wikipedia = "Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own."
+
+[nasalis_muscle]
+action_Loyola_unread = "The source's phrase is recorded as dilation and constriction."
+action_Wikipedia = "Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own."
+action_OpenStax = "OpenStax describes flaring as pressing the cartilage. Recorded as dilation; constriction is from Gray's and Loyola."
+origin_Loyola = "\"Frontal process\" is part of the maxilla, not the frontal bone."
+insertion_Loyola = "\"Nasal aponeurosis\" is a tendon sheet, not the nasal bone."
+insertion_Wikipedia = "Wikipedia and OpenStax end it on the nasal bone. Gray's and Loyola end it in a tendon sheet over the nose, which we follow."
+insertion_OpenStax = "Wikipedia and OpenStax end it on the nasal bone. Gray's and Loyola end it in a tendon sheet over the nose, which we follow."
+
+[bucinator]
+action_Loyola = "Sources name different effects of the same pull. Compression is from Gray's and OpenStax, mouth closing from Loyola. Cheek tensing is the same effect as compression."
+action_Wikipedia_unread = "Sources name different effects of the same pull. Compression is from Gray's and OpenStax, mouth closing from Loyola. Cheek tensing is the same effect as compression."
+action = "Sources name different effects of the same pull. Compression is from Gray's and OpenStax, mouth closing from Loyola. Cheek tensing is the same effect as compression."
+origin = "Wikipedia leaves out the sphenoid hamulus, which Loyola names."
+
+[corrugator_supercilii]
+origin_Loyola_unread = "\"Supraorbital ridge\" and \"superciliary arch\" are on the frontal bone, which we record."
+origin_Wikipedia_unread = "\"Supraorbital ridge\" and \"superciliary arch\" are on the frontal bone, which we record."
+action = "Loyola and Wikipedia name only the wrinkles. Lowering and drawing in the brow are from Gray's and OpenStax."
+action_OpenStax = "Loyola and Wikipedia name only the wrinkles. Lowering and drawing in the brow are from Gray's and OpenStax."
+
+[depressor_anguli_oris]
+insertion_OpenStax = "This source and ours name different layers of the same soft ending. Bone attachments match."
+action_OpenStax = "OpenStax's table also has this muscle open the mouth and move the lower jaw. No other source gives it a jaw movement, and the muscle ends in the lip, so it is not recorded. Looks like a slip in the table."
+action = "This source names fewer movements. The others are from the sources cited in the record."
+
+[depressor_labii_inferioris]
+insertion_Wikipedia = "This source and ours name different layers of the same soft ending. Bone attachments match."
+action = "This source names fewer movements. The others are from the sources cited in the record."
+
+[depressor_septi_nasi]
+action_Wikipedia = "Lowering the septum or ala has no movement name for the nose. Narrowing the nostril is recorded."
+
+[depressor_supercilii]
+origin_Wikipedia_unread = "Wikipedia gives only the inner rim of the orbit, with no bone, so the attachment is left empty."
+insertion_Wikipedia_unread = "Wikipedia gives only the inner rim of the orbit, with no bone, so the attachment is left empty."
+
+[frontalis_muscle]
+origin_Loyola = "Loyola writes one line for both bellies of occipitofrontalis, so it names bones of the other belly. Each record has only its own belly."
+origin_Wikipedia = "Wikipedia and OpenStax start the frontal belly on the aponeurosis and end it in the skin or the ring muscle. Gray's and Loyola run it the other way, up into the aponeurosis, which we follow."
+origin_OpenStax = "Wikipedia and OpenStax start the frontal belly on the aponeurosis and end it in the skin or the ring muscle. Gray's and Loyola run it the other way, up into the aponeurosis, which we follow."
+insertion_Wikipedia = "Wikipedia and OpenStax start the frontal belly on the aponeurosis and end it in the skin or the ring muscle. Gray's and Loyola run it the other way, up into the aponeurosis, which we follow."
+insertion_OpenStax = "Wikipedia and OpenStax start the frontal belly on the aponeurosis and end it in the skin or the ring muscle. Gray's and Loyola run it the other way, up into the aponeurosis, which we follow."
+action = "This source names fewer movements. The others are from the sources cited in the record."
+
+[labial_part_of_orbicularis_oris_muscle]
+action_Loyola_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Wikipedia_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+
+[marginal_part_of_orbicularis_oris_muscle]
+action_Loyola_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Wikipedia_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+
+[orbicularis_oris_muscle]
+action_Loyola_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Wikipedia_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+insertion_Loyola = "Sources name the lip lining, the skin or the ring of fibres. We record lining and skin."
+insertion = "Sources name the lip lining, the skin or the ring of fibres. We record lining and skin."
+
+[levator_labii_superioris]
+origin_Loyola_unread = "\"Infra-orbital margin\" is the lower rim of the orbit, recorded on the bone the source names."
+origin_Wikipedia_unread = "\"Infra-orbital margin\" is the lower rim of the orbit, recorded on the bone the source names."
+origin = "OpenStax names only the maxilla. Gray's says some fibres of this part reach the zygomatic bone."
+insertion_Loyola = "This source and ours name different layers of the same soft ending. Bone attachments match."
+insertion_Wikipedia = "This source and ours name different layers of the same soft ending. Bone attachments match."
+insertion_OpenStax = "This source and ours name different layers of the same soft ending. Bone attachments match."
+action_Loyola = "Everting the lip has no movement name in the vocabulary. It comes with the lifting that is recorded."
+
+[levator_nasolabialis]
+origin_Loyola = "\"Frontal process\" is part of the maxilla, not the frontal bone."
+origin_Wikipedia = "Wikipedia starts it on the nasal bone. Gray's and Loyola put it on the maxilla, which we follow."
+insertion = "Loyola names only the skin. The cartilage slip is from Gray's."
+insertion_Wikipedia_unread = "Nostril wing and upper lip: recorded as the alar cartilage and the lip."
+
+[mentalis_muscle]
+insertion_Wikipedia_unread = "Chin: recorded as the skin of the chin."
+action_Loyola = "Wrinkling of the chin skin has no chin joint in the vocabulary. It goes with the lip protrusion recorded."
+action_Wikipedia = "Wrinkling of the chin skin has no chin joint in the vocabulary. It goes with the lip protrusion recorded."
+action_OpenStax = "OpenStax calls it protracting the lip, recorded as protrusion. Raising the lip is Gray's."
+
+[occipitalis_muscle]
+origin_Loyola = "Loyola writes one line for both bellies of occipitofrontalis, so it names bones of the other belly. Each record has only its own belly."
+action_Loyola = "The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
+action_Wikipedia_unread = "The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
+action_OpenStax = "The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
+
+[orbicularis_oculi_muscle]
+origin_Loyola = "Sources differ in which bones of the medial orbit they name. Gray's gives frontal and maxilla, plus the lacrimal for the lacrimal part."
+origin_Wikipedia = "Sources differ in which bones of the medial orbit they name. Gray's gives frontal and maxilla, plus the lacrimal for the lacrimal part."
+insertion = "The tarsal plates take the lacrimal part's slips, from Gray's."
+
+[orbital_part_of_orbicularis_oculi]
+origin_Loyola = "The lacrimal bone holds only the lacrimal part, which Gray's describes apart from the orbital part. It is on the whole muscle's record."
+origin_Wikipedia = "The lacrimal bone holds only the lacrimal part, which Gray's describes apart from the orbital part. It is on the whole muscle's record."
+
+[procerus_muscle]
+origin = "Gray's also takes it off the nasal cartilage."
+action = "Gray's has it draw the inner brow down. Loyola names only the wrinkles."
+action_Wikipedia_unread = "Drawing down the inner brow is recorded as brow depression."
+
+[risorius_muscle]
+insertion_Loyola = "This source and ours name different layers of the same soft ending. Bone attachments match."
+insertion_Wikipedia = "This source and ours name different layers of the same soft ending. Bone attachments match."
+action_Wikipedia_unread = "Drawing back the mouth corner is recorded as retraction."
+
+[temporoparietalis_muscle]
+origin_Wikipedia = "\"Auriculares muscles\" is the aponeurosis above them in Loyola's words, which we follow."
+action_Loyola_unread = "Holding the aponeurosis still moves no joint, so no action is recorded."
+
+[zygomaticus_major_muscle]
+insertion_OpenStax = "This source and ours name different layers of the same soft ending. Bone attachments match."
+action_Loyola = "This source names fewer movements. The others are from the sources cited in the record."
+action_Wikipedia_unread = "Drawing back the mouth corner is recorded as retraction."
+action_OpenStax = "This source names fewer movements. The others are from the sources cited in the record."
+
+[zygomaticus_minor_muscle]
+origin_Loyola_unread = "\"Infra-orbital margin\": recorded on the zygomatic bone, which Wikipedia names."
+
+[antitragicus_muscle]
+insertion_Wikipedia_unread = "A cartilage landmark that the script has no word for. It agrees with what is recorded."
+action_Wikipedia_unread = "A change in the shape of the ear moves no joint, so nothing is recorded."
+
+[auricularis_anterior_muscle]
+origin_Loyola = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
+origin_Wikipedia = "Wikipedia starts it on the temporal fascia. Gray's starts it on the galea, which stands."
+insertion = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
+action_Loyola_unread = "The source's phrase names no direction."
+action_Wikipedia_unread = "Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction."
+
+[auricularis_superior_muscle]
+origin_Loyola = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
+origin_Wikipedia = "Wikipedia starts it on the temporal fascia. Gray's starts it on the galea, which stands."
+insertion = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
+action_Loyola_unread = "The source's phrase names no direction."
+action_Wikipedia_unread = "Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction."
+
+[auricularis_posterior_muscle]
+origin_Loyola = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
+insertion = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
+action_Loyola_unread = "The source's phrase names no direction."
+action_Wikipedia_unread = "Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction."
+
+[helicis_major_muscle]
+origin_Wikipedia_unread = "A cartilage landmark that the script has no word for. It agrees with what is recorded."
+
+[helicis_minor_muscle]
+origin_Wikipedia_unread = "A cartilage landmark that the script has no word for. It agrees with what is recorded."
+insertion_Wikipedia_unread = "A cartilage landmark that the script has no word for. It agrees with what is recorded."
+action_Wikipedia_unread = "A change in the shape of the ear moves no joint, so nothing is recorded."
+
+[tragicus_muscle]
+action_Wikipedia_unread = "A change in the shape of the ear moves no joint, so nothing is recorded."
+
+[transverse_muscle_of_auricle]
+insertion_Wikipedia_unread = "A cartilage landmark that the script has no word for. It agrees with what is recorded."
+action_Wikipedia_unread = "A change in the shape of the ear moves no joint, so nothing is recorded."
+
+[stapedius_muscle]
+origin_Loyola_unread = "The pyramidal eminence is the landmark recorded, on the temporal bone."
+origin_Wikipedia_unread = "The pyramidal eminence is the landmark recorded, on the temporal bone."
+action_Wikipedia_unread = "Controlling how much sound passes is recorded as damping."
+
+[tensor_tympani]
+origin = "Loyola and Wikipedia name only the tube. Gray's adds the sphenoid and the bony canal."
+action_Wikipedia = "Tensing the eardrum is what gives the damping. The vocabulary has damping for the middle ear."
+
+[deep_head_of_medial_pterygoid_muscle]
+origin = "This source leaves out the palatine slip that Gray's names."
+action_Loyola_unread = "Assisting side-to-side movement is recorded as lateral excursion."
+action = "Forward and side-to-side movement are from Gray's and OpenStax; this source is silent."
+
+[superficial_head_of_medial_pterygoid_muscle]
+action_Loyola_unread = "Assisting side-to-side movement is recorded as lateral excursion."
+action = "Forward and side-to-side movement are from Gray's and OpenStax; this source is silent."
+
+[medial_pterygoid_muscle]
+action_Loyola_unread = "Assisting side-to-side movement is recorded as lateral excursion."
+action = "Forward and side-to-side movement are from Gray's and OpenStax; this source is silent."
+origin = "This source leaves out the palatine slip that Gray's names."
+action_OpenStax = "OpenStax's side-to-side (abducts and adducts) is recorded as lateral excursion, protracting as protrusion, and opening or closing as the jaw lowering or rising."
+
+[lateral_pterygoid_muscle]
+action_OpenStax = "OpenStax's side-to-side (abducts and adducts) is recorded as lateral excursion, protracting as protrusion, and opening or closing as the jaw lowering or rising."
+insertion_Wikipedia_unread = "The pterygoid fovea is the pit on the neck of the mandible that the record gives."
+action_Loyola_unread = "Pulling the joint disc forward and helping to chew are not movements in the vocabulary. The disc is recorded as an insertion."
+action_Loyola = "OpenStax's side-to-side (abducts and adducts) is recorded as lateral excursion, protracting as protrusion, and opening or closing as the jaw lowering or rising."
+action = "Side-to-side movement is from Gray's and OpenStax. Loyola and Wikipedia leave it out or word it otherwise."
+
+[inferior_head_of_lateral_pterygoid_muscle]
+insertion_Wikipedia_unread = "The pterygoid fovea is the pit on the neck of the mandible that the record gives."
+action_Loyola_unread = "Pulling the joint disc forward and helping to chew are not movements in the vocabulary. The disc is recorded as an insertion."
+action_Loyola = "OpenStax's side-to-side (abducts and adducts) is recorded as lateral excursion, protracting as protrusion, and opening or closing as the jaw lowering or rising."
+action = "Side-to-side movement is from Gray's and OpenStax. Loyola and Wikipedia leave it out or word it otherwise."
+
+[superior_head_of_lateral_pterygoid_muscle]
+action_Loyola_unread = "Pulling the joint disc forward and helping to chew are not movements in the vocabulary. The disc is recorded as an insertion."
+action_Loyola = "OpenStax's side-to-side (abducts and adducts) is recorded as lateral excursion, protracting as protrusion, and opening or closing as the jaw lowering or rising."
+action = "Side-to-side movement is from Gray's and OpenStax. Loyola and Wikipedia leave it out or word it otherwise."
+
+[masseter]
+insertion_Wikipedia = "The script reads \"coronoid\" as the ulna. This is the coronoid process of the mandible."
+action_Loyola = "\"Closing\" and \"opening\" the mouth are the jaw raising and lowering already recorded."
+action_OpenStax = "\"Closing\" and \"opening\" the mouth are the jaw raising and lowering already recorded."
+
+[deep_part_of_masseter]
+action_Loyola = "\"Closing\" and \"opening\" the mouth are the jaw raising and lowering already recorded."
+
+[superficial_part_of_masseter]
+action_Loyola = "\"Closing\" and \"opening\" the mouth are the jaw raising and lowering already recorded."
+
+[temporalis_muscle]
+origin = "Gray's gives the whole temporal fossa; parietal and sphenoid are named by Wikipedia as parts of it."
+insertion_Loyola = "The script reads \"coronoid\" as the ulna. This is the coronoid process of the mandible."
+insertion_Wikipedia = "The script reads \"coronoid\" as the ulna. This is the coronoid process of the mandible."
+action_OpenStax = "\"Closing\" and \"opening\" the mouth are the jaw raising and lowering already recorded."
+action_Loyola = "The jaw joint in the vocabulary calls drawing back retrusion. This source says retract."
+action_Wikipedia = "The jaw joint in the vocabulary calls drawing back retrusion. This source says retract."
+
+[anterior_fascicle_of_palatopharyngeus_muscle]
+insertion_Loyola_unread = "The fibres crossing the midline are part of the pharynx wall insertion, described in the text."
+action_Loyola_unread = "Swallowing and isthmus closing are not movements of a joint in the vocabulary."
+action_Wikipedia_unread = "The source's phrase is the elevation recorded."
+
+[posterior_fascicle_of_palatopharyngeus_muscle]
+insertion_Loyola_unread = "The fibres crossing the midline are part of the pharynx wall insertion, described in the text."
+action_Loyola_unread = "Swallowing and isthmus closing are not movements of a joint in the vocabulary."
+action_Wikipedia_unread = "The source's phrase is the elevation recorded."
+
+[palatopharyngeus_muscle]
+insertion_Loyola_unread = "The fibres crossing the midline are part of the pharynx wall insertion, described in the text."
+action_Loyola_unread = "Swallowing and isthmus closing are not movements of a joint in the vocabulary."
+action_Wikipedia_unread = "The source's phrase is the elevation recorded."
+
+[ceratoglossus_muscle]
+action = "A part takes all its muscle's actions. These pages describe the whole hyoglossus or less than the record has."
+
+[chondroglossus_muscle]
+action = "A part takes all its muscle's actions. These pages describe the whole hyoglossus or less than the record has."
+
+[hyoglossus_muscle]
+action = "Drawing back and changing shape come from Gray's, OpenStax or Wikipedia; this source names fewer."
+
+[genioglossus_muscle]
+insertion = "Loyola's tongue mass and lining are the tongue. The hyoid fibres are from Gray's."
+action_Loyola = "Protracting the tongue is recorded as protrusion."
+action = "Drawing back and changing shape come from Gray's, OpenStax or Wikipedia; this source names fewer."
+
+[inferior_longitudinal_lingual_muscle]
+origin = "Gray's also joins some rear fibres to the hyoid, which Wikipedia leaves out."
+action = "Drawing back and changing shape come from Gray's, OpenStax or Wikipedia; this source names fewer."
+
+[levator_veli_palatini]
+origin = "Wikipedia does not name the tube cartilage that Gray's and Loyola give."
+insertion_Wikipedia = "The palatine aponeurosis is the soft palate tendon sheet, not the palatine bone."
+action_Loyola = "Opening the auditory tube moves no joint, and pulling the palate back has no soft palate movement in the vocabulary."
+
+[musculus_uvulae]
+origin_Loyola_unread = "The posterior nasal spine and palate recorded are the same place."
+action_Loyola_unread = "Shaping the uvula moves no joint."
+
+[palatoglossus_muscle]
+origin_Wikipedia = "The palatine aponeurosis is the soft palate tendon sheet, not the palatine bone."
+action_Wikipedia_unread = "Raising the back of the tongue is the elevation recorded."
+
+[styloglossus_muscle]
+origin = "Loyola names only the styloid process and its ligament; the record also names the temporal bone that carries it."
+
+[superior_longitudinal_lingual_muscle]
+origin_Loyola_unread = "Loyola writes one line for all the intrinsic muscles."
+origin_Wikipedia = "The epiglottis is only a neighbour: the hold is the fibrous layer close to it."
+insertion_Loyola = "Loyola writes one line for all the intrinsic muscles."
+action_Loyola_unread = "A change of tongue shape is recorded as shape_change."
+action = "Drawing back and changing shape come from Gray's, OpenStax or Wikipedia; this source names fewer."
+
+[tensor_veli_palatini]
+origin_Loyola = "The scaphoid fossa is a hollow of the sphenoid, not the wrist bone."
+origin_Wikipedia = "The scaphoid fossa is a hollow of the sphenoid, not the wrist bone."
+insertion_Loyola = "The pterygoid hamulus is a pulley the tendon turns around, not where it ends."
+action_Loyola = "Loyola has it tense the palate so that it can then be raised. Only tensing is recorded."
+
+[transversus_linguae_muscle]
+insertion_Wikipedia = "The midline septum and tongue sides are fibrous tissue, recorded as fascia and mucosa."
+action_Wikipedia_unread = "A change of tongue shape is recorded as shape_change."
+
+[verticalis_linguae_muscle]
+action_Wikipedia_unread = "A change of tongue shape is recorded as shape_change."
+
+[notes]
+"silent depressor_supercilii attachments" = "Gray's, OpenStax and the university pages do not name it. Wikipedia alone puts it on the inner rim of the orbit without naming a bone."
+"silent orbital_part_of_orbicularis_oculi insertion" = "Gray's has its fibres run a full ellipse without interruption and names no insertion. Loyola's one insertion line is for the whole muscle, and Gray's gives that raphe to the lid part."
+"levator_palpebrae_superioris roles" = "No source states a role in general terms."
+"occipitalis_muscle highest line" = "Gray's starts it on the superior nuchal line, Loyola on the highest one, just above. The modern source is recorded, as the guide says for a main fact."
+"depressor_labii_inferioris retraction" = "Gray's and Loyola say it also draws the lip to the side. A sideways pull of a lip or mouth corner is recorded as retraction, as for depressor anguli oris."
+"procerus_muscle origin bone" = "Gray starts it on the fascia covering the nasal bone and cartilage; Loyola names the bone and cartilages, which are recorded."
+"trust_least depressor_supercilii" = "Only Wikipedia speaks of it. No attachment could be put on a bone."
+"trust_least ciliary_bundle and deep_palpebral" = "No source describes these two parts. They have no attachments, and their action is only the one inherited from the muscle."
+"trust_least marginal and labial parts of orbicularis oris" = "No source describes them. No attachments; actions inherited."
+"lacrimal_part" = "Gray's lacrimal part has no id of its own in the list. Its attachments are on orbicularis oculi."
+"trust_least nasalis parts" = "Which part flares the nostril rests on Wikipedia alone."
+"trust_least nasalis_muscle dilation" = "Its prime mover role comes from OpenStax's facial expression table."
+"silent transversus_menti_muscle action" = "No source gives it a movement."
+"bucinator Wikipedia" = "The script finds the page on the Roman horn, not the muscle, so Wikipedia adds nothing there beyond the lines shown."
+"auricularis_posterior_muscle nerve" = "Loyola gives the temporal branch for all three ear muscles in one line. Gray's and Wikipedia give the posterior auricular branch to this one. We keep it, against the usual order, because Loyola's line isn't about this muscle alone."
+"trust_least pyramidal_muscle_of_auricle" = "Its attachments rest on one line of Wikipedia's disambiguation page Pyramidalis. No counted source describes it, and it has no action or nerve."
+"silent oblique_muscle_of_auricle action" = "No source gives it an action."
+"trust_least ear attachments" = "Which end of an ear muscle counts as origin differs between Gray's and Loyola."
+"trust_least medial_pterygoid_muscle roles" = "OpenStax calls it a prime mover in its table and an assistant in the text, so the role for raising the jaw is unspecified."
+"temporalis_muscle role" = "The OpenStax text has it assist the masseter, its table calls it a prime mover. Unspecified for raising the jaw, prime mover for drawing it back."
+"lateral_pterygoid_muscle heads" = "Wikipedia splits the insertion between the two heads. Gray's gives one, so both heads have both places."
+"temporalis_muscle synonym" = "The list gives \"Temporal\" as a synonym, so the script takes any passage on the temporal bone for one on this muscle. Those blocks are marked not claimed."
+"silent ceratoglossus_muscle" = "No source describes it. No attachments; actions inherited from hyoglossus."
+"silent palatopharyngeus fascicles nerve and action" = "Only their position in the soft palate is described."
+"musculus_uvulae action" = "No source gives a movement the vocabulary has. Wikipedia has it retract the uvula."
+"depressor_anguli_oris role" = "Prime mover for drawing down the mouth corner is from OpenStax's sentence on lowering the lip. The table's next sentence, on opening the jaw, looks like a slip and is not used."

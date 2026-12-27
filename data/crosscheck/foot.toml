@@ -1,0 +1,70 @@
+# Reasons for the disagreements in foot.md.
+
+[abductor_digiti_minimi_of_foot]
+action_Loyola_unread = "Support of an arch of the foot, which moves no joint in our list."
+origin = "Wikipedia's infobox names a tuberosity without the bone or says less."
+insertion = "Gray's gives only the toe; Loyola and our record add the fifth metatarsal."
+
+[abductor_hallucis]
+action_Loyola_unread = "Support of an arch of the foot, which moves no joint in our list."
+action = "Wikipedia names only drawing the toe out."
+insertion_Loyola = "The sesamoid is a small bone inside the tendon; we record the toe bone the tendon reaches."
+
+[adductor_hallucis]
+action_Loyola_unread = "Support of an arch of the foot, which moves no joint in our list."
+action = "Wikipedia names only drawing the toe in."
+insertion_Loyola = "The sesamoid is a small bone inside the tendon; we record the toe bone the tendon reaches."
+insertion_Wikipedia = "The sesamoid is a small bone inside the tendon; we record the toe bone the tendon reaches."
+
+[oblique_head_of_adductor_hallucis]
+action_Loyola_unread = "Support of an arch of the foot, which moves no joint in our list."
+action = "Wikipedia names only drawing the toe in."
+
+[transverse_head_of_adductor_hallucis]
+action_Loyola_unread = "Support of an arch of the foot, which moves no joint in our list."
+action = "Wikipedia names only drawing the toe in."
+origin_Loyola = "Loyola's transverse head arises from ligaments; the metatarsals are in the ligament names."
+
+[flexor_hallucis_brevis]
+action_Loyola_unread = "Support of an arch of the foot, which moves no joint in our list."
+origin_Loyola = "Loyola mentions the tibialis posterior tendon, which the script reads as the tibia."
+origin_Wikipedia = "Its infobox names the sole and the tendon without these two bones; Gray's and Loyola name them."
+insertion_Loyola = "The sesamoid is a small bone inside the tendon; we record the toe bone the tendon reaches."
+insertion_Wikipedia = "The sesamoid is a small bone inside the tendon; we record the toe bone the tendon reaches."
+
+[medial_head_of_flexor_hallucis_brevis]
+action_Loyola_unread = "Support of an arch of the foot, which moves no joint in our list."
+origin_Wikipedia = "Its infobox names the sole and the tendon without these two bones; Gray's and Loyola name them."
+insertion_Wikipedia = "The sesamoid is a small bone inside the tendon; we record the toe bone the tendon reaches."
+
+[lateral_head_of_flexor_hallucis_brevis]
+action_Loyola_unread = "Support of an arch of the foot, which moves no joint in our list."
+origin_Wikipedia = "Its infobox names the sole and the tendon without these two bones; Gray's and Loyola name them."
+insertion_Wikipedia = "The sesamoid is a small bone inside the tendon; we record the toe bone the tendon reaches."
+
+[dorsal_interossei_muscles_of_foot]
+action = "Wikipedia names only the spreading."
+
+[plantar_interossei_muscles]
+action = "Wikipedia names only drawing the toes in."
+action_OpenStax = "The OpenStax figure text says these muscles spread the toes. Gray's and Loyola say they draw them together, so it is read as a slip."
+
+[extensor_digitorum_brevis]
+insertion_Loyola = "The page counts the big toe slip as part of this muscle. Our list has it as extensor hallucis brevis, with its own record."
+insertion_Wikipedia = "The page counts the big toe slip as part of this muscle. Our list has it as extensor hallucis brevis, with its own record."
+action_Loyola = "Loyola says it works when the foot is fully bent up: a position, not a movement of its own."
+
+[flexor_digiti_minimi_of_foot]
+action_Wikipedia = "Wikipedia adds drawing the little toe in. No university page or Gray's says so."
+
+[flexor_digitorum_brevis]
+action = "Only Gray's says it brings the toes together."
+
+[notes]
+"extensor_digitorum_brevis toes" = "Gray's and Loyola end it on toes two to four; one OpenStax passage says two to five. Gray's stands."
+"flexor_digitorum_brevis toes" = "One OpenStax figure text says toes two to four; Gray's and Loyola say all four small toes."
+"extensor_hallucis_brevis" = "Gray's describes it inside extensor digitorum brevis, so its origin and nerve are those of that muscle."
+"foot pages" = "Washington has no pages for foot muscles, so each foot record has one university page."
+"flexor_digiti_minimi_of_foot positions" = "Gray's also pulls the fifth metatarsal down and inward; no joint in our list takes that."
+"foot roles" = "Gray's says the foot interossei, lumbricals and short toe extensor assist; recorded as synergist."
+"cuneiform names" = "Washington's second cuneiform and Loyola's lateral cuneiform are read as the middle and outer wedge bones; Gray's three cuneiforms as all three."

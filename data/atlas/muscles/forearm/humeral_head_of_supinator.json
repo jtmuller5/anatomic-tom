@@ -1,0 +1,110 @@
+{
+ "id": "humeral_head_of_supinator",
+ "name": {
+  "value": "Humeral head of supinator",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Caput humerale supinatoris",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "supinator",
+  "source": "ta2_p71"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p454_l34084"
+   },
+   "landmark": {
+    "value": "lateral epicondyle",
+    "source": "gray1918_p454_l34084"
+   },
+   "text": {
+    "value": "The outer elbow knob.",
+    "source": "gray1918_p454_l34084"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p454_l34084"
+   },
+   "landmark": {
+    "value": "radial collateral ligament",
+    "source": "gray1918_p454_l34084"
+   },
+   "text": {
+    "value": "The outer side ligament of the elbow.",
+    "source": "gray1918_p454_l34084"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p454_l34084"
+   },
+   "landmark": {
+    "value": "annular ligament",
+    "source": "gray1918_p454_l34084"
+   },
+   "text": {
+    "value": "The ring around the head of the radius.",
+    "source": "gray1918_p454_l34084"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p454_l34084"
+   },
+   "landmark": {
+    "value": "radial tuberosity",
+    "source": "gray1918_p454_l34084"
+   },
+   "text": {
+    "value": "Wraps the upper third of the radius: outer edge of its knob, its neck and shaft down to the slanting line.",
+    "source": "gray1918_p454_l34084"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "radioulnar",
+    "source": "uw_supinator_action"
+   },
+   "movement": {
+    "value": "supination",
+    "source": "uw_supinator_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p456_l34215"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "supinator",
+  "source": "ta2_p71"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

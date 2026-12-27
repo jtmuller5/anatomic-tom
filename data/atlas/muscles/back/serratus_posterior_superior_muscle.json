@@ -1,0 +1,118 @@
+{
+ "id": "serratus_posterior_superior_muscle",
+ "name": {
+  "value": "Serratus posterior superior muscle",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Musculus serratus posterior superior",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p404_l31073"
+   },
+   "landmark": {
+    "value": "nuchal ligament",
+    "source": "gray1918_p404_l31073"
+   },
+   "text": {
+    "value": "Lower part of the nuchal ligament.",
+    "source": "gray1918_p404_l31073"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "gray1918_p404_l31073"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p404_l31073"
+   },
+   "text": {
+    "value": "Spinous process of C7.",
+    "source": "gray1918_p404_l31073"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "loyola_sps_origin"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p404_l31073"
+   },
+   "text": {
+    "value": "Spinous processes of the top 2 or 3 thoracic vertebrae.",
+    "source": "gray1918_p404_l31073"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p404_l31073"
+   },
+   "landmark": {
+    "value": "supraspinous ligament",
+    "source": "gray1918_p404_l31073"
+   },
+   "text": {
+    "value": "The supraspinous ligament.",
+    "source": "gray1918_p404_l31073"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p404_l31073"
+   },
+   "landmark": {
+    "value": "upper borders",
+    "source": "gray1918_p404_l31073"
+   },
+   "text": {
+    "value": "Upper edges of ribs 2 to 5, a little past their angles, by four slips.",
+    "source": "gray1918_p404_l31073"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p407_l31309"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p407_l31309"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p407_l31309"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Intercostal nerves (anterior rami of T2 to T5)",
+  "source": "loyola_sps_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

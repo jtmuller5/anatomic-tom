@@ -1,0 +1,88 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Bone shapes",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "properties": {
+   "bone": {
+    "type": "string",
+    "minLength": 1
+   },
+   "mesh": {
+    "type": "object",
+    "properties": {
+     "value": {
+      "type": "object",
+      "properties": {
+       "left": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_./-]+\\.glb$"
+       },
+       "right": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_./-]+\\.glb$"
+       },
+       "mid": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9_./-]+\\.glb$"
+       }
+      },
+      "additionalProperties": false,
+      "minProperties": 1
+     },
+     "source": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "required": [
+     "value",
+     "source"
+    ],
+    "additionalProperties": false
+   },
+   "name": {
+    "type": "object",
+    "properties": {
+     "value": {
+      "type": "string",
+      "minLength": 1
+     },
+     "source": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "required": [
+     "value",
+     "source"
+    ],
+    "additionalProperties": false
+   },
+   "fma": {
+    "type": "object",
+    "properties": {
+     "value": {
+      "type": "string",
+      "pattern": "^(FMA|BP)[0-9]+$"
+     },
+     "source": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "required": [
+     "value",
+     "source"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "required": [
+   "bone",
+   "mesh"
+  ],
+  "additionalProperties": false
+ }
+}

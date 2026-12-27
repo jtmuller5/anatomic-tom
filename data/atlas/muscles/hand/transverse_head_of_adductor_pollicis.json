@@ -1,0 +1,80 @@
+{
+ "id": "transverse_head_of_adductor_pollicis",
+ "name": {
+  "value": "Transverse head of adductor pollicis",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Caput transversum adductoris pollicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "adductor_pollicis",
+  "source": "ta2_p71"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "metacarpal_3",
+    "source": "gray1918_p462_l34581"
+   },
+   "landmark": {
+    "value": "volar surface of the third metacarpal",
+    "source": "gray1918_p462_l34581"
+   },
+   "text": {
+    "value": "Transverse head: lower two thirds of the palm side of the middle finger's hand bone.",
+    "source": "gray1918_p462_l34581"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_1",
+    "source": "gray1918_p462_l34581"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p462_l34581"
+   },
+   "text": {
+    "value": "Transverse head: inner edge of the base of the first thumb bone, on a tendon shared with the other head.",
+    "source": "gray1918_p462_l34581"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "loyola_adpo_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "loyola_adpo_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_adpo_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "adductor_pollicis",
+  "source": "ta2_p71"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

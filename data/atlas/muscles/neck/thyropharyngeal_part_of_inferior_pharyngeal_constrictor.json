@@ -1,0 +1,94 @@
+{
+ "id": "thyropharyngeal_part_of_inferior_pharyngeal_constrictor",
+ "name": {
+  "value": "Thyropharyngeal part of inferior pharyngeal constrictor",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Pars thyreopharyngea constrictoris inferioris pharyngis",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "inferior_pharyngeal_constrictor",
+  "source": "ta2_p59"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "loyola_icon_origin"
+   },
+   "landmark": {
+    "value": "oblique line",
+    "source": "loyola_icon_origin"
+   },
+   "text": {
+    "value": "Oblique line of the thyroid lamina.",
+    "source": "loyola_icon_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "loyola_icon_origin"
+   },
+   "landmark": {
+    "value": "fibrous cricothyroid arch",
+    "source": "loyola_icon_origin"
+   },
+   "text": {
+    "value": "Also from the fibrous arch between the cricoid and the thyroid cartilage.",
+    "source": "loyola_icon_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "loyola_icon_insertion"
+   },
+   "landmark": {
+    "value": "pharyngeal raphe",
+    "source": "loyola_icon_insertion"
+   },
+   "text": {
+    "value": "Lower pharyngeal raphe.",
+    "source": "loyola_icon_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1143_l80440"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p1143_l80440"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1143_l80440"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "inferior_pharyngeal_constrictor",
+  "source": "ta2_p59"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

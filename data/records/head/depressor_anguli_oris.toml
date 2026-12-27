@@ -1,0 +1,38 @@
+search = ["Triangularis", "Orbicularis oris"]
+refs = ["loyola:dao"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), mandibular branch"
+src = "loyola:dao#nerve"
+
+[[origin]]
+bone = "mandible"
+landmark = "oblique line"
+text = "Oblique line on the outer face of the mandible."
+src = "gray:383:29797"
+
+[[insertion]]
+bone = "muscle"
+landmark = "angle of the mouth"
+text = "A narrow band into the mouth corner, continuous with the muscles there."
+src = "gray:383:29797"
+
+[[action]]
+joint = "mouth"
+movement = "depression"
+role = "prime_mover"
+src = "gray:383:29807"
+role_src = "openstax:m46484:fs-id2319967"
+
+[[action]]
+joint = "mouth"
+movement = "retraction"
+src = "loyola:dao#action"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["mouth depression", "mouth opening", "protrusion", "elevation", "depression"]
+origin = ["mandible"]
+insertion = ["skin", "muscle"]
+not_claimed = { zygomatic = "from a sentence in the table about another muscle", maxilla = "from a sentence in the table about another muscle", frontal = "from a sentence in the table about another muscle", nasal = "from a sentence in the table about another muscle", occipital = "from a sentence in the table about another muscle", temporal = "from a sentence in the table about another muscle", sphenoid = "from a sentence in the table about another muscle", dilation = "from a sentence in the table about another muscle", protraction = "from a sentence in the table about another muscle", retraction = "from a sentence in the table about another muscle" }

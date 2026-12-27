@@ -1,0 +1,42 @@
+search = ["Popliteus", "Pophteus"]
+refs = ["uw:popliteus", "loyola:pop"]
+training_areas = []
+
+[nerve]
+text = "Tibial nerve (L4, L5, S1)"
+src = "uw:popliteus#nerve"
+
+[[origin]]
+bone = "femur"
+landmark = "lateral condyle of the femur"
+text = "A strong tendon from a pit at the front of the groove on the outer knob of the thigh bone."
+src = "gray:484:36097"
+
+[[origin]]
+bone = "ligament"
+landmark = "oblique popliteal ligament"
+text = "A small part from the slanting ligament behind the knee."
+src = "gray:484:36097"
+
+[[insertion]]
+bone = "tibia"
+landmark = "popliteal line"
+text = "Inner two thirds of the triangle of bone above the slanting line on the back of the shin bone."
+src = "gray:484:36097"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+role = "synergist"
+src = "uw:popliteus#action"
+role_src = "gray:486:36190"
+
+[[action]]
+joint = "knee"
+movement = "medial_rotation"
+src = "uw:popliteus#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["femur"]
+action = ["flexion"]

@@ -1,0 +1,106 @@
+{
+ "id": "semispinalis_colli_muscle",
+ "name": {
+  "value": "Semispinalis colli muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculus semispinalis colli",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p400_l30818"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p400_l30818"
+   },
+   "text": {
+    "value": "Side processes of T1 down to T5 or T6.",
+    "source": "gray1918_p400_l30818"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p400_l30818"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p400_l30818"
+   },
+   "text": {
+    "value": "Spines of C2 to C5; the slip to the axis is the biggest.",
+    "source": "gray1918_p400_l30818"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_ssps_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_ssps_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_ssps_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_ssps_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

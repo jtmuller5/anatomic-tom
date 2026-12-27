@@ -1,0 +1,118 @@
+{
+ "id": "piriformis_muscle",
+ "name": {
+  "value": "Piriformis muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus piriformis",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sacrum",
+    "source": "gray1918_p476_l35541"
+   },
+   "landmark": {
+    "value": "anterior sacral foramina",
+    "source": "gray1918_p476_l35541"
+   },
+   "text": {
+    "value": "Front of the sacrum, by three slips from the bone between and beside its front openings.",
+    "source": "gray1918_p476_l35541"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "uw_piriformis_origin"
+   },
+   "landmark": {
+    "value": "greater sciatic foramen",
+    "source": "gray1918_p476_l35541"
+   },
+   "text": {
+    "value": "A few fibres from the edge of the greater sciatic foramen.",
+    "source": "gray1918_p476_l35541"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p476_l35541"
+   },
+   "landmark": {
+    "value": "sacrotuberous ligament",
+    "source": "gray1918_p476_l35541"
+   },
+   "text": {
+    "value": "Front of the sacrotuberous ligament.",
+    "source": "gray1918_p476_l35541"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_piriformis_insertion"
+   },
+   "landmark": {
+    "value": "upper border of the greater trochanter",
+    "source": "gray1918_p476_l35541"
+   },
+   "text": {
+    "value": "Top edge of the greater trochanter, by a rounded tendon.",
+    "source": "gray1918_p476_l35541"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p478_l35674"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "loyola_pirf_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "loyola_pirf_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "loyola_pirf_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Nerve to piriformis (L5, S1, S2)",
+  "source": "uw_piriformis_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

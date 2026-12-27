@@ -1,0 +1,35 @@
+search = ["Pharyngopalatinus"]
+refs = ["loyola:palp"]
+training_areas = []
+
+[nerve]
+text = "Pharyngeal branch of the vagus (X), with motor fibres from the cranial accessory (XI)"
+src = "loyola:palp#nerve"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "palatine aponeurosis"
+text = "The soft palate, in two bundles."
+src = "loyola:palp#origin"
+
+[[origin]]
+bone = "palatine"
+landmark = "hard palate"
+text = "Rear edge of the bony palate."
+src = "loyola:palp#origin"
+
+[[insertion]]
+bone = "thyroid_cartilage"
+landmark = "posterior border of the thyroid cartilage"
+text = "Rear edge of the thyroid cartilage, together with the stylopharyngeus."
+src = "gray:1139:80197"
+
+[[action]]
+joint = "pharynx"
+movement = "elevation"
+src = "gray:1140:80242"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "loyola:palp#action"

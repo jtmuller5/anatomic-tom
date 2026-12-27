@@ -1,0 +1,176 @@
+{
+ "id": "tensor_fasciae_latae",
+ "name": {
+  "value": "Tensor fasciae latae",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Tensor fasciae latae",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p476_l35534"
+   },
+   "landmark": {
+    "value": "outer lip of the iliac crest",
+    "source": "gray1918_p476_l35534"
+   },
+   "text": {
+    "value": "Iliac crest, outer lip, at the front.",
+    "source": "gray1918_p476_l35534"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p476_l35534"
+   },
+   "landmark": {
+    "value": "anterior superior iliac spine",
+    "source": "gray1918_p476_l35534"
+   },
+   "text": {
+    "value": "Outside of the front upper iliac spine.",
+    "source": "gray1918_p476_l35534"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p476_l35534"
+   },
+   "landmark": {
+    "value": "fascia lata",
+    "source": "gray1918_p476_l35534"
+   },
+   "text": {
+    "value": "Deep face of the fascia lata.",
+    "source": "gray1918_p476_l35534"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p476_l35534"
+   },
+   "landmark": {
+    "value": "notch below",
+    "source": "gray1918_p476_l35534"
+   },
+   "text": {
+    "value": "Part of the notch below that spine.",
+    "source": "gray1918_p476_l35534"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p476_l35534"
+   },
+   "landmark": {
+    "value": "iliotibial band",
+    "source": "gray1918_p476_l35534"
+   },
+   "text": {
+    "value": "Into the iliotibial band, sandwiched in its two sheets, roughly a third down the thigh.",
+    "source": "gray1918_p476_l35534"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "openstax_m46482_fs_id2472929"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p478_l35674"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_tensor_fascia_lata_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "uw_tensor_fascia_lata_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "uw_tensor_fascia_lata_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_tensor_fascia_lata_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "uw_tensor_fascia_lata_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "uw_tensor_fascia_lata_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "openstax_m46482_fs_id2472929"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "openstax_m46482_fs_id2472929"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "openstax_m46482_fs_id2472929"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Superior gluteal nerve (L4, L5, S1)",
+  "source": "uw_tensor_fascia_lata_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "abductors"
+  ],
+  "source": "area_mapping_tensor_fasciae_latae"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

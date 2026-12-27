@@ -1,0 +1,120 @@
+{
+ "id": "semitendinosus_muscle",
+ "name": {
+  "value": "Semitendinosus muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus semitendinosus",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p479_l35727"
+   },
+   "landmark": {
+    "value": "tuberosity",
+    "source": "gray1918_p479_l35727"
+   },
+   "text": {
+    "value": "Lower inner mark on the sitting bone, by a tendon shared with the long head of biceps femoris.",
+    "source": "gray1918_p479_l35727"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p479_l35727"
+   },
+   "landmark": {
+    "value": "medial surface of the tibia",
+    "source": "gray1918_p479_l35727"
+   },
+   "text": {
+    "value": "A long tendon to the upper inner face of the shin bone, behind sartorius and below gracilis.",
+    "source": "gray1918_p479_l35727"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_semitendinosus_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_semitendinosus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_semitendinosus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_semitendinosus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_semitendinosus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_semitendinosus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_semitendinosus_action"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "uw_semitendinosus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_semitendinosus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "openstax_m46482_fs_id2026297"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "openstax_m46482_fs_id2026297"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46482_fs_id2026297"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial portion of the sciatic nerve (L5, S1)",
+  "source": "loyola_semt_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "hamstrings"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

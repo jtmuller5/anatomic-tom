@@ -1,0 +1,43 @@
+search = ["Levator ani", "Levatores ani", "Iliococcygeus", "Puborectalis", "Sphincter recti"]
+refs = ["loyola:pubr"]
+training_areas = []
+
+[nerve]
+text = "Perineal branches of the anterior rami of S3 and S4; Gray's also has a branch from the pudendal nerve"
+src = "loyola:pubr#nerve"
+also_src = "gray:424:32250"
+
+[[origin]]
+bone = "pubis"
+landmark = "symphysis pubis"
+text = "Lower part of the pubic symphysis."
+src = "gray:424:32250"
+landmark_note = "The scan garbles the word symphysis."
+
+[[origin]]
+bone = "fascia"
+landmark = "fascia of the urogenital diaphragm"
+text = "Upper fascia of the urogenital diaphragm."
+src = "gray:424:32250"
+
+[[insertion]]
+bone = "muscle"
+landmark = "rectum"
+text = "Meets the muscle of the other side behind the lower rectum, making a sling."
+src = "gray:424:32250"
+
+[[action]]
+joint = "pelvic_floor"
+movement = "elevation"
+src = "gray:424:32277"
+
+[[action]]
+joint = "pelvic_floor"
+movement = "constriction"
+src = "gray:424:32277"
+
+[[second]]
+src = "openstax:m46485:fs-id2240978"
+
+[[second]]
+src = "openstax:m46485:fs-id2336693"

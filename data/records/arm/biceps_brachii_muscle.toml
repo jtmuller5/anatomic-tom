@@ -1,0 +1,82 @@
+search = ["Biceps"]
+refs = ["uw:biceps-brachii", "loyola:bb"]
+training_areas = ["biceps"]
+
+[nerve]
+text = "Musculocutaneous nerve (C5, C6)"
+src = "uw:biceps-brachii#nerve"
+
+[[origin]]
+bone = "scapula"
+landmark = "coracoid process"
+text = "Short head: tip of the coracoid process, together with coracobrachialis."
+src = "gray:443:33350"
+
+[[origin]]
+bone = "scapula"
+landmark = "supraglenoid tuberosity"
+text = "Long head: the bump above the socket of the shoulder joint; its tendon runs over the head of the humerus and down the intertubercular groove."
+src = "gray:443:33350"
+
+[[insertion]]
+bone = "radius"
+landmark = "tuberosity of the radius"
+text = "Back part of the radial tuberosity."
+src = "gray:443:33350"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "bicipital fascia"
+text = "A flat sheet from the tendon that joins the deep fascia over the forearm flexors."
+src = "gray:443:33350"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+src = "gray:444:33409"
+
+[[action]]
+joint = "radioulnar"
+movement = "supination"
+role = "unspecified"
+src = "gray:444:33409"
+
+[[action]]
+joint = "glenohumeral"
+movement = "flexion"
+role = "synergist"
+src = "gray:444:33409"
+
+[[action]]
+joint = "glenohumeral"
+movement = "stabilization"
+role = "stabiliser"
+src = "wiki:Biceps@1383126595#Function"
+
+[[second]]
+src = "openstax:m46495:fs-id2831016"
+action = ["elbow flexion", "radioulnar supination", "glenohumeral flexion"]
+
+[[second]]
+src = "openstax:m46495:fs-id2515826"
+origin = ["scapula"]
+action = ["elbow flexion"]
+
+[[second]]
+src = "openstax:m46495:fs-id2271811"
+action = ["elbow flexion"]
+not_claimed = { extension = "said of the triceps, in the next sentence of the same passage" }
+
+[[second]]
+src = "openstax:m46495:fs-id2443705"
+action = ["elbow flexion"]
+not_claimed = { extension = "said of the triceps, in the next sentence of the same passage" }
+
+[[second]]
+src = "openstax:m46487:fs-id2292670"
+action = ["elbow flexion"]
+not_claimed = { extension = "a way to feel the muscle's belly, not an action of it" }
+
+[[second]]
+src = "openstax:m46487:fs-id2644032"
+action = ["elbow flexion"]

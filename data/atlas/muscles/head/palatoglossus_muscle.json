@@ -1,0 +1,76 @@
+{
+ "id": "palatoglossus_muscle",
+ "name": {
+  "value": "Palatoglossus muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus palatoglossus",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "loyola_palg_origin"
+   },
+   "landmark": {
+    "value": "palatine aponeurosis",
+    "source": "loyola_palg_origin"
+   },
+   "text": {
+    "value": "Front face of the soft palate, continuous across the midline.",
+    "source": "loyola_palg_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p1139_l80188"
+   },
+   "landmark": {
+    "value": "side of the tongue",
+    "source": "gray1918_p1139_l80188"
+   },
+   "text": {
+    "value": "Down in front of the tonsil into the side of the tongue.",
+    "source": "gray1918_p1139_l80188"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Pharyngeal branch of the vagus (X), with motor fibres from the cranial accessory (XI)",
+  "source": "loyola_palg_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

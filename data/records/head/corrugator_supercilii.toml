@@ -1,0 +1,48 @@
+search = ["Orbicularis oculi"]
+refs = ["loyola:crr"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), temporal branch"
+src = "loyola:crr#nerve"
+
+[[origin]]
+bone = "frontal"
+landmark = "superciliary arch"
+text = "Inner end of the ridge under the eyebrow."
+src = "loyola:crr#origin"
+bone_src = "openstax:m46484:fs-id2319967"
+
+[[insertion]]
+bone = "skin"
+landmark = "medial forehead"
+text = "Skin of the forehead towards the midline."
+src = "loyola:crr#insertion"
+
+[[action]]
+joint = "brow"
+movement = "depression"
+role = "prime_mover"
+src = "gray:381:29660"
+role_src = "openstax:m46484:fs-id2319967"
+
+[[action]]
+joint = "brow"
+movement = "adduction"
+src = "gray:381:29660"
+
+[[action]]
+joint = "brow"
+movement = "wrinkling"
+src = "gray:381:29660"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["brow depression"]
+origin = ["frontal"]
+insertion = ["skin"]
+not_claimed = { dilation = "the next sentence of the passage is about the nose" }
+
+[[second]]
+src = "openstax:m46484:fs-id2500664"
+action = []

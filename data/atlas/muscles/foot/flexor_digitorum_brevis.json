@@ -1,0 +1,174 @@
+{
+ "id": "flexor_digitorum_brevis",
+ "name": {
+  "value": "Flexor digitorum brevis",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Flexor brevis digitorum",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p491_l36597"
+   },
+   "landmark": {
+    "value": "medial process of the tuberosity",
+    "source": "gray1918_p491_l36597"
+   },
+   "text": {
+    "value": "A narrow tendon from the inner knob under the heel bone.",
+    "source": "gray1918_p491_l36597"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p491_l36597"
+   },
+   "landmark": {
+    "value": "plantar aponeurosis",
+    "source": "gray1918_p491_l36597"
+   },
+   "text": {
+    "value": "Middle part of the fibrous sheet of the sole.",
+    "source": "gray1918_p491_l36597"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p491_l36597"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p491_l36597"
+   },
+   "text": {
+    "value": "The partitions on each side.",
+    "source": "gray1918_p491_l36597"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_middle_phalanx_2",
+    "source": "gray1918_p491_l36597"
+   },
+   "landmark": {
+    "value": "second phalanx",
+    "source": "gray1918_p491_l36597"
+   },
+   "text": {
+    "value": "Toe 2: a tendon that splits around the long flexor and ends on the sides of the middle bone.",
+    "source": "gray1918_p491_l36597"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_middle_phalanx_3",
+    "source": "gray1918_p491_l36597"
+   },
+   "landmark": {
+    "value": "second phalanx",
+    "source": "gray1918_p491_l36597"
+   },
+   "text": {
+    "value": "Toe 3: a tendon that splits around the long flexor and ends on the sides of the middle bone.",
+    "source": "gray1918_p491_l36597"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_middle_phalanx_4",
+    "source": "gray1918_p491_l36597"
+   },
+   "landmark": {
+    "value": "second phalanx",
+    "source": "gray1918_p491_l36597"
+   },
+   "text": {
+    "value": "Toe 4: a tendon that splits around the long flexor and ends on the sides of the middle bone.",
+    "source": "gray1918_p491_l36597"
+   }
+  },
+  {
+   "bone": {
+    "value": "foot_middle_phalanx_5",
+    "source": "gray1918_p491_l36597"
+   },
+   "landmark": {
+    "value": "second phalanx",
+    "source": "gray1918_p491_l36597"
+   },
+   "text": {
+    "value": "Toe 5: a tendon that splits around the long flexor and ends on the sides of the middle bone.",
+    "source": "gray1918_p491_l36597"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_foot",
+    "source": "gray1918_p495_l36822"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p495_l36822"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p495_l36822"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "gray1918_p495_l36822"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p495_l36822"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p495_l36822"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "gray1918_p495_l36822"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "gray1918_p495_l36822"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p495_l36822"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Medial plantar nerve (S1, S2)",
+  "source": "loyola_fdbf_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,108 @@
+search = ["Extensor digitorum communis"]
+refs = ["uw:extensor-digitorum", "loyola:edh"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Posterior interosseous nerve (C7, C8), from the deep radial nerve"
+src = "uw:extensor-digitorum#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral epicondyle"
+text = "By the common extensor tendon."
+src = "gray:452:33981"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The partitions and forearm fascia."
+src = "gray:452:33981"
+
+[[insertion]]
+bone = "hand_middle_phalanx_2"
+landmark = "second and third phalanges"
+text = "Each of four tendons forms a sheet over the back of a finger; its middle slip ends on the middle bone."
+src = "gray:452:33981"
+
+[[insertion]]
+bone = "hand_middle_phalanx_3"
+landmark = "second and third phalanges"
+text = "Each of four tendons forms a sheet over the back of a finger; its middle slip ends on the middle bone."
+src = "gray:452:33981"
+
+[[insertion]]
+bone = "hand_middle_phalanx_4"
+landmark = "second and third phalanges"
+text = "Each of four tendons forms a sheet over the back of a finger; its middle slip ends on the middle bone."
+src = "gray:452:33981"
+
+[[insertion]]
+bone = "hand_middle_phalanx_5"
+landmark = "second and third phalanges"
+text = "Each of four tendons forms a sheet over the back of a finger; its middle slip ends on the middle bone."
+src = "gray:452:33981"
+
+[[insertion]]
+bone = "hand_distal_phalanx_2"
+landmark = "second and third phalanges"
+text = "The two side slips of each sheet join and end on the end bone."
+src = "gray:452:33981"
+
+[[insertion]]
+bone = "hand_distal_phalanx_3"
+landmark = "second and third phalanges"
+text = "The two side slips of each sheet join and end on the end bone."
+src = "gray:452:33981"
+
+[[insertion]]
+bone = "hand_distal_phalanx_4"
+landmark = "second and third phalanges"
+text = "The two side slips of each sheet join and end on the end bone."
+src = "gray:452:33981"
+
+[[insertion]]
+bone = "hand_distal_phalanx_5"
+landmark = "second and third phalanges"
+text = "The two side slips of each sheet join and end on the end bone."
+src = "gray:452:33981"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "extension"
+src = "uw:extensor-digitorum#action"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "extension"
+src = "loyola:edh#action"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+src = "uw:extensor-digitorum#action"
+
+[[action]]
+joint = "elbow"
+movement = "extension"
+src = "gray:456:34215"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "abduction"
+src = "gray:456:34215"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["humerus"]
+
+[[second]]
+src = "openstax:m46482:fs-id2415928"
+not_claimed = { fibula = "the sentence is about a muscle of the leg or foot with a similar name" }
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+not_claimed = { fibula = "the sentence is about a muscle of the leg or foot with a similar name", tibia = "the sentence is about a muscle of the leg or foot with a similar name", dorsiflexion = "the sentence is about a muscle of the leg or foot with a similar name", extension = "the sentence is about a muscle of the leg or foot with a similar name" }
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+not_claimed = { calcaneus = "the sentence is about a muscle of the leg or foot with a similar name", extension = "the sentence is about a muscle of the leg or foot with a similar name" }

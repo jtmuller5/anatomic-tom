@@ -1,0 +1,76 @@
+{
+ "id": "extensor_hallucis_brevis",
+ "name": {
+  "value": "Extensor hallucis brevis",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Extensor brevis hallucis",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p490_l36499"
+   },
+   "landmark": {
+    "value": "surfaces of the calcaneus",
+    "source": "gray1918_p490_l36499"
+   },
+   "text": {
+    "value": "The front part of the top and outer faces of the heel bone, shared with the other toe extensor on the top of the foot.",
+    "source": "gray1918_p490_l36499"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_1",
+    "source": "gray1918_p490_l36499"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p490_l36499"
+   },
+   "text": {
+    "value": "Top of the base of the first bone of the big toe.",
+    "source": "gray1918_p490_l36499"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "gray1918_p490_l36519"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p490_l36519"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p490_l36519"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Deep peroneal nerve (L5, S1)",
+  "source": "loyola_ehb_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,104 @@
+{
+ "id": "male_external_urethral_sphincter",
+ "name": {
+  "value": "Male external urethral sphincter",
+  "source": "ta2_p67"
+ },
+ "latin_name": {
+  "value": "Sphincter externus urethrae masculinae",
+  "source": "ta2_p67"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p67"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p429_l32570"
+   },
+   "landmark": {
+    "value": "inferior ramus",
+    "source": "gray1918_p429_l32570"
+   },
+   "text": {
+    "value": "Outer fibres: where the lower rami of pubis and ischium join, for about 1.25 to 2 cm.",
+    "source": "gray1918_p429_l32570"
+   }
+  },
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p429_l32570"
+   },
+   "landmark": {
+    "value": "junction of the inferior rami",
+    "source": "gray1918_p429_l32570"
+   },
+   "text": {
+    "value": "The ischial side of the same joint between the rami.",
+    "source": "gray1918_p429_l32570"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p429_l32570"
+   },
+   "landmark": {
+    "value": "fasciae",
+    "source": "gray1918_p429_l32570"
+   },
+   "text": {
+    "value": "Fasciae next to it.",
+    "source": "gray1918_p429_l32570"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p429_l32570"
+   },
+   "landmark": {
+    "value": "tendinous raphe",
+    "source": "gray1918_p429_l32570"
+   },
+   "text": {
+    "value": "Passes round the urethra and meets its partner behind it in a tendinous seam.",
+    "source": "gray1918_p429_l32570"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "sphincter",
+    "source": "gray1918_p430_l32585"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p430_l32585"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p430_l32585"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Perineal branch of the pudendal nerve (S2, S3, S4)",
+  "source": "loyola_sphu_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

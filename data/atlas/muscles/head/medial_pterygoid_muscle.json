@@ -1,0 +1,164 @@
+{
+ "id": "medial_pterygoid_muscle",
+ "name": {
+  "value": "Medial pterygoid muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus pterygoideus medialis",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sphenoid",
+    "source": "loyola_mpte_origin"
+   },
+   "landmark": {
+    "value": "lateral pterygoid plate",
+    "source": "gray1918_p387_l30005"
+   },
+   "text": {
+    "value": "Inner face of the outer pterygoid plate.",
+    "source": "gray1918_p387_l30005"
+   }
+  },
+  {
+   "bone": {
+    "value": "palatine",
+    "source": "gray1918_p387_l30005"
+   },
+   "landmark": {
+    "value": "pyramidal process of the palatine",
+    "source": "gray1918_p387_l30005"
+   },
+   "text": {
+    "value": "Grooved face of that process of the palatine bone.",
+    "source": "gray1918_p387_l30005"
+   }
+  },
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p387_l30005"
+   },
+   "landmark": {
+    "value": "tuberosity of the maxilla",
+    "source": "gray1918_p387_l30005"
+   },
+   "text": {
+    "value": "Rounded back end of the maxilla.",
+    "source": "gray1918_p387_l30005"
+   }
+  },
+  {
+   "bone": {
+    "value": "palatine",
+    "source": "gray1918_p387_l30005"
+   },
+   "landmark": {
+    "value": "pyramidal process of the palatine",
+    "source": "gray1918_p387_l30005"
+   },
+   "text": {
+    "value": "Outer faces of the same process.",
+    "source": "gray1918_p387_l30005"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p387_l30005"
+   },
+   "landmark": {
+    "value": "angle",
+    "source": "gray1918_p387_l30005"
+   },
+   "text": {
+    "value": "Inner face of the jaw at the angle.",
+    "source": "gray1918_p387_l30005"
+   }
+  },
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p387_l30005"
+   },
+   "landmark": {
+    "value": "ramus",
+    "source": "gray1918_p387_l30005"
+   },
+   "text": {
+    "value": "Inner face of the upright part, low and to the back.",
+    "source": "gray1918_p387_l30005"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p387_l30019"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p387_l30019"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p387_l30019"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p387_l30019"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "gray1918_p387_l30019"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p387_l30019"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p387_l30019"
+   },
+   "movement": {
+    "value": "lateral_excursion",
+    "source": "gray1918_p387_l30019"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "loyola_mpte_action"
+   },
+   "text": {
+    "value": "One side.",
+    "source": "gray1918_p387_l30019"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Nerve to medial pterygoid, from the mandibular nerve (V3)",
+  "source": "loyola_mpte_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

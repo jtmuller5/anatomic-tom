@@ -1,0 +1,25 @@
+search = ["Pronator teres"]
+part_label = "ulnar"
+training_areas = ["forearms"]
+
+[[origin]]
+bone = "ulna"
+landmark = "coronoid process"
+text = "Ulnar head: the inner side of the beak of the ulna."
+src = "gray:446:33527"
+
+[[insertion]]
+bone = "radius"
+landmark = "lateral surface"
+text = "A rough patch halfway down the outer side of the radius."
+src = "gray:446:33527"
+
+[[action]]
+joint = "radioulnar"
+movement = "pronation"
+src = "uw:pronator-teres#action"
+
+[[except]]
+joint = "elbow"
+movement = "flexion"
+reason = "This head arises from the ulna, below the elbow, so it does not cross the joint."

@@ -1,0 +1,134 @@
+{
+ "id": "extensor_carpi_ulnaris",
+ "name": {
+  "value": "Extensor carpi ulnaris",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Extensor ulnaris carpi",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p454_l34054"
+   },
+   "landmark": {
+    "value": "lateral epicondyle",
+    "source": "gray1918_p454_l34054"
+   },
+   "text": {
+    "value": "Humeral head: the common extensor tendon at the outer elbow knob.",
+    "source": "gray1918_p454_l34054"
+   }
+  },
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p454_l34054"
+   },
+   "landmark": {
+    "value": "dorsal border",
+    "source": "gray1918_p454_l34054"
+   },
+   "text": {
+    "value": "Ulnar head: by a sheet from the back edge of the ulna.",
+    "source": "gray1918_p454_l34054"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p454_l34054"
+   },
+   "landmark": {
+    "value": "deep fascia",
+    "source": "gray1918_p454_l34054"
+   },
+   "text": {
+    "value": "Ulnar head: the forearm fascia.",
+    "source": "gray1918_p454_l34054"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "metacarpal_5",
+    "source": "gray1918_p454_l34054"
+   },
+   "landmark": {
+    "value": "base of the fifth metacarpal",
+    "source": "gray1918_p454_l34054"
+   },
+   "text": {
+    "value": "A bump on the base of the little finger's hand bone, on the side away from the thumb.",
+    "source": "gray1918_p454_l34054"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   },
+   "movement": {
+    "value": "ulnar_deviation",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_carpi_ulnaris_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p456_l34215"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p456_l34215"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p456_l34215"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior interosseous nerve (C7, C8), from the deep radial nerve",
+  "source": "uw_extensor_carpi_ulnaris_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

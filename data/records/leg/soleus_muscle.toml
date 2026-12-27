@@ -1,0 +1,43 @@
+search = ["Soleus"]
+refs = ["uw:soleus", "loyola:sole"]
+training_areas = ["calves"]
+
+[nerve]
+text = "Tibial nerve (S1, S2)"
+src = "uw:soleus#nerve"
+
+[[origin]]
+bone = "fibula"
+landmark = "head of the fibula"
+text = "Back of the head of the outer leg bone and the upper third of its shaft behind."
+src = "gray:483:35979"
+
+[[origin]]
+bone = "tibia"
+landmark = "popliteal line"
+text = "The slanting line on the back of the shin bone and the middle third of its inner edge."
+src = "gray:483:35979"
+
+[[origin]]
+bone = "tendon"
+landmark = "tendinous arch"
+text = "A fibrous arch bridging the two bony origins."
+src = "gray:483:35979"
+
+[[insertion]]
+bone = "calcaneus"
+landmark = "posterior surface of the calcaneus"
+text = "Through the Achilles tendon to the heel bone, midway down its rear face."
+src = "gray:483:35992"
+
+[[action]]
+joint = "ankle"
+movement = "plantarflexion"
+role = "prime_mover"
+src = "uw:soleus#action"
+role_src = "gray:483:36019"
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["fibula", "tibia"]
+action = ["plantarflexion"]

@@ -1,0 +1,18 @@
+{
+ "bp3d_3_0": {
+  "title": "BodyParts3D release 3.0 (99% reduction)",
+  "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/README_e.html",
+  "attribution": "BodyParts3D, Copyright© The Database Center for Life Science, licensed under CC BY 4.0",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "note": "Modified: rotated and moved into the atlas frame, converted from millimetres to metres, triangles reduced, and compressed as GLB."
+ },
+ "bp3d_archive": {
+  "title": "BodyParts3D, DBCLS archive licence",
+  "url": "https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html",
+  "attribution": "BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "note": "Modified: rotated and moved into the atlas frame, converted from millimetres to metres, triangles reduced, and compressed as GLB."
+ }
+}

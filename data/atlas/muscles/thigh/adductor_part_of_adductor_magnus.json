@@ -1,0 +1,110 @@
+{
+ "id": "adductor_part_of_adductor_magnus",
+ "name": {
+  "value": "Adductor part of adductor magnus",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Pars adductoria adductoris magni",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "adductor_magnus",
+  "source": "ta2_p75"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p473_l35318"
+   },
+   "landmark": {
+    "value": "inferior ramus",
+    "source": "gray1918_p473_l35318"
+   },
+   "text": {
+    "value": "A small part of the lower branch of the pubis.",
+    "source": "gray1918_p473_l35318"
+   }
+  },
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p473_l35318"
+   },
+   "landmark": {
+    "value": "inferior ramus",
+    "source": "gray1918_p473_l35318"
+   },
+   "text": {
+    "value": "The lower branch of the ischium.",
+    "source": "gray1918_p473_l35318"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_adductor_magnus_insertion"
+   },
+   "landmark": {
+    "value": "linea aspera",
+    "source": "gray1918_p473_l35318"
+   },
+   "text": {
+    "value": "Along the thigh bone from beside gluteus maximus down the ridge at the back, and onto the start of its inner continuation.",
+    "source": "gray1918_p473_l35318"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_adductor_magnus_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_adductor_magnus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_adductor_magnus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_adductor_magnus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_adductor_magnus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_adductor_magnus_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior division of the obturator nerve (L2 to L4)",
+  "source": "loyola_admg_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "adductors"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

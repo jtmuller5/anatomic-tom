@@ -1,0 +1,22 @@
+search = ["Supinator"]
+part_label = "deep"
+training_areas = ["forearms"]
+
+[[origin]]
+bone = "ulna"
+landmark = "ridge on the ulna"
+text = "A slanting ridge below the notch for the radius and the hollow under it."
+src = "gray:454:34084"
+
+[[insertion]]
+bone = "radius"
+landmark = "radial tuberosity"
+text = "Wraps the upper third of the radius: outer edge of its knob, its neck and shaft down to the slanting line."
+src = "gray:454:34084"
+
+[[action]]
+joint = "radioulnar"
+movement = "supination"
+role = "synergist"
+src = "uw:supinator#action"
+role_src = "gray:456:34215"

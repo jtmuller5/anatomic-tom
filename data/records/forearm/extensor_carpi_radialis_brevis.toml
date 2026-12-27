@@ -1,0 +1,51 @@
+search = ["Extensor carpi radialis brevis"]
+refs = ["uw:extensor-carpi-radialis-brevis", "loyola:ecrb"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Deep branch of the radial nerve (C7, C8)"
+src = "uw:extensor-carpi-radialis-brevis#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "lateral epicondyle"
+text = "By the common extensor tendon at the outer elbow knob."
+src = "gray:452:33955"
+
+[[origin]]
+bone = "ligament"
+landmark = "radial collateral ligament"
+text = "The outer side ligament of the elbow."
+src = "gray:452:33955"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septa"
+text = "The partitions beside it."
+src = "gray:452:33955"
+
+[[insertion]]
+bone = "metacarpal_3"
+landmark = "base of the third metacarpal"
+text = "Back of the base of the middle finger's hand bone, thumb side."
+src = "gray:452:33955"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+role = "synergist"
+src = "uw:extensor-carpi-radialis-brevis#action"
+role_src = "openstax:m46495:fs-id1908413"
+
+[[action]]
+joint = "wrist"
+movement = "radial_deviation"
+role = "synergist"
+src = "uw:extensor-carpi-radialis-brevis#action"
+role_src = "openstax:m46495:fs-id1908413"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["humerus"]
+action = ["abduction", "extension"]
+not_claimed = { flexion = "names when the hand is steadied, during finger bending", stabilization = "said only for the time the fingers bend" }

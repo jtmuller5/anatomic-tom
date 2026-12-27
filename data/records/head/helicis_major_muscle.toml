@@ -1,0 +1,18 @@
+search = ["Helicis major"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII)"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "auricular_cartilage"
+landmark = "spina helicis"
+text = "The spine at the start of the ear rim, below."
+src = "gray:1035:72775"
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "anterior border of the helix"
+text = "Front edge of the rim, where it starts to turn back."
+src = "gray:1035:72775"

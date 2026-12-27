@@ -1,0 +1,24 @@
+search = ["Intertransversarii", "Intertransversales"]
+refs = ["loyola:intt"]
+training_areas = []
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "lateral_flexion"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "stabilization"
+role = "stabiliser"
+src = "openstax:m46484:fs-id2080091"
+
+[[second]]
+src = "openstax:m46484:fs-id2080091"
+origin = ["vertebrae"]
+action = ["stabilization"]
+not_claimed = { flexion = "that sentence is about the scalene muscles", lateral_flexion = "that sentence is about the scalene muscles" }

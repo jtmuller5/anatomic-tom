@@ -1,0 +1,14 @@
+{
+ "joints": {
+  "atlanto_occipital": [
+   "stabilization",
+   "protraction"
+  ],
+  "pharynx": [
+   "dilation"
+  ]
+ },
+ "bones": {
+  "auditory_tube_cartilage": "cartilage"
+ }
+}

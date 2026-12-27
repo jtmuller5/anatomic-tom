@@ -1,0 +1,48 @@
+search = ["Extensor carpi radialis longus", "Extensores carpi radialis longus"]
+refs = ["uw:extensor-carpi-radialis-longus", "loyola:ecrl"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Radial nerve (C6, C7)"
+src = "uw:extensor-carpi-radialis-longus#nerve"
+
+[[origin]]
+bone = "humerus"
+landmark = "supracondylar ridge"
+text = "Lower third of the outer ridge above the elbow."
+src = "gray:452:33944"
+landmark_src = "uw:extensor-carpi-radialis-longus#origin"
+
+[[origin]]
+bone = "fascia"
+landmark = "lateral intermuscular septum"
+text = "The outer partition of the upper arm, with a few fibres from the common extensor tendon."
+src = "gray:452:33944"
+
+[[insertion]]
+bone = "metacarpal_2"
+landmark = "base of the second metacarpal"
+text = "Back of the base of the index finger's hand bone, thumb side."
+src = "gray:452:33944"
+
+[[action]]
+joint = "wrist"
+movement = "extension"
+src = "uw:extensor-carpi-radialis-longus#action"
+
+[[action]]
+joint = "wrist"
+movement = "radial_deviation"
+src = "uw:extensor-carpi-radialis-longus#action"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+role = "synergist"
+src = "gray:456:34215"
+
+[[action]]
+joint = "elbow"
+movement = "stabilization"
+role = "stabiliser"
+src = "gray:456:34215"

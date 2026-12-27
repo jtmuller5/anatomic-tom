@@ -1,0 +1,232 @@
+{
+ "id": "triceps_brachii_muscle",
+ "name": {
+  "value": "Triceps brachii muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus triceps brachii",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "arm",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "infraglenoid tubercle",
+    "source": "openstax_m46495_fs_id2515826"
+   },
+   "text": {
+    "value": "Long head: the bump below the socket of the shoulder joint, blended with the joint capsule.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "posterior surface above the radial groove",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Lateral head: back of the humerus between the teres minor insertion and the radial groove.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "lateral border",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Lateral head: outer border of the humerus.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "lateral intermuscular septum",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Lateral head: the outer intermuscular septum.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "posterior surface below the radial groove",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Medial head: back of the humerus below the radial groove, from the teres major insertion to just above the trochlea.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "medial border",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Medial head: inner border of the humerus.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "medial intermuscular septum",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Medial head: the whole back of the inner intermuscular septum.",
+    "source": "gray1918_p444_l33417"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "olecranon",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "Top of the olecranon, towards the back.",
+    "source": "gray1918_p444_l33417"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p444_l33417"
+   },
+   "landmark": {
+    "value": "deep fascia of the forearm",
+    "source": "gray1918_p444_l33417"
+   },
+   "text": {
+    "value": "A band down the outer side, over anconeus, into the deep fascia of the forearm.",
+    "source": "gray1918_p444_l33417"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p445_l33471"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p445_l33471"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "gray1918_p445_l33471"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "wikipedia_triceps_1380879033_infobox"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "wikipedia_triceps_1380879033_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_triceps_1380879033_infobox"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "wikipedia_triceps_1380879033_infobox"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "wikipedia_triceps_1380879033_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_triceps_1380879033_infobox"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p445_l33471"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p445_l33471"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p445_l33471"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow_capsule",
+    "source": "loyola_tric_action"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "loyola_tric_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_tric_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Radial nerve (C6, C7, C8)",
+  "source": "uw_triceps_brachii_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "triceps"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

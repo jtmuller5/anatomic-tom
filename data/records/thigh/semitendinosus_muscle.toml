@@ -1,0 +1,48 @@
+search = ["Semitendinosus", "Semitendinous"]
+refs = ["uw:semitendinosus", "loyola:semt"]
+training_areas = ["hamstrings"]
+
+[nerve]
+text = "Tibial portion of the sciatic nerve (L5, S1)"
+src = "loyola:semt#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "tuberosity of the ischium"
+text = "Lower inner mark on the sitting bone, by a tendon shared with the long head of biceps femoris."
+src = "gray:479:35727"
+
+[[insertion]]
+bone = "tibia"
+landmark = "medial surface of the tibia"
+text = "A long tendon to the upper inner face of the shin bone, behind sartorius and below gracilis."
+src = "gray:479:35727"
+
+[[action]]
+joint = "hip"
+movement = "extension"
+src = "uw:semitendinosus#action"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+src = "uw:semitendinosus#action"
+
+[[action]]
+joint = "knee"
+movement = "medial_rotation"
+src = "uw:semitendinosus#action"
+
+[[action]]
+joint = "hip"
+movement = "medial_rotation"
+src = "openstax:m46482:fs-id2026297"
+
+[[second]]
+src = "openstax:m46482:fs-id1748045"
+action = ["flexion"]
+
+[[second]]
+src = "openstax:m46482:fs-id2026297"
+origin = ["ischium"]
+action = ["extension", "flexion", "medial_rotation"]

@@ -1,0 +1,150 @@
+{
+ "id": "oblique_head_of_adductor_pollicis",
+ "name": {
+  "value": "Oblique head of adductor pollicis",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Caput obliquum adductoris pollicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "adductor_pollicis",
+  "source": "ta2_p71"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "capitate",
+    "source": "gray1918_p462_l34564"
+   },
+   "landmark": {
+    "value": "capitate bone",
+    "source": "gray1918_p462_l34564"
+   },
+   "text": {
+    "value": "Oblique head: the large middle wrist bone.",
+    "source": "gray1918_p462_l34564"
+   }
+  },
+  {
+   "bone": {
+    "value": "metacarpal_2",
+    "source": "gray1918_p462_l34564"
+   },
+   "landmark": {
+    "value": "metacarpal",
+    "source": "gray1918_p462_l34564"
+   },
+   "text": {
+    "value": "Oblique head: base of the index hand bone.",
+    "source": "gray1918_p462_l34564"
+   }
+  },
+  {
+   "bone": {
+    "value": "metacarpal_3",
+    "source": "gray1918_p462_l34564"
+   },
+   "landmark": {
+    "value": "metacarpal",
+    "source": "gray1918_p462_l34564"
+   },
+   "text": {
+    "value": "Oblique head: base of the middle finger's hand bone.",
+    "source": "gray1918_p462_l34564"
+   }
+  },
+  {
+   "bone": {
+    "value": "trapezoid",
+    "source": "loyola_adpo_origin"
+   },
+   "landmark": {
+    "value": "trapezoid",
+    "source": "loyola_adpo_origin"
+   },
+   "text": {
+    "value": "Oblique head: the trapezoid wrist bone.",
+    "source": "loyola_adpo_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p462_l34564"
+   },
+   "landmark": {
+    "value": "intercarpal ligaments",
+    "source": "gray1918_p462_l34564"
+   },
+   "text": {
+    "value": "Oblique head: ligaments between the wrist bones.",
+    "source": "gray1918_p462_l34564"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p462_l34564"
+   },
+   "landmark": {
+    "value": "Flexor carpi radialis",
+    "source": "gray1918_p462_l34564"
+   },
+   "text": {
+    "value": "Oblique head: the sheath of the radial wrist flexor tendon.",
+    "source": "gray1918_p462_l34564"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_1",
+    "source": "gray1918_p462_l34564"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p462_l34564"
+   },
+   "text": {
+    "value": "Oblique head: inner edge of the base of the first thumb bone, on a tendon shared with the other head.",
+    "source": "gray1918_p462_l34564"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "loyola_adpo_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "loyola_adpo_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_adpo_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "adductor_pollicis",
+  "source": "ta2_p71"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,46 @@
+{
+ "id": "depressor_supercilii",
+ "name": {
+  "value": "Depressor supercilii",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Depressor supercilii",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [],
+ "insertions": [],
+ "actions": [
+  {
+   "joint": {
+    "value": "brow",
+    "source": "wikipedia_depressor_supercilii_muscle_1313423266_infobox"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "wikipedia_depressor_supercilii_muscle_1313423266_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_depressor_supercilii_muscle_1313423266_infobox"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve",
+  "source": "wikipedia_depressor_supercilii_muscle_1313423266_infobox"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

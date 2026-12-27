@@ -1,0 +1,134 @@
+{
+ "id": "semispinalis_thoracis_muscle",
+ "name": {
+  "value": "Semispinalis thoracis muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculus semispinalis thoracis",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p400_l30812"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p400_l30812"
+   },
+   "text": {
+    "value": "Side processes of T6 to T10, by small tendons.",
+    "source": "gray1918_p400_l30812"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p400_l30812"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p400_l30812"
+   },
+   "text": {
+    "value": "Spines of T1 to T4.",
+    "source": "gray1918_p400_l30812"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_6",
+    "source": "gray1918_p400_l30812"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p400_l30812"
+   },
+   "text": {
+    "value": "Spine of C6.",
+    "source": "gray1918_p400_l30812"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "gray1918_p400_l30812"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p400_l30812"
+   },
+   "text": {
+    "value": "Spine of C7.",
+    "source": "gray1918_p400_l30812"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "loyola_ssps_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_ssps_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_ssps_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_ssps_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "erectors"
+  ],
+  "source": "area_mapping_semispinalis_thoracis_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

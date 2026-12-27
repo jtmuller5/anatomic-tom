@@ -1,0 +1,152 @@
+{
+ "id": "transverse_part_of_trapezius_muscle",
+ "name": {
+  "value": "Transverse part of trapezius muscle",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Pars transversa musculi trapezii",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "trapezius_muscle",
+  "source": "ta2_p61"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of C7.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_1",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T1.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_2",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T2.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_3",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T3.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "uw_trapezius_insertion"
+   },
+   "landmark": {
+    "value": "acromion",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "Inner margin of the acromion.",
+    "source": "gray1918_p432_l32713"
+   }
+  },
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "uw_trapezius_insertion"
+   },
+   "landmark": {
+    "value": "spine of the scapula",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "Upper lip of the back border of the scapular spine.",
+    "source": "gray1918_p432_l32713"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_trapezius_action"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "uw_trapezius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_trapezius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "upward_rotation",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "traps_mid"
+  ],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "trapezius_muscle",
+  "source": "ta2_p61"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,52 @@
+search = ["Abductor hallucis"]
+refs = ["loyola:abhf"]
+training_areas = []
+
+[nerve]
+text = "Medial plantar nerve (S1, S2)"
+src = "loyola:abhf#nerve"
+
+[[origin]]
+bone = "calcaneus"
+landmark = "medial process of the tuberosity"
+text = "The inner knob under the back of the heel bone."
+src = "gray:491:36587"
+
+[[origin]]
+bone = "ligament"
+landmark = "laciniate ligament"
+text = "The band behind the inner ankle."
+src = "gray:491:36587"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "plantar aponeurosis"
+text = "The fibrous sheet of the sole."
+src = "gray:491:36587"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septum"
+text = "The partition next to flexor digitorum brevis."
+src = "gray:491:36587"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Inner side of the base of the big toe's first bone, with the inner head of the short big toe flexor."
+src = "gray:491:36587"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "abduction"
+src = "loyola:abhf#action"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+src = "loyola:abhf#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+origin = ["calcaneus"]
+action = ["abduction", "flexion"]

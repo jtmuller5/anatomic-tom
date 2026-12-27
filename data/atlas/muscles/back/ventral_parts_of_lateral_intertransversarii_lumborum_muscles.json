@@ -1,0 +1,64 @@
+{
+ "id": "ventral_parts_of_lateral_intertransversarii_lumborum_muscles",
+ "name": {
+  "value": "Ventral parts of lateral intertransversarii lumborum muscles",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Partes ventrales musculorum intertransversariorum lateralium lumborum",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "lateral_intertransversarii_lumborum_muscles",
+  "source": "ta2_p61"
+ },
+ "origins": [],
+ "insertions": [],
+ "actions": [
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "openstax_m46484_fs_id2080091"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "openstax_m46484_fs_id2080091"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "openstax_m46484_fs_id2080091"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "lateral_intertransversarii_lumborum_muscles",
+  "source": "ta2_p61"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

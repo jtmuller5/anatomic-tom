@@ -1,0 +1,29 @@
+search = ["Obliquus superior", "Obliquus capitis superior"]
+refs = ["loyola:obcs"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Suboccipital nerve (posterior ramus of C1)"
+src = "loyola:obcs#nerve"
+
+[[origin]]
+bone = "cervical_vertebra_1"
+landmark = "transverse process"
+text = "Top of the side process of the atlas."
+src = "gray:402:30933"
+
+[[insertion]]
+bone = "occipital"
+landmark = "between the nuchal lines"
+text = "Occiput between the two nuchal lines, outside semispinalis capitis."
+src = "gray:402:30933"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+src = "gray:402:30950"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+src = "gray:402:30950"

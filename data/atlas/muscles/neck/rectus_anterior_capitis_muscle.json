@@ -1,0 +1,92 @@
+{
+ "id": "rectus_anterior_capitis_muscle",
+ "name": {
+  "value": "Rectus anterior capitis muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Musculus rectus anterior capitis",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebra_1",
+    "source": "loyola_rca_origin"
+   },
+   "landmark": {
+    "value": "lateral mass of the atlas",
+    "source": "gray1918_p395_l30527"
+   },
+   "text": {
+    "value": "Front of the side mass of C1.",
+    "source": "gray1918_p395_l30527"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_1",
+    "source": "loyola_rca_origin"
+   },
+   "landmark": {
+    "value": "root of its transverse process",
+    "source": "gray1918_p395_l30527"
+   },
+   "text": {
+    "value": "Root of the side process of C1.",
+    "source": "gray1918_p395_l30527"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p395_l30527"
+   },
+   "landmark": {
+    "value": "basilar part of the occipital bone",
+    "source": "gray1918_p395_l30527"
+   },
+   "text": {
+    "value": "Just ahead of the foramen magnum.",
+    "source": "gray1918_p395_l30527"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p396_l30547"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p396_l30547"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30547"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Front branch of spinal nerve C1",
+  "source": "loyola_rca_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

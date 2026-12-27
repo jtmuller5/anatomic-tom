@@ -1,0 +1,120 @@
+{
+ "id": "extensor_digiti_minimi",
+ "name": {
+  "value": "Extensor digiti minimi",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Extensor digiti minimi",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "uw_extensor_digiti_minimi_origin"
+   },
+   "landmark": {
+    "value": "lateral epicondyle",
+    "source": "uw_extensor_digiti_minimi_origin"
+   },
+   "text": {
+    "value": "By a thin slip from the common extensor tendon, at the lateral epicondyle.",
+    "source": "gray1918_p454_l34041"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p454_l34041"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p454_l34041"
+   },
+   "text": {
+    "value": "Partitions between it and the muscles beside it.",
+    "source": "gray1918_p454_l34041"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_5",
+    "source": "gray1918_p454_l34041"
+   },
+   "landmark": {
+    "value": "first phalanx of the little finger",
+    "source": "gray1918_p454_l34041"
+   },
+   "text": {
+    "value": "Two tendon slips joining the extensor expansion on the back of the little finger.",
+    "source": "gray1918_p454_l34041"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "uw_extensor_digiti_minimi_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_digiti_minimi_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_digiti_minimi_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "uw_extensor_digiti_minimi_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_extensor_digiti_minimi_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_extensor_digiti_minimi_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "gray1918_p456_l34215"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p456_l34215"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p456_l34215"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior interosseous nerve (C7, C8), from the deep radial nerve",
+  "source": "uw_extensor_digiti_minimi_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

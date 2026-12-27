@@ -1,0 +1,27 @@
+search = ["uvulae"]
+refs = ["loyola:mu"]
+training_areas = []
+
+[nerve]
+text = "Pharyngeal branch of the vagus (X), with motor fibres from the cranial accessory (XI)"
+src = "loyola:mu#nerve"
+
+[[origin]]
+bone = "palatine"
+landmark = "posterior nasal spine"
+text = "The rear nasal spine of the palatine bones."
+src = "gray:1139:80184"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "palatine aponeurosis"
+text = "The tendon sheet of the soft palate."
+src = "gray:1139:80184"
+
+[[insertion]]
+bone = "mucosa"
+landmark = "uvula"
+text = "Goes down into the uvula."
+src = "gray:1139:80184"
+bone_src = "loyola:mu#action"
+landmark_note = "The uvula itself."

@@ -1,0 +1,17 @@
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), temporal branch"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "auricular_cartilage"
+landmark = "base of the tragus"
+text = "Lower end of the flap in front of the ear canal."
+src = "wiki:Tragicus@1206242017#infobox"
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "apex of the tragus"
+text = "Top of the same flap."
+src = "wiki:Tragicus@1206242017#infobox"

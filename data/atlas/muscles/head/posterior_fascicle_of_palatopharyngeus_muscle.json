@@ -1,0 +1,94 @@
+{
+ "id": "posterior_fascicle_of_palatopharyngeus_muscle",
+ "name": {
+  "value": "Posterior fascicle of palatopharyngeus muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Fasciculus posterior musculi palatopharyngei",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "palatopharyngeus_muscle",
+  "source": "ta2_p57"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p1139_l80197"
+   },
+   "landmark": {
+    "value": "soft palate against the mucous membrane",
+    "source": "gray1918_p1139_l80197"
+   },
+   "text": {
+    "value": "Bundle lying against the lining of the soft palate, meeting its partner in the midline.",
+    "source": "gray1918_p1139_l80197"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "gray1918_p1139_l80197"
+   },
+   "landmark": {
+    "value": "posterior border of the thyroid cartilage",
+    "source": "gray1918_p1139_l80197"
+   },
+   "text": {
+    "value": "Rear edge of the thyroid cartilage, together with the stylopharyngeus.",
+    "source": "gray1918_p1139_l80197"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1140_l80242"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p1140_l80242"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1140_l80242"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "loyola_palp_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "loyola_palp_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_palp_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "palatopharyngeus_muscle",
+  "source": "ta2_p57"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

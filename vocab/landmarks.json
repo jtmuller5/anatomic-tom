@@ -1,0 +1,102 @@
+{
+  "cervical_vertebrae": {
+    "anterior tubercles": "anterior tubercles of the transverse processes",
+    "posterior tubercles": "posterior tubercles of the transverse processes"
+  },
+  "costal_cartilage": {
+    "inner surface": "inner surfaces"
+  },
+  "cuboid": {
+    "cuboid bone": "cuboid"
+  },
+  "fascia": {
+    "intercostales": "Intercostales"
+  },
+  "femur": {
+    "lateral condyle of the femur": "lateral condyle"
+  },
+  "fibula": {
+    "anterior surface of the fibula": "anterior surface"
+  },
+  "hyoid": {
+    "greater cornu of the hyoid": "greater cornu",
+    "hyoid body": "body of the hyoid bone",
+    "lesser cornu of the hyoid": "lesser cornu"
+  },
+  "intervertebral_disc": {
+    "intervertebral": "intervertebral discs"
+  },
+  "ischium": {
+    "inferior rami": "inferior ramus",
+    "inferior ramus of the ischium": "inferior ramus",
+    "spine": "ischial spine",
+    "spine of the ischium": "ischial spine",
+    "tuberosity of the ischium": "tuberosity"
+  },
+  "lumbar_vertebra_1": {
+    "transverse processes": "transverse process"
+  },
+  "lumbar_vertebrae": {
+    "accessory processes": "accessory process",
+    "mamillary": "mamillary processes"
+  },
+  "mandible": {
+    "angle of the mandible": "angle",
+    "ramus of the mandible": "ramus"
+  },
+  "metacarpal_2": {
+    "metacarpals": "metacarpal"
+  },
+  "metacarpal_3": {
+    "metacarpals": "metacarpal"
+  },
+  "metacarpal_5": {
+    "fifth metacarpal": "metacarpal"
+  },
+  "metatarsal_5": {
+    "base of the metatarsal": "base of the fifth metatarsal"
+  },
+  "pubis": {
+    "inferior rami": "inferior ramus",
+    "inferior rami of the pubis": "inferior ramus",
+    "inferior ramus of the pubis": "inferior ramus",
+    "posterior surface of pubis": "back of the pubis",
+    "symphysis": "symphysis pubis"
+  },
+  "radius": {
+    "tuberosity of the radius": "radial tuberosity"
+  },
+  "raphe": {
+    "anococcygeal": "anococcygeal raphe"
+  },
+  "ribs": {
+    "inner surface": "inner surfaces",
+    "internal aspect": "inner surfaces",
+    "upper border": "upper borders"
+  },
+  "scapula": {
+    "axillary border": "lateral border",
+    "vertebral border": "medial border"
+  },
+  "sternum": {
+    "manubrium sterni": "manubrium",
+    "xiphoid": "xiphoid process"
+  },
+  "temporal": {
+    "mastoid": "mastoid portion of the temporal bone"
+  },
+  "tendon": {
+    "aponeurosis of the Sacrospinalis": "aponeurosis of origin of the Sacrospinalis",
+    "central point of the perineum": "central tendinous point of the perineum",
+    "tendinous point of the perineum": "central tendinous point of the perineum"
+  },
+  "thoracic_vertebrae": {
+    "transverse process": "transverse processes"
+  },
+  "tibia": {
+    "lateral condyle of the tibia": "lateral condyle"
+  },
+  "ulna": {
+    "dorsal border of the ulna": "dorsal border"
+  }
+}

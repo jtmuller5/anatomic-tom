@@ -1,0 +1,33 @@
+search = ["Thyreohyoideus"]
+refs = ["loyola:thyh"]
+training_areas = []
+
+[nerve]
+text = "C1 fibres carried by the hypoglossal nerve (XII)"
+src = "loyola:thyh#nerve"
+
+[[origin]]
+bone = "thyroid_cartilage"
+landmark = "oblique line"
+text = "The slanting ridge on the thyroid cartilage plate."
+src = "gray:394:30446"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "lower border of the greater cornu"
+text = "Bottom edge of the greater horn of the hyoid."
+src = "gray:394:30446"
+
+[[action]]
+joint = "hyoid"
+movement = "depression"
+src = "gray:394:30479"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "gray:394:30479"
+
+[[second]]
+src = "openstax:m46484:fs-id1531116"
+action = ["depression", "elevation"]

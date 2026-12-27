@@ -1,0 +1,37 @@
+search = ["Adductor magnus"]
+part_label = "hamstring"
+training_areas = ["adductors"]
+
+[nerve]
+text = "Tibial portion of the sciatic nerve (L4 to S3)"
+src = "loyola:admg#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "tuberosity of the ischium"
+text = "Outer edge of the lower part of the sitting bone."
+src = "gray:473:35318"
+
+[[insertion]]
+bone = "femur"
+landmark = "adductor tubercle"
+text = "A round tendon to the bump on the inner knob at the lower end of the thigh bone."
+src = "gray:473:35318"
+bone_src = "uw:adductor-magnus#insertion"
+
+[[action]]
+joint = "hip"
+movement = "adduction"
+src = "uw:adductor-magnus#action"
+
+[[action]]
+joint = "hip"
+movement = "extension"
+role = "synergist"
+src = "loyola:admg#action"
+role_src = "uw:adductor-magnus#action"
+
+[[except]]
+joint = "hip"
+movement = "flexion"
+reason = "Washington gives flexion to the upper, level fibres, which are not this part."

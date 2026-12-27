@@ -1,0 +1,135 @@
+{
+ "id": "gluteus_medius_muscle",
+ "name": {
+  "value": "Gluteus medius muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus gluteus medius",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "hip",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p474_l35426"
+   },
+   "landmark": {
+    "value": "anterior gluteal line",
+    "source": "gray1918_p474_l35426"
+   },
+   "text": {
+    "value": "Outer face of the ilium: the band bounded by the crest, the posterior gluteal line and the anterior gluteal line.",
+    "source": "gray1918_p474_l35426"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p474_l35426"
+   },
+   "landmark": {
+    "value": "gluteal aponeurosis",
+    "source": "gray1918_p474_l35426"
+   },
+   "text": {
+    "value": "Fascia covering its outer face.",
+    "source": "gray1918_p474_l35426"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p474_l35426"
+   },
+   "landmark": {
+    "value": "greater trochanter",
+    "source": "gray1918_p474_l35426"
+   },
+   "text": {
+    "value": "Slanting ridge on the outer face of the greater trochanter, by a flat tendon.",
+    "source": "gray1918_p474_l35426"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gluteus_medius_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "uw_gluteus_medius_action"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "uw_gluteus_medius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gluteus_medius_action"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "uw_gluteus_medius_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_gluteus_medius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_gluteus_medius_action"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "uw_gluteus_medius_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_gluteus_medius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "gray1918_p478_l35674"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p478_l35674"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p478_l35674"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Superior gluteal nerve (L4, L5, S1)",
+  "source": "uw_gluteus_medius_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "glutes",
+   "abductors"
+  ],
+  "source": "area_mapping_gluteus_medius_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

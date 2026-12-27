@@ -1,0 +1,134 @@
+{
+ "id": "spinalis_thoracis_muscle",
+ "name": {
+  "value": "Spinalis thoracis muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus spinalis thoracis",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "lumbar_vertebra_1",
+    "source": "gray1918_p399_l30791"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p399_l30791"
+   },
+   "text": {
+    "value": "Spine of L1.",
+    "source": "gray1918_p399_l30791"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebra_2",
+    "source": "gray1918_p399_l30791"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p399_l30791"
+   },
+   "text": {
+    "value": "Spine of L2.",
+    "source": "gray1918_p399_l30791"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_11",
+    "source": "gray1918_p399_l30791"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p399_l30791"
+   },
+   "text": {
+    "value": "Spine of T11.",
+    "source": "gray1918_p399_l30791"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_12",
+    "source": "gray1918_p399_l30791"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p399_l30791"
+   },
+   "text": {
+    "value": "Spine of T12.",
+    "source": "gray1918_p399_l30791"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p399_l30791"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p399_l30791"
+   },
+   "text": {
+    "value": "Spines of the upper thoracic vertebrae, anywhere from four to eight of them.",
+    "source": "gray1918_p399_l30791"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "loyola_spin_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_spin_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_spin_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_spin_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "erectors"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

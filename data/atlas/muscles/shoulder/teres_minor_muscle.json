@@ -1,0 +1,120 @@
+{
+ "id": "teres_minor_muscle",
+ "name": {
+  "value": "Teres minor muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus teres minor",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p441_l33205"
+   },
+   "landmark": {
+    "value": "lateral border",
+    "source": "gray1918_p441_l33205"
+   },
+   "text": {
+    "value": "Upper two thirds of the outer border of the scapula, on its back surface.",
+    "source": "gray1918_p441_l33205"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p441_l33205"
+   },
+   "landmark": {
+    "value": null,
+    "source": "gray1918_p441_l33205"
+   },
+   "text": {
+    "value": "Two sheets of tendon that separate it from infraspinatus and teres major.",
+    "source": "gray1918_p441_l33205"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p441_l33205"
+   },
+   "landmark": {
+    "value": "inferior facet of the greater tuberosity",
+    "source": "uw_teres_minor_insertion"
+   },
+   "text": {
+    "value": "Lowest facet on the greater tubercle and the bone just below it.",
+    "source": "gray1918_p441_l33205"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p442_l33234"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "gray1918_p442_l33234"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p442_l33234"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p442_l33234"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p442_l33234"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p442_l33234"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p442_l33234"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p442_l33234"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p442_l33234"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Axillary nerve (C5, C6)",
+  "source": "uw_teres_minor_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "rotator_cuff"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

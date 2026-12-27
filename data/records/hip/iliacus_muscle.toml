@@ -1,0 +1,66 @@
+refs = ["uw:iliacus", "loyola:ilia"]
+training_areas = ["hip_flexors"]
+training_areas_why = "It bends the hip, which is what leg raises and knee raises train."
+
+[nerve]
+text = "Femoral nerve (L2, L3)"
+src = "loyola:ilia#nerve"
+
+[[origin]]
+bone = "ilium"
+landmark = "iliac fossa"
+text = "Iliac fossa, its top two thirds."
+src = "gray:466:34915"
+
+[[origin]]
+bone = "ilium"
+landmark = "iliac crest"
+text = "Inner lip of the iliac crest, reaching forward to the two front iliac spines."
+src = "gray:466:34915"
+
+[[origin]]
+bone = "ligament"
+landmark = "anterior sacroiliac and the iliolumbar ligaments"
+text = "Front sacroiliac ligament."
+src = "gray:466:34915"
+
+[[origin]]
+bone = "ligament"
+landmark = "iliolumbar ligaments"
+text = "Iliolumbar ligament."
+src = "gray:466:34915"
+
+[[origin]]
+bone = "sacrum"
+landmark = "base of the sacrum"
+text = "Base of the sacrum."
+src = "gray:466:34915"
+
+[[insertion]]
+bone = "femur"
+landmark = "lesser trochanter"
+text = "Outer side of the psoas major tendon, with some fibres reaching the femur just beyond the lesser trochanter."
+src = "gray:466:34915"
+bone_src = "loyola:ilia#insertion"
+
+[[action]]
+joint = "hip"
+movement = "flexion"
+role = "synergist"
+src = "gray:466:34931"
+
+[[second]]
+src = "openstax:m46482:fs-id2105968"
+
+[[second]]
+src = "openstax:m46485:fs-id2738851"
+action = ["stabilization"]
+not_claimed = { flexion = "not said of this muscle", ilium = "the sentence lists bones of the abdominal wall, not attachments", vertebrae = "the sentence lists bones of the abdominal wall, not attachments" }
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+
+[[second]]
+src = "openstax:m46482:fs-id2786015"
+origin = ["ilium", "sacrum"]
+action = ["flexion", "lateral_rotation"]

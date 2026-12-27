@@ -1,0 +1,56 @@
+search = ["Semispinalis dorsi", "Semispinales"]
+refs = ["loyola:ssps"]
+training_areas = ["erectors"]
+training_areas_why = "Back extension work loads these deep extensors along with the erector spinae."
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:ssps#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "transverse processes"
+text = "Side processes of T6 to T10, by small tendons."
+src = "gray:400:30812"
+
+[[insertion]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Spines of T1 to T4."
+src = "gray:400:30812"
+
+[[insertion]]
+bone = "cervical_vertebra_6"
+landmark = "spinous process"
+text = "Spine of C6."
+src = "gray:400:30812"
+landmark_note = "Gray names the lower two cervical spines together."
+
+[[insertion]]
+bone = "cervical_vertebra_7"
+landmark = "spinous process"
+text = "Spine of C7."
+src = "gray:400:30812"
+landmark_note = "Gray names the lower two cervical spines together."
+
+[[action]]
+joint = "thoracic_spine"
+movement = "extension"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+src = "loyola:ssps#action"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "contralateral_rotation"
+src = "gray:402:30950"
+
+[[second]]
+src = "openstax:m46484:fs-id2808964"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

@@ -1,0 +1,32 @@
+search = ["Superior pharyngeal constrictor", "Constrictor"]
+training_areas = []
+
+[[origin]]
+bone = "sphenoid"
+landmark = "medial pterygoid plate"
+text = "Rear edge of the medial pterygoid plate, lower third."
+src = "wiki:Superior pharyngeal constrictor muscle@1379296747#Origin"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "pterygoid hamulus"
+text = "The hook at the foot of that plate."
+src = "wiki:Superior pharyngeal constrictor muscle@1379296747#Origin"
+
+[[insertion]]
+bone = "raphe"
+landmark = "median raphe"
+text = "Median raphe at the back of the pharynx."
+src = "gray:1143:80403"
+
+[[insertion]]
+bone = "occipital"
+landmark = "pharyngeal spine"
+text = "Pharyngeal spine on the basilar occipital, through an aponeurosis."
+src = "gray:1143:80403"
+bone_src = "wiki:Superior pharyngeal constrictor muscle@1379296747#Insertion"
+
+[[action]]
+joint = "pharynx"
+movement = "constriction"
+src = "gray:1143:80440"

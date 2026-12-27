@@ -1,0 +1,24 @@
+refs = ["loyola:zmn"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), buccal branch"
+src = "loyola:zmn#nerve"
+
+[[origin]]
+bone = "zygomatic"
+landmark = "lateral infra-orbital margin"
+text = "Outer part of the lower rim of the orbit."
+src = "loyola:zmn#origin"
+bone_src = "wiki:Zygomaticus minor muscle@1384343991#infobox"
+
+[[insertion]]
+bone = "skin"
+landmark = "skin of the upper lip"
+text = "Ends partly in skin, partly in muscle, at the top lip."
+src = "loyola:zmn#insertion"
+
+[[action]]
+joint = "mouth"
+movement = "elevation"
+src = "loyola:zmn#action"

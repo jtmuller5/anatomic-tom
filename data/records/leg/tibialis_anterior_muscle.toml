@@ -1,0 +1,58 @@
+search = ["Tibialis anterior", "Tibialis anticus"]
+refs = ["uw:tibialis-anterior", "loyola:tiba"]
+training_areas = []
+
+[nerve]
+text = "Deep peroneal nerve (L4, L5, S1)"
+src = "uw:tibialis-anterior#nerve"
+
+[[origin]]
+bone = "tibia"
+landmark = "lateral condyle"
+text = "The outer knob at the top of the shin bone and the upper half to two thirds of the shaft's outer face."
+src = "gray:480:35813"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "The neighbouring part of the sheet between the two leg bones."
+src = "gray:480:35813"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septum"
+text = "The partition next to extensor digitorum longus."
+src = "gray:480:35813"
+
+[[origin]]
+bone = "fascia"
+landmark = "deep fascia"
+text = "The deep face of the leg fascia."
+src = "gray:480:35813"
+
+[[insertion]]
+bone = "medial_cuneiform"
+landmark = "first cuneiform"
+text = "Inner side and underside of the inner wedge bone of the midfoot."
+src = "gray:480:35813"
+
+[[insertion]]
+bone = "metatarsal_1"
+landmark = "base of the first metatarsal"
+text = "Base of the long bone behind the big toe."
+src = "gray:480:35813"
+
+[[action]]
+joint = "ankle"
+movement = "dorsiflexion"
+src = "uw:tibialis-anterior#action"
+
+[[action]]
+joint = "subtalar"
+movement = "inversion"
+src = "uw:tibialis-anterior#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2980597"
+origin = ["tibia"]
+action = ["dorsiflexion", "inversion"]

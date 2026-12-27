@@ -1,0 +1,96 @@
+search = ["Interossei dorsales", "Dorsal interossei"]
+also_called = ["Dorsal interossei"]
+refs = ["loyola:dif"]
+training_areas = []
+
+[nerve]
+text = "Lateral plantar nerve, deep branch for the first three and superficial branch for the fourth (S2, S3); Gray also gives the first two a twig from the deep peroneal nerve"
+src = "loyola:dif#nerve"
+also_src = "gray:495:36816"
+
+[[origin]]
+bone = "metatarsal_1"
+landmark = "metatarsal"
+text = "First muscle: side of the first long bone."
+src = "gray:495:36790"
+bone_src = "loyola:dif#origin"
+
+[[origin]]
+bone = "metatarsal_2"
+landmark = "metatarsal"
+text = "First and second muscles: sides of the second."
+src = "gray:495:36790"
+bone_src = "loyola:dif#origin"
+
+[[origin]]
+bone = "metatarsal_3"
+landmark = "metatarsal"
+text = "Second and third muscles: both sides of the third."
+src = "gray:495:36790"
+bone_src = "loyola:dif#origin"
+
+[[origin]]
+bone = "metatarsal_4"
+landmark = "metatarsal"
+text = "Third and fourth muscles: sides of the fourth."
+src = "gray:495:36790"
+bone_src = "loyola:dif#origin"
+
+[[origin]]
+bone = "metatarsal_5"
+landmark = "metatarsal"
+text = "Fourth muscle: the fifth."
+src = "gray:495:36790"
+bone_src = "loyola:dif#origin"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_2"
+landmark = "bases of the first phalanges"
+text = "First muscle on the inner side and second muscle on the outer side of the second toe, with the extensor sheet."
+src = "gray:495:36790"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_3"
+landmark = "bases of the first phalanges"
+text = "Third muscle: outer side of the third toe and its extensor sheet."
+src = "gray:495:36790"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_4"
+landmark = "bases of the first phalanges"
+text = "Fourth muscle: outer side of the fourth toe and its extensor sheet."
+src = "gray:495:36790"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "aponeurosis"
+text = "Every muscle of the set also reaches the extensor sheet of its digit."
+src = "gray:495:36790"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "abduction"
+src = "loyola:dif#action"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+role = "synergist"
+src = "loyola:dif#action"
+role_src = "gray:495:36822"
+
+[[action]]
+joint = "interphalangeal_foot"
+movement = "extension"
+role = "synergist"
+src = "loyola:dif#action"
+role_src = "gray:495:36822"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+origin = ["metatarsals"]
+action = ["abduction", "extension", "flexion"]
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+not_claimed = { abduction = "the table row is about the muscles of the hand with the same name", flexion = "the table row is about the muscles of the hand with the same name", extension = "the table row is about the muscles of the hand with the same name" }

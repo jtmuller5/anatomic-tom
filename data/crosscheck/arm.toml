@@ -1,0 +1,42 @@
+# Reasons for the disagreements in arm.md.
+
+[articularis_cubiti_muscle]
+insertion = "Gray's gives the posterior ligament as well as the synovial membrane of the elbow. Loyola and Wikipedia name only the capsule. Kept."
+
+[biceps_brachii_muscle]
+insertion_Loyola = "Loyola follows the aponeurosis on to the ulna. Gray's and Washington end it in the deep fascia of the forearm. Kept as written."
+action = "Shoulder stabilisation is the long head's, from Wikipedia. The other pages are silent on it."
+action_Wikipedia = "Wikipedia also gives shoulder abduction. Gray's, OpenStax, Washington and Loyola don't, and Wikipedia only fills gaps, so abduction is left out. Stabilisation is the long head's, from Wikipedia's Function section."
+
+[long_head_of_biceps_brachii]
+action = "Shoulder stabilisation comes from Wikipedia's Function section. The pages compared here are silent on it."
+action_Wikipedia = "The infobox gives shoulder abduction, which no other source does, so it is left out. Stabilisation is from the Function section."
+
+[short_head_of_biceps_brachii]
+action_Wikipedia = "Wikipedia's infobox adds shoulder abduction, which no other source gives. Left out."
+
+[brachialis_muscle]
+action = "Gray's calls it an important defence of the elbow joint, recorded as stabilisation. The others name only flexion. Kept."
+
+[coracobrachialis_muscle]
+action = "Stabilisation is Gray's, which has it keep the humeral head seated. The others are silent. Kept."
+
+[triceps_brachii_muscle]
+action = "The sources differ only in how much they list. Shoulder extension and adduction are Wikipedia's (Gray's gives them only with the arm already extended), stabilisation is Gray's and Loyola's, and capsule retraction is Loyola's."
+
+[long_head_of_triceps_brachii]
+action = "Shoulder adduction and extension are Wikipedia's, stabilisation is Gray's. Capsule retraction on Loyola's page belongs to the medial head."
+
+[medial_head_of_triceps_brachii]
+action = "Capsule retraction is Loyola's. The other pages are silent."
+
+[notes]
+"biceps_brachii_muscle shoulder flexion" = "Gray's, Loyola, OpenStax and Wikipedia give it. Washington doesn't. Kept, on both heads."
+"triceps_brachii_muscle positions" = "Gray's lets the long head extend and adduct the arm only when the arm is already extended. Those two actions are recorded from Wikipedia, which states them without a condition."
+"biceps_brachii_muscle positions" = "Gray's has biceps and brachialis bend the arm on the forearm when the forearm is fixed. Not recorded."
+"triceps_brachii_muscle nerve" = "Washington gives C6 to C8, Loyola C7 and C8, Gray's C7 and C8. We take Washington's."
+"brachialis_muscle nerve" = "Washington names only the musculocutaneous nerve. Loyola and Gray's add a branch from the radial nerve. We take Loyola's wording."
+"coracobrachialis_muscle nerve" = "Gray's says mainly C7. Washington and Loyola give C5 to C7, which we use."
+"coracobrachialis_muscle insertion" = "Gray's says the middle of the medial surface, Washington the middle third, Loyola the upper half of the medial border. We keep Gray's."
+"brachialis_muscle role" = "Washington calls it the major flexor of the forearm, so it is a prime mover."
+"biceps_brachii_muscle role" = "No source says in general terms that biceps is the main flexor of the elbow, so the role is unspecified."

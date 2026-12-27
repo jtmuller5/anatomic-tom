@@ -1,0 +1,80 @@
+search = ["Flexor digitorum profundus"]
+refs = ["uw:flexor-digitorum-profundus", "loyola:fdp"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Ulnar nerve to the inner part; the median nerve, by its anterior interosseous branch, to the outer part (C8, T1)"
+src = "uw:flexor-digitorum-profundus#nerve"
+
+[[origin]]
+bone = "ulna"
+landmark = "medial surfaces"
+text = "Upper three quarters of the front and inner faces of the ulna."
+src = "gray:448:33658"
+
+[[origin]]
+bone = "ulna"
+landmark = "coronoid process"
+text = "A hollow on the inner side of the beak of the ulna."
+src = "gray:448:33658"
+
+[[origin]]
+bone = "ulna"
+landmark = "dorsal border"
+text = "By a sheet from the back edge of the ulna, shared with the two ulnar wrist muscles."
+src = "gray:448:33658"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "The half of the forearm sheet nearest the ulna."
+src = "gray:448:33658"
+
+[[insertion]]
+bone = "hand_distal_phalanx_2"
+landmark = "bases of the last phalanges"
+text = "By four tendons, passing through those of the superficialis, to the base of each end bone."
+src = "gray:448:33658"
+
+[[insertion]]
+bone = "hand_distal_phalanx_3"
+landmark = "bases of the last phalanges"
+text = "By four tendons, passing through those of the superficialis, to the base of each end bone."
+src = "gray:448:33658"
+
+[[insertion]]
+bone = "hand_distal_phalanx_4"
+landmark = "bases of the last phalanges"
+text = "By four tendons, passing through those of the superficialis, to the base of each end bone."
+src = "gray:448:33658"
+
+[[insertion]]
+bone = "hand_distal_phalanx_5"
+landmark = "bases of the last phalanges"
+text = "By four tendons, passing through those of the superficialis, to the base of each end bone."
+src = "gray:448:33658"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "flexion"
+src = "uw:flexor-digitorum-profundus#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "loyola:fdp#action"
+
+[[action]]
+joint = "wrist"
+movement = "flexion"
+role = "synergist"
+src = "uw:flexor-digitorum-profundus#action"
+
+[[second]]
+src = "openstax:m46495:fs-id1908413"
+origin = ["ulna"]
+action = ["flexion"]
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+not_claimed = { flexion = "the table row is about the lumbricals, which arise from this muscle's tendons", extension = "the table row is about the lumbricals, which arise from this muscle's tendons" }

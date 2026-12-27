@@ -1,0 +1,61 @@
+search = ["erector spinae", "Sacrospinalis", "Spinalis dorsi", "Spinales"]
+refs = ["loyola:spin"]
+training_areas = ["erectors"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:spin#nerve"
+
+[[origin]]
+bone = "lumbar_vertebra_1"
+landmark = "spinous process"
+text = "Spine of L1."
+src = "gray:399:30791"
+landmark_note = "Gray names the first two lumbar together."
+
+[[origin]]
+bone = "lumbar_vertebra_2"
+landmark = "spinous process"
+text = "Spine of L2."
+src = "gray:399:30791"
+landmark_note = "Gray names the first two lumbar together."
+
+[[origin]]
+bone = "thoracic_vertebra_11"
+landmark = "spinous process"
+text = "Spine of T11."
+src = "gray:399:30791"
+landmark_note = "Gray names the last two thoracic together."
+
+[[origin]]
+bone = "thoracic_vertebra_12"
+landmark = "spinous process"
+text = "Spine of T12."
+src = "gray:399:30791"
+landmark_note = "Gray names the last two thoracic together."
+
+[[insertion]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Spines of the upper thoracic vertebrae, anywhere from four to eight of them."
+src = "gray:399:30791"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "extension"
+src = "gray:402:30950"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+src = "loyola:spin#action"
+
+[[second]]
+src = "openstax:m46484:fs-id2586421"
+action = ["flexion", "extension", "lateral_flexion", "ipsilateral_rotation"]
+
+[[second]]
+src = "openstax:m46484:fs-id2419122"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

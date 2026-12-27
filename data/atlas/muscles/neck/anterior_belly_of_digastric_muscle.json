@@ -1,0 +1,140 @@
+{
+ "id": "anterior_belly_of_digastric_muscle",
+ "name": {
+  "value": "Anterior belly of digastric muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Venter anterior musculi digastrici",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "digastric_muscle",
+  "source": "ta2_p58"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p391_l30307"
+   },
+   "landmark": {
+    "value": "inner side of the lower border",
+    "source": "gray1918_p391_l30307"
+   },
+   "text": {
+    "value": "Hollow on the inner face of the jaw low down, near the midline.",
+    "source": "gray1918_p391_l30307"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p391_l30307"
+   },
+   "landmark": {
+    "value": "body of the hyoid bone",
+    "source": "gray1918_p391_l30307"
+   },
+   "text": {
+    "value": "The middle tendon is held to the body of the hyoid by a fibrous loop.",
+    "source": "gray1918_p391_l30307"
+   }
+  },
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p391_l30307"
+   },
+   "landmark": {
+    "value": "greater cornu",
+    "source": "gray1918_p391_l30307"
+   },
+   "text": {
+    "value": "The same loop also holds it to the greater horn.",
+    "source": "gray1918_p391_l30307"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_fs_id2522796"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   },
+   "text": {
+    "value": "Hyoid held by the muscles below it.",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Mylohyoid nerve (V)",
+  "source": "loyola_dig_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

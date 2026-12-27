@@ -1,0 +1,170 @@
+{
+ "id": "clavicular_head_of_pectoralis_major_muscle",
+ "name": {
+  "value": "Clavicular head of pectoralis major muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Pars clavicularis musculi pectoralis majoris",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "pectoralis_major_muscle",
+  "source": "ta2_p63"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "clavicle",
+    "source": "gray1918_p436_l32928"
+   },
+   "landmark": {
+    "value": "medial half",
+    "source": "uw_pectoralis_major_origin"
+   },
+   "text": {
+    "value": "Front of the inner half of the clavicle.",
+    "source": "gray1918_p436_l32928"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "uw_pectoralis_major_insertion"
+   },
+   "landmark": {
+    "value": "lateral lip of the intertubercular groove",
+    "source": "uw_pectoralis_major_insertion"
+   },
+   "text": {
+    "value": "Outer lip of the intertubercular groove, in the tendon shared with the other head.",
+    "source": "gray1918_p436_l32928"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "medial_rotation",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "horizontal_adduction",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "uw_pectoralis_major_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_pectoralis_major_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pectoralis_major_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_pectoralis_major_action"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "uw_pectoralis_major_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pectoralis_major_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_pectoralis_major_action"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "uw_pectoralis_major_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_pectoralis_major_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   },
+   "text": {
+    "value": "Arms fixed.",
+    "source": "gray1918_p439_l33067"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Lateral and medial pectoral nerves (C5 and C6)",
+  "source": "uw_pectoralis_major_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "chest_upper"
+  ],
+  "source": "area_mapping_clavicular_head_of_pectoralis_major_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

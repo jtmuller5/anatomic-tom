@@ -1,0 +1,104 @@
+{
+ "id": "corrugator_supercilii",
+ "name": {
+  "value": "Corrugator supercilii",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Corrugator supercilii",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "frontal",
+    "source": "openstax_m46484_fs_id2319967"
+   },
+   "landmark": {
+    "value": "superciliary arch",
+    "source": "loyola_crr_origin"
+   },
+   "text": {
+    "value": "Inner end of the ridge under the eyebrow.",
+    "source": "loyola_crr_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "skin",
+    "source": "loyola_crr_insertion"
+   },
+   "landmark": {
+    "value": "medial forehead",
+    "source": "loyola_crr_insertion"
+   },
+   "text": {
+    "value": "Skin of the forehead towards the midline.",
+    "source": "loyola_crr_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "brow",
+    "source": "gray1918_p381_l29660"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p381_l29660"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2319967"
+   }
+  },
+  {
+   "joint": {
+    "value": "brow",
+    "source": "gray1918_p381_l29660"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "gray1918_p381_l29660"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p381_l29660"
+   }
+  },
+  {
+   "joint": {
+    "value": "brow",
+    "source": "gray1918_p381_l29660"
+   },
+   "movement": {
+    "value": "wrinkling",
+    "source": "gray1918_p381_l29660"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p381_l29660"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), temporal branch",
+  "source": "loyola_crr_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,75 @@
+search = ["Transversalis", "Transversus"]
+refs = ["loyola:trab"]
+training_areas = ["abs"]
+training_areas_why = "Bracing and hollowing drills for the abs load this deepest layer."
+
+[nerve]
+text = "Anterior rami of T7 to T12; the iliohypogastric and sometimes the ilioinguinal nerve also supply it"
+src = "loyola:trab#nerve"
+also_src = "gray:417:31839"
+
+[[origin]]
+bone = "ligament"
+landmark = "inguinal ligament"
+text = "Outer third of the inguinal ligament."
+src = "gray:414:31681"
+
+[[origin]]
+bone = "ilium"
+landmark = "iliac crest"
+text = "Inner lip of the iliac crest, along its front three quarters."
+src = "gray:414:31681"
+
+[[origin]]
+bone = "costal_cartilage"
+landmark = "lower six ribs"
+text = "Inner faces of the cartilages of ribs 7 to 12, meshing with the diaphragm."
+src = "gray:414:31681"
+
+[[origin]]
+bone = "fascia"
+landmark = "lumbodorsal fascia"
+text = "Thoracolumbar fascia."
+src = "gray:414:31681"
+
+[[insertion]]
+bone = "pubis"
+landmark = "crest of the pubis"
+text = "Pubic crest, together with the internal oblique."
+src = "gray:414:31681"
+
+[[insertion]]
+bone = "pubis"
+landmark = "pectineal line"
+text = "Pectineal line, together with the internal oblique."
+src = "gray:414:31681"
+
+[[insertion]]
+bone = "raphe"
+landmark = "linea alba"
+text = "Linea alba, by a broad tendon sheet."
+src = "gray:414:31681"
+
+[[action]]
+joint = "abdominal_wall"
+movement = "compression"
+src = "openstax:m46485:tbl-ch11_06"
+
+[[second]]
+src = "openstax:m46485:tbl-ch11_06"
+origin = ["ilium", "ribs"]
+insertion = ["sternum", "raphe", "pubis"]
+action = ["compression"]
+
+[[second]]
+src = "openstax:m46485:fs-id2241972"
+
+[[second]]
+src = "openstax:m46485:fs-id2830198"
+
+[[second]]
+src = "openstax:m46485:fs-id2723900"
+not_claimed = { extension = "extends there means running the length of the trunk, not a movement" }
+
+[[second]]
+src = "openstax:m46485:fs-id2612229"

@@ -1,0 +1,15 @@
+search = ["Pyramidalis auricularis", "Pyramidalis"]
+training_areas = []
+
+[[origin]]
+bone = "muscle"
+landmark = "muscle of tragus"
+text = "Fibres carried on from the tragus muscle."
+src = "wiki:Pyramidalis@1278363236#lead"
+landmark_note = "Wikipedia writes muscle of tragus."
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "spine of helix"
+text = "Spine on the outer rim of the ear."
+src = "wiki:Pyramidalis@1278363236#lead"

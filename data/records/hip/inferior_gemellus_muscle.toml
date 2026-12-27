@@ -1,0 +1,44 @@
+search = ["Gemellus inferior"]
+refs = ["uw:inferior-gemellus", "loyola:gemi"]
+training_areas = []
+
+[nerve]
+text = "Nerve to quadratus femoris or to obturator internus, or both (L4 to S1)"
+src = "uw:inferior-gemellus#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "tuberosity"
+text = "Top of the ischial tuberosity, just below where the obturator internus tendon runs in its groove."
+src = "gray:477:35617"
+
+[[insertion]]
+bone = "femur"
+landmark = "medial surface of the greater trochanter"
+text = "Joins the bottom of the obturator internus tendon and ends with it."
+src = "gray:477:35617"
+bone_src = "uw:inferior-gemellus#insertion"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+src = "gray:478:35674"
+
+[[action]]
+joint = "hip"
+movement = "stabilization"
+role = "stabiliser"
+src = "loyola:gemi#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2472929"
+action = ["lateral_rotation"]
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+action = ["lateral_rotation"]
+
+[[second]]
+src = "openstax:m46482:fs-id2786015"
+origin = ["ischium"]
+action = ["lateral_rotation", "stabilization"]

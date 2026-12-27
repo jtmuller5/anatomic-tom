@@ -1,0 +1,61 @@
+search = ["Semimembranosus", "semi-membranosus"]
+also_called = ["semi-membranosus"]
+refs = ["uw:semimembranosus", "loyola:semm"]
+training_areas = ["hamstrings"]
+
+[nerve]
+text = "Tibial portion of the sciatic nerve (L5, S1)"
+src = "loyola:semm#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "tuberosity of the ischium"
+text = "A thick tendon from the upper outer mark on the sitting bone."
+src = "gray:479:35742"
+
+[[insertion]]
+bone = "tibia"
+landmark = "medial condyle of the tibia"
+text = "Mainly a groove on the back of the inner knob at the top of the shin bone."
+src = "gray:479:35742"
+
+[[insertion]]
+bone = "femur"
+landmark = "lateral condyle of the femur"
+text = "An offshoot up to the back of the outer knob of the thigh bone, part of the oblique popliteal ligament."
+src = "gray:479:35742"
+
+[[insertion]]
+bone = "fascia"
+landmark = "Popliteus muscle"
+text = "An offshoot into the fascia over popliteus."
+src = "gray:479:35742"
+
+[[action]]
+joint = "hip"
+movement = "extension"
+src = "uw:semimembranosus#action"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+src = "uw:semimembranosus#action"
+
+[[action]]
+joint = "knee"
+movement = "medial_rotation"
+src = "uw:semimembranosus#action"
+
+[[action]]
+joint = "hip"
+movement = "medial_rotation"
+src = "openstax:m46482:fs-id2026297"
+
+[[second]]
+src = "openstax:m46482:fs-id1748045"
+action = ["flexion"]
+
+[[second]]
+src = "openstax:m46482:fs-id2026297"
+origin = ["ischium"]
+action = ["extension", "flexion", "medial_rotation"]

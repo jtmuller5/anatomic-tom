@@ -1,0 +1,76 @@
+{
+ "id": "stapedius_muscle",
+ "name": {
+  "value": "Stapedius muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus stapedius",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "gray1918_p1037_l72936"
+   },
+   "landmark": {
+    "value": "pyramidal eminence",
+    "source": "gray1918_p1046_l73628"
+   },
+   "text": {
+    "value": "Inside the hollow cone on the back wall of the middle ear.",
+    "source": "gray1918_p1046_l73628"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "stapes",
+    "source": "gray1918_p1046_l73628"
+   },
+   "landmark": {
+    "value": "neck of the stapes",
+    "source": "gray1918_p1046_l73628"
+   },
+   "text": {
+    "value": "Back face of the neck of the stapes.",
+    "source": "gray1918_p1046_l73628"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "middle_ear",
+    "source": "loyola_stap_action"
+   },
+   "movement": {
+    "value": "damping",
+    "source": "loyola_stap_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_stap_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), nerve to stapedius",
+  "source": "loyola_stap_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

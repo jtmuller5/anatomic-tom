@@ -1,0 +1,47 @@
+search = ["Deltoideus", "deltoid"]
+part_label = "anterior"
+training_areas = ["delts_front"]
+
+[[origin]]
+bone = "clavicle"
+landmark = "lateral third"
+text = "Outer third of the clavicle: its front edge and top."
+src = "gray:439:33104"
+
+[[insertion]]
+bone = "humerus"
+landmark = "deltoid tuberosity"
+text = "Deltoid tuberosity, halfway down the outer side of the shaft of the humerus."
+src = "gray:439:33104"
+landmark_src = "openstax:m46487:fs-id2434368"
+
+[[action]]
+joint = "glenohumeral"
+movement = "flexion"
+src = "gray:440:33137"
+
+[[action]]
+joint = "glenohumeral"
+movement = "abduction"
+role = "prime_mover"
+src = "openstax:m46487:fs-id2360657"
+role_src = "openstax:m46495:fs-id2501482"
+
+[[action]]
+joint = "glenohumeral"
+movement = "medial_rotation"
+src = "uw:deltoid#action"
+
+[[except]]
+joint = "glenohumeral"
+movement = "extension"
+reason = "Washington and Gray give this to the back fibres."
+
+[[except]]
+joint = "glenohumeral"
+movement = "lateral_rotation"
+reason = "Washington and Gray give this to the back fibres."
+
+[[second]]
+src = "openstax:m46487:fs-id2360657"
+action = ["glenohumeral abduction", "glenohumeral flexion"]

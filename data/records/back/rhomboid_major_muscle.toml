@@ -1,0 +1,57 @@
+refs = ["uw:rhomboid-major-and-minor", "loyola:rhmj"]
+training_areas = ["rhomboids"]
+
+[nerve]
+text = "Dorsal scapular nerve (C4, C5)"
+src = "uw:rhomboid-major-and-minor#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Spinous processes of T2 to T5."
+src = "gray:434:32819"
+
+[[origin]]
+bone = "ligament"
+landmark = "supraspinous ligament"
+landmark_note = "Gray's calls it the supraspinal ligament."
+text = "The supraspinous ligament."
+src = "gray:434:32819"
+
+[[insertion]]
+bone = "scapula"
+landmark = "root of the spine to inferior angle"
+text = "A narrow tendinous arch on the inner border, from the smooth triangle at the root of the spine down to the lower tip."
+src = "gray:434:32819"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "retraction"
+src = "uw:rhomboid-major-and-minor#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "downward_rotation"
+src = "uw:rhomboid-major-and-minor#action"
+
+[[action]]
+joint = "scapulothoracic"
+movement = "stabilization"
+role = "stabiliser"
+src = "uw:rhomboid-major-and-minor#action"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_08"
+origin = ["vertebrae"]
+insertion = ["scapula"]
+action = ["scapulothoracic stabilization", "scapulothoracic retraction", "scapulothoracic downward_rotation"]
+
+[[second]]
+src = "openstax:m46495:fs-id2129930"
+action = ["scapulothoracic retraction"]
+
+[[second]]
+src = "openstax:m46495:fs-id1389703"
+
+[[second]]
+src = "openstax:m46495:fs-id2162081"

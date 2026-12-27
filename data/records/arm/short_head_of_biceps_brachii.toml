@@ -1,0 +1,41 @@
+search = ["Biceps"]
+training_areas = ["biceps"]
+
+[[origin]]
+bone = "scapula"
+landmark = "coracoid process"
+text = "Short head: tip of the coracoid process, together with coracobrachialis."
+src = "gray:443:33350"
+
+[[insertion]]
+bone = "radius"
+landmark = "tuberosity of the radius"
+text = "Back part of the radial tuberosity."
+src = "gray:443:33350"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "bicipital fascia"
+text = "A flat sheet from the tendon that joins the deep fascia over the forearm flexors."
+src = "gray:443:33350"
+
+[[action]]
+joint = "elbow"
+movement = "flexion"
+src = "gray:444:33409"
+
+[[action]]
+joint = "radioulnar"
+movement = "supination"
+src = "gray:444:33409"
+
+[[action]]
+joint = "glenohumeral"
+movement = "flexion"
+role = "synergist"
+src = "gray:444:33409"
+
+[[except]]
+joint = "glenohumeral"
+movement = "stabilization"
+reason = "Wikipedia credits the long head alone, whose tendon runs over the head of the humerus."

@@ -1,0 +1,43 @@
+search = ["Deltoideus", "deltoid"]
+part_label = "middle"
+training_areas = ["delts_side"]
+
+[[origin]]
+bone = "scapula"
+landmark = "acromion"
+text = "Outer edge and upper surface of the acromion."
+src = "gray:439:33104"
+
+[[insertion]]
+bone = "humerus"
+landmark = "deltoid tuberosity"
+text = "Deltoid tuberosity, halfway down the outer side of the shaft of the humerus."
+src = "gray:439:33104"
+landmark_src = "openstax:m46487:fs-id2434368"
+
+[[action]]
+joint = "glenohumeral"
+movement = "abduction"
+role = "prime_mover"
+src = "uw:deltoid#action"
+role_src = "openstax:m46495:fs-id2501482"
+
+[[except]]
+joint = "glenohumeral"
+movement = "flexion"
+reason = "Washington and Gray give this to the front fibres."
+
+[[except]]
+joint = "glenohumeral"
+movement = "medial_rotation"
+reason = "Washington and Gray give this to the front fibres."
+
+[[except]]
+joint = "glenohumeral"
+movement = "extension"
+reason = "Washington and Gray give this to the back fibres."
+
+[[except]]
+joint = "glenohumeral"
+movement = "lateral_rotation"
+reason = "Washington and Gray give this to the back fibres."

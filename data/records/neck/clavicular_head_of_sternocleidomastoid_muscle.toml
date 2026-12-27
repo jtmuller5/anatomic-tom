@@ -1,0 +1,77 @@
+search = ["Sternocleidomastoideus", "sternocleidomastoid"]
+training_areas = ["neck"]
+
+[[origin]]
+bone = "clavicle"
+landmark = "medial third of the clavicle"
+text = "Clavicular head: top edge and front of the inner third of the clavicle."
+src = "gray:390:30236"
+
+[[insertion]]
+bone = "temporal"
+landmark = "mastoid process"
+text = "Outer face of the mastoid process, up to its top edge."
+src = "gray:390:30236"
+
+[[insertion]]
+bone = "occipital"
+landmark = "superior nuchal line"
+text = "Outer half of the superior nuchal line, by a thin tendon sheet."
+src = "gray:390:30236"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+role = "prime_mover"
+src = "openstax:m46484:tbl-ch11_05"
+role_src = "openstax:m46484:fs-id2455581"
+text = "One side."
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+role = "prime_mover"
+src = "gray:391:30283"
+role_src = "openstax:m46484:fs-id2455581"
+text = "One side."
+
+[[action]]
+joint = "cervical_spine"
+movement = "contralateral_rotation"
+role = "prime_mover"
+src = "openstax:m46484:tbl-ch11_05"
+role_src = "openstax:m46484:fs-id2455581"
+text = "One side."
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "contralateral_rotation"
+role = "prime_mover"
+src = "gray:391:30283"
+role_src = "openstax:m46484:fs-id2455581"
+text = "One side."
+
+[[action]]
+joint = "cervical_spine"
+movement = "flexion"
+src = "gray:391:30283"
+text = "Both sides."
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "protraction"
+src = "loyola:scm#action"
+text = "Both sides."
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+role = "synergist"
+src = "gray:391:30283"
+text = "Both sides, head fixed."
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+src = "study:PMC6023174#text"
+text = "Both sides."

@@ -1,0 +1,136 @@
+{
+ "id": "oblique_head_of_adductor_hallucis",
+ "name": {
+  "value": "Oblique head of adductor hallucis",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Caput obliquum adductoris hallucis",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "adductor_hallucis",
+  "source": "ta2_p76"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "metatarsal_2",
+    "source": "gray1918_p493_l36727"
+   },
+   "landmark": {
+    "value": "metatarsal",
+    "source": "gray1918_p493_l36727"
+   },
+   "text": {
+    "value": "Oblique head: base of long foot bone 2.",
+    "source": "gray1918_p493_l36727"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_3",
+    "source": "gray1918_p493_l36727"
+   },
+   "landmark": {
+    "value": "metatarsal",
+    "source": "gray1918_p493_l36727"
+   },
+   "text": {
+    "value": "Oblique head: base of long foot bone 3.",
+    "source": "gray1918_p493_l36727"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_4",
+    "source": "gray1918_p493_l36727"
+   },
+   "landmark": {
+    "value": "metatarsal",
+    "source": "gray1918_p493_l36727"
+   },
+   "text": {
+    "value": "Oblique head: base of long foot bone 4.",
+    "source": "gray1918_p493_l36727"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p493_l36727"
+   },
+   "landmark": {
+    "value": "fibularis longus",
+    "source": "gray1918_p493_l36727"
+   },
+   "text": {
+    "value": "Oblique head: the sheath of the fibularis longus tendon.",
+    "source": "gray1918_p493_l36727"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_1",
+    "source": "gray1918_p493_l36727"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p493_l36727"
+   },
+   "text": {
+    "value": "Oblique head: outer side of the base of the big toe's first bone.",
+    "source": "gray1918_p493_l36727"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_adhf_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "loyola_adhf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_adhf_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_adhf_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_adhf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_adhf_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "adductor_hallucis",
+  "source": "ta2_p76"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,39 @@
+search = ["Temporalis"]
+refs = ["loyola:tt"]
+training_areas = []
+
+[nerve]
+text = "Nerve to medial pterygoid, from the mandibular nerve (V3), by way of the otic ganglion"
+src = "loyola:tt#nerve"
+also_src = "gray:1046:73612"
+
+[[origin]]
+bone = "auditory_tube_cartilage"
+landmark = "cartilaginous part of the auditory tube"
+text = "Cartilage part of the tube that links ear and throat."
+src = "gray:1046:73612"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "great wing of the sphenoid"
+text = "Great wing of the sphenoid next to that tube."
+src = "gray:1046:73612"
+
+[[origin]]
+bone = "temporal"
+landmark = "osseous canal"
+text = "The bony canal that holds it."
+src = "gray:1046:73612"
+bone_src = "gray:139:13307"
+landmark_note = "Gray writes of the bony canal that contains the muscle."
+
+[[insertion]]
+bone = "malleus"
+landmark = "manubrium of the malleus"
+text = "Handle of the malleus close to its root, after a sharp turn."
+src = "gray:1046:73612"
+
+[[action]]
+joint = "middle_ear"
+movement = "damping"
+src = "loyola:tt#action"

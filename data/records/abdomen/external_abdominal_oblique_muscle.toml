@@ -1,0 +1,111 @@
+search = ["external oblique", "external obliques", "Obliquus externus"]
+refs = ["loyola:exab"]
+training_areas = ["obliques"]
+
+[nerve]
+text = "Anterior rami of T7 to T12"
+src = "loyola:exab#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "lower eight ribs"
+text = "Outer faces and lower edges of ribs 5 to 12, by eight slips that mesh with serratus anterior and latissimus dorsi."
+src = "gray:409:31421"
+
+[[insertion]]
+bone = "ilium"
+landmark = "iliac crest"
+text = "Iliac crest: outer lip, front half. Takes the fibres from the lowest ribs."
+src = "gray:409:31421"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "aponeurosis"
+text = "Broad tendon sheet covering the front of the abdomen."
+src = "gray:409:31421"
+
+[[insertion]]
+bone = "raphe"
+landmark = "linea alba"
+text = "Through the sheet into the linea alba."
+src = "gray:409:31421"
+
+[[insertion]]
+bone = "ligament"
+landmark = "inguinal ligament"
+text = "The folded lower edge of the sheet forms the inguinal ligament."
+src = "gray:409:31421"
+
+[[insertion]]
+bone = "pubis"
+landmark = "pubic tubercle"
+text = "Pubic tubercle."
+src = "gray:409:31421"
+
+[[insertion]]
+bone = "pubis"
+landmark = "pectineal line"
+text = "Pectineal line."
+src = "gray:409:31421"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "contralateral_rotation"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "lateral_flexion"
+src = "loyola:exab#action"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "flexion"
+src = "wiki:Abdominal external oblique muscle@1387363141#infobox"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "contralateral_rotation"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+src = "loyola:exab#action"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "flexion"
+src = "wiki:Abdominal external oblique muscle@1387363141#infobox"
+
+[[action]]
+joint = "abdominal_wall"
+movement = "compression"
+src = "loyola:exab#action"
+
+[[second]]
+src = "openstax:m46485:tbl-ch11_06"
+origin = ["ribs", "ilium"]
+insertion = ["ribs", "raphe", "ilium"]
+action = ["lateral_flexion"]
+not_claimed = { flexion = "the row says lateral flexion, which is side bending and not flexion", supination = "the word describes a forearm movement and is used loosely there for twisting" }
+
+[[second]]
+src = "openstax:m46485:fs-id2241972"
+
+[[second]]
+src = "openstax:m46485:fs-id2830198"
+not_claimed = { extension = "extend there describes the direction of the fibres, not a movement" }
+
+[[second]]
+src = "openstax:m46485:fs-id2723900"
+not_claimed = { extension = "extends there means running the length of the trunk, not a movement" }
+
+[[second]]
+src = "openstax:m46485:fs-id2612229"
+
+[[second]]
+src = "openstax:m46495:fs-id1234943"
+not_claimed = { clavicle = "said there of other muscles", ribs = "said there of other muscles", sternum = "said there of other muscles" }

@@ -1,0 +1,150 @@
+{
+ "id": "mylohyoid_muscle",
+ "name": {
+  "value": "Mylohyoid muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Musculus mylohyoideus",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p393_l30374"
+   },
+   "landmark": {
+    "value": "mylohyoid line",
+    "source": "gray1918_p393_l30374"
+   },
+   "text": {
+    "value": "Whole length of the mylohyoid line, from the chin midline to the last molar.",
+    "source": "gray1918_p393_l30374"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30374"
+   },
+   "landmark": {
+    "value": "body of the hyoid bone",
+    "source": "gray1918_p393_l30374"
+   },
+   "text": {
+    "value": "Rear fibres go to the hyoid body.",
+    "source": "gray1918_p393_l30374"
+   }
+  },
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p393_l30374"
+   },
+   "landmark": {
+    "value": "median fibrous raphe",
+    "source": "gray1918_p393_l30374"
+   },
+   "text": {
+    "value": "Front and middle fibres meet the other side in a midline seam.",
+    "source": "gray1918_p393_l30374"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "hyoid",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_fs_id2522796"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p393_l30401"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p393_l30401"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p393_l30401"
+   },
+   "text": {
+    "value": "Hyoid held by the muscles below it.",
+    "source": "gray1918_p393_l30401"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "openstax_m46484_fs_id2522796"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_fs_id2522796"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Mylohyoid nerve (V)",
+  "source": "loyola_myl_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

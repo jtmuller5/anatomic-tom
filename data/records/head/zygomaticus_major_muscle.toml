@@ -1,0 +1,38 @@
+search = ["Zygomaticus"]
+also_called = ["zygomaticus major"]
+refs = ["loyola:zmj"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), buccal branch"
+src = "loyola:zmj#nerve"
+
+[[origin]]
+bone = "zygomatic"
+landmark = "zygomaticotemporal suture"
+text = "Zygomatic bone, forward of its seam with the temporal bone."
+src = "gray:383:29769"
+
+[[insertion]]
+bone = "muscle"
+landmark = "angle of the mouth"
+text = "Blends at the mouth corner with the muscles that meet there."
+src = "gray:383:29769"
+
+[[action]]
+joint = "mouth"
+movement = "elevation"
+role = "prime_mover"
+src = "gray:383:29776"
+role_src = "openstax:m46484:fs-id2319967"
+
+[[action]]
+joint = "mouth"
+movement = "retraction"
+src = "gray:383:29776"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["mouth elevation"]
+origin = ["zygomatic"]
+insertion = ["skin", "muscle"]

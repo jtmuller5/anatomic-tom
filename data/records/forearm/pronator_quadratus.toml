@@ -1,0 +1,44 @@
+search = ["Pronator quadratus"]
+refs = ["uw:pronator-quadratus", "loyola:pq"]
+training_areas = ["forearms"]
+
+[nerve]
+text = "Anterior interosseous nerve, from the median nerve (C8, T1)"
+src = "uw:pronator-quadratus#nerve"
+
+[[origin]]
+bone = "ulna"
+landmark = "pronator ridge"
+text = "A ridge low on the front of the ulna and the lowest quarter beside it."
+src = "gray:449:33725"
+
+[[insertion]]
+bone = "radius"
+landmark = "lateral border"
+text = "Lowest quarter of the front and outer edge of the radius, with deep fibres just above the notch for the ulna."
+src = "gray:449:33725"
+
+[[action]]
+joint = "radioulnar"
+movement = "pronation"
+src = "uw:pronator-quadratus#action"
+
+[[action]]
+joint = "radioulnar"
+movement = "stabilization"
+role = "stabiliser"
+src = "uw:pronator-quadratus#action"
+
+[[second]]
+src = "openstax:m46495:fs-id2271811"
+action = ["pronation"]
+not_claimed = { supination = "said of the supinator in the same passage" }
+
+[[second]]
+src = "openstax:m46495:fs-id2443705"
+action = ["pronation"]
+
+[[second]]
+src = "openstax:m46495:fs-id2515826"
+origin = ["ulna"]
+action = ["pronation"]

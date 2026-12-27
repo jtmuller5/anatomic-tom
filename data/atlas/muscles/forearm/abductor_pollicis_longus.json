@@ -1,0 +1,162 @@
+{
+ "id": "abductor_pollicis_longus",
+ "name": {
+  "value": "Abductor pollicis longus",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Abductor longus pollicis",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p455_l34114"
+   },
+   "landmark": {
+    "value": "dorsal surface",
+    "source": "gray1918_p455_l34114"
+   },
+   "text": {
+    "value": "Outer part of the back of the ulna below anconeus.",
+    "source": "gray1918_p455_l34114"
+   }
+  },
+  {
+   "bone": {
+    "value": "radius",
+    "source": "gray1918_p455_l34114"
+   },
+   "landmark": {
+    "value": "dorsal surface",
+    "source": "gray1918_p455_l34114"
+   },
+   "text": {
+    "value": "Middle third of the back of the radius.",
+    "source": "gray1918_p455_l34114"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p455_l34114"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p455_l34114"
+   },
+   "text": {
+    "value": "The sheet between the two.",
+    "source": "gray1918_p455_l34114"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "metacarpal_1",
+    "source": "gray1918_p455_l34114"
+   },
+   "landmark": {
+    "value": "base of the first metacarpal",
+    "source": "gray1918_p455_l34114"
+   },
+   "text": {
+    "value": "Thumb-side edge of the base of the thumb's hand bone.",
+    "source": "gray1918_p455_l34114"
+   }
+  },
+  {
+   "bone": {
+    "value": "trapezium",
+    "source": "loyola_abpl_insertion"
+   },
+   "landmark": {
+    "value": "trapezium",
+    "source": "loyola_abpl_insertion"
+   },
+   "text": {
+    "value": "Often a slip to the wrist bone under the thumb.",
+    "source": "loyola_abpl_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "uw_abductor_pollicis_longus_action"
+   },
+   "movement": {
+    "value": "abduction",
+    "source": "uw_abductor_pollicis_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_abductor_pollicis_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thumb_carpometacarpal",
+    "source": "uw_abductor_pollicis_longus_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_abductor_pollicis_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_abductor_pollicis_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "gray1918_p456_l34215"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p456_l34215"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p456_l34215"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "gray1918_p456_l34215"
+   },
+   "movement": {
+    "value": "radial_deviation",
+    "source": "gray1918_p456_l34215"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p456_l34215"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior interosseous nerve (C7, C8), from the deep radial nerve",
+  "source": "uw_abductor_pollicis_longus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

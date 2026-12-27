@@ -1,0 +1,94 @@
+{
+ "id": "chondropharyngeal_part_of_middle_pharyngeal_constrictor",
+ "name": {
+  "value": "Chondropharyngeal part of middle pharyngeal constrictor",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Pars chondropharyngea constrictoris medii pharyngis",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "middle_pharyngeal_constrictor",
+  "source": "ta2_p59"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "wikipedia_middle_pharyngeal_constrictor_muscle_1313572522_origin"
+   },
+   "landmark": {
+    "value": "lesser cornu",
+    "source": "wikipedia_middle_pharyngeal_constrictor_muscle_1313572522_origin"
+   },
+   "text": {
+    "value": "Lesser cornu of the hyoid.",
+    "source": "wikipedia_middle_pharyngeal_constrictor_muscle_1313572522_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "wikipedia_middle_pharyngeal_constrictor_muscle_1313572522_origin"
+   },
+   "landmark": {
+    "value": "stylohyoid ligament",
+    "source": "wikipedia_middle_pharyngeal_constrictor_muscle_1313572522_origin"
+   },
+   "text": {
+    "value": "Lower part of the stylohyoid ligament.",
+    "source": "wikipedia_middle_pharyngeal_constrictor_muscle_1313572522_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p1143_l80390"
+   },
+   "landmark": {
+    "value": "posterior median raphe",
+    "source": "gray1918_p1143_l80390"
+   },
+   "text": {
+    "value": "Posterior median raphe of the pharynx.",
+    "source": "gray1918_p1143_l80390"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1143_l80440"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p1143_l80440"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1143_l80440"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "middle_pharyngeal_constrictor",
+  "source": "ta2_p59"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

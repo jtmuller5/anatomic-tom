@@ -1,0 +1,68 @@
+search = ["Obliquus internus"]
+refs = ["loyola:crem"]
+training_areas = []
+
+[nerve]
+text = "Genital branch of the genitofemoral nerve"
+src = "loyola:crem#nerve"
+also_src = "gray:417:31839"
+
+[[origin]]
+bone = "ligament"
+landmark = "inguinal ligament"
+text = "Middle of the inguinal ligament, continuous with the internal oblique."
+src = "gray:414:31654"
+
+[[insertion]]
+bone = "pubis"
+landmark = "tubercle and crest of the pubis"
+text = "After looping round the spermatic cord and testis, a small tendon to the pubic tubercle."
+src = "gray:414:31654"
+
+[[insertion]]
+bone = "pubis"
+landmark = "crest of the pubis"
+text = "The same tendon also reaches the pubic crest."
+src = "gray:414:31654"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "sheath of the Rectus"
+text = "Front of the rectus sheath."
+src = "gray:414:31654"
+
+[[insertion]]
+bone = "organ"
+landmark = "tunica vaginalis"
+text = "A few loops end in the covering of the testis."
+src = "gray:414:31654"
+
+[[except]]
+joint = "lumbar_spine"
+movement = "lateral_flexion"
+reason = "It loops round the spermatic cord and does not reach the trunk skeleton above."
+
+[[except]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+reason = "It loops round the spermatic cord and does not reach the trunk skeleton above."
+
+[[except]]
+joint = "abdominal_wall"
+movement = "compression"
+reason = "It lies on the spermatic cord and not in the abdominal wall."
+
+[[except]]
+joint = "lumbar_spine"
+movement = "flexion"
+reason = "This slip of the internal oblique loops down round the cord and does not move the trunk."
+
+[[except]]
+joint = "thoracic_spine"
+movement = "flexion"
+reason = "This slip of the internal oblique loops down round the cord and does not move the trunk."
+
+[[except]]
+joint = "lumbar_spine"
+movement = "ipsilateral_rotation"
+reason = "This slip of the internal oblique loops down round the cord and does not move the trunk."

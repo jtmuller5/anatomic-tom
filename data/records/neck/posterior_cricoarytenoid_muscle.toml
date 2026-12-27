@@ -1,0 +1,26 @@
+search = ["Cricoarytwnoidei"]
+refs = ["loyola:pcay"]
+training_areas = []
+
+[nerve]
+text = "Recurrent laryngeal branch of the vagus."
+src = "loyola:pcay#nerve"
+
+[[origin]]
+bone = "cricoid_cartilage"
+landmark = "posterior surface of the lamina"
+text = "Broad hollow on the back of the cricoid lamina."
+src = "gray:1082:76142"
+bone_src = "loyola:pcay#origin"
+
+[[insertion]]
+bone = "arytenoid_cartilage"
+landmark = "muscular process"
+text = "Arytenoid muscular process, rear face."
+src = "gray:1082:76142"
+bone_src = "loyola:pcay#insertion"
+
+[[action]]
+joint = "larynx"
+movement = "opening"
+src = "gray:1083:76255"

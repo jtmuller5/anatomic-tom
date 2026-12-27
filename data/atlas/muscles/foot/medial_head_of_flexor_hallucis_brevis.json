@@ -1,0 +1,108 @@
+{
+ "id": "medial_head_of_flexor_hallucis_brevis",
+ "name": {
+  "value": "Medial head of flexor hallucis brevis",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Caput mediale flexoris brevis hallucis",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "foot",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "flexor_hallucis_brevis",
+  "source": "ta2_p76"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cuboid",
+    "source": "gray1918_p493_l36712"
+   },
+   "landmark": {
+    "value": "cuboid",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "Inner part of the underside of the cuboid.",
+    "source": "gray1918_p493_l36712"
+   }
+  },
+  {
+   "bone": {
+    "value": "lateral_cuneiform",
+    "source": "loyola_fhbf_origin"
+   },
+   "landmark": {
+    "value": "third cuneiform",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "The neighbouring part of the outer wedge bone.",
+    "source": "gray1918_p493_l36712"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p493_l36712"
+   },
+   "landmark": {
+    "value": "Tibialis posterior",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "The slip of the tibialis posterior tendon to that bone.",
+    "source": "gray1918_p493_l36712"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_proximal_phalanx_1",
+    "source": "gray1918_p493_l36712"
+   },
+   "landmark": {
+    "value": "base of the first phalanx",
+    "source": "gray1918_p493_l36712"
+   },
+   "text": {
+    "value": "Inner head: inner side of the base of the big toe's first bone, with a sesamoid bone in the tendon.",
+    "source": "gray1918_p493_l36712"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "loyola_fhbf_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_fhbf_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_fhbf_action"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "flexor_hallucis_brevis",
+  "source": "ta2_p76"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

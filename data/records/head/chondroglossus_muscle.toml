@@ -1,0 +1,36 @@
+search = ["Hyoglossus"]
+training_areas = []
+
+[[origin]]
+bone = "hyoid"
+landmark = "lesser cornu of the hyoid"
+text = "Inner side and root of the lesser horn."
+src = "gray:1130:79510"
+
+[[origin]]
+bone = "hyoid"
+landmark = "body of the hyoid bone"
+text = "The part of the body next to the lesser horn."
+src = "gray:1130:79510"
+
+[[insertion]]
+bone = "organ"
+landmark = "intrinsic fibres of the tongue"
+text = "Runs up into the fibres inside the tongue."
+src = "gray:1130:79510"
+landmark_note = "Gray writes fibers."
+
+[[action]]
+joint = "tongue"
+movement = "depression"
+src = "gray:1131:79603"
+
+[[action]]
+joint = "tongue"
+movement = "shape_change"
+src = "openstax:m46484:fs-id2253683"
+
+[[except]]
+joint = "tongue"
+movement = "retraction"
+reason = "Its own Wikipedia page gives it only the pressing down of the tongue."

@@ -1,0 +1,31 @@
+search = ["Intercostales", "Levatores costarum", "Levatores costanim"]
+refs = ["loyola:lc"]
+training_areas = []
+
+[nerve]
+text = "Posterior rami (Loyola); Gray's gives the intercostal nerves for this group"
+src = "loyola:lc#nerve"
+also_src = "gray:404:31120"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "transverse processes"
+text = "Ends of the side processes, in the lower four muscles of the set."
+src = "gray:403:31055"
+landmark_note = "The scan splits the word processes across two lines."
+
+[[insertion]]
+bone = "ribs"
+landmark = "outer surface"
+text = "Long slip that skips a rib and reaches the second one below its vertebra."
+src = "gray:403:31055"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "loyola:lc#action"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+src = "gray:407:31299"

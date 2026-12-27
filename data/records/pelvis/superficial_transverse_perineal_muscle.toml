@@ -1,0 +1,23 @@
+search = ["Transversus perinaei superficialis", "Transversi perinaei"]
+refs = ["loyola:stp"]
+training_areas = []
+
+[nerve]
+text = "Perineal branch of the pudendal nerve (S2, S3, S4)"
+src = "loyola:stp#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "tuberosity"
+text = "Inner front part of the ischial tuberosity."
+src = "gray:427:32437"
+
+[[insertion]]
+bone = "tendon"
+landmark = "central tendinous point of the perineum"
+text = "Middle of the perineum, meeting its partner there."
+src = "gray:427:32437"
+
+[[second]]
+src = "openstax:m46485:fs-id1990564"
+origin = ["ischium"]

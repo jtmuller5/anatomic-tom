@@ -1,0 +1,51 @@
+search = ["Digastric"]
+training_areas = []
+
+[nerve]
+text = "Mylohyoid nerve (V)"
+src = "loyola:dig#nerve"
+
+[[origin]]
+bone = "mandible"
+landmark = "inner side of the lower border"
+text = "Hollow on the inner face of the jaw low down, near the midline."
+src = "gray:391:30307"
+landmark_note = "Gray writes a depression there."
+
+[[insertion]]
+bone = "hyoid"
+landmark = "hyoid body"
+text = "The middle tendon is held to the body of the hyoid by a fibrous loop."
+src = "gray:391:30307"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "greater cornu"
+text = "The same loop also holds it to the greater horn."
+src = "gray:391:30307"
+
+[[action]]
+joint = "hyoid"
+movement = "elevation"
+src = "gray:393:30401"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "openstax:m46484:fs-id2522796"
+
+[[action]]
+joint = "temporomandibular"
+movement = "depression"
+src = "gray:393:30401"
+text = "Hyoid held by the muscles below it."
+
+[[action]]
+joint = "hyoid"
+movement = "protraction"
+src = "gray:393:30401"
+
+[[except]]
+joint = "hyoid"
+movement = "retraction"
+reason = "Gray gives the backward pull to the back belly."

@@ -1,0 +1,205 @@
+{
+ "inputs": {
+  "bp3d_v3_obj_99.zip": "5ca7f9c4e1663174dfedc8d5a4e8f7efdc7779fd3df307c2c85a4f768ccc5edc",
+  "parts_list_e.txt": "824a34ed939a53375037d0d68b88ad2b63b1f0ae15a585632af2a63c2ab2e4af",
+  "composite_parts.txt": "17cd3611eb6b46558f983f890273fdb19f93806150ed95f6611acf4b81e90bc2"
+ },
+ "tolerance_mm": {
+  "bone": 1.2,
+  "muscle": 1.2
+ },
+ "frame": {
+  "height_m": 1.6424,
+  "passed": [
+   "skeleton height in metres is 1.4 to 2.1",
+   "up: frontal bone above the heel",
+   "front: manubrium ahead of the first thoracic vertebra",
+   "front: nasal bones ahead of the occipital bone",
+   "front: toes ahead of the heel",
+   "left: spleen is on the +X side"
+  ]
+ },
+ "sides": {
+  "pairs": 297,
+  "left_has_larger_x": 297,
+  "median_midline_offset_mm": 0.05,
+  "max_midline_offset_mm": 27.9,
+  "name_disagrees_with_position": [],
+  "one_sided": []
+ },
+ "named_parts_on_the_other_side": [
+  {
+   "file": "FMA7260",
+   "name": "anterior papillary muscle of right ventricle",
+   "kind": "other",
+   "x_mm": 30.3
+  },
+  {
+   "file": "FMA3818",
+   "name": "marginal branch of right coronary artery",
+   "kind": "other",
+   "x_mm": 18.2
+  },
+  {
+   "file": "FMA3840nsn",
+   "name": "posterior interventricular branch of right coronary artery, nsn",
+   "kind": "other",
+   "x_mm": 33.6
+  },
+  {
+   "file": "FMA7261",
+   "name": "posterior papillary muscle of right ventricle",
+   "kind": "other",
+   "x_mm": 22.6
+  },
+  {
+   "file": "FMA76994",
+   "name": "right posterolateral branch of right coronary artery",
+   "kind": "other",
+   "x_mm": 47.1
+  },
+  {
+   "file": "FMA7262",
+   "name": "septal papillary muscle of right ventricle",
+   "kind": "other",
+   "x_mm": 23.3
+  },
+  {
+   "file": "FMA71669",
+   "name": "set of interventricular septal branches of right coronary artery",
+   "kind": "other",
+   "x_mm": 20.3
+  },
+  {
+   "file": "FMA3802",
+   "name": "trunk of right coronary artery",
+   "kind": "other",
+   "x_mm": 0.2
+  }
+ ],
+ "counts": {
+  "bone": 243,
+  "muscle": 424
+ },
+ "triangles": {
+  "bone": {
+   "before": 499290,
+   "after": 63456
+  },
+  "muscle": {
+   "before": 3603986,
+   "after": 1210856
+  }
+ },
+ "max_error_mm": 1.197,
+ "not_reduced": 8,
+ "split_into_more_pieces": 0,
+ "bones_in_vocabulary_without_shape": [
+  "arytenoid_cartilage",
+  "auricular_cartilage",
+  "coccyx",
+  "cricoid_cartilage",
+  "epiglottis",
+  "ilium",
+  "incus",
+  "ischium",
+  "malleus",
+  "nasal_cartilage",
+  "pubis",
+  "stapes"
+ ],
+ "bone_shapes_without_vocabulary_entry": [
+  "gingiva of lower jaw",
+  "gingiva of upper jaw"
+ ],
+ "hard_parts": {
+  "with_entry": 243,
+  "without_entry": 2
+ },
+ "teeth_left_out": 28,
+ "largest_error_against_thickness": [
+  {
+   "file": "FMA46823",
+   "name": "right levator anguli oris",
+   "error_mm": 0.387,
+   "thickness_mm": 0.666
+  },
+  {
+   "file": "FMA46814",
+   "name": "right zygomaticus minor",
+   "error_mm": 0.435,
+   "thickness_mm": 0.871
+  },
+  {
+   "file": "FMA13388",
+   "name": "right scalenus posterior",
+   "error_mm": 1.125,
+   "thickness_mm": 2.254
+  },
+  {
+   "file": "FMA46807",
+   "name": "left levator labii superioris",
+   "error_mm": 0.473,
+   "thickness_mm": 0.949
+  },
+  {
+   "file": "FMA46812",
+   "name": "right zygomaticus major",
+   "error_mm": 0.455,
+   "thickness_mm": 0.913
+  },
+  {
+   "file": "FMA46829",
+   "name": "right depressor anguli oris",
+   "error_mm": 0.591,
+   "thickness_mm": 1.189
+  },
+  {
+   "file": "FMA42405",
+   "name": "set of dorsal interossei of left hand",
+   "error_mm": 0.985,
+   "thickness_mm": 1.99
+  },
+  {
+   "file": "FMA46284",
+   "name": "superior oblique part of left longus colli",
+   "error_mm": 0.9,
+   "thickness_mm": 1.819
+  },
+  {
+   "file": "FMA46322",
+   "name": "left mylohyoid",
+   "error_mm": 1.117,
+   "thickness_mm": 2.261
+  },
+  {
+   "file": "FMA37483",
+   "name": "fourth lumbrical of right foot",
+   "error_mm": 0.857,
+   "thickness_mm": 1.743
+  }
+ ],
+ "bones_inside_out": [],
+ "not_imported_soft_tissue": [
+  "aponeurosis of epicranius",
+  "flexor retinaculum of left wrist",
+  "flexor retinaculum of right wrist",
+  "interosseous membrane of left forearm",
+  "interosseous membrane of left leg",
+  "interosseous membrane of right forearm",
+  "interosseous membrane of right leg",
+  "left calcaneal tendon",
+  "left iliotibial tract",
+  "left inguinal ligament",
+  "left intermediate tendon",
+  "left long plantar ligament",
+  "left optic tract",
+  "right calcaneal tendon",
+  "right iliotibial tract",
+  "right inguinal ligament",
+  "right intermediate tendon",
+  "right long plantar ligament",
+  "right optic tract",
+  "tendinous arch of levator ani"
+ ]
+}

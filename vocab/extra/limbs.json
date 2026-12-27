@@ -1,0 +1,24 @@
+{
+ "joints": {
+  "knee": [
+   "stabilization"
+  ],
+  "knee_capsule": [
+   "retraction"
+  ],
+  "subtalar": [
+   "abduction",
+   "adduction"
+  ],
+  "radioulnar": [
+   "stabilization"
+  ],
+  "wrist": [
+   "stabilization"
+  ],
+  "carpometacarpal_5": [
+   "opposition",
+   "flexion"
+  ]
+ }
+}

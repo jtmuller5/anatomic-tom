@@ -1,0 +1,49 @@
+search = ["erector spinae", "Sacrospinalis", "Iliocostalis cervicis"]
+refs = ["loyola:ili"]
+training_areas = ["neck"]
+training_areas_why = "It is the neck slip of the erector spinae, so neck extension work is what reaches it."
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:ili#nerve"
+
+[[origin]]
+bone = "ribs"
+landmark = "angles"
+text = "Angles of ribs 3 to 6."
+src = "gray:399:30764"
+
+[[insertion]]
+bone = "cervical_vertebrae"
+landmark = "posterior tubercles of the transverse processes"
+text = "Back tubercles of the side processes of C4 to C6."
+src = "gray:399:30764"
+bone_src = "loyola:ili#insertion"
+landmark_note = "The scan splits and garbles the words for the back tubercles and side processes."
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "gray:402:30950"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:402:30950"
+text = "Acting from above, neck fixed."
+
+[[second]]
+src = "openstax:m46484:fs-id2586421"
+action = ["flexion", "extension", "lateral_flexion", "ipsilateral_rotation"]
+
+[[second]]
+src = "openstax:m46484:fs-id2419122"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

@@ -1,0 +1,82 @@
+{
+ "id": "obliquus_inferior_capitis_muscle",
+ "name": {
+  "value": "Obliquus inferior capitis muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus obliquus inferior capitis",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebra_2",
+    "source": "gray1918_p402_l30928"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p402_l30928"
+   },
+   "text": {
+    "value": "Tip of the spine of the axis.",
+    "source": "gray1918_p402_l30928"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "cervical_vertebra_1",
+    "source": "gray1918_p402_l30928"
+   },
+   "landmark": {
+    "value": "transverse process",
+    "source": "gray1918_p402_l30928"
+   },
+   "text": {
+    "value": "Lower back part of the side process of the atlas.",
+    "source": "gray1918_p402_l30928"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "ipsilateral_rotation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   },
+   "text": {
+    "value": "Turns the atlas, and the skull with it.",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Suboccipital nerve (posterior ramus of C1)",
+  "source": "loyola_obci_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

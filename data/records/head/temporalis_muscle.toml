@@ -1,0 +1,93 @@
+search = ["Temporalis", "Sternocleidomastoid"]
+refs = ["loyola:temp"]
+training_areas = []
+
+[nerve]
+text = "Deep temporal nerves, from the mandibular nerve (V3), anterior division"
+src = "loyola:temp#nerve"
+
+[[origin]]
+bone = "temporal"
+landmark = "temporal fossa"
+text = "The whole hollow on the side of the skull, except where the zygomatic bone forms it."
+src = "gray:386:29981"
+
+[[origin]]
+bone = "parietal"
+landmark = "temporal lines"
+text = "Curved lines on the parietal bone that bound the hollow."
+src = "wiki:Temporalis muscle@1380879793#infobox"
+
+[[origin]]
+bone = "sphenoid"
+landmark = "temporal surface of the sphenoid"
+text = "Side face of the sphenoid within the hollow."
+src = "wiki:Temporalis muscle@1380879793#infobox"
+landmark_note = "Wikipedia writes superior temporal surface."
+
+[[origin]]
+bone = "fascia"
+landmark = "temporal fascia"
+text = "Deep face of the sheet that covers the muscle."
+src = "gray:386:29981"
+
+[[insertion]]
+bone = "mandible"
+landmark = "coronoid process"
+text = "Inner face, tip and front edge of that process."
+src = "gray:386:29981"
+
+[[insertion]]
+bone = "mandible"
+landmark = "anterior border of the ramus"
+text = "Down the front of the upright part almost to the last molar."
+src = "gray:386:29981"
+
+[[action]]
+joint = "temporomandibular"
+movement = "elevation"
+src = "gray:387:30019"
+
+[[action]]
+joint = "temporomandibular"
+movement = "retrusion"
+role = "prime_mover"
+src = "gray:387:30019"
+role_src = "openstax:m46484:tbl-ch11_04"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_04"
+action = ["elevation", "retraction", "closing"]
+origin = ["temporal"]
+insertion = ["mandible"]
+not_claimed = { closing = "the same movement as raising the jaw" }
+
+[[second]]
+src = "openstax:m46484:fs-id2101141"
+action = ["retraction", "elevation"]
+not_claimed = { closing = "the same movement as raising the jaw" }
+
+[[second]]
+src = "openstax:m46484:fs-id2321650"
+action = ["elevation", "closing"]
+not_claimed = { closing = "the same movement" }
+
+[[second]]
+src = "openstax:m46498:fs-id2279191"
+action = []
+not_claimed = { clavicle = "the passage speaks of the temporal bone, not this muscle", sternum = "the passage speaks of the temporal bone, not this muscle", temporal = "the passage speaks of the temporal bone, not this muscle" }
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = []
+not_claimed = { occipital = "the passage speaks of the temporal bone, not this muscle", temporal = "the passage speaks of the temporal bone, not this muscle" }
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = []
+not_claimed = { mandible = "the passage speaks of the temporal bone, not this muscle", temporal = "the passage speaks of the temporal bone, not this muscle" }
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_05"
+action = []
+not_claimed = { contralateral_rotation = "the passage speaks of the temporal bone, not this muscle", extension = "the passage speaks of the temporal bone, not this muscle", flexion = "the passage speaks of the temporal bone, not this muscle", ipsilateral_rotation = "the passage speaks of the temporal bone, not this muscle", lateral_flexion = "the passage speaks of the temporal bone, not this muscle" }

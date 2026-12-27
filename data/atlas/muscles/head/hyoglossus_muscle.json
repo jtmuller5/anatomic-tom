@@ -1,0 +1,118 @@
+{
+ "id": "hyoglossus_muscle",
+ "name": {
+  "value": "Hyoglossus muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus hyoglossus",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p1129_l79493"
+   },
+   "landmark": {
+    "value": "greater cornu",
+    "source": "gray1918_p1129_l79493"
+   },
+   "text": {
+    "value": "Along the full length of the greater horn.",
+    "source": "gray1918_p1129_l79493"
+   }
+  },
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p1129_l79493"
+   },
+   "landmark": {
+    "value": "side of the body of the hyoid",
+    "source": "gray1918_p1129_l79493"
+   },
+   "text": {
+    "value": "Side of the hyoid body.",
+    "source": "gray1918_p1129_l79493"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p1129_l79493"
+   },
+   "landmark": {
+    "value": "side of the tongue",
+    "source": "gray1918_p1129_l79493"
+   },
+   "text": {
+    "value": "Rises into the side of the tongue.",
+    "source": "gray1918_p1129_l79493"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "openstax_m46484_fs_id2253683"
+   },
+   "movement": {
+    "value": "shape_change",
+    "source": "openstax_m46484_fs_id2253683"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_fs_id2253683"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "wikipedia_hyoglossus_1387369507_infobox"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "wikipedia_hyoglossus_1387369507_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_hyoglossus_1387369507_infobox"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Hypoglossal nerve (XII)",
+  "source": "loyola_hyog_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

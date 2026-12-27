@@ -1,0 +1,60 @@
+search = ["Flexor pollicis brevis", "Flexor poUicis brevis", "Flexor brevis pollicis"]
+refs = ["uw:flexor-pollicis-brevis", "loyola:fpb"]
+training_areas = []
+
+[nerve]
+text = "Median nerve, recurrent branch (C8, T1), sometimes helped by the ulnar nerve's deep branch"
+src = "loyola:fpb#nerve"
+
+[[origin]]
+bone = "ligament"
+landmark = "transverse carpal ligament"
+text = "Superficial part: lower edge of the band across the front of the wrist."
+src = "gray:461:34545"
+
+[[origin]]
+bone = "trapezium"
+landmark = "ridge"
+text = "Superficial part: lower part of the ridge of the trapezium."
+src = "gray:461:34545"
+bone_src = "uw:flexor-pollicis-brevis#origin"
+
+[[origin]]
+bone = "metacarpal_1"
+landmark = "ulnar side of the first metacarpal"
+text = "Deep part: inner side of the thumb's hand bone."
+src = "gray:461:34545"
+
+[[origin]]
+bone = "scaphoid"
+landmark = "scaphoid"
+text = "Also the scaphoid wrist bone, with the ridge of the trapezium."
+src = "uw:flexor-pollicis-brevis#origin"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_1"
+landmark = "radial side of the base"
+text = "Superficial part: thumb-side edge of the base of the first thumb bone, with a small sesamoid bone in the tendon."
+src = "gray:461:34545"
+bone_src = "uw:flexor-pollicis-brevis#insertion"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_1"
+landmark = "ulnar side of the base"
+text = "Deep part: inner edge of the base of the first thumb bone, with adductor pollicis."
+src = "gray:461:34545"
+bone_src = "uw:flexor-pollicis-brevis#insertion"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+src = "loyola:fpb#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "adduction"
+src = "gray:462:34599"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+action = ["flexion"]

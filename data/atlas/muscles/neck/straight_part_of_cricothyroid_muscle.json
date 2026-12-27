@@ -1,0 +1,80 @@
+{
+ "id": "straight_part_of_cricothyroid_muscle",
+ "name": {
+  "value": "Straight part of cricothyroid muscle",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Pars recta musculi cricothyreoidei",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "cricothyroid_muscle",
+  "source": "ta2_p59"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cricoid_cartilage",
+    "source": "gray1918_p1081_l76125"
+   },
+   "landmark": {
+    "value": "front and side of the cricoid",
+    "source": "gray1918_p1081_l76125"
+   },
+   "text": {
+    "value": "Cricoid cartilage, at the front and side.",
+    "source": "gray1918_p1081_l76125"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "gray1918_p1081_l76125"
+   },
+   "landmark": {
+    "value": "lower border of the lamina",
+    "source": "gray1918_p1081_l76125"
+   },
+   "text": {
+    "value": "Thyroid lamina: lower edge, towards the back.",
+    "source": "gray1918_p1081_l76125"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76266"
+   },
+   "movement": {
+    "value": "tension",
+    "source": "gray1918_p1083_l76266"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76266"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "cricothyroid_muscle",
+  "source": "ta2_p59"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

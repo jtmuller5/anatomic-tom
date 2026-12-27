@@ -1,0 +1,162 @@
+{
+ "id": "longissimus_capitis_muscle",
+ "name": {
+  "value": "Longissimus capitis muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus longissimus capitis",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p399_l30783"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p399_l30783"
+   },
+   "text": {
+    "value": "Side processes of the top four or five thoracic vertebrae.",
+    "source": "gray1918_p399_l30783"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p399_l30783"
+   },
+   "landmark": {
+    "value": "articular processes",
+    "source": "gray1918_p399_l30783"
+   },
+   "text": {
+    "value": "Joint processes of the lowest three or four cervical vertebrae.",
+    "source": "gray1918_p399_l30783"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "gray1918_p399_l30783"
+   },
+   "landmark": {
+    "value": "mastoid process",
+    "source": "gray1918_p399_l30783"
+   },
+   "text": {
+    "value": "Back edge of the mastoid process, under splenius capitis and sternocleidomastoid.",
+    "source": "gray1918_p399_l30783"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_long_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_long_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_long_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_tbl_ch11_05"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "movement": {
+    "value": "ipsilateral_rotation",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_tbl_ch11_05"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "ipsilateral_rotation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_long_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,107 @@
+{
+ "id": "cremaster",
+ "name": {
+  "value": "Cremaster",
+  "source": "ta2_p66"
+ },
+ "latin_name": {
+  "value": "Cremaster",
+  "source": "ta2_p66"
+ },
+ "region": {
+  "value": "abdomen",
+  "source": "ta2_p66"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "internal_abdominal_oblique_muscle",
+  "source": "ta2_p66"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p414_l31654"
+   },
+   "landmark": {
+    "value": "inguinal ligament",
+    "source": "gray1918_p414_l31654"
+   },
+   "text": {
+    "value": "Middle of the inguinal ligament, continuous with the internal oblique.",
+    "source": "gray1918_p414_l31654"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p414_l31654"
+   },
+   "landmark": {
+    "value": "tubercle and crest of the pubis",
+    "source": "gray1918_p414_l31654"
+   },
+   "text": {
+    "value": "After looping round the spermatic cord and testis, a small tendon to the pubic tubercle.",
+    "source": "gray1918_p414_l31654"
+   }
+  },
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p414_l31654"
+   },
+   "landmark": {
+    "value": "crest of the pubis",
+    "source": "gray1918_p414_l31654"
+   },
+   "text": {
+    "value": "The same tendon also reaches the pubic crest.",
+    "source": "gray1918_p414_l31654"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p414_l31654"
+   },
+   "landmark": {
+    "value": "sheath of the Rectus",
+    "source": "gray1918_p414_l31654"
+   },
+   "text": {
+    "value": "Front of the rectus sheath.",
+    "source": "gray1918_p414_l31654"
+   }
+  },
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p414_l31654"
+   },
+   "landmark": {
+    "value": "tunica vaginalis",
+    "source": "gray1918_p414_l31654"
+   },
+   "text": {
+    "value": "A few loops end in the covering of the testis.",
+    "source": "gray1918_p414_l31654"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Genital branch of the genitofemoral nerve",
+  "source": "nerve_cremaster"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

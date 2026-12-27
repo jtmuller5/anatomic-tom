@@ -1,0 +1,10 @@
+{
+ "attachments_computed": {
+  "title": "Attachment positions computed by anatomic-tom from BodyParts3D shapes (not measured)",
+  "licence": "CC BY 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://dbarchive.biosciencedbc.jp/data/bodyparts3d/20110915/README_e.html",
+  "attribution": "BodyParts3D, Copyright© The Database Center for Life Science, licensed under CC BY 4.0",
+  "note": "Positions computed by us from BodyParts3D shapes and the bone each record names. Nobody measured them. Confidence 'low' means approximate. Derived from the BodyParts3D meshes, which we modified."
+ }
+}

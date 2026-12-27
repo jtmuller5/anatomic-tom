@@ -1,0 +1,108 @@
+{
+ "id": "vocalis_muscle",
+ "name": {
+  "value": "Vocalis muscle",
+  "source": "ta2_p60"
+ },
+ "latin_name": {
+  "value": "Musculus vocalis",
+  "source": "ta2_p60"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p60"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "thyroarytenoid_muscle",
+  "source": "ta2_p60"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "gray1918_p1083_l76225"
+   },
+   "landmark": {
+    "value": "angle of the thyroid cartilage",
+    "source": "gray1918_p1083_l76225"
+   },
+   "text": {
+    "value": "Inside the angle of the thyroid cartilage, lower half.",
+    "source": "gray1918_p1083_l76225"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p1083_l76225"
+   },
+   "landmark": {
+    "value": "middle cricothyroid ligament",
+    "source": "gray1918_p1083_l76225"
+   },
+   "text": {
+    "value": "Middle cricothyroid ligament.",
+    "source": "gray1918_p1083_l76225"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "arytenoid_cartilage",
+    "source": "gray1918_p1083_l76225"
+   },
+   "landmark": {
+    "value": "vocal process",
+    "source": "gray1918_p1083_l76225"
+   },
+   "text": {
+    "value": "Vocal process of the arytenoid and the front surface beside it.",
+    "source": "gray1918_p1083_l76225"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76271"
+   },
+   "movement": {
+    "value": "tension",
+    "source": "gray1918_p1083_l76271"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76271"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76271"
+   },
+   "movement": {
+    "value": "relaxation",
+    "source": "gray1918_p1083_l76271"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76271"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "thyroarytenoid_muscle",
+  "source": "ta2_p60"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

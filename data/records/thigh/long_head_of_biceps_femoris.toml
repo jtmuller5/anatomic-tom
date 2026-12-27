@@ -1,0 +1,52 @@
+search = ["Biceps femoris"]
+refs = ["uw:biceps-femoris-long-head", "loyola:bfem"]
+part_label = "long"
+training_areas = ["hamstrings"]
+
+[nerve]
+text = "Tibial portion of the sciatic nerve (L5, S1)"
+src = "loyola:bfem#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "tuberosity of the ischium"
+text = "Long head: lower inner mark on the back of the sitting bone, by a tendon shared with semitendinosus."
+src = "gray:478:35700"
+
+[[origin]]
+bone = "ligament"
+landmark = "sacrotuberous ligament"
+text = "Long head: also the lower part of the ligament from sacrum to sitting bone."
+src = "gray:478:35700"
+
+[[insertion]]
+bone = "fibula"
+landmark = "head of the fibula"
+text = "The tendon splits around the knee side ligament onto the top of the outer shin bone."
+src = "gray:478:35700"
+
+[[insertion]]
+bone = "tibia"
+landmark = "lateral condyle of the tibia"
+text = "A small slip to the outer top of the shin bone."
+src = "gray:478:35700"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+src = "uw:biceps-femoris-long-head#action"
+
+[[action]]
+joint = "knee"
+movement = "lateral_rotation"
+src = "uw:biceps-femoris-long-head#action"
+
+[[action]]
+joint = "hip"
+movement = "extension"
+src = "uw:biceps-femoris-long-head#action"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+src = "openstax:m46482:fs-id2026297"

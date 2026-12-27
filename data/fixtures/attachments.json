@@ -1,0 +1,95 @@
+{
+ "source": "fixture_source",
+ "note": "Made up for testing.",
+ "patches": [
+  {
+   "muscle": "fixture_muscle_a",
+   "side": "left",
+   "role": "origin",
+   "bone": "humerus",
+   "bone_fma": "humerus_left",
+   "entries": [
+    0
+   ],
+   "confidence": "high",
+   "point": [
+    0.26,
+    1.3,
+    0.02
+   ],
+   "vertices": [
+    [
+     0.25,
+     1.3,
+     0.02
+    ],
+    [
+     0.27,
+     1.3,
+     0.02
+    ],
+    [
+     0.26,
+     1.32,
+     0.02
+    ]
+   ],
+   "triangles": [
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  },
+  {
+   "muscle": "fixture_muscle_a",
+   "side": "left",
+   "role": "insertion",
+   "bone": "radius",
+   "bone_fma": "radius_left",
+   "entries": [
+    0
+   ],
+   "confidence": "low",
+   "point": [
+    0.26,
+    0.9,
+    0.02
+   ],
+   "vertices": [
+    [
+     0.25,
+     0.9,
+     0.02
+    ],
+    [
+     0.27,
+     0.9,
+     0.02
+    ],
+    [
+     0.26,
+     0.92,
+     0.02
+    ]
+   ],
+   "triangles": [
+    [
+     0,
+     1,
+     2
+    ]
+   ]
+  }
+ ],
+ "none": [
+  {
+   "muscle": "fixture_muscle_b",
+   "side": "left",
+   "role": "origin",
+   "entry": 0,
+   "reason": "made up: no patch"
+  }
+ ]
+}

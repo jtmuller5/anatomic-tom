@@ -1,0 +1,33 @@
+search = ["Gastrocnemius"]
+part_label = "lateral"
+training_areas = ["calves"]
+
+[[origin]]
+bone = "femur"
+landmark = "lateral condyle"
+text = "Lateral head: a mark on the side of the outer knob and the back of the thigh bone just above."
+src = "gray:482:35955"
+
+[[origin]]
+bone = "joint_capsule"
+landmark = "capsule of the knee"
+text = "Both heads also take fibres from the knee capsule beneath them."
+src = "gray:482:35955"
+
+[[insertion]]
+bone = "calcaneus"
+landmark = "posterior surface of the calcaneus"
+text = "Through the Achilles tendon, shared with soleus, to the heel bone, midway down its rear face."
+src = "gray:483:35992"
+
+[[action]]
+joint = "ankle"
+movement = "plantarflexion"
+role = "prime_mover"
+src = "uw:gastrocnemius#action"
+role_src = "gray:483:36019"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+src = "loyola:gast#action"

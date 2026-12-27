@@ -1,0 +1,30 @@
+search = ["Thyreoarytamoidei", "Thyreoarytaenoideus"]
+training_areas = []
+
+[[origin]]
+bone = "thyroid_cartilage"
+landmark = "angle of the thyroid cartilage"
+text = "Inside the angle of the thyroid cartilage, lower half."
+src = "gray:1083:76225"
+
+[[origin]]
+bone = "ligament"
+landmark = "middle cricothyroid ligament"
+text = "Middle cricothyroid ligament."
+src = "gray:1083:76225"
+
+[[insertion]]
+bone = "arytenoid_cartilage"
+landmark = "base and front surface"
+text = "Base and front surface of the arytenoid."
+src = "gray:1083:76225"
+
+[[action]]
+joint = "larynx"
+movement = "relaxation"
+src = "gray:1083:76271"
+
+[[action]]
+joint = "larynx"
+movement = "closing"
+src = "gray:1083:76271"

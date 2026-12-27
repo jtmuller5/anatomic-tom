@@ -1,0 +1,46 @@
+search = ["Stylohyoideus"]
+refs = ["loyola:styh"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), mandibular branch"
+src = "loyola:styh#nerve"
+
+[[origin]]
+bone = "temporal"
+landmark = "styloid process"
+text = "Back and side of the styloid process near its root."
+src = "gray:392:30352"
+bone_src = "wiki:Stylohyoid muscle@1387367762#infobox"
+
+[[insertion]]
+bone = "hyoid"
+landmark = "junction with the greater cornu"
+text = "Where the hyoid body meets its greater horn."
+src = "gray:392:30352"
+
+[[action]]
+joint = "hyoid"
+movement = "elevation"
+src = "gray:393:30401"
+
+[[action]]
+joint = "hyoid"
+movement = "retraction"
+src = "gray:393:30401"
+
+[[action]]
+joint = "larynx"
+movement = "elevation"
+src = "openstax:m46484:fs-id2522796"
+
+[[second]]
+src = "openstax:m46484:fs-id2522796"
+action = ["elevation", "retraction"]
+not_claimed = { depression = "from the sentences on other muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["elevation", "retraction"]
+origin = ["temporal"]
+not_claimed = { depression = "from the sentences on other muscles", opening = "from the sentences on other muscles", protrusion = "from the sentences on other muscles", shape_change = "from the sentences on other muscles", lateral_flexion = "from the sentences on other muscles", flexion = "from the sentences on other muscles", mandible = "from the sentences on other muscles" }

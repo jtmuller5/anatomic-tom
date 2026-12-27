@@ -1,0 +1,90 @@
+{
+ "id": "occipitalis_muscle",
+ "name": {
+  "value": "Occipitalis muscle",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Musculus occipitalis",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "loyola_fron_origin"
+   },
+   "landmark": {
+    "value": "highest nuchal line",
+    "source": "loyola_fron_origin"
+   },
+   "text": {
+    "value": "Tendon fibres from the highest of the neck lines on the back of the skull.",
+    "source": "loyola_fron_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "gray1918_p379_l29503"
+   },
+   "landmark": {
+    "value": "mastoid portion of the temporal bone",
+    "source": "gray1918_p379_l29503"
+   },
+   "text": {
+    "value": "A second hold on the temporal bone, at its mastoid part.",
+    "source": "gray1918_p379_l29503"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p379_l29503"
+   },
+   "landmark": {
+    "value": "galea aponeurotica",
+    "source": "gray1918_p379_l29503"
+   },
+   "text": {
+    "value": "Ends in the sheet of tendon over the skull.",
+    "source": "gray1918_p379_l29503"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scalp",
+    "source": "gray1918_p380_l29553"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p380_l29553"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2319967"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), posterior auricular branch",
+  "source": "loyola_fron_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

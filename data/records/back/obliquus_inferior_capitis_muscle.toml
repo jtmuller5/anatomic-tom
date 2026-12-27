@@ -1,0 +1,25 @@
+search = ["Obliquus inferior", "Obliquus capitis inferior"]
+refs = ["loyola:obci"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Suboccipital nerve (posterior ramus of C1)"
+src = "loyola:obci#nerve"
+
+[[origin]]
+bone = "cervical_vertebra_2"
+landmark = "spinous process"
+text = "Tip of the spine of the axis."
+src = "gray:402:30928"
+
+[[insertion]]
+bone = "cervical_vertebra_1"
+landmark = "transverse process"
+text = "Lower back part of the side process of the atlas."
+src = "gray:402:30928"
+
+[[action]]
+joint = "cervical_spine"
+movement = "ipsilateral_rotation"
+src = "gray:402:30950"
+text = "Turns the atlas, and the skull with it."

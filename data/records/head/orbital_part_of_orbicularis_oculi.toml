@@ -1,0 +1,27 @@
+search = ["Orbicularis oculi"]
+training_areas = []
+
+[[origin]]
+bone = "frontal"
+landmark = "nasal part of the frontal bone"
+text = "Nasal part of the frontal bone."
+src = "gray:380:29576"
+
+[[origin]]
+bone = "maxilla"
+landmark = "frontal process of the maxilla"
+text = "Maxilla, on the upward bar beside the nose, ahead of the tear groove."
+src = "gray:380:29576"
+
+[[origin]]
+bone = "ligament"
+landmark = "medial palpebral ligament"
+text = "The short band at the inner corner of the eye, on its front and edges."
+src = "gray:380:29576"
+
+[[action]]
+joint = "eyelid"
+movement = "closing"
+role = "prime_mover"
+src = "gray:381:29660"
+role_src = "openstax:m46484:tbl-ch11_03"

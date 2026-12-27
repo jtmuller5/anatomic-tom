@@ -1,0 +1,120 @@
+{
+ "id": "brachialis_muscle",
+ "name": {
+  "value": "Brachialis muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus brachialis",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "arm",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p444_l33391"
+   },
+   "landmark": {
+    "value": "lower half of the front",
+    "source": "gray1918_p444_l33391"
+   },
+   "text": {
+    "value": "Front of the humerus over its lower half: starts either side of where deltoid attaches and stops just short of the elbow.",
+    "source": "gray1918_p444_l33391"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p444_l33391"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p444_l33391"
+   },
+   "text": {
+    "value": "Both intermuscular septa, more the inner than the outer.",
+    "source": "gray1918_p444_l33391"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p444_l33391"
+   },
+   "landmark": {
+    "value": "tuberosity of the ulna",
+    "source": "gray1918_p444_l33391"
+   },
+   "text": {
+    "value": "Tuberosity of the ulna.",
+    "source": "gray1918_p444_l33391"
+   }
+  },
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p444_l33391"
+   },
+   "landmark": {
+    "value": "coronoid process",
+    "source": "gray1918_p444_l33391"
+   },
+   "text": {
+    "value": "Rough hollow on the front of the coronoid process.",
+    "source": "gray1918_p444_l33391"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p444_l33409"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p444_l33409"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "uw_brachialis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "elbow",
+    "source": "gray1918_p444_l33409"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p444_l33409"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p444_l33409"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Musculocutaneous nerve (C5, C6), plus a small branch of the radial nerve (C7)",
+  "source": "loyola_brac_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "brachialis"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

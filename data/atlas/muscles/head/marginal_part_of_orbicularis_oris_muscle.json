@@ -1,0 +1,78 @@
+{
+ "id": "marginal_part_of_orbicularis_oris_muscle",
+ "name": {
+  "value": "Marginal part of orbicularis oris muscle",
+  "source": "ta2_p55"
+ },
+ "latin_name": {
+  "value": "Pars marginalis musculi orbicularis oris",
+  "source": "ta2_p55"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p55"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "orbicularis_oris_muscle",
+  "source": "ta2_p55"
+ },
+ "origins": [],
+ "insertions": [],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "closing",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "compression",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p385_l29917"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "orbicularis_oris_muscle",
+  "source": "ta2_p55"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

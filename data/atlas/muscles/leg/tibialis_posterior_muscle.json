@@ -1,0 +1,272 @@
+{
+ "id": "tibialis_posterior_muscle",
+ "name": {
+  "value": "Tibialis posterior muscle",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Musculus tibialis posterior",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "Back of the sheet between the leg bones, all but its lowest part.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "posterior surface of tibia",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "Outer part of the back of the shin bone, from the slanting line down.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "medial surface of the fibula",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "Upper two thirds of the inner face of the outer leg bone.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "The neighbouring partitions.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "deep transverse fascia",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "The deep transverse fascia.",
+    "source": "gray1918_p485_l36161"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "navicular",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "tuberosity of the navicular",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "Main end: the knob on the inner midfoot bone.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "calcaneus",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "sustentaculum tali",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "A slip back to the shelf of the heel bone.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "medial_cuneiform",
+    "source": "uw_tibialis_posterior_insertion"
+   },
+   "landmark": {
+    "value": "cuneiforms",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "Slip to the inner wedge bone.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "intermediate_cuneiform",
+    "source": "uw_tibialis_posterior_insertion"
+   },
+   "landmark": {
+    "value": "cuneiforms",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "Slip to the middle wedge bone.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "lateral_cuneiform",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "cuneiforms",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "Slip to the outer wedge bone.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "cuboid",
+    "source": "gray1918_p485_l36161"
+   },
+   "landmark": {
+    "value": "cuboid",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "Slip to the outer midfoot bone.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_2",
+    "source": "uw_tibialis_posterior_insertion"
+   },
+   "landmark": {
+    "value": "bases",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "A slip for the second metatarsal, at its base.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_3",
+    "source": "uw_tibialis_posterior_insertion"
+   },
+   "landmark": {
+    "value": "bases",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "A slip for the third metatarsal, at its base.",
+    "source": "gray1918_p485_l36161"
+   }
+  },
+  {
+   "bone": {
+    "value": "metatarsal_4",
+    "source": "uw_tibialis_posterior_insertion"
+   },
+   "landmark": {
+    "value": "bases",
+    "source": "gray1918_p485_l36161"
+   },
+   "text": {
+    "value": "A slip for the fourth metatarsal, at its base.",
+    "source": "gray1918_p485_l36161"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "uw_tibialis_posterior_action"
+   },
+   "movement": {
+    "value": "inversion",
+    "source": "uw_tibialis_posterior_action"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "uw_tibialis_posterior_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "uw_tibialis_posterior_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_tibialis_posterior_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_tibialis_posterior_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_tibialis_posterior_action"
+   },
+   "movement": {
+    "value": "plantarflexion",
+    "source": "uw_tibialis_posterior_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_tibialis_posterior_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial nerve (L4, L5)",
+  "source": "uw_tibialis_posterior_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

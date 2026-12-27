@@ -1,0 +1,222 @@
+{
+ "id": "ascending_part_of_trapezius_muscle",
+ "name": {
+  "value": "Ascending part of trapezius muscle",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Pars ascendens musculi trapezii",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "trapezius_muscle",
+  "source": "ta2_p61"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebra_4",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T4.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_5",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T5.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_6",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T6.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_7",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T7.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_8",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T8.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_9",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T9.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_10",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T10.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_11",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T11.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_12",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   },
+   "text": {
+    "value": "Spinous process of T12.",
+    "source": "wikipedia_trapezius_1392819148_structure"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "uw_trapezius_insertion"
+   },
+   "landmark": {
+    "value": "tubercle at the apex of the smooth triangle of the spine",
+    "source": "gray1918_p432_l32713"
+   },
+   "text": {
+    "value": "By a flat tendon that slides over the smooth triangle at the root of the spine.",
+    "source": "gray1918_p432_l32713"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_trapezius_action"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "uw_trapezius_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p435_l32860"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_trapezius_action"
+   },
+   "movement": {
+    "value": "upward_rotation",
+    "source": "uw_trapezius_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_trapezius_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "gray1918_p435_l32860"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p435_l32860"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p435_l32860"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [
+   "traps_mid"
+  ],
+  "source": "area_mapping_ascending_part_of_trapezius_muscle"
+ },
+ "nerve_of": {
+  "value": "trapezius_muscle",
+  "source": "ta2_p61"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

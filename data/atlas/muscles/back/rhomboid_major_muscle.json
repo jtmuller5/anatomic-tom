@@ -1,0 +1,120 @@
+{
+ "id": "rhomboid_major_muscle",
+ "name": {
+  "value": "Rhomboid major muscle",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Musculus rhomboideus major",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p434_l32819"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p434_l32819"
+   },
+   "text": {
+    "value": "Spinous processes of T2 to T5.",
+    "source": "gray1918_p434_l32819"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p434_l32819"
+   },
+   "landmark": {
+    "value": "supraspinous ligament",
+    "source": "gray1918_p434_l32819"
+   },
+   "text": {
+    "value": "The supraspinous ligament.",
+    "source": "gray1918_p434_l32819"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p434_l32819"
+   },
+   "landmark": {
+    "value": "root of the spine to inferior angle",
+    "source": "gray1918_p434_l32819"
+   },
+   "text": {
+    "value": "A narrow tendinous arch on the inner border, from the smooth triangle at the root of the spine down to the lower tip.",
+    "source": "gray1918_p434_l32819"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_rhomboid_major_and_minor_action"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "uw_rhomboid_major_and_minor_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_rhomboid_major_and_minor_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_rhomboid_major_and_minor_action"
+   },
+   "movement": {
+    "value": "downward_rotation",
+    "source": "uw_rhomboid_major_and_minor_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_rhomboid_major_and_minor_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_rhomboid_major_and_minor_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "uw_rhomboid_major_and_minor_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "uw_rhomboid_major_and_minor_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal scapular nerve (C4, C5)",
+  "source": "uw_rhomboid_major_and_minor_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "rhomboids"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

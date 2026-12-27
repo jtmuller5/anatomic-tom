@@ -1,0 +1,57 @@
+search = ["Orbicularis oris"]
+also_called = ["occipitofrontalis frontal belly"]
+refs = ["loyola:fron"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), temporal branches"
+src = "loyola:fron#nerve"
+
+[[origin]]
+bone = "muscle"
+landmark = "procerus"
+text = "No bony hold: the inner fibres carry on from procerus."
+src = "gray:379:29520"
+
+[[origin]]
+bone = "muscle"
+landmark = "corrugator"
+text = "The next fibres mix with the corrugator."
+src = "gray:379:29520"
+
+[[origin]]
+bone = "muscle"
+landmark = "orbicularis oculi"
+text = "The next and outer fibres mix with the ring muscle of the eye."
+src = "gray:379:29520"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "galea aponeurotica"
+text = "Joins the sheet of tendon over the skull, below the coronal suture."
+src = "gray:379:29520"
+
+[[action]]
+joint = "brow"
+movement = "elevation"
+role = "prime_mover"
+src = "gray:380:29553"
+role_src = "openstax:m46484:fs-id2319967"
+text = "Galea held by the occipitalis."
+
+[[action]]
+joint = "brow"
+movement = "wrinkling"
+src = "gray:380:29553"
+
+[[action]]
+joint = "scalp"
+movement = "protraction"
+src = "gray:380:29553"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["brow elevation", "elevation"]
+origin = ["aponeurosis"]
+insertion = ["skin"]
+not_claimed = { frontal = "part of the muscle name, not an attachment" }

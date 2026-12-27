@@ -1,0 +1,71 @@
+search = ["Semispinales"]
+refs = ["loyola:ssps"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:ssps#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "transverse processes"
+text = "Tips of the side processes of the top six or seven thoracic vertebrae."
+src = "gray:400:30824"
+
+[[origin]]
+bone = "cervical_vertebra_7"
+landmark = "transverse process"
+text = "Tip of the side process of C7."
+src = "gray:400:30824"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "articular processes"
+text = "Joint processes of the three vertebrae above C7."
+src = "gray:400:30824"
+
+[[insertion]]
+bone = "occipital"
+landmark = "between the nuchal lines"
+text = "Occiput, in the band between the upper and lower nuchal lines."
+src = "gray:400:30824"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+role = "synergist"
+src = "loyola:ssps#action"
+role_src = "gray:402:30950"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "loyola:ssps#action"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "lateral_flexion"
+src = "gray:402:30950"
+
+[[second]]
+src = "openstax:m46484:tbl-ch11_05"
+origin = ["vertebrae"]
+insertion = ["occipital"]
+action = ["lateral_flexion", "ipsilateral_rotation", "extension"]
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["lateral_flexion"]
+not_claimed = { sternum = "said jointly with sternocleidomastoid, and no other source puts semispinalis capitis there", clavicle = "said jointly with sternocleidomastoid, and no other source puts semispinalis capitis there" }
+
+[[second]]
+src = "openstax:m46484:fs-id2808964"
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

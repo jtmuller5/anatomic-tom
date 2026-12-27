@@ -1,0 +1,44 @@
+search = ["Serrati", "Serratus posticus superior"]
+refs = ["loyola:sps"]
+training_areas = []
+
+[nerve]
+text = "Intercostal nerves (anterior rami of T2 to T5)"
+src = "loyola:sps#nerve"
+
+[[origin]]
+bone = "ligament"
+landmark = "nuchal ligament"
+text = "Lower part of the nuchal ligament."
+src = "gray:404:31073"
+landmark_note = "Gray calls it the ligamentum nuchae."
+
+[[origin]]
+bone = "cervical_vertebra_7"
+landmark = "spinous process"
+text = "Spinous process of C7."
+src = "gray:404:31073"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Spinous processes of the top 2 or 3 thoracic vertebrae."
+src = "gray:404:31073"
+bone_src = "loyola:sps#origin"
+
+[[origin]]
+bone = "ligament"
+landmark = "supraspinous ligament"
+text = "The supraspinous ligament."
+src = "gray:404:31073"
+
+[[insertion]]
+bone = "ribs"
+landmark = "upper borders"
+text = "Upper edges of ribs 2 to 5, a little past their angles, by four slips."
+src = "gray:404:31073"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:407:31309"

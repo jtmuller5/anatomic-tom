@@ -1,0 +1,106 @@
+{
+ "id": "iliocostalis_thoracis_muscle",
+ "name": {
+  "value": "Iliocostalis thoracis muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus iliocostalis thoracis",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p399_l30758"
+   },
+   "landmark": {
+    "value": "upper borders",
+    "source": "gray1918_p399_l30758"
+   },
+   "text": {
+    "value": "Ribs 7 to 12, on the upper edge at each angle, just inside the tendons of the lumbar iliocostalis.",
+    "source": "gray1918_p399_l30758"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p399_l30758"
+   },
+   "landmark": {
+    "value": "upper borders",
+    "source": "gray1918_p399_l30758"
+   },
+   "text": {
+    "value": "Ribs 1 to 6, on the upper edge at each angle.",
+    "source": "gray1918_p399_l30758"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "gray1918_p399_l30758"
+   },
+   "landmark": {
+    "value": "transverse process",
+    "source": "gray1918_p399_l30758"
+   },
+   "text": {
+    "value": "Back of the side process of C7.",
+    "source": "gray1918_p399_l30758"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2586421"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "loyola_ili_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_ili_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_ili_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_ili_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "erectors"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

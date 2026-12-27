@@ -1,0 +1,61 @@
+{
+ "id": "transversus_menti_muscle",
+ "name": {
+  "value": "Transversus menti muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus transversus menti",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p383_l29797"
+   },
+   "landmark": {
+    "value": "fibres of the triangularis",
+    "source": "gray1918_p383_l29797"
+   },
+   "text": {
+    "value": "Fibres of the depressor of the mouth corner that cross under the chin to the other side.",
+    "source": "gray1918_p383_l29797"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p383_l29797"
+   },
+   "landmark": {
+    "value": "muscle of the other side",
+    "source": "gray1918_p383_l29797"
+   },
+   "text": {
+    "value": "Ends in the matching depressor of the mouth corner across the midline.",
+    "source": "gray1918_p383_l29797"
+   }
+  }
+ ],
+ "actions": [],
+ "nerve": {
+  "value": "Facial nerve (VII)",
+  "source": "gray1918_p383_l29805"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

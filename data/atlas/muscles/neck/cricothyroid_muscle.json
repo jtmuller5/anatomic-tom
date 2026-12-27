@@ -1,0 +1,90 @@
+{
+ "id": "cricothyroid_muscle",
+ "name": {
+  "value": "Cricothyroid muscle",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Musculus cricothyreoideus",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cricoid_cartilage",
+    "source": "gray1918_p1081_l76125"
+   },
+   "landmark": {
+    "value": "front and side of the cricoid",
+    "source": "gray1918_p1081_l76125"
+   },
+   "text": {
+    "value": "Cricoid cartilage, at the front and side.",
+    "source": "gray1918_p1081_l76125"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "gray1918_p1081_l76125"
+   },
+   "landmark": {
+    "value": "inferior cornu",
+    "source": "gray1918_p1081_l76125"
+   },
+   "text": {
+    "value": "Inferior cornu of the thyroid cartilage (its front edge).",
+    "source": "gray1918_p1081_l76125"
+   }
+  },
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "gray1918_p1081_l76125"
+   },
+   "landmark": {
+    "value": "lower border of the lamina",
+    "source": "gray1918_p1081_l76125"
+   },
+   "text": {
+    "value": "Thyroid lamina: lower edge, towards the back.",
+    "source": "gray1918_p1081_l76125"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "gray1918_p1083_l76266"
+   },
+   "movement": {
+    "value": "tension",
+    "source": "gray1918_p1083_l76266"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1083_l76266"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Superior laryngeal nerve, external branch (vagus).",
+  "source": "loyola_cry_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

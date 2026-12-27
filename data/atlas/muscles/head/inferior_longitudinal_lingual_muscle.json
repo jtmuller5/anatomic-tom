@@ -1,0 +1,104 @@
+{
+ "id": "inferior_longitudinal_lingual_muscle",
+ "name": {
+  "value": "Inferior longitudinal lingual muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus longitudinalis inferior linguae",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p1130_l79577"
+   },
+   "landmark": {
+    "value": "root of the tongue",
+    "source": "gray1918_p1130_l79577"
+   },
+   "text": {
+    "value": "Back end, at the base of the tongue.",
+    "source": "gray1918_p1130_l79577"
+   }
+  },
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p1130_l79577"
+   },
+   "landmark": {
+    "value": "body of the hyoid bone",
+    "source": "gray1918_p1130_l79577"
+   },
+   "text": {
+    "value": "Some of the rear fibres are joined to the hyoid.",
+    "source": "gray1918_p1130_l79577"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p1130_l79577"
+   },
+   "landmark": {
+    "value": "apex of the tongue",
+    "source": "gray1918_p1130_l79577"
+   },
+   "text": {
+    "value": "Front end, at the tip, blending with the styloglossus.",
+    "source": "gray1918_p1130_l79577"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "shape_change",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "wikipedia_inferior_longitudinal_muscle_of_tongue_1300572133_infobox"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "wikipedia_inferior_longitudinal_muscle_of_tongue_1300572133_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_inferior_longitudinal_muscle_of_tongue_1300572133_infobox"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Hypoglossal nerve (XII)",
+  "source": "gray1918_p1131_l79601"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

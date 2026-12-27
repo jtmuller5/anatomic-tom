@@ -1,0 +1,40 @@
+search = ["Thyreoarytamoidei", "Thyreoarytaenoideus"]
+training_areas = []
+
+[[origin]]
+bone = "thyroid_cartilage"
+landmark = "angle of the thyroid cartilage"
+text = "Inside the angle of the thyroid cartilage, lower half."
+src = "gray:1083:76225"
+
+[[origin]]
+bone = "ligament"
+landmark = "middle cricothyroid ligament"
+text = "Middle cricothyroid ligament."
+src = "gray:1083:76225"
+
+[[insertion]]
+bone = "arytenoid_cartilage"
+landmark = "vocal process"
+text = "Vocal process of the arytenoid and the front surface beside it."
+src = "gray:1083:76225"
+
+[[action]]
+joint = "larynx"
+movement = "tension"
+src = "gray:1083:76271"
+
+[[action]]
+joint = "larynx"
+movement = "relaxation"
+src = "gray:1083:76271"
+
+[[except]]
+joint = "larynx"
+movement = "closing"
+reason = "Gray gives the narrowing of the glottis to the lateral portion, not to this deeper one."
+
+[[except]]
+joint = "larynx"
+movement = "tension"
+reason = "Own action: Gray supposes this deeper portion alters the tension of the fold when it acts alone."

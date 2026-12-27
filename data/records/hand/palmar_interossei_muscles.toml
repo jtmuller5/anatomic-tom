@@ -1,0 +1,73 @@
+search = ["Interossei volares", "Palmar interossei"]
+refs = ["uw:interosseous-muscles-palmar", "loyola:pih"]
+training_areas = []
+
+[nerve]
+text = "Deep branch of the ulnar nerve (C8, T1)"
+src = "uw:interosseous-muscles-palmar#nerve"
+
+[[origin]]
+bone = "metacarpal_2"
+landmark = "metacarpal"
+text = "First muscle: inner side of the index hand bone."
+src = "gray:465:34710"
+bone_src = "uw:interosseous-muscles-palmar#origin"
+
+[[origin]]
+bone = "metacarpal_4"
+landmark = "metacarpal"
+text = "Second muscle: thumb side of the ring hand bone."
+src = "gray:465:34710"
+bone_src = "uw:interosseous-muscles-palmar#origin"
+
+[[origin]]
+bone = "metacarpal_5"
+landmark = "metacarpal"
+text = "Third muscle: thumb side of the little finger hand bone."
+src = "gray:465:34710"
+bone_src = "uw:interosseous-muscles-palmar#origin"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_2"
+landmark = "first phalanx"
+text = "First muscle: the same side of the index finger's first bone and the extensor sheet."
+src = "gray:465:34710"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_4"
+landmark = "first phalanx"
+text = "Second muscle: thumb side of the ring finger's first bone and the extensor sheet."
+src = "gray:465:34710"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_5"
+landmark = "first phalanx"
+text = "Third muscle: thumb side of the little finger's first bone and the extensor sheet."
+src = "gray:465:34710"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "aponeurosis"
+text = "Every muscle of the set also reaches the extensor sheet of its digit."
+src = "gray:465:34710"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "adduction"
+src = "uw:interosseous-muscles-palmar#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+role = "synergist"
+src = "uw:interosseous-muscles-palmar#action"
+
+[[action]]
+joint = "interphalangeal_hand"
+movement = "extension"
+role = "synergist"
+src = "uw:interosseous-muscles-palmar#action"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+action = ["adduction", "extension", "flexion"]

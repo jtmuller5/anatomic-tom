@@ -1,0 +1,86 @@
+refs = ["loyola:ql"]
+training_areas = ["obliques"]
+training_areas_why = "Side bends and suitcase carries, usually filed under obliques, load it heavily."
+
+[nerve]
+text = "Anterior rami of T12 to L3"
+src = "loyola:ql#nerve"
+
+[[origin]]
+bone = "ligament"
+landmark = "iliolumbar ligament"
+text = "Iliolumbar ligament."
+src = "gray:420:32016"
+
+[[origin]]
+bone = "ilium"
+landmark = "iliac crest"
+text = "About 5 cm of the iliac crest next to that ligament."
+src = "gray:420:32016"
+
+[[insertion]]
+bone = "rib_12"
+landmark = "lower border"
+text = "Lower edge of the last rib, about half its length."
+src = "gray:420:32016"
+
+[[insertion]]
+bone = "lumbar_vertebra_1"
+landmark = "transverse processes"
+text = "Tip of the side process of L1."
+src = "gray:420:32016"
+
+[[insertion]]
+bone = "lumbar_vertebra_2"
+landmark = "transverse processes"
+text = "Tip of the side process of L2."
+src = "gray:420:32016"
+
+[[insertion]]
+bone = "lumbar_vertebra_3"
+landmark = "transverse processes"
+text = "Tip of the side process of L3."
+src = "gray:420:32016"
+
+[[insertion]]
+bone = "lumbar_vertebra_4"
+landmark = "transverse processes"
+text = "Tip of the side process of L4."
+src = "gray:420:32016"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "lateral_flexion"
+src = "loyola:ql#action"
+text = "With the chest fixed, one side hitches up the pelvis."
+
+[[action]]
+joint = "lumbar_spine"
+movement = "flexion"
+src = "gray:420:32033"
+text = "Both sides together, acting from below or above."
+
+[[action]]
+joint = "costovertebral"
+movement = "depression"
+src = "gray:420:32033"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "stabilization"
+role = "stabiliser"
+src = "openstax:m46485:fs-id2738851"
+
+[[second]]
+src = "openstax:m46485:tbl-ch11_06"
+origin = ["ilium", "ribs"]
+insertion = ["ribs", "vertebrae"]
+action = ["lateral_flexion"]
+
+[[second]]
+src = "openstax:m46485:fs-id2738851"
+origin = ["ilium", "vertebrae"]
+action = ["stabilization"]
+
+[[second]]
+src = "openstax:m46485:fs-id2723900"

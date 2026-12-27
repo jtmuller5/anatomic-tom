@@ -1,0 +1,118 @@
+{
+ "id": "salpingopharyngeus_muscle",
+ "name": {
+  "value": "Salpingopharyngeus muscle",
+  "source": "ta2_p59"
+ },
+ "latin_name": {
+  "value": "Musculus salpingopharyngeus",
+  "source": "ta2_p59"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p59"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "auditory_tube_cartilage",
+    "source": "loyola_salp_origin"
+   },
+   "landmark": {
+    "value": "near the orifice of the tube",
+    "source": "gray1918_p1143_l80432"
+   },
+   "text": {
+    "value": "Auditory tube, low down by its opening into the pharynx.",
+    "source": "gray1918_p1143_l80432"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "gray1918_p1143_l80432"
+   },
+   "landmark": {
+    "value": "posterior fasciculus of palatopharyngeus",
+    "source": "gray1918_p1143_l80432"
+   },
+   "text": {
+    "value": "Blends with the posterior fasciculus of palatopharyngeus.",
+    "source": "gray1918_p1143_l80432"
+   }
+  },
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "loyola_salp_insertion"
+   },
+   "landmark": {
+    "value": "upper border",
+    "source": "loyola_salp_insertion"
+   },
+   "text": {
+    "value": "Top edge of the thyroid cartilage, mingling with constrictor fibres.",
+    "source": "loyola_salp_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "muscle",
+    "source": "loyola_salp_insertion"
+   },
+   "landmark": {
+    "value": "inferior constrictor muscle fibers",
+    "source": "loyola_salp_insertion"
+   },
+   "text": {
+    "value": "Some fibres run into the lowest constrictor of the throat.",
+    "source": "loyola_salp_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "loyola_salp_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "loyola_salp_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "wikipedia_salpingopharyngeus_muscle_1313572490_infobox"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "loyola_salp_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "loyola_salp_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_salp_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Pharyngeal branch of the vagus, carrying cranial accessory fibres.",
+  "source": "loyola_salp_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

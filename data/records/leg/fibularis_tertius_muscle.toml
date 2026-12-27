@@ -1,0 +1,51 @@
+search = ["Peronaeus tertius", "Peronseus tertius", "Peroneus tertius"]
+refs = ["uw:peroneus-tertius", "loyola:pert"]
+training_areas = []
+
+[nerve]
+text = "Deep peroneal nerve (L5, S1)"
+src = "loyola:pert#nerve"
+
+[[origin]]
+bone = "fibula"
+landmark = "anterior surface of the fibula"
+text = "Lower third or more of the front of the outer leg bone."
+src = "gray:482:35922"
+
+[[origin]]
+bone = "interosseous_membrane"
+landmark = "interosseous membrane"
+text = "Lower part of the sheet between the leg bones."
+src = "gray:482:35922"
+
+[[origin]]
+bone = "fascia"
+landmark = "intermuscular septum"
+text = "The partition between it and fibularis brevis."
+src = "gray:482:35922"
+
+[[insertion]]
+bone = "metatarsal_5"
+landmark = "base of the metatarsal"
+text = "Top of the base of the long bone behind the little toe."
+src = "gray:482:35922"
+bone_src = "uw:peroneus-tertius#insertion"
+
+[[action]]
+joint = "ankle"
+movement = "dorsiflexion"
+src = "uw:peroneus-tertius#action"
+
+[[action]]
+joint = "subtalar"
+movement = "eversion"
+src = "uw:peroneus-tertius#action"
+
+[[action]]
+joint = "subtalar"
+movement = "abduction"
+src = "uw:peroneus-tertius#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2415928"
+origin = ["fibula"]

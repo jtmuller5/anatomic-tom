@@ -1,0 +1,78 @@
+{
+ "id": "rectus_posterior_minor_capitis_muscle",
+ "name": {
+  "value": "Rectus posterior minor capitis muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus rectus posterior minor capitis",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebra_1",
+    "source": "gray1918_p401_l30917"
+   },
+   "landmark": {
+    "value": "tubercle on the posterior arch",
+    "source": "gray1918_p401_l30917"
+   },
+   "text": {
+    "value": "Small bump on the back arch of the atlas, by a pointed tendon.",
+    "source": "gray1918_p401_l30917"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p401_l30917"
+   },
+   "landmark": {
+    "value": "inferior nuchal line",
+    "source": "gray1918_p401_l30917"
+   },
+   "text": {
+    "value": "Inner part of the lower nuchal line and the bone between it and the foramen magnum.",
+    "source": "gray1918_p401_l30917"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p402_l30950"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Suboccipital nerve (posterior ramus of C1)",
+  "source": "loyola_rpmn_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

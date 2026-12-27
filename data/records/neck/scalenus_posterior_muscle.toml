@@ -1,0 +1,38 @@
+search = ["Scalenus posterior"]
+refs = ["loyola:sp"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Front branches of the spinal nerves C6 to C8"
+src = "loyola:sp#nerve"
+
+[[origin]]
+bone = "cervical_vertebrae"
+landmark = "posterior tubercles of the transverse processes"
+text = "Back bumps of the lowest two or three neck vertebrae."
+src = "gray:396:30578"
+
+[[insertion]]
+bone = "rib_2"
+landmark = "outer surface of the second rib"
+text = "Behind the hold of the serratus anterior."
+src = "gray:396:30578"
+bone_src = "loyola:sp#insertion"
+
+[[action]]
+joint = "costovertebral"
+movement = "elevation"
+src = "gray:396:30593"
+text = "Acting from above."
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "gray:396:30593"
+text = "One side, acting from below. OpenStax says the head."
+
+[[action]]
+joint = "cervical_spine"
+movement = "flexion"
+src = "gray:396:30593"
+text = "Both sides, acting from below. Slight. OpenStax says the head."

@@ -1,0 +1,42 @@
+search = ["Abductor digiti quinti", "Abductor minimi digiti"]
+refs = ["uw:abductor-digiti-minimi", "loyola:abdh"]
+training_areas = []
+
+[nerve]
+text = "Deep branch of the ulnar nerve (C8, T1)"
+src = "uw:abductor-digiti-minimi#nerve"
+
+[[origin]]
+bone = "pisiform"
+landmark = "pisiform bone"
+text = "The pea-shaped wrist bone."
+src = "gray:463:34629"
+
+[[origin]]
+bone = "tendon"
+landmark = "Flexor carpi ulnaris"
+text = "The tendon of the ulnar wrist flexor."
+src = "gray:463:34629"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_5"
+landmark = "base of the first phalanx"
+text = "One slip to the base of the little finger's first bone, on the side away from the other fingers."
+src = "gray:463:34629"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "Extensor digiti quinti"
+text = "The other slip to the little finger's extensor sheet."
+src = "gray:463:34629"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "abduction"
+src = "uw:abductor-digiti-minimi#action"
+
+[[action]]
+joint = "metacarpophalangeal"
+movement = "flexion"
+role = "synergist"
+src = "gray:464:34662"

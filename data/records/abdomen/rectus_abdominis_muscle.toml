@@ -1,0 +1,79 @@
+search = ["Rectus abdominis", "Recti, acting from below"]
+refs = ["loyola:reca"]
+training_areas = ["abs"]
+
+[nerve]
+text = "Anterior rami of T7 to T12"
+src = "loyola:reca#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "crest of the pubis"
+text = "Outer, larger tendon from the pubic crest."
+src = "gray:415:31735"
+
+[[origin]]
+bone = "pubis"
+landmark = "symphysis pubis"
+text = "Inner tendon from the ligaments on the front of the pubic symphysis."
+src = "gray:415:31735"
+
+[[insertion]]
+bone = "costal_cartilage"
+landmark = "fifth, sixth, and seventh ribs"
+text = "Cartilages of ribs 5 to 7, sometimes with fibres on the end of rib 5."
+src = "gray:415:31735"
+bone_src = "loyola:reca#insertion"
+
+[[insertion]]
+bone = "sternum"
+landmark = "xiphoid"
+text = "A few fibres to the side of the xiphoid process."
+src = "gray:415:31735"
+bone_src = "openstax:m46485:tbl-ch11_06"
+landmark_src = "loyola:reca#insertion"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "flexion"
+src = "loyola:reca#action"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "flexion"
+src = "loyola:reca#action"
+
+[[action]]
+joint = "abdominal_wall"
+movement = "compression"
+src = "loyola:reca#action"
+
+[[action]]
+joint = "costovertebral"
+movement = "depression"
+src = "gray:417:31875"
+text = "Acting from below: draws the chest down."
+
+[[second]]
+src = "openstax:m46485:tbl-ch11_06"
+origin = ["pubis"]
+insertion = ["sternum", "ribs"]
+action = ["flexion"]
+
+[[second]]
+src = "openstax:m46487:fs-id2166217"
+
+[[second]]
+src = "openstax:m46485:fs-id2429994"
+origin = ["pubis"]
+not_claimed = { extension = "extend there means running the length of the trunk, not a movement" }
+
+[[second]]
+src = "openstax:m46485:fs-id2241972"
+
+[[second]]
+src = "openstax:m46485:fs-id2723900"
+not_claimed = { extension = "extends there means running the length of the trunk, not a movement" }
+
+[[second]]
+src = "openstax:m46485:fs-id2612229"

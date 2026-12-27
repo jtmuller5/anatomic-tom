@@ -1,0 +1,61 @@
+search = ["Biceps femoris"]
+refs = ["uw:biceps-femoris-short-head", "loyola:bfem"]
+part_label = "short"
+training_areas = ["hamstrings"]
+
+[nerve]
+text = "Common peroneal portion of the sciatic nerve (L5, S1)"
+src = "loyola:bfem#nerve"
+
+[[origin]]
+bone = "femur"
+landmark = "linea aspera"
+text = "Short head: outer lip of the ridge down the back, between adductor magnus and vastus lateralis."
+src = "gray:478:35700"
+bone_src = "uw:biceps-femoris-short-head#origin"
+
+[[origin]]
+bone = "femur"
+landmark = "lateral prolongation of the linea aspera"
+text = "Short head: the outer line continuing downwards, to a few centimetres above the knee."
+src = "gray:478:35700"
+bone_src = "uw:biceps-femoris-short-head#origin"
+
+[[origin]]
+bone = "fascia"
+landmark = "lateral intermuscular septum"
+text = "Short head: the outer partition of the thigh."
+src = "gray:478:35700"
+landmark_note = "The scan breaks the word across two lines."
+
+[[insertion]]
+bone = "fibula"
+landmark = "head of the fibula"
+text = "The tendon splits around the knee side ligament onto the top of the outer shin bone."
+src = "gray:478:35700"
+
+[[insertion]]
+bone = "tibia"
+landmark = "lateral condyle of the tibia"
+text = "A small slip to the outer top of the shin bone."
+src = "gray:478:35700"
+
+[[action]]
+joint = "knee"
+movement = "flexion"
+src = "uw:biceps-femoris-short-head#action"
+
+[[action]]
+joint = "knee"
+movement = "lateral_rotation"
+src = "uw:biceps-femoris-short-head#action"
+
+[[except]]
+joint = "hip"
+movement = "extension"
+reason = "This head arises from the thigh bone, so it does not cross the hip; Washington and Loyola give hip extension to the long head."
+
+[[except]]
+joint = "hip"
+movement = "lateral_rotation"
+reason = "This head does not cross the hip."

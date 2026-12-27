@@ -1,0 +1,232 @@
+{
+ "id": "external_abdominal_oblique_muscle",
+ "name": {
+  "value": "External abdominal oblique muscle",
+  "source": "ta2_p65"
+ },
+ "latin_name": {
+  "value": "Musculus obliquus externus abdominis",
+  "source": "ta2_p65"
+ },
+ "region": {
+  "value": "abdomen",
+  "source": "ta2_p65"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p409_l31421"
+   },
+   "landmark": {
+    "value": "lower eight ribs",
+    "source": "gray1918_p409_l31421"
+   },
+   "text": {
+    "value": "Outer faces and lower edges of ribs 5 to 12, by eight slips that mesh with serratus anterior and latissimus dorsi.",
+    "source": "gray1918_p409_l31421"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p409_l31421"
+   },
+   "landmark": {
+    "value": "iliac crest",
+    "source": "gray1918_p409_l31421"
+   },
+   "text": {
+    "value": "Iliac crest: outer lip, front half. Takes the fibres from the lowest ribs.",
+    "source": "gray1918_p409_l31421"
+   }
+  },
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p409_l31421"
+   },
+   "landmark": {
+    "value": "aponeurosis",
+    "source": "gray1918_p409_l31421"
+   },
+   "text": {
+    "value": "Broad tendon sheet covering the front of the abdomen.",
+    "source": "gray1918_p409_l31421"
+   }
+  },
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p409_l31421"
+   },
+   "landmark": {
+    "value": "linea alba",
+    "source": "gray1918_p409_l31421"
+   },
+   "text": {
+    "value": "Through the sheet into the linea alba.",
+    "source": "gray1918_p409_l31421"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p409_l31421"
+   },
+   "landmark": {
+    "value": "inguinal ligament",
+    "source": "gray1918_p409_l31421"
+   },
+   "text": {
+    "value": "The folded lower edge of the sheet forms the inguinal ligament.",
+    "source": "gray1918_p409_l31421"
+   }
+  },
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p409_l31421"
+   },
+   "landmark": {
+    "value": "pubic tubercle",
+    "source": "gray1918_p409_l31421"
+   },
+   "text": {
+    "value": "Pubic tubercle.",
+    "source": "gray1918_p409_l31421"
+   }
+  },
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p409_l31421"
+   },
+   "landmark": {
+    "value": "pectineal line",
+    "source": "gray1918_p409_l31421"
+   },
+   "text": {
+    "value": "Pectineal line.",
+    "source": "gray1918_p409_l31421"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "loyola_exab_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_exab_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_exab_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "lumbar_spine",
+    "source": "wikipedia_abdominal_external_oblique_muscle_1387363141_infobox"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "wikipedia_abdominal_external_oblique_muscle_1387363141_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_abdominal_external_oblique_muscle_1387363141_infobox"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30950"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "gray1918_p402_l30950"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30950"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "loyola_exab_action"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "loyola_exab_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_exab_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "wikipedia_abdominal_external_oblique_muscle_1387363141_infobox"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "wikipedia_abdominal_external_oblique_muscle_1387363141_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_abdominal_external_oblique_muscle_1387363141_infobox"
+   }
+  },
+  {
+   "joint": {
+    "value": "abdominal_wall",
+    "source": "loyola_exab_action"
+   },
+   "movement": {
+    "value": "compression",
+    "source": "loyola_exab_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_exab_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior rami of T7 to T12",
+  "source": "loyola_exab_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "obliques"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

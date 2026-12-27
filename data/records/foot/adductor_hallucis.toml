@@ -1,0 +1,66 @@
+search = ["Adductor hallucis", "Adductor obliquiis hallucis"]
+refs = ["loyola:adhf"]
+training_areas = []
+
+[nerve]
+text = "Deep branch of the lateral plantar nerve (S2, S3)"
+src = "loyola:adhf#nerve"
+
+[[origin]]
+bone = "metatarsal_2"
+landmark = "metatarsal"
+text = "Oblique head: base of long foot bone 2."
+src = "gray:493:36727"
+
+[[origin]]
+bone = "metatarsal_3"
+landmark = "metatarsal"
+text = "Oblique head: base of long foot bone 3."
+src = "gray:493:36727"
+
+[[origin]]
+bone = "metatarsal_4"
+landmark = "metatarsal"
+text = "Oblique head: base of long foot bone 4."
+src = "gray:493:36727"
+
+[[origin]]
+bone = "tendon"
+landmark = "fibularis longus"
+landmark_note = "Gray's uses the older name peroneus longus, which the scan prints as Peronreus longus."
+text = "Oblique head: the sheath of the fibularis longus tendon."
+src = "gray:493:36727"
+
+[[origin]]
+bone = "ligament"
+landmark = "metatarsophalangeal ligaments"
+text = "Transverse head: the ligaments under the toe joints three to five, sometimes only three and four."
+src = "gray:493:36727"
+
+[[origin]]
+bone = "ligament"
+landmark = "transverse ligament"
+text = "Transverse head: the band joining the heads of the long foot bones."
+src = "gray:493:36727"
+
+[[insertion]]
+bone = "foot_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Both heads: outer side of the base of the big toe's first bone."
+src = "gray:493:36727"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "adduction"
+src = "loyola:adhf#action"
+
+[[action]]
+joint = "metatarsophalangeal"
+movement = "flexion"
+src = "loyola:adhf#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2772615"
+origin = ["metatarsals"]
+action = ["adduction", "flexion"]
+not_claimed = { fibula = "names the sheath of a tendon, not the bone" }

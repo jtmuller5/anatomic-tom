@@ -1,0 +1,190 @@
+{
+ "id": "splenius_capitis_muscle",
+ "name": {
+  "value": "Splenius capitis muscle",
+  "source": "ta2_p62"
+ },
+ "latin_name": {
+  "value": "Musculus splenius capitis",
+  "source": "ta2_p62"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p62"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p397_l30664"
+   },
+   "landmark": {
+    "value": "nuchal ligament",
+    "source": "gray1918_p397_l30664"
+   },
+   "text": {
+    "value": "Lower half of the nuchal ligament.",
+    "source": "gray1918_p397_l30664"
+   }
+  },
+  {
+   "bone": {
+    "value": "cervical_vertebra_7",
+    "source": "gray1918_p397_l30664"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p397_l30664"
+   },
+   "text": {
+    "value": "Spinous process of C7.",
+    "source": "gray1918_p397_l30664"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "loyola_spca_origin"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p397_l30664"
+   },
+   "text": {
+    "value": "Spinous processes of the top 3 or 4 thoracic vertebrae.",
+    "source": "gray1918_p397_l30664"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "gray1918_p397_l30664"
+   },
+   "landmark": {
+    "value": "mastoid process",
+    "source": "gray1918_p397_l30664"
+   },
+   "text": {
+    "value": "Mastoid process, under cover of sternocleidomastoid.",
+    "source": "gray1918_p397_l30664"
+   }
+  },
+  {
+   "bone": {
+    "value": "occipital",
+    "source": "gray1918_p397_l30664"
+   },
+   "landmark": {
+    "value": "superior nuchal line",
+    "source": "gray1918_p397_l30664"
+   },
+   "text": {
+    "value": "Rough area just below the outer third of the superior nuchal line.",
+    "source": "gray1918_p397_l30664"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "loyola_spca_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_spca_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p397_l30683"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p397_l30683"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p397_l30683"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p397_l30683"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_tbl_ch11_05"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p397_l30683"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p397_l30683"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p397_l30683"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "movement": {
+    "value": "ipsilateral_rotation",
+    "source": "openstax_m46484_tbl_ch11_05"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46484_tbl_ch11_05"
+   }
+  },
+  {
+   "joint": {
+    "value": "atlanto_occipital",
+    "source": "gray1918_p397_l30683"
+   },
+   "movement": {
+    "value": "ipsilateral_rotation",
+    "source": "gray1918_p397_l30683"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p397_l30683"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior rami of C3 and C4",
+  "source": "loyola_spca_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,148 @@
+{
+ "id": "transversus_abdominis_muscle",
+ "name": {
+  "value": "Transversus abdominis muscle",
+  "source": "ta2_p66"
+ },
+ "latin_name": {
+  "value": "Musculus transversus abdominis",
+  "source": "ta2_p66"
+ },
+ "region": {
+  "value": "abdomen",
+  "source": "ta2_p66"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p414_l31681"
+   },
+   "landmark": {
+    "value": "inguinal ligament",
+    "source": "gray1918_p414_l31681"
+   },
+   "text": {
+    "value": "Outer third of the inguinal ligament.",
+    "source": "gray1918_p414_l31681"
+   }
+  },
+  {
+   "bone": {
+    "value": "ilium",
+    "source": "gray1918_p414_l31681"
+   },
+   "landmark": {
+    "value": "iliac crest",
+    "source": "gray1918_p414_l31681"
+   },
+   "text": {
+    "value": "Inner lip of the iliac crest, along its front three quarters.",
+    "source": "gray1918_p414_l31681"
+   }
+  },
+  {
+   "bone": {
+    "value": "costal_cartilage",
+    "source": "gray1918_p414_l31681"
+   },
+   "landmark": {
+    "value": "lower six ribs",
+    "source": "gray1918_p414_l31681"
+   },
+   "text": {
+    "value": "Inner faces of the cartilages of ribs 7 to 12, meshing with the diaphragm.",
+    "source": "gray1918_p414_l31681"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p414_l31681"
+   },
+   "landmark": {
+    "value": "lumbodorsal fascia",
+    "source": "gray1918_p414_l31681"
+   },
+   "text": {
+    "value": "Thoracolumbar fascia.",
+    "source": "gray1918_p414_l31681"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p414_l31681"
+   },
+   "landmark": {
+    "value": "crest of the pubis",
+    "source": "gray1918_p414_l31681"
+   },
+   "text": {
+    "value": "Pubic crest, together with the internal oblique.",
+    "source": "gray1918_p414_l31681"
+   }
+  },
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p414_l31681"
+   },
+   "landmark": {
+    "value": "pectineal line",
+    "source": "gray1918_p414_l31681"
+   },
+   "text": {
+    "value": "Pectineal line, together with the internal oblique.",
+    "source": "gray1918_p414_l31681"
+   }
+  },
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p414_l31681"
+   },
+   "landmark": {
+    "value": "linea alba",
+    "source": "gray1918_p414_l31681"
+   },
+   "text": {
+    "value": "Linea alba, by a broad tendon sheet.",
+    "source": "gray1918_p414_l31681"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "abdominal_wall",
+    "source": "openstax_m46485_tbl_ch11_06"
+   },
+   "movement": {
+    "value": "compression",
+    "source": "openstax_m46485_tbl_ch11_06"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46485_tbl_ch11_06"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Anterior rami of T7 to T12; the iliohypogastric and sometimes the ilioinguinal nerve also supply it",
+  "source": "nerve_transversus_abdominis_muscle"
+ },
+ "training_areas": {
+  "value": [
+   "abs"
+  ],
+  "source": "area_mapping_transversus_abdominis_muscle"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

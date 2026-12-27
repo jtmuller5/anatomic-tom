@@ -1,0 +1,18 @@
+refs = ["loyola:tepa"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), temporal branch"
+src = "loyola:tepa#nerve"
+
+[[origin]]
+bone = "aponeurosis"
+landmark = "aponeurosis above auricularis"
+text = "From the tendon sheet above the muscles of the ear."
+src = "loyola:tepa#origin"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "galeal aponeurosis"
+text = "Into the sheet of tendon over the skull."
+src = "loyola:tepa#insertion"

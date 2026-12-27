@@ -1,0 +1,190 @@
+{
+ "id": "vastus_medialis_muscle",
+ "name": {
+  "value": "Vastus medialis muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus vastus medialis",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_vastus_medialis_origin"
+   },
+   "landmark": {
+    "value": "intertrochanteric line",
+    "source": "uw_vastus_medialis_origin"
+   },
+   "text": {
+    "value": "Lower half of the line across the front at the top of the thigh bone.",
+    "source": "gray1918_p471_l35130"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p471_l35130"
+   },
+   "landmark": {
+    "value": "linea aspera",
+    "source": "gray1918_p471_l35130"
+   },
+   "text": {
+    "value": "Inner lip of the ridge down the back.",
+    "source": "gray1918_p471_l35130"
+   }
+  },
+  {
+   "bone": {
+    "value": "femur",
+    "source": "uw_vastus_medialis_origin"
+   },
+   "landmark": {
+    "value": "medial supracondylar line",
+    "source": "gray1918_p471_l35130"
+   },
+   "text": {
+    "value": "Upper part of the inner ridge above the knee.",
+    "source": "gray1918_p471_l35130"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p471_l35130"
+   },
+   "landmark": {
+    "value": "Adductor magnus",
+    "source": "gray1918_p471_l35130"
+   },
+   "text": {
+    "value": "The tendon of adductor magnus.",
+    "source": "gray1918_p471_l35130"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p471_l35130"
+   },
+   "landmark": {
+    "value": "Adductor longus",
+    "source": "gray1918_p471_l35130"
+   },
+   "text": {
+    "value": "The tendon of adductor longus.",
+    "source": "gray1918_p471_l35130"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p471_l35130"
+   },
+   "landmark": {
+    "value": "medial intermuscular septum",
+    "source": "gray1918_p471_l35130"
+   },
+   "text": {
+    "value": "The inner partition of the thigh.",
+    "source": "gray1918_p471_l35130"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "patella",
+    "source": "gray1918_p471_l35130"
+   },
+   "landmark": {
+    "value": "medial border of the patella",
+    "source": "gray1918_p471_l35130"
+   },
+   "text": {
+    "value": "Inner edge of the kneecap and the quadriceps tendon.",
+    "source": "gray1918_p471_l35130"
+   }
+  },
+  {
+   "bone": {
+    "value": "joint_capsule",
+    "source": "gray1918_p471_l35130"
+   },
+   "landmark": {
+    "value": "capsule of the knee",
+    "source": "gray1918_p471_l35130"
+   },
+   "text": {
+    "value": "A spread to the knee capsule.",
+    "source": "gray1918_p471_l35130"
+   }
+  },
+  {
+   "bone": {
+    "value": "tibia",
+    "source": "loyola_vasm_insertion"
+   },
+   "landmark": {
+    "value": "tubercle of tibia",
+    "source": "loyola_vasm_insertion"
+   },
+   "text": {
+    "value": "Through the patellar ligament, to the bump at the top front of the shin bone.",
+    "source": "loyola_vasm_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "knee",
+    "source": "uw_vastus_medialis_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "uw_vastus_medialis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_vastus_medialis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "knee",
+    "source": "loyola_vasm_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "loyola_vasm_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "loyola_vasm_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior division of the femoral nerve (L3, L4)",
+  "source": "loyola_vasm_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "quads"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

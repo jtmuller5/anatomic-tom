@@ -1,0 +1,22 @@
+search = ["Levator ani", "Levatores ani", "Iliococcygeus"]
+training_areas = []
+
+[nerve]
+text = "Branch of the fourth sacral nerve, and a branch sometimes from the pudendal nerve"
+src = "gray:424:32250"
+
+[[action]]
+joint = "pelvic_floor"
+movement = "elevation"
+src = "gray:424:32277"
+
+[[action]]
+joint = "pelvic_floor"
+movement = "constriction"
+src = "gray:424:32277"
+
+[[second]]
+src = "openstax:m46485:fs-id2240978"
+
+[[second]]
+src = "openstax:m46485:fs-id2336693"

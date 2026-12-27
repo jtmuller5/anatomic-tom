@@ -1,0 +1,76 @@
+{
+ "id": "risorius_muscle",
+ "name": {
+  "value": "Risorius muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus risorius",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p385_l29906"
+   },
+   "landmark": {
+    "value": "fascia over the masseter",
+    "source": "gray1918_p385_l29906"
+   },
+   "text": {
+    "value": "The sheet that covers the masseter.",
+    "source": "gray1918_p385_l29906"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p385_l29906"
+   },
+   "landmark": {
+    "value": "angle of the mouth",
+    "source": "gray1918_p385_l29906"
+   },
+   "text": {
+    "value": "Skin where the lips meet at the side.",
+    "source": "gray1918_p385_l29906"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p385_l29917"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p385_l29917"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2319967"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), buccal branch",
+  "source": "loyola_ris_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

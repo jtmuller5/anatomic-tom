@@ -1,0 +1,118 @@
+{
+ "id": "tensor_veli_palatini",
+ "name": {
+  "value": "Tensor veli palatini",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Tensor veli palatini",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "sphenoid",
+    "source": "gray1918_p1139_l80173"
+   },
+   "landmark": {
+    "value": "scaphoid fossa",
+    "source": "gray1918_p1139_l80173"
+   },
+   "text": {
+    "value": "Boat-shaped hollow at the root of the inner pterygoid plate.",
+    "source": "gray1918_p1139_l80173"
+   }
+  },
+  {
+   "bone": {
+    "value": "sphenoid",
+    "source": "gray1918_p1139_l80173"
+   },
+   "landmark": {
+    "value": "spina angularis",
+    "source": "gray1918_p1139_l80173"
+   },
+   "text": {
+    "value": "Angular spine of the sphenoid.",
+    "source": "gray1918_p1139_l80173"
+   }
+  },
+  {
+   "bone": {
+    "value": "auditory_tube_cartilage",
+    "source": "gray1918_p1139_l80173"
+   },
+   "landmark": {
+    "value": "cartilage of the auditory tube",
+    "source": "gray1918_p1139_l80173"
+   },
+   "text": {
+    "value": "Side wall of the tube cartilage.",
+    "source": "gray1918_p1139_l80173"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p1139_l80173"
+   },
+   "landmark": {
+    "value": "palatine aponeurosis",
+    "source": "gray1918_p1139_l80173"
+   },
+   "text": {
+    "value": "Turns round the pterygoid hook and ends in the palate tendon sheet.",
+    "source": "gray1918_p1139_l80173"
+   }
+  },
+  {
+   "bone": {
+    "value": "palatine",
+    "source": "gray1918_p1139_l80173"
+   },
+   "landmark": {
+    "value": "transverse ridge of the palatine bone",
+    "source": "gray1918_p1139_l80173"
+   },
+   "text": {
+    "value": "Surface behind the cross ridge on the flat part of the palatine bone.",
+    "source": "gray1918_p1139_l80173"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "soft_palate",
+    "source": "gray1918_p1140_l80242"
+   },
+   "movement": {
+    "value": "tension",
+    "source": "gray1918_p1140_l80242"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1140_l80242"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Nerve to medial pterygoid, from the mandibular nerve (V)",
+  "source": "loyola_tvp_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

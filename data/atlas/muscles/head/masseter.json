@@ -1,0 +1,132 @@
+{
+ "id": "masseter",
+ "name": {
+  "value": "Masseter",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Masseter",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "maxilla",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "zygomatic process of the maxilla",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "Zygomatic process of the maxilla, by a thick tendon sheet (surface layer).",
+    "source": "gray1918_p385_l29942"
+   }
+  },
+  {
+   "bone": {
+    "value": "zygomatic",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "zygomatic arch",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "Lower border and inner face of the cheek arch.",
+    "source": "gray1918_p385_l29942"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "angle",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "Outer face of the jaw at its angle.",
+    "source": "gray1918_p385_l29942"
+   }
+  },
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "ramus",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "Outer face of the upright part.",
+    "source": "gray1918_p385_l29942"
+   }
+  },
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p385_l29942"
+   },
+   "landmark": {
+    "value": "coronoid process",
+    "source": "gray1918_p385_l29942"
+   },
+   "text": {
+    "value": "Outer face of the front peak of the upright part (deep layer).",
+    "source": "gray1918_p385_l29942"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "gray1918_p387_l30019"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p387_l30019"
+   },
+   "role": {
+    "value": "prime_mover",
+    "source": "openstax_m46484_fs_id2101141"
+   }
+  },
+  {
+   "joint": {
+    "value": "temporomandibular",
+    "source": "wikipedia_masseter_muscle_1314488567_infobox"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "wikipedia_masseter_muscle_1314488567_infobox"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "wikipedia_masseter_muscle_1314488567_infobox"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Mandibular nerve (V3), anterior division",
+  "source": "loyola_mass_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

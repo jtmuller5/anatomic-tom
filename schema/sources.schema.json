@@ -1,0 +1,46 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Atlas sources",
+ "type": "object",
+ "propertyNames": {
+  "type": "string",
+  "pattern": "^[a-z][a-z0-9_]*$"
+ },
+ "additionalProperties": {
+  "type": "object",
+  "properties": {
+   "title": {
+    "type": "string",
+    "minLength": 1
+   },
+   "licence": {
+    "type": "string",
+    "minLength": 1
+   },
+   "url": {
+    "type": "string",
+    "pattern": "^https?://"
+   },
+   "note": {
+    "type": "string",
+    "minLength": 1
+   },
+   "fixture": {
+    "type": "boolean"
+   },
+   "attribution": {
+    "type": "string",
+    "minLength": 1
+   },
+   "licence_url": {
+    "type": "string",
+    "pattern": "^https?://"
+   }
+  },
+  "required": [
+   "title",
+   "licence"
+  ],
+  "additionalProperties": false
+ }
+}

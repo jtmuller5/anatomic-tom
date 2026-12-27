@@ -1,0 +1,80 @@
+{
+ "id": "superficial_part_of_external_anal_sphincter",
+ "name": {
+  "value": "Superficial part of external anal sphincter",
+  "source": "ta2_p68"
+ },
+ "latin_name": {
+  "value": "Pars superficialis sphincteris externi ani",
+  "source": "ta2_p68"
+ },
+ "region": {
+  "value": "pelvis",
+  "source": "ta2_p68"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "external_anal_sphincter",
+  "source": "ta2_p68"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "raphe",
+    "source": "gray1918_p425_l32347"
+   },
+   "landmark": {
+    "value": "anococcygeal raphe",
+    "source": "gray1918_p425_l32347"
+   },
+   "text": {
+    "value": "Anococcygeal raphe, from the coccyx tip.",
+    "source": "gray1918_p425_l32347"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p425_l32347"
+   },
+   "landmark": {
+    "value": "central tendinous point of the perineum",
+    "source": "gray1918_p425_l32347"
+   },
+   "text": {
+    "value": "Two flat bands go round the anus and end at the middle of the perineum.",
+    "source": "gray1918_p425_l32347"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "sphincter",
+    "source": "gray1918_p426_l32373"
+   },
+   "movement": {
+    "value": "constriction",
+    "source": "gray1918_p426_l32373"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p426_l32373"
+   }
+  }
+ ],
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "nerve_of": {
+  "value": "external_anal_sphincter",
+  "source": "ta2_p68"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

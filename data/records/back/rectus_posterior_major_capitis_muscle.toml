@@ -1,0 +1,29 @@
+search = ["Rectus capitis posticus major", "Rectus capitis posterior major", "Recti"]
+refs = ["loyola:rpmj"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Suboccipital nerve (posterior ramus of C1)"
+src = "loyola:rpmj#nerve"
+
+[[origin]]
+bone = "cervical_vertebra_2"
+landmark = "spinous process"
+text = "Spine of the axis, by a pointed tendon."
+src = "gray:401:30910"
+
+[[insertion]]
+bone = "occipital"
+landmark = "inferior nuchal line"
+text = "Outer part of the lower nuchal line and the bone just under it."
+src = "gray:401:30910"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "extension"
+src = "gray:402:30950"
+
+[[action]]
+joint = "atlanto_occipital"
+movement = "ipsilateral_rotation"
+src = "gray:402:30950"

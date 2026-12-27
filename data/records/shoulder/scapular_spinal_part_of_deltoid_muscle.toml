@@ -1,0 +1,41 @@
+search = ["Deltoideus", "deltoid"]
+part_label = "posterior"
+training_areas = ["delts_rear"]
+
+[[origin]]
+bone = "scapula"
+landmark = "spine of the scapula"
+text = "Spine of the scapula, lower edge of its crest, reaching inwards to the small smooth triangle."
+src = "gray:439:33104"
+
+[[insertion]]
+bone = "humerus"
+landmark = "deltoid tuberosity"
+text = "Deltoid tuberosity, halfway down the outer side of the shaft of the humerus."
+src = "gray:439:33104"
+landmark_src = "openstax:m46487:fs-id2434368"
+
+[[action]]
+joint = "glenohumeral"
+movement = "extension"
+src = "gray:440:33137"
+
+[[action]]
+joint = "glenohumeral"
+movement = "lateral_rotation"
+src = "uw:deltoid#action"
+
+[[except]]
+joint = "glenohumeral"
+movement = "flexion"
+reason = "Washington and Gray give this to the front fibres."
+
+[[except]]
+joint = "glenohumeral"
+movement = "medial_rotation"
+reason = "Washington and Gray give this to the front fibres."
+
+[[except]]
+joint = "glenohumeral"
+movement = "abduction"
+reason = "Washington gives abduction to the middle part, and no source gives it to the back fibres."

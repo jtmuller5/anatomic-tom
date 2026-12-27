@@ -1,0 +1,76 @@
+{
+ "id": "auricularis_superior_muscle",
+ "name": {
+  "value": "Auricularis superior muscle",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Musculus auricularis superior",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "gray1918_p1035_l72736"
+   },
+   "landmark": {
+    "value": "galea aponeurotica",
+    "source": "gray1918_p1035_l72736"
+   },
+   "text": {
+    "value": "The tendon sheet over the skull.",
+    "source": "gray1918_p1035_l72736"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "auricular_cartilage",
+    "source": "gray1918_p1035_l72736"
+   },
+   "landmark": {
+    "value": "upper cranial surface of the ear",
+    "source": "gray1918_p1035_l72736"
+   },
+   "text": {
+    "value": "Head side of the ear, high up, by a thin flat tendon.",
+    "source": "gray1918_p1035_l72736"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "ear",
+    "source": "gray1918_p1035_l72752"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p1035_l72752"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1035_l72752"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), temporal branch",
+  "source": "gray1918_p1035_l72794"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

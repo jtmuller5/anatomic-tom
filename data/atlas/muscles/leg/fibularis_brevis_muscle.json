@@ -1,0 +1,104 @@
+{
+ "id": "fibularis_brevis_muscle",
+ "name": {
+  "value": "Fibularis brevis muscle",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Musculus fibularis brevis",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p487_l36311"
+   },
+   "landmark": {
+    "value": "lateral surface",
+    "source": "gray1918_p487_l36311"
+   },
+   "text": {
+    "value": "Lower two thirds of the outer face of the outer leg bone, in front of fibularis longus.",
+    "source": "gray1918_p487_l36311"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p487_l36311"
+   },
+   "landmark": {
+    "value": "intermuscular septa",
+    "source": "gray1918_p487_l36311"
+   },
+   "text": {
+    "value": "The partitions in front and behind.",
+    "source": "gray1918_p487_l36311"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "metatarsal_5",
+    "source": "gray1918_p487_l36311"
+   },
+   "landmark": {
+    "value": "tuberosity",
+    "source": "gray1918_p487_l36311"
+   },
+   "text": {
+    "value": "The knob at the base of the fifth long bone of the foot, on its outer side.",
+    "source": "gray1918_p487_l36311"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "subtalar",
+    "source": "uw_peroneus_brevis_action"
+   },
+   "movement": {
+    "value": "eversion",
+    "source": "uw_peroneus_brevis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_peroneus_brevis_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_peroneus_brevis_action"
+   },
+   "movement": {
+    "value": "plantarflexion",
+    "source": "uw_peroneus_brevis_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_peroneus_brevis_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Superficial peroneal nerve (L5, S1, S2)",
+  "source": "uw_peroneus_brevis_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

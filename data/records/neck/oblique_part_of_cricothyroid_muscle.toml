@@ -1,0 +1,19 @@
+search = ["Cricothyroid", "CricothAjreoidei"]
+training_areas = []
+
+[[origin]]
+bone = "cricoid_cartilage"
+landmark = "front and side of the cricoid"
+text = "Cricoid cartilage, at the front and side."
+src = "gray:1081:76125"
+
+[[insertion]]
+bone = "thyroid_cartilage"
+landmark = "inferior cornu"
+text = "Inferior cornu of the thyroid cartilage (its front edge)."
+src = "gray:1081:76125"
+
+[[action]]
+joint = "larynx"
+movement = "tension"
+src = "gray:1083:76266"

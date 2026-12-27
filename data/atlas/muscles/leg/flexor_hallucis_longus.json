@@ -1,0 +1,146 @@
+{
+ "id": "flexor_hallucis_longus",
+ "name": {
+  "value": "Flexor hallucis longus",
+  "source": "ta2_p76"
+ },
+ "latin_name": {
+  "value": "Flexor longus hallucis",
+  "source": "ta2_p76"
+ },
+ "region": {
+  "value": "leg",
+  "source": "ta2_p76"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "fibula",
+    "source": "gray1918_p485_l36117"
+   },
+   "landmark": {
+    "value": "posterior surface of fibula",
+    "source": "gray1918_p485_l36117"
+   },
+   "text": {
+    "value": "Lower two thirds of the back of the outer leg bone, stopping just short of its end.",
+    "source": "gray1918_p485_l36117"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p485_l36117"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p485_l36117"
+   },
+   "text": {
+    "value": "Lower part of the sheet between the leg bones.",
+    "source": "gray1918_p485_l36117"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p485_l36117"
+   },
+   "landmark": {
+    "value": "intermuscular septum",
+    "source": "gray1918_p485_l36117"
+   },
+   "text": {
+    "value": "The partition towards the peroneal muscles.",
+    "source": "gray1918_p485_l36117"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p485_l36117"
+   },
+   "landmark": {
+    "value": "Tibialis posterior",
+    "source": "gray1918_p485_l36117"
+   },
+   "text": {
+    "value": "The fascia over tibialis posterior.",
+    "source": "gray1918_p485_l36117"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "foot_distal_phalanx_1",
+    "source": "gray1918_p485_l36117"
+   },
+   "landmark": {
+    "value": "base of the last phalanx",
+    "source": "gray1918_p485_l36117"
+   },
+   "text": {
+    "value": "Base of the end bone of the big toe.",
+    "source": "gray1918_p485_l36117"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_foot",
+    "source": "uw_flexor_hallucis_longus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_hallucis_longus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_hallucis_longus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "ankle",
+    "source": "uw_flexor_hallucis_longus_action"
+   },
+   "movement": {
+    "value": "plantarflexion",
+    "source": "uw_flexor_hallucis_longus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p486_l36190"
+   }
+  },
+  {
+   "joint": {
+    "value": "metatarsophalangeal",
+    "source": "gray1918_p486_l36190"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p486_l36190"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p486_l36190"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Tibial nerve (S2, S3)",
+  "source": "uw_flexor_hallucis_longus_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

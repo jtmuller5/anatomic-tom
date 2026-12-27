@@ -1,0 +1,45 @@
+search = ["Splenius cervicis", "Splenii"]
+refs = ["loyola:spce"]
+training_areas = ["neck"]
+
+[nerve]
+text = "Posterior rami of C5 and C6"
+src = "loyola:spce#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "spinous processes"
+text = "Spinous processes of T3 to T6, by a narrow tendon."
+src = "gray:397:30672"
+
+[[insertion]]
+bone = "cervical_vertebrae"
+landmark = "posterior tubercles of the transverse processes"
+text = "Back tubercles of the side processes of the top two or three cervical vertebrae."
+src = "gray:397:30672"
+
+[[action]]
+joint = "cervical_spine"
+movement = "extension"
+role = "synergist"
+src = "gray:397:30683"
+text = "Both sides. The sources say the head."
+
+[[action]]
+joint = "cervical_spine"
+movement = "lateral_flexion"
+src = "gray:397:30683"
+text = "One side. The sources say the head."
+
+[[action]]
+joint = "cervical_spine"
+movement = "ipsilateral_rotation"
+src = "gray:397:30683"
+text = "One side. The sources say the head."
+
+[[second]]
+src = "openstax:m46484:fs-id1489644"
+action = ["lateral_flexion", "extension"]
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

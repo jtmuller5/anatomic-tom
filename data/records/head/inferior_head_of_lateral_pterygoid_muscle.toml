@@ -1,0 +1,42 @@
+search = ["Lateral pterygoid", "Pterygoideus externus", "Pterygoideus extemus"]
+training_areas = []
+
+[[origin]]
+bone = "sphenoid"
+landmark = "lateral pterygoid plate"
+text = "Side face of the outer pterygoid plate."
+src = "gray:386:29989"
+
+[[insertion]]
+bone = "mandible"
+landmark = "neck of the condyle"
+text = "A pit on the front, just under the jaw joint head."
+src = "gray:386:29989"
+
+[[insertion]]
+bone = "joint_capsule"
+landmark = "articular disk"
+text = "Front edge of the disc inside the jaw joint."
+src = "gray:386:29989"
+
+[[action]]
+joint = "temporomandibular"
+movement = "depression"
+role = "prime_mover"
+src = "gray:387:30019"
+role_src = "openstax:m46484:tbl-ch11_04"
+
+[[action]]
+joint = "temporomandibular"
+movement = "protrusion"
+role = "prime_mover"
+src = "gray:387:30019"
+role_src = "openstax:m46484:tbl-ch11_04"
+
+[[action]]
+joint = "temporomandibular"
+movement = "lateral_excursion"
+role = "prime_mover"
+src = "gray:387:30019"
+role_src = "openstax:m46484:tbl-ch11_04"
+text = "One side."

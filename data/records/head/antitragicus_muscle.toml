@@ -1,0 +1,24 @@
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII)"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "auricular_cartilage"
+landmark = "antitragus"
+text = "Outer part of the bump opposite the tragus."
+src = "gray:1035:72784"
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "cauda helicis"
+text = "Tail of the rim of the ear."
+src = "gray:1035:72784"
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "antihelix"
+text = "Inner ridge of the ear."
+src = "gray:1035:72784"
+

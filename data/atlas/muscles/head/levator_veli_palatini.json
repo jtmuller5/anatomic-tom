@@ -1,0 +1,90 @@
+{
+ "id": "levator_veli_palatini",
+ "name": {
+  "value": "Levator veli palatini",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Levator veli palatini",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "temporal",
+    "source": "gray1918_p1139_l80165"
+   },
+   "landmark": {
+    "value": "apex of the petrous part",
+    "source": "gray1918_p1139_l80165"
+   },
+   "text": {
+    "value": "Under side of the tip of the petrous temporal bone.",
+    "source": "gray1918_p1139_l80165"
+   }
+  },
+  {
+   "bone": {
+    "value": "auditory_tube_cartilage",
+    "source": "loyola_lvp_origin"
+   },
+   "landmark": {
+    "value": "medial lamina of the tube cartilage",
+    "source": "gray1918_p1139_l80165"
+   },
+   "text": {
+    "value": "Inner plate of the tube cartilage.",
+    "source": "gray1918_p1139_l80165"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "loyola_lvp_insertion"
+   },
+   "landmark": {
+    "value": "palatine aponeurosis",
+    "source": "loyola_lvp_insertion"
+   },
+   "text": {
+    "value": "Spreads in the soft palate to meet its partner in the midline.",
+    "source": "loyola_lvp_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "soft_palate",
+    "source": "gray1918_p1140_l80242"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p1140_l80242"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1140_l80242"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Pharyngeal branch of the vagus (X), with motor fibres from the cranial accessory (XI)",
+  "source": "loyola_lvp_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

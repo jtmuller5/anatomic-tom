@@ -1,0 +1,118 @@
+{
+ "id": "genioglossus_muscle",
+ "name": {
+  "value": "Genioglossus muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus genioglossus",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p1129_l79479"
+   },
+   "landmark": {
+    "value": "superior mental spine",
+    "source": "gray1918_p1129_l79479"
+   },
+   "text": {
+    "value": "Small upper spine on the inner face of the chin, by a short tendon.",
+    "source": "gray1918_p1129_l79479"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "organ",
+    "source": "gray1918_p1129_l79479"
+   },
+   "landmark": {
+    "value": "under surface of the tongue",
+    "source": "gray1918_p1129_l79479"
+   },
+   "text": {
+    "value": "Fans into the whole underside of the tongue, root to tip.",
+    "source": "gray1918_p1129_l79479"
+   }
+  },
+  {
+   "bone": {
+    "value": "hyoid",
+    "source": "gray1918_p1129_l79479"
+   },
+   "landmark": {
+    "value": "body of the hyoid bone",
+    "source": "gray1918_p1129_l79479"
+   },
+   "text": {
+    "value": "Lowest fibres reach the upper body of the hyoid by a thin tendon sheet.",
+    "source": "gray1918_p1129_l79479"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "protrusion",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  },
+  {
+   "joint": {
+    "value": "tongue",
+    "source": "gray1918_p1131_l79603"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p1131_l79603"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1131_l79603"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Hypoglossal nerve (XII)",
+  "source": "loyola_geng_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,74 @@
+# Reasons for the disagreements in leg.md.
+
+[tibialis_anterior_muscle]
+action_Loyola = "Loyola writes extends for bending the foot upward. Washington's dorsiflexion is the same movement."
+action_Loyola_unread = "Support of the arch of the foot, which moves no joint in our list."
+
+[extensor_digitorum_longus]
+origin = "Gray's and Washington add the tibia; Loyola says less."
+insertion_Wikipedia_unread = "Names a surface without a bone; the bones are in our record."
+action = "Loyola writes extends for lifting the foot; our ankle entry is Washington's dorsiflexion."
+
+[fibularis_tertius_muscle]
+origin_UW = "Washington's page names tibialis anterior to place a partition; it is not an attachment to the tibia."
+action_Loyola = "Loyola writes extends for lifting the foot, the same movement as Washington's dorsiflexion."
+action = "Only Washington adds drawing the foot outward."
+
+[extensor_hallucis_longus]
+action = "Loyola alone adds turning the sole inward; the others say less."
+action_Loyola = "Loyola writes extends for lifting the foot, which Washington calls dorsiflexion."
+action_Wikipedia = "Wikipedia calls it a weak turner of the sole both ways; the script reads only the outward word."
+
+[fibularis_longus_muscle]
+action = "OpenStax figure text gives only lowering the foot."
+action_UW_unread = "Support of the arch of the foot, not a joint movement in our list."
+action_Loyola_unread = "Support of the arches, not a joint movement in our list."
+
+[fibularis_brevis_muscle]
+action_Loyola = "Loyola writes plantar with a footnote mark before flexes, so the script reads plain flexion. It is our plantarflexion."
+action_Loyola_unread = "A footnote mark splits the word, and support of the arch moves no joint in our list."
+
+[gastrocnemius_muscle]
+action = "Washington names only the ankle. Gray's and Loyola also bend the knee."
+
+[medial_head_of_gastrocnemius]
+action = "Washington names only the ankle. Gray's and Loyola also bend the knee."
+
+[lateral_head_of_gastrocnemius]
+action = "Washington names only the ankle. Gray's and Loyola also bend the knee."
+
+[popliteus_muscle]
+origin_Loyola = "Loyola swaps the two ends, naming the tibia as origin. We follow Gray's and Washington: femur to tibia."
+insertion_Loyola = "The same swap: Loyola ends the muscle on the femur."
+action = "OpenStax leaves the direction of turning open."
+action_Loyola = "Loyola turns the femur outward on a fixed tibia, which is the same joint movement as turning the tibia inward."
+action_Loyola_unread = "Pulls the meniscus, which is not a joint movement."
+action_Wikipedia = "Outward turning of the thigh bone is the same movement seen from the other end."
+
+[tibialis_posterior_muscle]
+insertion = "Washington and Wikipedia list fewer slips; Gray's lists them all."
+insertion_Loyola = "Loyola says all the tarsal bones but the talus; we list the ones Gray's names and leave the talus out."
+action = "Washington's drawing the foot inward is added."
+action_Loyola_unread = "Support of the arch, not a joint movement."
+
+[flexor_digitorum_longus]
+insertion_Wikipedia_unread = "Names a surface without a bone; the toe bones are in our record."
+origin = "Loyola adds the fibula; the others name the tibia only."
+action = "Washington and Gray's add the ankle; Loyola's text reads as the toes only to the script."
+action_Loyola_unread = "Support of the arch, not a joint movement."
+
+[flexor_hallucis_longus]
+action_UW = "Washington says it helps supinate the ankle; supination is not a movement of these joints in our list."
+insertion_Wikipedia_unread = "Names a surface without a bone; the bone is in our record."
+action = "Washington and Gray's add the ankle."
+
+[notes]
+"gastrocnemius_muscle positions" = "Gray's bends the femur on the tibia when the foot is fixed; Loyola gives knee flexion without condition."
+"popliteus_muscle positions" = "Gray's inward turning with a bent knee is position bound; Washington gives it plainly."
+"flexor_hallucis_longus supination" = "Washington says it helps supinate the ankle; supination is not a movement of these joints in our list, so it is left out."
+"leg nerves" = "Washington's levels where it gives them, else Loyola's."
+"calf roles" = "Gray's calls the calf muscles the chief movers of the ankle; recorded for gastrocnemius and soleus."
+"toe and great toe joints" = "Gray's speaks of the phalanges, all of them, so the long toe muscles move both the joint at the base of the toe (the first row, gray:230:19603) and the joints further out."
+"tibialis_anterior_muscle training_areas" = "No training area fits: calf training works the muscles behind the shin, while this one lifts the foot."
+"extensor_hallucis_longus sole turning" = "Sources count: inward 1 (Loyola), outward 0; Washington, Gray's and OpenStax are silent and Wikipedia allows both. Inward is recorded."
+"popliteus_muscle rotation" = "No real conflict. Washington, Gray's and Loyola count 3 for one movement, inward turning of the shin, which Loyola describes from the thigh bone turning outward with the foot planted. Wikipedia gives both frames and OpenStax names no direction."

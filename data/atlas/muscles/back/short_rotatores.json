@@ -1,0 +1,80 @@
+{
+ "id": "short_rotatores",
+ "name": {
+  "value": "Short rotatores",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Rotatores breves",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "parent": {
+  "value": "rotatores_thoracis",
+  "source": "ta2_p63"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p400_l30849"
+   },
+   "landmark": {
+    "value": "transverse processes",
+    "source": "gray1918_p400_l30849"
+   },
+   "text": {
+    "value": "Upper back part of a thoracic side process.",
+    "source": "gray1918_p400_l30849"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "thoracic_vertebrae",
+    "source": "gray1918_p400_l30849"
+   },
+   "landmark": {
+    "value": "lamina",
+    "source": "gray1918_p400_l30849"
+   },
+   "text": {
+    "value": "Lower edge and outer face of the lamina of a higher vertebra, as far as the base of its spine.",
+    "source": "gray1918_p400_l30849"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "thoracic_spine",
+    "source": "gray1918_p402_l30981"
+   },
+   "movement": {
+    "value": "contralateral_rotation",
+    "source": "gray1918_p402_l30981"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p402_l30981"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Dorsal rami of the spinal nerves",
+  "source": "loyola_rota_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

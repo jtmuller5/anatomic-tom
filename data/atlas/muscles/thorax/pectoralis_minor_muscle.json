@@ -1,0 +1,132 @@
+{
+ "id": "pectoralis_minor_muscle",
+ "name": {
+  "value": "Pectoralis minor muscle",
+  "source": "ta2_p63"
+ },
+ "latin_name": {
+  "value": "Musculus pectoralis minor",
+  "source": "ta2_p63"
+ },
+ "region": {
+  "value": "thorax",
+  "source": "ta2_p63"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p438_l33005"
+   },
+   "landmark": {
+    "value": "near their costal cartilages",
+    "source": "uw_pectoralis_minor_origin"
+   },
+   "text": {
+    "value": "Ribs 3 to 5, upper edge and outer face near the cartilages.",
+    "source": "gray1918_p438_l33005"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p438_l33005"
+   },
+   "landmark": {
+    "value": "Intercostales",
+    "source": "gray1918_p438_l33005"
+   },
+   "text": {
+    "value": "The sheet over the intercostal muscles.",
+    "source": "gray1918_p438_l33005"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p438_l33005"
+   },
+   "landmark": {
+    "value": "coracoid process",
+    "source": "gray1918_p438_l33005"
+   },
+   "text": {
+    "value": "Inner edge and top of the coracoid process, by a flat tendon.",
+    "source": "gray1918_p438_l33005"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "gray1918_p439_l33067"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p439_l33067"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p439_l33067"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_pectoralis_minor_action"
+   },
+   "movement": {
+    "value": "protraction",
+    "source": "uw_pectoralis_minor_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "loyola_pcmn_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "scapulothoracic",
+    "source": "uw_pectoralis_minor_action"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "uw_pectoralis_minor_action"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "uw_pectoralis_minor_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "openstax_m46495_tbl_ch11_08"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "openstax_m46495_tbl_ch11_08"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "openstax_m46495_tbl_ch11_08"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Medial pectoral nerve (C8, T1)",
+  "source": "uw_pectoralis_minor_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

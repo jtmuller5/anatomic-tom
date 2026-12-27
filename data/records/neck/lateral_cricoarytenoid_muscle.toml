@@ -1,0 +1,25 @@
+search = ["CricoaryUvnoidei"]
+refs = ["loyola:lcri"]
+training_areas = []
+
+[nerve]
+text = "Recurrent laryngeal branch of the vagus."
+src = "loyola:lcri#nerve"
+
+[[origin]]
+bone = "cricoid_cartilage"
+landmark = "arch"
+text = "Arch of the cricoid, top edge."
+src = "gray:1082:76153"
+
+[[insertion]]
+bone = "arytenoid_cartilage"
+landmark = "muscular process"
+text = "Arytenoid muscular process, front face."
+src = "gray:1082:76153"
+bone_src = "loyola:lcri#insertion"
+
+[[action]]
+joint = "larynx"
+movement = "closing"
+src = "gray:1083:76260"

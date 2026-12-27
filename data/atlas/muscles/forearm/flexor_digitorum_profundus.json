@@ -1,0 +1,190 @@
+{
+ "id": "flexor_digitorum_profundus",
+ "name": {
+  "value": "Flexor digitorum profundus",
+  "source": "ta2_p70"
+ },
+ "latin_name": {
+  "value": "Flexor profundus digitorum",
+  "source": "ta2_p70"
+ },
+ "region": {
+  "value": "forearm",
+  "source": "ta2_p70"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p448_l33658"
+   },
+   "landmark": {
+    "value": "medial surfaces",
+    "source": "gray1918_p448_l33658"
+   },
+   "text": {
+    "value": "Upper three quarters of the front and inner faces of the ulna.",
+    "source": "gray1918_p448_l33658"
+   }
+  },
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p448_l33658"
+   },
+   "landmark": {
+    "value": "coronoid process",
+    "source": "gray1918_p448_l33658"
+   },
+   "text": {
+    "value": "A hollow on the inner side of the beak of the ulna.",
+    "source": "gray1918_p448_l33658"
+   }
+  },
+  {
+   "bone": {
+    "value": "ulna",
+    "source": "gray1918_p448_l33658"
+   },
+   "landmark": {
+    "value": "dorsal border",
+    "source": "gray1918_p448_l33658"
+   },
+   "text": {
+    "value": "By a sheet from the back edge of the ulna, shared with the two ulnar wrist muscles.",
+    "source": "gray1918_p448_l33658"
+   }
+  },
+  {
+   "bone": {
+    "value": "interosseous_membrane",
+    "source": "gray1918_p448_l33658"
+   },
+   "landmark": {
+    "value": "interosseous membrane",
+    "source": "gray1918_p448_l33658"
+   },
+   "text": {
+    "value": "The half of the forearm sheet nearest the ulna.",
+    "source": "gray1918_p448_l33658"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_2",
+    "source": "gray1918_p448_l33658"
+   },
+   "landmark": {
+    "value": "bases of the last phalanges",
+    "source": "gray1918_p448_l33658"
+   },
+   "text": {
+    "value": "By four tendons, passing through those of the superficialis, to the base of each end bone.",
+    "source": "gray1918_p448_l33658"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_3",
+    "source": "gray1918_p448_l33658"
+   },
+   "landmark": {
+    "value": "bases of the last phalanges",
+    "source": "gray1918_p448_l33658"
+   },
+   "text": {
+    "value": "By four tendons, passing through those of the superficialis, to the base of each end bone.",
+    "source": "gray1918_p448_l33658"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_4",
+    "source": "gray1918_p448_l33658"
+   },
+   "landmark": {
+    "value": "bases of the last phalanges",
+    "source": "gray1918_p448_l33658"
+   },
+   "text": {
+    "value": "By four tendons, passing through those of the superficialis, to the base of each end bone.",
+    "source": "gray1918_p448_l33658"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_distal_phalanx_5",
+    "source": "gray1918_p448_l33658"
+   },
+   "landmark": {
+    "value": "bases of the last phalanges",
+    "source": "gray1918_p448_l33658"
+   },
+   "text": {
+    "value": "By four tendons, passing through those of the superficialis, to the base of each end bone.",
+    "source": "gray1918_p448_l33658"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "uw_flexor_digitorum_profundus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_digitorum_profundus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_flexor_digitorum_profundus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "loyola_fdp_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_fdp_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_fdp_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "wrist",
+    "source": "uw_flexor_digitorum_profundus_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "uw_flexor_digitorum_profundus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_flexor_digitorum_profundus_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Ulnar nerve to the inner part; the median nerve, by its anterior interosseous branch, to the outer part (C8, T1)",
+  "source": "uw_flexor_digitorum_profundus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "forearms"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

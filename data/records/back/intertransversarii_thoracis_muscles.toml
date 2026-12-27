@@ -1,0 +1,47 @@
+search = ["Intertransversarii", "Intertransversales"]
+refs = ["loyola:intt"]
+training_areas = []
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:intt#nerve"
+
+[[origin]]
+bone = "thoracic_vertebrae"
+landmark = "transverse processes"
+text = "Between the side processes of the lowest three thoracic vertebrae."
+src = "gray:401:30880"
+
+[[origin]]
+bone = "lumbar_vertebra_1"
+landmark = "transverse process"
+text = "The lowest pair reaches on to the side process of L1."
+src = "gray:401:30880"
+landmark_note = "Gray breaks off mid sentence here; the sentence ends on the next page, at the first lumbar vertebra."
+
+[[insertion]]
+bone = "thoracic_vertebrae"
+landmark = "transverse processes"
+text = "The neighbouring side process."
+src = "gray:401:30880"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "lateral_flexion"
+role = "synergist"
+src = "gray:402:30950"
+
+[[action]]
+joint = "thoracic_spine"
+movement = "stabilization"
+role = "stabiliser"
+src = "openstax:m46484:fs-id2080091"
+
+[[second]]
+src = "openstax:m46484:fs-id2080091"
+origin = ["vertebrae"]
+action = ["stabilization"]
+not_claimed = { flexion = "that sentence is about the scalene muscles", lateral_flexion = "that sentence is about the scalene muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

@@ -1,0 +1,25 @@
+search = ["tympanic cavity"]
+refs = ["loyola:stap"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), nerve to stapedius"
+src = "loyola:stap#nerve"
+
+[[origin]]
+bone = "temporal"
+landmark = "pyramidal eminence"
+text = "Inside the hollow cone on the back wall of the middle ear."
+src = "gray:1046:73628"
+bone_src = "gray:1037:72936"
+
+[[insertion]]
+bone = "stapes"
+landmark = "neck of the stapes"
+text = "Back face of the neck of the stapes."
+src = "gray:1046:73628"
+
+[[action]]
+joint = "middle_ear"
+movement = "damping"
+src = "loyola:stap#action"

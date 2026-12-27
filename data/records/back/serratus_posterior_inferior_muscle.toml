@@ -1,0 +1,51 @@
+search = ["Serrati", "Serratus posticus inferior"]
+refs = ["loyola:spi"]
+training_areas = []
+
+[nerve]
+text = "Intercostal nerves (anterior rami of T9 to T12)"
+src = "loyola:spi#nerve"
+
+[[origin]]
+bone = "thoracic_vertebra_11"
+landmark = "spinous process"
+text = "Spinous process of T11, by a thin tendon sheet joined to the thoracolumbar fascia."
+src = "gray:404:31089"
+bone_src = "loyola:spi#origin"
+
+[[origin]]
+bone = "thoracic_vertebra_12"
+landmark = "spinous process"
+text = "Spinous process of T12."
+src = "gray:404:31089"
+bone_src = "loyola:spi#origin"
+
+[[origin]]
+bone = "lumbar_vertebrae"
+landmark = "spinous processes"
+text = "Spinous processes of the top 2 or 3 lumbar vertebrae."
+src = "gray:404:31089"
+bone_src = "loyola:spi#origin"
+
+[[origin]]
+bone = "ligament"
+landmark = "supraspinous ligament"
+text = "The supraspinous ligament."
+src = "gray:404:31089"
+
+[[insertion]]
+bone = "ribs"
+landmark = "inferior borders"
+text = "Lower edges of the last four ribs, a little past their angles, by four slips."
+src = "gray:404:31089"
+
+[[action]]
+joint = "costovertebral"
+movement = "depression"
+src = "gray:407:31309"
+
+[[action]]
+joint = "costovertebral"
+movement = "stabilization"
+src = "gray:407:31309"
+role = "stabiliser"

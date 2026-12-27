@@ -1,0 +1,132 @@
+{
+ "id": "obturator_externus",
+ "name": {
+  "value": "Obturator externus",
+  "source": "ta2_p75"
+ },
+ "latin_name": {
+  "value": "Obturator externus",
+  "source": "ta2_p75"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p75"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "pubis",
+    "source": "gray1918_p477_l35630"
+   },
+   "landmark": {
+    "value": "rami of the pubis",
+    "source": "gray1918_p477_l35630"
+   },
+   "text": {
+    "value": "Bone around the inner side of the large hole in the hip bone.",
+    "source": "gray1918_p477_l35630"
+   }
+  },
+  {
+   "bone": {
+    "value": "ischium",
+    "source": "gray1918_p477_l35630"
+   },
+   "landmark": {
+    "value": "inferior ramus",
+    "source": "gray1918_p477_l35630"
+   },
+   "text": {
+    "value": "Lower branch of the ischium beside the same hole.",
+    "source": "gray1918_p477_l35630"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p477_l35630"
+   },
+   "landmark": {
+    "value": "obturator membrane",
+    "source": "gray1918_p477_l35630"
+   },
+   "text": {
+    "value": "Inner two thirds of the outer face of the sheet closing that hole.",
+    "source": "gray1918_p477_l35630"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p477_l35630"
+   },
+   "landmark": {
+    "value": "tendinous arch",
+    "source": "gray1918_p477_l35630"
+   },
+   "text": {
+    "value": "The fibrous arch that completes the obturator canal.",
+    "source": "gray1918_p477_l35630"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p477_l35630"
+   },
+   "landmark": {
+    "value": "trochanteric fossa",
+    "source": "gray1918_p477_l35630"
+   },
+   "text": {
+    "value": "A tendon passing behind the neck of the thigh bone to the pit inside the greater trochanter.",
+    "source": "gray1918_p477_l35630"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_obturator_externus_action"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "uw_obturator_externus_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "uw_obturator_externus_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "hip",
+    "source": "uw_obturator_externus_action"
+   },
+   "movement": {
+    "value": "adduction",
+    "source": "uw_obturator_externus_action"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "uw_obturator_externus_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior division of the obturator nerve (L2 to L4)",
+  "source": "loyola_obex_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

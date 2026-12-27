@@ -1,0 +1,76 @@
+{
+ "id": "articularis_genus_muscle",
+ "name": {
+  "value": "Articularis genus muscle",
+  "source": "ta2_p74"
+ },
+ "latin_name": {
+  "value": "Musculus articularis genus",
+  "source": "ta2_p74"
+ },
+ "region": {
+  "value": "thigh",
+  "source": "ta2_p74"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "femur",
+    "source": "gray1918_p471_l35154"
+   },
+   "landmark": {
+    "value": "body of the femur",
+    "source": "gray1918_p471_l35154"
+   },
+   "text": {
+    "value": "Front of the lower shaft of the thigh bone, below vastus intermedius.",
+    "source": "gray1918_p471_l35154"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "joint_capsule",
+    "source": "gray1918_p471_l35154"
+   },
+   "landmark": {
+    "value": "synovial membrane of the knee-joint",
+    "source": "gray1918_p471_l35154"
+   },
+   "text": {
+    "value": "Upper part of the knee joint lining, at the top of the pouch above the kneecap.",
+    "source": "gray1918_p471_l35154"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "knee_capsule",
+    "source": "loyola_art_action"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "loyola_art_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_art_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Posterior division of the femoral nerve (L3, L4)",
+  "source": "loyola_art_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

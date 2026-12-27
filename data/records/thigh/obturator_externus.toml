@@ -1,0 +1,56 @@
+search = ["Obturator externus"]
+refs = ["uw:obturator-externus", "loyola:obex"]
+training_areas = []
+
+[nerve]
+text = "Posterior division of the obturator nerve (L2 to L4)"
+src = "loyola:obex#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "rami of the pubis"
+text = "Bone around the inner side of the large hole in the hip bone."
+src = "gray:477:35630"
+
+[[origin]]
+bone = "ischium"
+landmark = "inferior ramus of the ischium"
+text = "Lower branch of the ischium beside the same hole."
+src = "gray:477:35630"
+
+[[origin]]
+bone = "ligament"
+landmark = "obturator membrane"
+text = "Inner two thirds of the outer face of the sheet closing that hole."
+src = "gray:477:35630"
+
+[[origin]]
+bone = "tendon"
+landmark = "tendinous arch"
+text = "The fibrous arch that completes the obturator canal."
+src = "gray:477:35630"
+
+[[insertion]]
+bone = "femur"
+landmark = "trochanteric fossa"
+text = "A tendon passing behind the neck of the thigh bone to the pit inside the greater trochanter."
+src = "gray:477:35630"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+src = "uw:obturator-externus#action"
+
+[[action]]
+joint = "hip"
+movement = "adduction"
+role = "synergist"
+src = "uw:obturator-externus#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2472929"
+action = ["lateral_rotation"]
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+action = ["lateral_rotation"]

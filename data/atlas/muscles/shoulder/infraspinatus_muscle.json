@@ -1,0 +1,120 @@
+{
+ "id": "infraspinatus_muscle",
+ "name": {
+  "value": "Infraspinatus muscle",
+  "source": "ta2_p69"
+ },
+ "latin_name": {
+  "value": "Musculus infraspinatus",
+  "source": "ta2_p69"
+ },
+ "region": {
+  "value": "shoulder",
+  "source": "ta2_p69"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "scapula",
+    "source": "gray1918_p441_l33194"
+   },
+   "landmark": {
+    "value": "infraspinous fossa",
+    "source": "uw_infraspinatus_origin"
+   },
+   "text": {
+    "value": "Inner two thirds of the infraspinous fossa and the ridges on it.",
+    "source": "gray1918_p441_l33194"
+   }
+  },
+  {
+   "bone": {
+    "value": "fascia",
+    "source": "gray1918_p441_l33194"
+   },
+   "landmark": {
+    "value": "infraspinous fascia",
+    "source": "gray1918_p441_l33194"
+   },
+   "text": {
+    "value": "The fascia covering the muscle.",
+    "source": "gray1918_p441_l33194"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "humerus",
+    "source": "gray1918_p441_l33194"
+   },
+   "landmark": {
+    "value": "middle facet of the greater tuberosity",
+    "source": "uw_infraspinatus_insertion"
+   },
+   "text": {
+    "value": "Middle facet on the greater tubercle.",
+    "source": "gray1918_p441_l33194"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p442_l33234"
+   },
+   "movement": {
+    "value": "lateral_rotation",
+    "source": "gray1918_p442_l33234"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p442_l33234"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p442_l33234"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "gray1918_p442_l33234"
+   },
+   "role": {
+    "value": "synergist",
+    "source": "gray1918_p442_l33234"
+   }
+  },
+  {
+   "joint": {
+    "value": "glenohumeral",
+    "source": "gray1918_p442_l33234"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p442_l33234"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p442_l33234"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Suprascapular nerve (C5, C6)",
+  "source": "uw_infraspinatus_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "rotator_cuff"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

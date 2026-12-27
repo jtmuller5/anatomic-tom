@@ -1,0 +1,57 @@
+search = ["Adductor longus"]
+refs = ["uw:adductor-longus", "loyola:adlg"]
+training_areas = ["adductors"]
+
+[nerve]
+text = "Anterior division of the obturator nerve (L2, L3)"
+src = "loyola:adlg#nerve"
+
+[[origin]]
+bone = "pubis"
+landmark = "symphysis"
+text = "A narrow flat tendon on the front of the pubis, in the angle between its crest and the joint in the midline."
+src = "gray:472:35288"
+
+[[insertion]]
+bone = "femur"
+landmark = "linea aspera"
+text = "The ridge down the back of the thigh bone, between vastus medialis and adductor magnus."
+src = "gray:472:35288"
+bone_src = "uw:adductor-longus#insertion"
+
+[[action]]
+joint = "hip"
+movement = "adduction"
+src = "uw:adductor-longus#action"
+
+[[action]]
+joint = "hip"
+movement = "flexion"
+role = "synergist"
+src = "uw:adductor-longus#action"
+role_src = "gray:474:35379"
+
+[[action]]
+joint = "hip"
+movement = "lateral_rotation"
+role = "synergist"
+src = "uw:adductor-longus#action"
+
+[[second]]
+src = "openstax:m46482:fs-id2875826"
+action = ["flexion", "lateral_rotation", "medial_rotation"]
+not_claimed = { extension = "said of the adductor magnus in the same sentence" }
+
+[[second]]
+src = "openstax:m46482:fs-id2252429"
+action = ["adduction"]
+not_claimed = { flexion = "said of the gracilis, which flexes the leg at the knee" }
+
+[[second]]
+src = "openstax:m46482:fs-id1546298"
+action = ["adduction", "medial_rotation"]
+
+[[second]]
+src = "openstax:m46482:fs-id2786015"
+origin = ["pubis"]
+action = ["adduction", "flexion"]

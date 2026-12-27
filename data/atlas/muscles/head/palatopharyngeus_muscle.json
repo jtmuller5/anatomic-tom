@@ -1,0 +1,104 @@
+{
+ "id": "palatopharyngeus_muscle",
+ "name": {
+  "value": "Palatopharyngeus muscle",
+  "source": "ta2_p57"
+ },
+ "latin_name": {
+  "value": "Musculus palatopharyngeus",
+  "source": "ta2_p57"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p57"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "aponeurosis",
+    "source": "loyola_palp_origin"
+   },
+   "landmark": {
+    "value": "palatine aponeurosis",
+    "source": "loyola_palp_origin"
+   },
+   "text": {
+    "value": "The soft palate, in two bundles.",
+    "source": "loyola_palp_origin"
+   }
+  },
+  {
+   "bone": {
+    "value": "palatine",
+    "source": "loyola_palp_origin"
+   },
+   "landmark": {
+    "value": "hard palate",
+    "source": "loyola_palp_origin"
+   },
+   "text": {
+    "value": "Rear edge of the bony palate.",
+    "source": "loyola_palp_origin"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "thyroid_cartilage",
+    "source": "gray1918_p1139_l80197"
+   },
+   "landmark": {
+    "value": "posterior border of the thyroid cartilage",
+    "source": "gray1918_p1139_l80197"
+   },
+   "text": {
+    "value": "Rear edge of the thyroid cartilage, together with the stylopharyngeus.",
+    "source": "gray1918_p1139_l80197"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "pharynx",
+    "source": "gray1918_p1140_l80242"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p1140_l80242"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p1140_l80242"
+   }
+  },
+  {
+   "joint": {
+    "value": "larynx",
+    "source": "loyola_palp_action"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "loyola_palp_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_palp_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Pharyngeal branch of the vagus (X), with motor fibres from the cranial accessory (XI)",
+  "source": "loyola_palp_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

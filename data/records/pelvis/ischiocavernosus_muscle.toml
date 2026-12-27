@@ -1,0 +1,35 @@
+search = ["Erector penis", "Erector clitoridis"]
+refs = ["loyola:isho"]
+training_areas = []
+
+[nerve]
+text = "Perineal branch of the pudendal nerve (S2, S3, S4)"
+src = "loyola:isho#nerve"
+
+[[origin]]
+bone = "ischium"
+landmark = "tuberosity"
+text = "Inner face of the ischial tuberosity, behind the crus."
+src = "gray:428:32480"
+
+[[origin]]
+bone = "pubis"
+landmark = "rami of the pubis"
+text = "Pubic ramus beside the crus."
+src = "gray:428:32480"
+
+[[origin]]
+bone = "ischium"
+landmark = "rami of the pubis and ischium"
+text = "Ischial ramus beside the crus."
+src = "gray:428:32480"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "crus"
+text = "Tendon sheet on the sides and underside of the crus of the penis or clitoris."
+src = "gray:428:32480"
+
+[[second]]
+src = "openstax:m46485:fs-id1990564"
+origin = ["pubis", "ischium"]

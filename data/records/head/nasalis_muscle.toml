@@ -1,0 +1,49 @@
+search = ["Procerus", "NasaUs"]
+refs = ["loyola:nas"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII)"
+src = "gray:382:29723"
+
+[[origin]]
+bone = "maxilla"
+landmark = "maxilla"
+text = "From the maxilla above and to the side of the hollow over the front teeth."
+src = "gray:382:29699"
+
+[[insertion]]
+bone = "aponeurosis"
+landmark = "aponeurosis"
+text = "A thin tendon sheet across the bridge of the nose, shared with the other side."
+src = "gray:382:29699"
+
+[[insertion]]
+bone = "nasal_cartilage"
+landmark = "greater alar cartilage"
+text = "Alar fibres: the large cartilage of the nostril."
+src = "gray:382:29699"
+
+[[insertion]]
+bone = "skin"
+landmark = "point of the nose"
+text = "Alar fibres: skin at the tip of the nose."
+src = "gray:382:29699"
+
+[[action]]
+joint = "nose"
+movement = "constriction"
+src = "gray:382:29725"
+
+[[action]]
+joint = "nose"
+movement = "dilation"
+role = "prime_mover"
+src = "openstax:m46484:fs-id2319967"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["dilation", "compression"]
+origin = ["maxilla"]
+insertion = ["nasal"]
+not_claimed = { compression = "the sentence compresses the cartilage to flare the nostril, recorded as dilation" }

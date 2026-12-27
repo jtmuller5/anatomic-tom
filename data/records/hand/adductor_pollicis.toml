@@ -1,0 +1,64 @@
+search = ["Adductor pollicis", "Adductor poUicis"]
+refs = ["uw:adductor-pollicis", "loyola:adpo"]
+training_areas = []
+
+[nerve]
+text = "Deep branch of the ulnar nerve (C8, T1)"
+src = "uw:adductor-pollicis#nerve"
+
+[[origin]]
+bone = "capitate"
+landmark = "capitate bone"
+text = "Oblique head: the large middle wrist bone."
+src = "gray:462:34564"
+
+[[origin]]
+bone = "metacarpal_2"
+landmark = "metacarpals"
+text = "Oblique head: base of the index hand bone."
+src = "gray:462:34564"
+
+[[origin]]
+bone = "metacarpal_3"
+landmark = "metacarpals"
+text = "Oblique head: base of the middle finger's hand bone."
+src = "gray:462:34564"
+
+[[origin]]
+bone = "trapezoid"
+landmark = "trapezoid"
+text = "Oblique head: the trapezoid wrist bone."
+src = "loyola:adpo#origin"
+
+[[origin]]
+bone = "ligament"
+landmark = "intercarpal ligaments"
+text = "Oblique head: ligaments between the wrist bones."
+src = "gray:462:34564"
+
+[[origin]]
+bone = "tendon"
+landmark = "Flexor carpi radialis"
+text = "Oblique head: the sheath of the radial wrist flexor tendon."
+src = "gray:462:34564"
+
+[[origin]]
+bone = "metacarpal_3"
+landmark = "volar surface of the third metacarpal"
+text = "Transverse head: lower two thirds of the palm side of the middle finger's hand bone."
+src = "gray:462:34581"
+
+[[insertion]]
+bone = "hand_proximal_phalanx_1"
+landmark = "base of the first phalanx"
+text = "Both heads: inner edge of the base of the first thumb bone, with a sesamoid bone in the tendon."
+src = "gray:462:34564"
+
+[[action]]
+joint = "thumb_carpometacarpal"
+movement = "adduction"
+src = "loyola:adpo#action"
+
+[[second]]
+src = "openstax:m46495:tbl-ch11_09"
+action = ["adduction"]

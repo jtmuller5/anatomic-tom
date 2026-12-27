@@ -1,0 +1,45 @@
+search = ["Pterygoideus internus"]
+training_areas = []
+
+[[origin]]
+bone = "maxilla"
+landmark = "tuberosity of the maxilla"
+text = "Rounded back end of the maxilla."
+src = "gray:387:30005"
+
+[[origin]]
+bone = "palatine"
+landmark = "pyramidal process of the palatine"
+text = "Outer faces of the same process."
+src = "gray:387:30005"
+
+[[insertion]]
+bone = "mandible"
+landmark = "angle of the mandible"
+text = "Inner face of the jaw at the angle."
+src = "gray:387:30005"
+
+[[insertion]]
+bone = "mandible"
+landmark = "ramus"
+text = "Inner face of the upright part, low and to the back."
+src = "gray:387:30005"
+
+[[action]]
+joint = "temporomandibular"
+movement = "elevation"
+src = "gray:387:30019"
+
+[[action]]
+joint = "temporomandibular"
+movement = "protrusion"
+role = "synergist"
+src = "gray:387:30019"
+
+[[action]]
+joint = "temporomandibular"
+movement = "lateral_excursion"
+role = "synergist"
+src = "gray:387:30019"
+role_src = "loyola:mpte#action"
+text = "One side."

@@ -1,0 +1,132 @@
+{
+ "id": "serratus_posterior_inferior_muscle",
+ "name": {
+  "value": "Serratus posterior inferior muscle",
+  "source": "ta2_p61"
+ },
+ "latin_name": {
+  "value": "Musculus serratus posterior inferior",
+  "source": "ta2_p61"
+ },
+ "region": {
+  "value": "back",
+  "source": "ta2_p61"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "thoracic_vertebra_11",
+    "source": "loyola_spi_origin"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p404_l31089"
+   },
+   "text": {
+    "value": "Spinous process of T11, by a thin tendon sheet joined to the thoracolumbar fascia.",
+    "source": "gray1918_p404_l31089"
+   }
+  },
+  {
+   "bone": {
+    "value": "thoracic_vertebra_12",
+    "source": "loyola_spi_origin"
+   },
+   "landmark": {
+    "value": "spinous process",
+    "source": "gray1918_p404_l31089"
+   },
+   "text": {
+    "value": "Spinous process of T12.",
+    "source": "gray1918_p404_l31089"
+   }
+  },
+  {
+   "bone": {
+    "value": "lumbar_vertebrae",
+    "source": "loyola_spi_origin"
+   },
+   "landmark": {
+    "value": "spinous processes",
+    "source": "gray1918_p404_l31089"
+   },
+   "text": {
+    "value": "Spinous processes of the top 2 or 3 lumbar vertebrae.",
+    "source": "gray1918_p404_l31089"
+   }
+  },
+  {
+   "bone": {
+    "value": "ligament",
+    "source": "gray1918_p404_l31089"
+   },
+   "landmark": {
+    "value": "supraspinous ligament",
+    "source": "gray1918_p404_l31089"
+   },
+   "text": {
+    "value": "The supraspinous ligament.",
+    "source": "gray1918_p404_l31089"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "ribs",
+    "source": "gray1918_p404_l31089"
+   },
+   "landmark": {
+    "value": "inferior borders",
+    "source": "gray1918_p404_l31089"
+   },
+   "text": {
+    "value": "Lower edges of the last four ribs, a little past their angles, by four slips.",
+    "source": "gray1918_p404_l31089"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p407_l31309"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p407_l31309"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p407_l31309"
+   }
+  },
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p407_l31309"
+   },
+   "movement": {
+    "value": "stabilization",
+    "source": "gray1918_p407_l31309"
+   },
+   "role": {
+    "value": "stabiliser",
+    "source": "gray1918_p407_l31309"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Intercostal nerves (anterior rami of T9 to T12)",
+  "source": "loyola_spi_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

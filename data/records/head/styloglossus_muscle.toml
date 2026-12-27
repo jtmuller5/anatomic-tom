@@ -1,0 +1,58 @@
+refs = ["loyola:stgl"]
+training_areas = []
+
+[nerve]
+text = "Hypoglossal nerve (XII)"
+src = "loyola:stgl#nerve"
+
+[[origin]]
+bone = "temporal"
+landmark = "styloid process"
+text = "Front and side of the styloid process close to its tip."
+src = "gray:1130:79521"
+bone_src = "wiki:Styloglossus@1391814743#infobox"
+
+[[origin]]
+bone = "ligament"
+landmark = "stylomandibular ligament"
+text = "From the band running from the styloid to the jaw."
+src = "gray:1130:79521"
+
+[[insertion]]
+bone = "organ"
+landmark = "side of the tongue"
+text = "Splits on the side of the tongue into a lengthwise and a crossing part."
+src = "gray:1130:79521"
+
+[[action]]
+joint = "tongue"
+movement = "elevation"
+src = "gray:1131:79603"
+
+[[action]]
+joint = "tongue"
+movement = "retraction"
+src = "gray:1131:79603"
+
+[[second]]
+src = "openstax:m46484:fs-id1917122"
+action = ["tongue elevation", "tongue retraction"]
+origin = ["temporal"]
+not_claimed = { depression = "from the sentences on other muscles", protrusion = "from the sentences on other muscles", mandible = "from the sentences on other muscles", shape_change = "from the sentences on other muscles", hyoid = "from the sentences on other muscles" }
+
+[[second]]
+src = "openstax:m46484:fs-id2367016"
+action = ["elevation", "retraction"]
+origin = ["temporal"]
+not_claimed = { depression = "from the genioglossus sentence", protrusion = "from the genioglossus sentence", mandible = "from the genioglossus sentence" }
+
+[[second]]
+src = "openstax:m46484:fs-id2253683"
+action = ["tongue elevation", "tongue retraction"]
+not_claimed = { depression = "from the other muscles in the sentence", protrusion = "from the other muscles in the sentence", stabilization = "from the other muscles in the sentence", shape_change = "from the other muscles in the sentence" }
+
+[[second]]
+src = "openstax:m46484:eip-id2585876"
+action = []
+origin = []
+not_claimed = { mandible = "an example of a bone for the group" }

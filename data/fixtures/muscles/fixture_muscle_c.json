@@ -1,0 +1,27 @@
+{
+ "id": "fixture_muscle_c",
+ "fixture": true,
+ "name": {
+  "value": "Fixture muscle C with a deliberately very long name",
+  "source": "fixture_source"
+ },
+ "latin_name": {
+  "value": null,
+  "source": "fixture_source"
+ },
+ "region": {
+  "value": "abdomen",
+  "source": "fixture_source"
+ },
+ "paired": {
+  "value": false,
+  "source": "fixture_source"
+ },
+ "origins": [],
+ "insertions": [],
+ "actions": [],
+ "training_areas": {
+  "value": [],
+  "source": "fixture_source"
+ }
+}

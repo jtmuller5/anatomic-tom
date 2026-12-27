@@ -1,0 +1,90 @@
+{
+ "id": "depressor_labii_inferioris",
+ "name": {
+  "value": "Depressor labii inferioris",
+  "source": "ta2_p56"
+ },
+ "latin_name": {
+  "value": "Depressor labii inferioris",
+  "source": "ta2_p56"
+ },
+ "region": {
+  "value": "head",
+  "source": "ta2_p56"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "mandible",
+    "source": "gray1918_p383_l29789"
+   },
+   "landmark": {
+    "value": "oblique line",
+    "source": "gray1918_p383_l29789"
+   },
+   "text": {
+    "value": "On the oblique ridge, in the stretch from the chin midline out to the mental foramen.",
+    "source": "gray1918_p383_l29789"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "skin",
+    "source": "gray1918_p383_l29789"
+   },
+   "landmark": {
+    "value": "skin of the lower lip",
+    "source": "gray1918_p383_l29789"
+   },
+   "text": {
+    "value": "Skin of the lower lip, mixing with the ring muscle of the mouth.",
+    "source": "gray1918_p383_l29789"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p383_l29807"
+   },
+   "movement": {
+    "value": "depression",
+    "source": "gray1918_p383_l29807"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p383_l29807"
+   }
+  },
+  {
+   "joint": {
+    "value": "mouth",
+    "source": "gray1918_p383_l29807"
+   },
+   "movement": {
+    "value": "retraction",
+    "source": "gray1918_p383_l29807"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p383_l29807"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Facial nerve (VII), mandibular branch",
+  "source": "loyola_dli_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,20 @@
+search = ["Obliquus auriculae", "Auriculares", "Obliquus auricula"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), posterior auricular branch"
+src = "gray:1035:72794"
+
+[[origin]]
+bone = "auricular_cartilage"
+landmark = "rear upper concha"
+text = "High on the back of the bowl of the ear."
+src = "gray:1035:72791"
+landmark_note = "Gray places it high and rearward."
+
+[[insertion]]
+bone = "auricular_cartilage"
+landmark = "convexity above the concha"
+text = "The swelling just above it."
+src = "gray:1035:72791"
+landmark_note = "Gray: the convexity immediately above it."

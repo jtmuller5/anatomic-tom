@@ -1,0 +1,132 @@
+{
+ "id": "scalenus_anterior_muscle",
+ "name": {
+  "value": "Scalenus anterior muscle",
+  "source": "ta2_p58"
+ },
+ "latin_name": {
+  "value": "Musculus scalenus anterior",
+  "source": "ta2_p58"
+ },
+ "region": {
+  "value": "neck",
+  "source": "ta2_p58"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "cervical_vertebrae",
+    "source": "gray1918_p396_l30565"
+   },
+   "landmark": {
+    "value": "anterior tubercles of the transverse processes",
+    "source": "gray1918_p396_l30565"
+   },
+   "text": {
+    "value": "Front bumps of the side processes, C3 to C6.",
+    "source": "gray1918_p396_l30565"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "rib_1",
+    "source": "loyola_sa_insertion"
+   },
+   "landmark": {
+    "value": "scalene tubercle",
+    "source": "gray1918_p396_l30565"
+   },
+   "text": {
+    "value": "A tubercle on the inner edge of rib one.",
+    "source": "gray1918_p396_l30565"
+   }
+  },
+  {
+   "bone": {
+    "value": "rib_1",
+    "source": "loyola_sa_insertion"
+   },
+   "landmark": {
+    "value": "ridge in front of the subclavian groove",
+    "source": "gray1918_p396_l30565"
+   },
+   "text": {
+    "value": "Ridge on top of rib one, ahead of the subclavian groove.",
+    "source": "gray1918_p396_l30565"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "costovertebral",
+    "source": "gray1918_p396_l30593"
+   },
+   "movement": {
+    "value": "elevation",
+    "source": "gray1918_p396_l30593"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30593"
+   },
+   "text": {
+    "value": "Acting from above.",
+    "source": "gray1918_p396_l30593"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p396_l30593"
+   },
+   "movement": {
+    "value": "lateral_flexion",
+    "source": "gray1918_p396_l30593"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30593"
+   },
+   "text": {
+    "value": "One side, acting from below. OpenStax says the head.",
+    "source": "gray1918_p396_l30593"
+   }
+  },
+  {
+   "joint": {
+    "value": "cervical_spine",
+    "source": "gray1918_p396_l30593"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "gray1918_p396_l30593"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "gray1918_p396_l30593"
+   },
+   "text": {
+    "value": "Both sides, acting from below. Slight. OpenStax says the head.",
+    "source": "gray1918_p396_l30593"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Front branches of the spinal nerves C5 and C6",
+  "source": "loyola_sa_nerve"
+ },
+ "training_areas": {
+  "value": [
+   "neck"
+  ],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

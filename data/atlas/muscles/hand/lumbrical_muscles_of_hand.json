@@ -1,0 +1,174 @@
+{
+ "id": "lumbrical_muscles_of_hand",
+ "name": {
+  "value": "Lumbrical muscles of hand",
+  "source": "ta2_p71"
+ },
+ "latin_name": {
+  "value": "Musculi lumbricales manus",
+  "source": "ta2_p71"
+ },
+ "region": {
+  "value": "hand",
+  "source": "ta2_p71"
+ },
+ "paired": {
+  "value": true,
+  "source": "atlas_list"
+ },
+ "origins": [
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p464_l34671"
+   },
+   "landmark": {
+    "value": "Flexor digitorum profundus",
+    "source": "gray1918_p464_l34671"
+   },
+   "text": {
+    "value": "For the index finger. From the thumb side of the deep flexor tendon to the index finger.",
+    "source": "gray1918_p464_l34671"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p464_l34671"
+   },
+   "landmark": {
+    "value": "Flexor digitorum profundus",
+    "source": "gray1918_p464_l34671"
+   },
+   "text": {
+    "value": "For the middle finger. From the thumb side of the deep flexor tendon to the middle finger.",
+    "source": "gray1918_p464_l34671"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p464_l34671"
+   },
+   "landmark": {
+    "value": "Flexor digitorum profundus",
+    "source": "gray1918_p464_l34671"
+   },
+   "text": {
+    "value": "For the ring finger. From the facing sides of the deep flexor tendons to the middle and ring fingers.",
+    "source": "gray1918_p464_l34671"
+   }
+  },
+  {
+   "bone": {
+    "value": "tendon",
+    "source": "gray1918_p464_l34671"
+   },
+   "landmark": {
+    "value": "Flexor digitorum profundus",
+    "source": "gray1918_p464_l34671"
+   },
+   "text": {
+    "value": "For the little finger. From the facing sides of the deep flexor tendons to the ring and little fingers.",
+    "source": "gray1918_p464_l34671"
+   }
+  }
+ ],
+ "insertions": [
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_2",
+    "source": "loyola_lumh_insertion"
+   },
+   "landmark": {
+    "value": "expansion",
+    "source": "loyola_lumh_insertion"
+   },
+   "text": {
+    "value": "On the index finger: the thumb side of the extensor sheet, over the back of the first bone.",
+    "source": "loyola_lumh_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_3",
+    "source": "loyola_lumh_insertion"
+   },
+   "landmark": {
+    "value": "expansion",
+    "source": "loyola_lumh_insertion"
+   },
+   "text": {
+    "value": "On the middle finger: the thumb side of the extensor sheet, over the back of the first bone.",
+    "source": "loyola_lumh_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_4",
+    "source": "loyola_lumh_insertion"
+   },
+   "landmark": {
+    "value": "expansion",
+    "source": "loyola_lumh_insertion"
+   },
+   "text": {
+    "value": "On the ring finger: the thumb side of the extensor sheet, over the back of the first bone.",
+    "source": "loyola_lumh_insertion"
+   }
+  },
+  {
+   "bone": {
+    "value": "hand_proximal_phalanx_5",
+    "source": "loyola_lumh_insertion"
+   },
+   "landmark": {
+    "value": "expansion",
+    "source": "loyola_lumh_insertion"
+   },
+   "text": {
+    "value": "On the little finger: the thumb side of the extensor sheet, over the back of the first bone.",
+    "source": "loyola_lumh_insertion"
+   }
+  }
+ ],
+ "actions": [
+  {
+   "joint": {
+    "value": "metacarpophalangeal",
+    "source": "loyola_lumh_action"
+   },
+   "movement": {
+    "value": "flexion",
+    "source": "loyola_lumh_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_lumh_action"
+   }
+  },
+  {
+   "joint": {
+    "value": "interphalangeal_hand",
+    "source": "loyola_lumh_action"
+   },
+   "movement": {
+    "value": "extension",
+    "source": "loyola_lumh_action"
+   },
+   "role": {
+    "value": "unspecified",
+    "source": "loyola_lumh_action"
+   }
+  }
+ ],
+ "nerve": {
+  "value": "Median nerve for the two on the thumb side, ulnar nerve (deep branch) for the other two (C8, T1)",
+  "source": "loyola_lumh_nerve"
+ },
+ "training_areas": {
+  "value": [],
+  "source": "area_mapping"
+ },
+ "licence": "CC BY 4.0, anatomic-tom by Joe Muller; what it cites keeps its own licence"
+}

@@ -1,0 +1,69 @@
+search = ["Multifidus"]
+refs = ["loyola:mult"]
+training_areas = ["erectors"]
+training_areas_why = "Back extension work loads these deep extensors along with the erector spinae."
+
+[nerve]
+text = "Dorsal rami of the spinal nerves"
+src = "loyola:mult#nerve"
+
+[[origin]]
+bone = "sacrum"
+landmark = "back of the sacrum"
+text = "Back of the sacrum down to the fourth foramen."
+src = "gray:400:30835"
+
+[[origin]]
+bone = "ligament"
+landmark = "posterior sacroiliac ligaments"
+text = "The posterior sacroiliac ligaments."
+src = "gray:400:30835"
+
+[[origin]]
+bone = "ilium"
+landmark = "posterior superior iliac spine"
+text = "Inner face of the posterior superior iliac spine."
+src = "gray:400:30835"
+
+[[origin]]
+bone = "tendon"
+landmark = "aponeurosis of origin of the Sacrospinalis"
+text = "Common tendon sheet of the erector spinae."
+src = "gray:400:30835"
+
+[[origin]]
+bone = "lumbar_vertebrae"
+landmark = "mamillary processes"
+text = "Mammillary processes of every lumbar vertebra."
+src = "gray:400:30835"
+
+[[insertion]]
+bone = "lumbar_vertebrae"
+landmark = "spinous processes"
+text = "Whole length of the spine of a vertebra two to four levels up, or of the next one for the deepest fibres."
+src = "gray:400:30835"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "extension"
+role = "synergist"
+role_src = "openstax:m46484:fs-id2808964"
+src = "loyola:mult#action"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "contralateral_rotation"
+src = "gray:402:30950"
+
+[[action]]
+joint = "lumbar_spine"
+movement = "lateral_flexion"
+role = "synergist"
+src = "openstax:m46484:fs-id2808964"
+
+[[second]]
+src = "openstax:m46484:fs-id2808964"
+action = ["lateral_flexion", "extension"]
+
+[[second]]
+src = "openstax:m46484:fs-id1953872"

@@ -1,0 +1,31 @@
+refs = ["loyola:ris"]
+training_areas = []
+
+[nerve]
+text = "Facial nerve (VII), buccal branch"
+src = "loyola:ris#nerve"
+
+[[origin]]
+bone = "fascia"
+landmark = "fascia over the masseter"
+text = "The sheet that covers the masseter."
+src = "gray:385:29906"
+
+[[insertion]]
+bone = "skin"
+landmark = "angle of the mouth"
+text = "Skin where the lips meet at the side."
+src = "gray:385:29906"
+
+[[action]]
+joint = "mouth"
+movement = "retraction"
+role = "prime_mover"
+src = "gray:385:29917"
+role_src = "openstax:m46484:fs-id2319967"
+
+[[second]]
+src = "openstax:m46484:fs-id2319967"
+action = ["mouth retraction"]
+origin = ["fascia"]
+insertion = ["skin"]
