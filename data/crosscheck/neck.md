@@ -35,7 +35,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - action against Loyola (loyola:dig): disagree; both: depression, elevation; only ours: hyoid protraction
   - Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements.
 - action against Wikipedia (Digastric muscle, infobox, revision 1387366022): disagree; only ours: hyoid elevation, hyoid protraction, larynx elevation, temporomandibular depression; only theirs: opening
-  - The source's phrase is the lowering of the lower jaw recorded.
+  - The page's wording (not copied here) is the lowering of the lower jaw recorded.
 
 ## aryepiglottic_part_of_oblique_arytenoid_muscle
 
@@ -120,9 +120,9 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - action against Loyola (loyola:dig): disagree; both: depression, elevation; only ours: hyoid protraction, hyoid retraction
   - Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements.
 - action against Wikipedia (Digastric muscle, infobox, revision 1387366022): disagree; only ours: hyoid elevation, hyoid protraction, hyoid retraction, larynx elevation, temporomandibular depression; only theirs: opening
-  - The source's phrase is the lowering of the lower jaw recorded.
+  - The page's wording (not copied here) is the lowering of the lower jaw recorded.
 - action against OpenStax (openstax:m46484:fs-id2522796; openstax:m46484:fs-id1917122): disagree; both: depression, elevation; only ours: hyoid protraction, hyoid retraction; only theirs: opening
-  - The source's phrase is the lowering of the lower jaw recorded.
+  - The page's wording (not copied here) is the lowering of the lower jaw recorded.
 
 ## external_part_of_thyroarytenoid_muscle
 
@@ -169,7 +169,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - action against Loyola (loyola:omo): disagree; both: depression; only ours: hyoid retraction
   - This source names fewer movements than the record, which takes the others from the sources cited.
 - action against Wikipedia (Omohyoid muscle, infobox, revision 1387367387): unread
-  - The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name.
+  - The page's wording (not copied here) is recorded as retraction. A sideways pull of the hyoid has no movement name.
 - action against Wikipedia (Omohyoid muscle, infobox, revision 1387367387): disagree; both: depression; only ours: hyoid retraction
   - This source names fewer movements than the record, which takes the others from the sources cited.
 
@@ -284,7 +284,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - action against Loyola (loyola:omo): disagree; both: depression; only ours: hyoid retraction
   - This source names fewer movements than the record, which takes the others from the sources cited.
 - action against Wikipedia (Omohyoid muscle, infobox, revision 1387367387): unread
-  - The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name.
+  - The page's wording (not copied here) is recorded as retraction. A sideways pull of the hyoid has no movement name.
 - action against Wikipedia (Omohyoid muscle, infobox, revision 1387367387): disagree; both: depression; only ours: hyoid retraction
   - This source names fewer movements than the record, which takes the others from the sources cited.
 - action against OpenStax (openstax:m46484:fs-id1531116): disagree; both: depression; only ours: hyoid retraction
@@ -314,7 +314,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - action against Loyola (loyola:dig): disagree; both: elevation; only ours: hyoid retraction
   - Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements.
 - action against Wikipedia (Digastric muscle, infobox, revision 1387366022): disagree; only ours: hyoid elevation, hyoid retraction, larynx elevation; only theirs: opening
-  - The source's phrase is the lowering of the lower jaw recorded.
+  - The page's wording (not copied here) is the lowering of the lower jaw recorded.
 
 ## posterior_cricoarytenoid_muscle
 
@@ -492,7 +492,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - action against Loyola (loyola:omo): disagree; both: depression; only ours: hyoid retraction
   - This source names fewer movements than the record, which takes the others from the sources cited.
 - action against Wikipedia (Omohyoid muscle, infobox, revision 1387367387): unread
-  - The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name.
+  - The page's wording (not copied here) is recorded as retraction. A sideways pull of the hyoid has no movement name.
 - action against Wikipedia (Omohyoid muscle, infobox, revision 1387367387): disagree; both: depression; only ours: hyoid retraction
   - This source names fewer movements than the record, which takes the others from the sources cited.
 

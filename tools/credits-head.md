@@ -24,7 +24,7 @@ Everything computed from the shapes carries the same credit.
 ## Muscle facts
 
 The records state what muscles attach to and what they do. Each field names the source it was read from, and
-[docs/SOURCES.md](docs/SOURCES.md) lists every one with its licence or terms and how it was used. No figures or passages from
+[docs/SOURCES.md](../docs/SOURCES.md) lists every one with its licence or terms and how it was used. No figures or passages from
 a book or paper are passed on. Some cross-check notes quote a few words, with the source named.
 
 ## Names and ids
@@ -51,16 +51,16 @@ photographs or instructions are included.
 
 ## Joint ranges and movement data
 
-The source of every range is in [docs/SOURCES.md](docs/SOURCES.md) (ids that start with `mv_`). Two OpenSim
+The source of every range is in [docs/SOURCES.md](../docs/SOURCES.md) (ids that start with `mv_`). Two OpenSim
 models contribute numbers that are in our data:
 
 - Gait 2392 (Delp, Loan, Hoy, Zajac, Topp, Rosen, Thelen, Anderson, Seth and others), from <https://github.com/opensim-org/opensim-models>, CC BY 3.0. We took axis
-  values and used them on our own skeleton. [Licence and authors](third_party/opensim-gait2392-CC-BY-3.0.txt).
+  values and used them on our own skeleton. [Licence and authors](../third_party/opensim-gait2392-CC-BY-3.0.txt).
 - Rajagopal full body model (Rajagopal et al., IEEE TBME 63(10), 2016, doi:10.1109/TBME.2016.2586891), from
   <https://simtk.org/projects/full_body>, MIT.
-  We took angle values and used them on our own skeleton. [Licence](third_party/opensim-rajagopal-MIT.txt).
+  We took angle values and used them on our own skeleton. [Licence](../third_party/opensim-rajagopal-MIT.txt).
 
 ## Our own parts
 
-Code: MIT, see [LICENSE](LICENSE). Records, computed data, skeleton and movements: CC BY 4.0 by Joe Muller, see
-[LICENSE-DATA](LICENSE-DATA). AI tools (Anthropic's Claude) helped to write the records, the code and the movements.
+Code: MIT, see [LICENSE](../LICENSE). Records, computed data, skeleton and movements: CC BY 4.0 by Joe Muller, see
+[LICENSE-DATA](../LICENSE-DATA). Which folder is under which: [LICENSES.md](../LICENSES.md). AI tools (Anthropic's Claude) helped to write the records, the code and the movements.

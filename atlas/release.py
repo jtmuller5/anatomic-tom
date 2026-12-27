@@ -227,6 +227,11 @@ def write(out: Path, root: Path = ROOT) -> Path:
                             n for n in names
                             if n == "__pycache__" or (Path(where) / n).relative_to(root).as_posix() in left_out])
     shutil.copytree(root / "data/examples/movements", folder / "examples/movements")
+    if (root / "third_party").is_dir():     # the repository's own credits and third-party notices, links and all
+        for name in ("CREDITS.md", "LICENSE", "LICENSES.md", "LICENSE-DATA", "docs/SOURCES.md"):
+            (folder / "credits" / name).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(root / name, folder / "credits" / name)
+        shutil.copytree(root / "third_party", folder / "credits" / "third_party")
     records = sorted((json.loads(p.read_text()) for p in (root / "data/atlas/muscles").rglob("*.json")),
                      key=lambda r: r["id"])
     (folder / "data/muscles.json").write_text("[\n" + ",\n".join(json.dumps(r) for r in records) + "\n]\n")
@@ -255,6 +260,8 @@ def write(out: Path, root: Path = ROOT) -> Path:
                 else ["atlas_own", "bp3d_3_0"] if name == "CREDITS.md" else ["atlas_own"]
             entry = {"kind": "record" if joined else "document", "version": current, "sources": ids,
                      "licence": OURS, "unit": "none", "changes": "Written for this release."}
+        if name.startswith("credits/third_party/"):
+            entry["licence"] = "A third party's notice, under its own terms."
         entry = entry | {"path": name, "bytes": path.stat().st_size, "sha256": digest(path)}
         if name.startswith("meshes/"):
             entry["changes"] += " For the release: decompressed to plain float positions and 32-bit indices."

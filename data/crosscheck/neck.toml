@@ -15,31 +15,31 @@ action_Wikipedia = "Protraction is Loyola's and Wikipedia is silent on it. Wikip
 
 [anterior_belly_of_digastric_muscle]
 action_Loyola = "Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements."
-action_Wikipedia = "The source's phrase is the lowering of the lower jaw recorded."
+action_Wikipedia = "The page's wording (not copied here) is the lowering of the lower jaw recorded."
 
 [posterior_belly_of_digastric_muscle]
 action_Loyola = "Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements."
-action_Wikipedia = "The source's phrase is the lowering of the lower jaw recorded."
+action_Wikipedia = "The page's wording (not copied here) is the lowering of the lower jaw recorded."
 
 [digastric_muscle]
 action_Loyola = "Forward and backward pulls of the hyoid are from Gray's. This source names fewer movements."
-action_Wikipedia = "The source's phrase is the lowering of the lower jaw recorded."
-action_OpenStax = "The source's phrase is the lowering of the lower jaw recorded."
+action_Wikipedia = "The page's wording (not copied here) is the lowering of the lower jaw recorded."
+action_OpenStax = "The page's wording (not copied here) is the lowering of the lower jaw recorded."
 
 [geniohyoid_muscle]
 action = "Loyola does not mention the larynx. Raising it is from OpenStax's sentence on the suprahyoid muscles as a group, and widening the pharynx from its muscle table."
 action_Wikipedia_unread = "Carrying the hyoid up and back is the elevation and retraction recorded."
 
 [inferior_belly_of_omohyoid_muscle]
-action_Wikipedia_unread = "The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name."
+action_Wikipedia_unread = "The page's wording (not copied here) is recorded as retraction. A sideways pull of the hyoid has no movement name."
 action = "This source names fewer movements than the record, which takes the others from the sources cited."
 
 [superior_belly_of_omohyoid_muscle]
-action_Wikipedia_unread = "The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name."
+action_Wikipedia_unread = "The page's wording (not copied here) is recorded as retraction. A sideways pull of the hyoid has no movement name."
 action = "This source names fewer movements than the record, which takes the others from the sources cited."
 
 [omohyoid_muscle]
-action_Wikipedia_unread = "The source's phrase is recorded as retraction. A sideways pull of the hyoid has no movement name."
+action_Wikipedia_unread = "The page's wording (not copied here) is recorded as retraction. A sideways pull of the hyoid has no movement name."
 action = "This source names fewer movements than the record, which takes the others from the sources cited."
 
 [mylohyoid_muscle]

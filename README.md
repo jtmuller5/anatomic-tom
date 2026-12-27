@@ -57,6 +57,8 @@ uv run --no-project --python 3.11 --with 'bpy==4.5.*' python examples/blender_mo
 
 That command uses Blender as a Python package. The script is also written to run inside an installed Blender
 (`blender --background --python examples/blender_movement.py -- pull-up`), which we have not tried.
+On a bare Linux (a container or a server) the Blender package also needs some X libraries. On Debian:
+`apt-get install libx11-6 libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libsm6 libxkbcommon0`.
 
 The muscle and bone GLB files under `data/atlas/meshes/` are compressed with meshopt, which Blender cannot read.
 `uv run python -m atlas release` writes a folder with plain GLB files in `release/`.
@@ -105,6 +107,7 @@ movements were written by hand as descriptions, with AI help, and posed by our o
 
 Code: [MIT](LICENSE). Data, shapes, skeleton and movements: [CC BY 4.0](LICENSE-DATA). Third-party parts keep
 their own licences: [CREDITS.md](CREDITS.md).
+Which folder is under which licence: [LICENSES.md](LICENSES.md).
 
 If you use it, copy this line:
 

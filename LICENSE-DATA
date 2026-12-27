@@ -1,13 +1,3 @@
-anatomic-tom data, Copyright (c) 2026 Joe Muller, licensed under CC BY 4.0.
-
-This licence covers: data/ (records, computed data, meshes, skeleton, movements), vocab/, web/public/data,
-docs/ and the Markdown files. The code is under the MIT licence: see LICENSE.
-
-The 3D shapes are BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0
-International, changed. See CREDITS.md. What a source file cites keeps its own licence.
-
-The full licence text follows.
-
 Attribution 4.0 International
 
 =======================================================================

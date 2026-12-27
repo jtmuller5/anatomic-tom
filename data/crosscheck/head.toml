@@ -37,15 +37,15 @@ action_OpenStax = "OpenStax says both \"opens\" and \"elevates\". Both mean open
 [alar_part_of_nasalis_muscle]
 origin_Loyola = "Loyola and Wikipedia describe the whole nasalis, arising from the maxilla. Gray's gives the alar part its own run from the alar cartilage to the skin, which is recorded here."
 origin_Wikipedia = "Loyola and Wikipedia describe the whole nasalis, arising from the maxilla. Gray's gives the alar part its own run from the alar cartilage to the skin, which is recorded here."
-action_Loyola_unread = "The source's phrase is recorded as dilation and constriction."
+action_Loyola_unread = "The page's wording (not copied here) is recorded as dilation and constriction."
 action_Wikipedia = "Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own."
 
 [transverse_part_of_nasalis_muscle]
-action_Loyola_unread = "The source's phrase is recorded as dilation and constriction."
+action_Loyola_unread = "The page's wording (not copied here) is recorded as dilation and constriction."
 action_Wikipedia = "Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own."
 
 [nasalis_muscle]
-action_Loyola_unread = "The source's phrase is recorded as dilation and constriction."
+action_Loyola_unread = "The page's wording (not copied here) is recorded as dilation and constriction."
 action_Wikipedia = "Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own."
 action_OpenStax = "OpenStax describes flaring as pressing the cartilage. Recorded as dilation; constriction is from Gray's and Loyola."
 origin_Loyola = "\"Frontal process\" is part of the maxilla, not the frontal bone."
@@ -90,16 +90,16 @@ insertion_OpenStax = "Wikipedia and OpenStax start the frontal belly on the apon
 action = "This source names fewer movements. The others are from the sources cited in the record."
 
 [labial_part_of_orbicularis_oris_muscle]
-action_Loyola_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
-action_Wikipedia_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Loyola_unread = "The page's wording (not copied here) and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Wikipedia_unread = "The page's wording (not copied here) and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
 
 [marginal_part_of_orbicularis_oris_muscle]
-action_Loyola_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
-action_Wikipedia_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Loyola_unread = "The page's wording (not copied here) and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Wikipedia_unread = "The page's wording (not copied here) and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
 
 [orbicularis_oris_muscle]
-action_Loyola_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
-action_Wikipedia_unread = "The source's phrase and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Loyola_unread = "The page's wording (not copied here) and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
+action_Wikipedia_unread = "The page's wording (not copied here) and \"pucker\" are recorded as closing, protrusion and compression. The part takes its muscle's actions."
 insertion_Loyola = "Sources name the lip lining, the skin or the ring of fibres. We record lining and skin."
 insertion = "Sources name the lip lining, the skin or the ring of fibres. We record lining and skin."
 
@@ -126,9 +126,9 @@ action_OpenStax = "OpenStax calls it protracting the lip, recorded as protrusion
 
 [occipitalis_muscle]
 origin_Loyola = "Loyola writes one line for both bellies of occipitofrontalis, so it names bones of the other belly. Each record has only its own belly."
-action_Loyola = "The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
-action_Wikipedia_unread = "The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
-action_OpenStax = "The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
+action_Loyola = "The page's wording (not copied here) is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
+action_Wikipedia_unread = "The page's wording (not copied here) is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
+action_OpenStax = "The page's wording (not copied here) is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly."
 
 [orbicularis_oculi_muscle]
 origin_Loyola = "Sources differ in which bones of the medial orbit they name. Gray's gives frontal and maxilla, plus the lacrimal for the lacrimal part."
@@ -170,20 +170,20 @@ action_Wikipedia_unread = "A change in the shape of the ear moves no joint, so n
 origin_Loyola = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
 origin_Wikipedia = "Wikipedia starts it on the temporal fascia. Gray's starts it on the galea, which stands."
 insertion = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
-action_Loyola_unread = "The source's phrase names no direction."
+action_Loyola_unread = "The page's wording (not copied here) names no direction."
 action_Wikipedia_unread = "Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction."
 
 [auricularis_superior_muscle]
 origin_Loyola = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
 origin_Wikipedia = "Wikipedia starts it on the temporal fascia. Gray's starts it on the galea, which stands."
 insertion = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
-action_Loyola_unread = "The source's phrase names no direction."
+action_Loyola_unread = "The page's wording (not copied here) names no direction."
 action_Wikipedia_unread = "Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction."
 
 [auricularis_posterior_muscle]
 origin_Loyola = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
 insertion = "Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow."
-action_Loyola_unread = "The source's phrase names no direction."
+action_Loyola_unread = "The page's wording (not copied here) names no direction."
 action_Wikipedia_unread = "Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction."
 
 [helicis_major_muscle]
@@ -265,17 +265,17 @@ action_Wikipedia = "The jaw joint in the vocabulary calls drawing back retrusion
 [anterior_fascicle_of_palatopharyngeus_muscle]
 insertion_Loyola_unread = "The fibres crossing the midline are part of the pharynx wall insertion, described in the text."
 action_Loyola_unread = "Swallowing and isthmus closing are not movements of a joint in the vocabulary."
-action_Wikipedia_unread = "The source's phrase is the elevation recorded."
+action_Wikipedia_unread = "The page's wording (not copied here) is the elevation recorded."
 
 [posterior_fascicle_of_palatopharyngeus_muscle]
 insertion_Loyola_unread = "The fibres crossing the midline are part of the pharynx wall insertion, described in the text."
 action_Loyola_unread = "Swallowing and isthmus closing are not movements of a joint in the vocabulary."
-action_Wikipedia_unread = "The source's phrase is the elevation recorded."
+action_Wikipedia_unread = "The page's wording (not copied here) is the elevation recorded."
 
 [palatopharyngeus_muscle]
 insertion_Loyola_unread = "The fibres crossing the midline are part of the pharynx wall insertion, described in the text."
 action_Loyola_unread = "Swallowing and isthmus closing are not movements of a joint in the vocabulary."
-action_Wikipedia_unread = "The source's phrase is the elevation recorded."
+action_Wikipedia_unread = "The page's wording (not copied here) is the elevation recorded."
 
 [ceratoglossus_muscle]
 action = "A part takes all its muscle's actions. These pages describe the whole hyoglossus or less than the record has."

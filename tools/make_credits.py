@@ -84,7 +84,7 @@ def source_list() -> str:
 
 
 def credits() -> str:
-    head = (ROOT / "tools" / "credits-head.md").read_text().replace("{{credit}}", CREDIT)
+    head = (ROOT / "tools" / "credits-head.md").read_text().replace("{{credit}}", CREDIT).replace("](../", "](")
     lines = ["## Libraries", "",
              "| name | by | licence | in the built viewer | source |", "|---|---|---|---|---|"]
     for name in sorted(set(dependencies())):

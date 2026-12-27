@@ -47,7 +47,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - insertion against Loyola (loyola:nas): agree ()
 - insertion against Wikipedia (Nasalis muscle, infobox, revision 1313468684): agree ()
 - action against Loyola (loyola:nas): unread
-  - The source's phrase is recorded as dilation and constriction.
+  - The page's wording (not copied here) is recorded as dilation and constriction.
 - action against Wikipedia (Nasalis muscle, infobox, revision 1313468684): disagree; only ours: nose dilation; only theirs: depression, elevation
   - Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own.
 
@@ -63,7 +63,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
   - Swallowing and isthmus closing are not movements of a joint in the vocabulary.
 - action against Loyola (loyola:palp): agree (elevation)
 - action against Wikipedia (Palatopharyngeus muscle, infobox, revision 1387369526): unread
-  - The source's phrase is the elevation recorded.
+  - The page's wording (not copied here) is the elevation recorded.
 
 ## antitragicus_muscle
 
@@ -83,7 +83,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
   - Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow.
 - insertion against Wikipedia (Anterior auricular muscle, infobox, revision 1307600657): agree (auricular_cartilage)
 - action against Loyola (loyola:aur): unread
-  - The source's phrase names no direction.
+  - The page's wording (not copied here) names no direction.
 - action against Wikipedia (Anterior auricular muscle, infobox, revision 1307600657): unread
   - Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction.
 
@@ -96,7 +96,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
   - Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow.
 - insertion against Wikipedia (Posterior auricular muscle, infobox, revision 1376935351): agree (auricular_cartilage)
 - action against Loyola (loyola:aur): unread
-  - The source's phrase names no direction.
+  - The page's wording (not copied here) names no direction.
 - action against Wikipedia (Posterior auricular muscle, infobox, revision 1376935351): unread
   - Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction.
 
@@ -110,7 +110,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
   - Loyola writes one line for all three ear muscles and runs them from the ear to the galea. Gray's runs each from its own hold into the ear, which we follow.
 - insertion against Wikipedia (Superior auricular muscle, infobox, revision 1301225741): agree (auricular_cartilage)
 - action against Loyola (loyola:aur): unread
-  - The source's phrase names no direction.
+  - The page's wording (not copied here) names no direction.
 - action against Wikipedia (Superior auricular muscle, infobox, revision 1301225741): unread
   - Forward, upward and backward pulls are recorded from Gray's as protraction, elevation and retraction.
 
@@ -366,9 +366,9 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - origin: no second source (ours: nothing)
 - insertion: no second source (ours: nothing)
 - action against Loyola (loyola:oor): unread
-  - The source's phrase and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
+  - The page's wording (not copied here) and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
 - action against Wikipedia (Orbicularis oris muscle, infobox, revision 1387367503): unread
-  - The source's phrase and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
+  - The page's wording (not copied here) and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
 
 ## lateral_pterygoid_muscle
 
@@ -474,9 +474,9 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - origin: no second source (ours: nothing)
 - insertion: no second source (ours: nothing)
 - action against Loyola (loyola:oor): unread
-  - The source's phrase and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
+  - The page's wording (not copied here) and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
 - action against Wikipedia (Orbicularis oris muscle, infobox, revision 1387367503): unread
-  - The source's phrase and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
+  - The page's wording (not copied here) and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
 
 ## masseter
 
@@ -560,7 +560,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - insertion against OpenStax (openstax:m46484:fs-id2319967): disagree; only ours: nasal_cartilage; only theirs: nasal
   - Wikipedia and OpenStax end it on the nasal bone. Gray's and Loyola end it in a tendon sheet over the nose, which we follow.
 - action against Loyola (loyola:nas): unread
-  - The source's phrase is recorded as dilation and constriction.
+  - The page's wording (not copied here) is recorded as dilation and constriction.
 - action against Wikipedia (Nasalis muscle, infobox, revision 1313468684): disagree; only ours: nose constriction, nose dilation; only theirs: depression, elevation
   - Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own.
 - action against OpenStax (openstax:m46484:fs-id2319967): disagree; both: dilation; only ours: nose constriction; only theirs: compression
@@ -582,11 +582,11 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - insertion against Wikipedia (Occipitalis muscle, infobox, revision 1263737633): agree (aponeurosis)
 - insertion against OpenStax (openstax:m46484:fs-id2319967): agree (aponeurosis)
 - action against Loyola (loyola:fron): disagree; only ours: scalp retraction; only theirs: wrinkling
-  - The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly.
+  - The page's wording (not copied here) is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly.
 - action against Wikipedia (Occipitalis muscle, infobox, revision 1263737633): unread
-  - The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly.
+  - The page's wording (not copied here) is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly.
 - action against OpenStax (openstax:m46484:fs-id2319967): disagree; both: scalp retraction; only theirs: tension
-  - The source's phrase is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly.
+  - The page's wording (not copied here) is recorded as retraction. Loyola speaks of the whole occipitofrontalis, whose wrinkling belongs to the front belly.
 
 ## orbicularis_oculi_muscle
 
@@ -612,9 +612,9 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - insertion against OpenStax (openstax:m46484:fs-id2319967; openstax:m46484:fs-id2361275): disagree; both: skin; only ours: mucosa
   - Sources name the lip lining, the skin or the ring of fibres. We record lining and skin.
 - action against Loyola (loyola:oor): unread
-  - The source's phrase and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
+  - The page's wording (not copied here) and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
 - action against Wikipedia (Orbicularis oris muscle, infobox, revision 1387367503): unread
-  - The source's phrase and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
+  - The page's wording (not copied here) and "pucker" are recorded as closing, protrusion and compression. The part takes its muscle's actions.
 
 ## orbital_part_of_orbicularis_oculi
 
@@ -648,7 +648,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
   - Swallowing and isthmus closing are not movements of a joint in the vocabulary.
 - action against Loyola (loyola:palp): agree (elevation)
 - action against Wikipedia (Palatopharyngeus muscle, infobox, revision 1387369526): unread
-  - The source's phrase is the elevation recorded.
+  - The page's wording (not copied here) is the elevation recorded.
 
 ## palpebral_part_of_orbicularis_oculi
 
@@ -671,7 +671,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
   - Swallowing and isthmus closing are not movements of a joint in the vocabulary.
 - action against Loyola (loyola:palp): agree (elevation)
 - action against Wikipedia (Palatopharyngeus muscle, infobox, revision 1387369526): unread
-  - The source's phrase is the elevation recorded.
+  - The page's wording (not copied here) is the elevation recorded.
 
 ## procerus_muscle
 
@@ -881,7 +881,7 @@ Written by `tools/crosscheck.py`. Bones and movements are compared, not landmark
 - insertion against Loyola (loyola:nas): agree ()
 - insertion against Wikipedia (Nasalis muscle, infobox, revision 1313468684): agree ()
 - action against Loyola (loyola:nas): unread
-  - The source's phrase is recorded as dilation and constriction.
+  - The page's wording (not copied here) is recorded as dilation and constriction.
 - action against Wikipedia (Nasalis muscle, infobox, revision 1313468684): disagree; only ours: nose constriction; only theirs: depression, elevation
   - Wikipedia words the same job as pressing the bridge, lowering the tip and lifting the rims. We record dilation and constriction, as Gray's and Loyola do; this part gets only its own.
 

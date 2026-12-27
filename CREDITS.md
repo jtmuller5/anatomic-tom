@@ -63,7 +63,7 @@ models contribute numbers that are in our data:
 ## Our own parts
 
 Code: MIT, see [LICENSE](LICENSE). Records, computed data, skeleton and movements: CC BY 4.0 by Joe Muller, see
-[LICENSE-DATA](LICENSE-DATA). AI tools (Anthropic's Claude) helped to write the records, the code and the movements.
+[LICENSE-DATA](LICENSE-DATA). Which folder is under which: [LICENSES.md](LICENSES.md). AI tools (Anthropic's Claude) helped to write the records, the code and the movements.
 
 ## Libraries
 
