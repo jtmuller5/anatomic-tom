@@ -14,22 +14,23 @@ import tomllib
 import numpy as np
 
 from . import body, curve, limits, rules
+from . import support as on
 from . import skeleton as sk
 from .skeleton import J, SIDES
+from .support import FOOT, HAND, KNEE, SETTLE
 
 FPS = 30
 SOFT = 0.985        # of a straight leg: how a figure stands when nobody says
-HEEL = 0.05         # the heel is this far behind the ankle
+STIFF = 0.998       # and in a plank
 TOUCH = 0.02        # a part resting on something is no further from it than this, metres
-SETTLE = 0.01       # flesh gives this much where a figure sits
 SINK = 0.015        # and nothing goes further into a box than this
-FOOT_HALF = 0.045   # half the width of a sole, for balance
+EDGE = 0.002        # a hand or knee is off a box when it is this far past its edge
 MISS = 0.003        # a hand or foot is this near the place it was given
 
 BODY = {"turn": 0.0, "lean": 0.0, "bend": 0.0, "chest_turn": 0.0, "side_bend": 0.0, "neck": 0.0, "shrug": 0.0}
 HIPS = {"down": 0.0, "forward": 0.0, "left": 0.0}
-FOOT = {"forward": 0.0, "out": 0.09, "up": 0.0, "pitch": 0.0, "turn": 8.0, "knee_out": 0.15}
 ARM = {"raise": 0.0, "out": 8.0, "elbow": 12.0, "turn": 0.0}
+STEPS = tuple(f"{s}_{part}.forward" for s in "lr" for part in ("knee", "hand"))
 MIRRORED = ("turn", "chest_turn", "side_bend", "hips.left")  # change sign with the sides
 
 
@@ -49,10 +50,13 @@ def standing():
 
 
 def default():
-    state = {**BODY, **{f"hips.{k}": v for k, v in HIPS.items()}}
+    state = {**BODY, **{f"hips.{k}": v for k, v in HIPS.items()}, "plank": 0.0, "plank.on": 0.0}
     for s in "lr":
         state |= {f"{s}_foot.{k}": v for k, v in FOOT.items()} | {f"{s}_arm.{k}": v for k, v in ARM.items()}
         state |= {f"{s}_arm.reach": 0.0, **{f"{s}_arm.{axis}": 0.0 for axis in "xyz"}}
+        # a knee or a hand is `down` when it carries weight, on ground this high
+        state |= {f"{s}_knee.{k}": v for k, v in KNEE.items()} | {f"{s}_knee.down": 0.0, f"{s}_knee.ground": 0.0, f"{s}_knee.box": 0.0}
+        state |= {f"{s}_hand.{k}": v for k, v in HAND.items()} | {f"{s}_hand.down": 0.0, f"{s}_hand.ground": 0.0, f"{s}_hand.box": 0.0}
     return state
 
 
@@ -69,9 +73,18 @@ def seated(box):
     return standing() - (top + body.LIMBS["left thigh"][2] - SETTLE)
 
 
+def _ground(state, part, given, boxes):
+    """`on` in a knee's or a hand's words: the box it is on. Taken out of given."""
+    if "on" in given:
+        box = given.pop("on")
+        if box != "floor" and box not in boxes:
+            raise ValueError(f"{part} is on {box!r}, and no [[box]] is called that")
+        state[f"{part}.box"] = 0.0 if box == "floor" else 1.0 + list(boxes).index(box)
+
+
 def read_pose(pose, before, boxes):
     """One [[pose]] on top of the one before it."""
-    state = dict(before)
+    state, knelt = dict(before), []
     for key, given in pose.items():
         if key in ("at", "name", "rests", "balanced"):
             continue
@@ -85,19 +98,49 @@ def read_pose(pose, before, boxes):
                     raise ValueError(f"the hips are on {box!r}, and no [[box]] is called that")
                 given["down"] = seated(boxes[box])
             _group(state, "hips", given, HIPS)
+            state["plank.on"] = 0.0
+        elif key == "plank":
+            state |= {"plank": float(given), "plank.on": 1.0}
         elif key in ("feet", "left_foot", "right_foot"):
             for s in {"f": "lr", "l": "l", "r": "r"}[key[0]]:
                 _group(state, f"{s}_foot", given, FOOT)
+                state[f"{s}_knee.down"] = 0.0
+        elif key in ("knees", "left_knee", "right_knee"):
+            for s in {"k": "lr", "l": "l", "r": "r"}[key[0]]:
+                own = dict(given)
+                _ground(state, f"{s}_knee", own, boxes)
+                _group(state, f"{s}_knee", own, KNEE)
+                if not before[f"{s}_knee.down"]:
+                    knelt.append((s, own))
+                state[f"{s}_knee.down"] = 1.0
+        elif key in ("hands", "left_hand", "right_hand"):
+            for s in {"h": "lr", "l": "l", "r": "r"}[key[0]]:
+                own = dict(given)
+                _ground(state, f"{s}_hand", own, boxes)
+                _group(state, f"{s}_hand", own, HAND)
+                state[f"{s}_hand.down"] = 1.0
         elif key in ("arms", "left_arm", "right_arm"):
             for s in {"a": "lr", "l": "l", "r": "r"}[key[0]]:
                 angles = {k: v for k, v in given.items() if k != "reach"}
                 _group(state, f"{s}_arm", angles, ARM)
-                state[f"{s}_arm.reach"] = 0.0
+                state[f"{s}_arm.reach"] = state[f"{s}_hand.down"] = 0.0
                 if "reach" in given:  # [out, up, forward]: a place for the hand
                     state[f"{s}_arm.reach"] = 1.0
                     state |= {f"{s}_arm.{axis}": float(v) for axis, v in zip("xyz", given["reach"])}
         else:
             raise ValueError(f"pose {pose.get('name', '?')}: unknown {key!r}")
+    if "lean" in pose and "plank" not in pose:
+        state["plank.on"] = 0.0
+    on.find_ground(state, boxes)
+    alone = [s for s, _ in knelt if not before[f"{'r' if s == 'l' else 'l'}_knee.down"]]
+    for s, own in knelt:  # nobody said where: beside the knee that is down already, or else the toes stay
+        other = "r" if s == "l" else "l"
+        place = ({"forward": before[f"{other}_knee.forward"], "out": before[f"{other}_knee.out"]} if s not in alone
+                 else dict(zip(("forward", "out"), on.knee_under(state, s, dict(SIDES)[s]))))
+        state |= {f"{s}_knee.{k}": v for k, v in place.items() if k not in own and "forward" not in own}
+    on.find_ground(state, boxes)   # a knee may have been given its place just now
+    if alone and "forward" not in pose.get("hips", {}):  # and the hips go over the first knee
+        state["hips.forward"] = float(np.mean([state[f"{s}_knee.forward"] for s in alone]))
     return state
 
 
@@ -111,7 +154,7 @@ def swapped(state):
 
 
 def moved(state, forward):
-    return {k: v + forward if k in ("hips.forward", "l_foot.forward", "r_foot.forward") else v for k, v in state.items()}
+    return {k: v + forward if k in ("hips.forward", "l_foot.forward", "r_foot.forward", *STEPS) else v for k, v in state.items()}
 
 
 def keys(spec):
@@ -130,6 +173,17 @@ def keys(spec):
             if first is None or state is first:
                 break
             state.update({f"{s}_arm.{axis}": first[f"{s}_arm.{axis}"] for axis in "xyz"})
+        for part, words in (("knee", KNEE), ("hand", HAND)):  # and so do a knee and a hand that come down later
+            first = next((k[2] for k in out if k[2][f"{s}_{part}.down"]), None)
+            for _, _, state, _ in out:
+                if first is None or state is first:
+                    break
+                state.update({f"{s}_{part}.{k}": first[f"{s}_{part}.{k}"] for k in (*words, "ground", "box")})
+    first = next((k[2] for k in out if k[2]["plank.on"]), None)
+    for _, _, state, _ in out:
+        if first is None or state is first:
+            break
+        state["plank"] = first["plank"]
     times = [k[0] for k in out]
     if any(b <= a for a, b in zip(times, times[1:])):
         raise ValueError("each pose's `at` has to be later than the one before")
@@ -153,31 +207,35 @@ def keys(spec):
     return out, None
 
 
-def place_foot(p, s, sign):
-    """Ankle, toe and turn of one foot. It pivots on the ball with the heel up, on the heel with the toes up."""
-    f = {k: p[f"{s}_foot.{k}"] for k in FOOT}
-    turn = sk.ry(p["turn"] + sign * f["turn"])
-    ankle = np.array([sign * f["out"], sk.ANKLE_Y + f["up"], f["forward"]])
-    pivot = sk.FOOT if f["pitch"] > 0 else np.array([0.0, -sk.ANKLE_Y, -HEEL])
-    tip = turn @ sk.rx(f["pitch"])
-    at = ankle + turn @ pivot
-    return at - tip @ pivot, at + tip @ (sk.FOOT - pivot), turn
-
-
 def solve(p):
     """The 22 joints and the two hands' directions of one moment, and how far short any hand or foot falls."""
     pos, hands, short = np.zeros((22, 3)), np.zeros((2, 3)), {}
     # the place given is the middle of the hip joints, so a figure leans about its hips and not its waist
-    hips = np.array([p["hips.left"], standing() - p["hips.down"], p["hips.forward"]])
-    pelvis = hips - sk.ry(p["turn"]) @ sk.rx(p["lean"]) @ (sk.HIP * [0, 1, 1])
-    _, chest = sk.torso(pos, pelvis, p["lean"], spine=p["bend"], neck=p["neck"], shrug=p["shrug"], twist=p["turn"],
+    hips, lean = np.array([p["hips.left"], standing() - p["hips.down"], p["hips.forward"]]), p["lean"]
+    legs = {s: on.place_leg(p, s, sign) for s, sign in SIDES}
+    kneels = max(p["l_knee.down"], p["r_knee.down"])
+    if p["plank.on"] > 1e-9:  # one straight line from the ankles, or from the knees that are down
+        line = sk.ry(p["turn"]) @ sk.rx(p["plank"]) @ np.array([0.0, 1.0, 0.0])
+        ends = [leg[0] + line * (sk.THIGH + sk.SHANK) * STIFF if leg[3] is None else leg[3] + line * sk.THIGH for leg in legs.values()]
+        hips = hips + p["plank.on"] * (np.mean(ends, axis=0) * [0, 1, 1] + [p["hips.left"], 0, 0] - hips)
+        lean = lean + p["plank.on"] * (p["plank"] - lean)
+    if kneels > 1e-9:
+        height, far = on.hips_over_knees(p, hips, {s: leg[3] for s, leg in legs.items()})
+        hips[1] += kneels * (height - hips[1])
+        short["body"] = max(far, 0.0)
+    pelvis = hips - sk.ry(p["turn"]) @ sk.rx(lean) @ (sk.HIP * [0, 1, 1])
+    _, chest = sk.torso(pos, pelvis, lean, spine=p["bend"], neck=p["neck"], shrug=p["shrug"], twist=p["turn"],
                         chest_turn=p["chest_turn"], side_bend=p["side_bend"])
     for i, (s, sign) in enumerate(SIDES):
         side = "left" if s == "l" else "right"
-        want, toe, turn = place_foot(p, s, sign)
+        want, toe, turn, down = legs[s]
         pole = turn @ np.array([sign * p[f"{s}_foot.knee_out"], 0.0, 1.0])
+        if down is not None:
+            pole = sk.unit(pole) + p[f"{s}_knee.down"] * (sk.unit(down - pos[J[f"{s}_hip"]]) - sk.unit(pole))
         knee, ankle = sk.two_bone(pos[J[f"{s}_hip"]], want, sk.THIGH, sk.SHANK, pole)
         short[f"{side} foot"] = float(np.linalg.norm(want - ankle))
+        if p[f"{s}_knee.down"] > 1 - 1e-6 and p[f"{s}_knee.up"] < 1e-6:
+            short[f"{side} knee"] = float(np.linalg.norm(down - knee))
         pos[J[f"{s}_knee"]], pos[J[f"{s}_ankle"]], pos[J[f"{s}_toe"]] = knee, ankle, toe + ankle - want
 
         arm = {k: p[f"{s}_arm.{k}"] for k in (*ARM, "reach", *"xyz")}
@@ -195,64 +253,19 @@ def solve(p):
                 elbow, wrist = sk.two_bone(shoulder, grip - fore * sk.GRIP, sk.UPPER, sk.FORE, back)
                 fore = sk.unit(fore + sk.unit(wrist - elbow))
             short[f"{side} hand"] = float(np.linalg.norm(wrist + fore * sk.GRIP - grip))
+        flat = p[f"{s}_hand.down"]
+        if flat > 1e-9:  # the hand goes flat on something and the arm follows from it
+            place, way = on.place_hand(p, s, sign)
+            open_ = np.radians(p[f"{s}_hand.elbow_out"])
+            back = sk.unit(elbow - (shoulder + wrist) / 2)
+            back = back + flat * (sk.unit(chest @ np.array([sign * np.sin(open_), -np.cos(open_), -0.5])) - back)
+            want = wrist + flat * (place - wrist)
+            elbow, wrist = sk.two_bone(shoulder, want, sk.UPPER, sk.FORE, back)
+            fore = sk.unit(fore + flat * (way - fore))
+            if flat > 1 - 1e-6:
+                short[f"{side} hand"] = float(np.linalg.norm(want - wrist))
         pos[J[f"{s}_elbow"]], pos[J[f"{s}_wrist"]], hands[i] = elbow, wrist, fore
     return pos, hands, short
-
-
-def contacts(found, count, period):
-    """(planted, heels up), as rules.run takes them: a foot whose place is the same in two poses stays there."""
-    planted, up = {}, {"l": [], "r": []}
-    pairs = list(zip(found, found[1:]))
-    if period:
-        pairs.append((found[-1], (found[0][0] + period, *found[0][1:])))
-    for (t0, _, a, _), (t1, _, b, _) in pairs:
-        for s in "lr":
-            fixed = [f"{s}_foot.{k}" for k in ("forward", "out", "up", "turn")] + ["turn"]
-            if a[f"{s}_foot.up"] != 0 or any(a[k] != b[k] for k in fixed):
-                continue
-            first, last = np.ceil(t0 * FPS - 1e-6), min(np.floor(t1 * FPS + 1e-6), count - 1)
-            if last <= first:
-                continue
-            window = [(first - 0.25) / count, (last + 0.25) / count]
-            tips = a[f"{s}_foot.pitch"], b[f"{s}_foot.pitch"]
-            if min(tips) >= 0:
-                planted.setdefault(f"{s}_toe", []).append(window)
-                if max(tips) == 0:
-                    planted.setdefault(f"{s}_ankle", []).append(window)
-                else:
-                    up[s].append(window)
-    return planted, up
-
-
-def hull(points):
-    """The corners of the smallest outline round some points on the floor, in order."""
-    points = sorted(map(tuple, points))
-
-    def half(run):
-        out = []
-        for p in run:
-            while len(out) > 1 and ((out[-1][0] - out[-2][0]) * (p[1] - out[-2][1])
-                                    - (out[-1][1] - out[-2][1]) * (p[0] - out[-2][0])) <= 0:
-                out.pop()
-            out.append(p)
-        return out[:-1]
-    return np.array(half(points) + half(points[::-1]))
-
-
-def steadiness(pos, feet):
-    """How far the weight is inside the outline of the feet that are down, metres; negative outside it."""
-    corners = []
-    for s in feet:
-        ankle, toe = pos[J[f"{s}_ankle"]], pos[J[f"{s}_toe"]]
-        ahead = sk.unit((toe - ankle) * [1, 0, 1])
-        across = np.array([ahead[2], 0.0, -ahead[0]]) * FOOT_HALF
-        heel = ankle - ahead * body.HEEL_BEHIND_ANKLE if ankle[1] < sk.ANKLE_Y + 0.01 else toe
-        corners += [end + side for end in (heel, toe + ahead * body.TOE_BEYOND_JOINT) for side in (across, -across)]
-    edge = hull(np.array(corners)[:, [0, 2]])
-    whole = sum(m for _, _, m, _ in body.MASSES)
-    at = sum(m * (pos[J[a]] + (pos[J[b]] - pos[J[a]]) * part) for a, b, m, part in body.MASSES)[[0, 2]] / whole
-    along = np.roll(edge, -1, axis=0) - edge
-    return float(((along[:, 0] * (at - edge)[:, 1] - along[:, 1] * (at - edge)[:, 0]) / np.linalg.norm(along, axis=1)).min())
 
 
 def pose_fails(found, motion, boxes):
@@ -260,7 +273,8 @@ def pose_fails(found, motion, boxes):
     fails = []
     for at, name, state, pose in found:
         pos = motion["pos"][min(int(round(at * FPS)), len(motion["pos"]) - 1)]
-        for box, part in pose.get("rests", {}).items():
+        seat = pose.get("hips", {}).get("on")   # who sits on a box touches it
+        for box, part in [*([(seat, "thighs")] if seat else []), *pose.get("rests", {}).items()]:
             if box not in boxes:
                 raise ValueError(f"pose {name} rests on {box!r}, and no [[box]] is called that")
             for points, radii in body.parts(pos, part):
@@ -269,11 +283,38 @@ def pose_fails(found, motion, boxes):
                     far = f"{off * 1000:.0f} mm past its edge" if clear == np.inf else f"{clear * 1000:.0f} mm clear of it"
                     fails.append(f"pose {name}: the {part} should rest on the {box}, {far}")
         if pose.get("balanced"):
-            feet = [s for s in "lr" if state[f"{s}_foot.up"] == 0]
-            inside = steadiness(pos, feet) if feet else -np.inf
+            standing_on, names = on.under(pos, motion["hands"][min(int(round(at * FPS)), len(motion["hands"]) - 1)], state)
+            inside = on.steadiness(pos, standing_on) if standing_on else 0.0
+            if not standing_on:
+                fails.append(f"pose {name}: it would fall, nothing holds it up")
             if inside < 0:
-                fails.append(f"pose {name}: it would fall, the weight is {-inside * 1000:.0f} mm outside the feet")
+                fails.append(f"pose {name}: it would fall, the weight is {-inside * 1000:.0f} mm outside the {' and '.join(names) or 'feet'}")
     return fails
+
+
+def off_box_fails(found, rows, period, boxes, at):
+    """A hand or a knee that carries weight on a box has to be over that box, in every frame and at each pose."""
+    keys = [(t, state) for t, _, state, _ in found]
+    moments = [(t, state, {i}) for i, (t, state) in enumerate(keys)]
+    times = np.array([t for t, _ in keys])
+    for f, row in enumerate(rows):
+        i = int(np.searchsorted(times, f / FPS + 1e-9, side="right")) - 1
+        moments.append((f / FPS, row, {i, (i + 1) % len(keys) if period else min(i + 1, len(keys) - 1)}))
+    worst = {}
+    for t, p, near in moments:
+        for s, sign in SIDES:
+            for part, side in ((f"{s}_hand", "hand"), (f"{s}_knee", "knee")):
+                ends = [keys[i][1] for i in near]
+                on_its_way = np.ptp([q[f"{part}.ground"] for q in ends]) > TOUCH and len({q[f"{part}.box"] for q in ends}) > 1
+                if on_its_way or any(q[f"{part}.down"] < 1 or q[f"{part}.up"] or not q[f"{part}.box"] for q in ends):
+                    continue
+                under = [on.under_it(q, part, boxes) for q in ends]
+                point = np.array([sign * p[f"{part}.out"], p[f"{part}.ground"], p[f"{part}.forward"]])
+                past, name = min((on.past(point, box), box["name"]) for box in under)
+                if past > max(EDGE, worst.get((part, side), (0.0,))[0] + 1e-6):
+                    worst[part, side] = past, name, t
+    return [f"the {'left' if part[0] == 'l' else 'right'} {side} should be on the {name}, {past * 1000:.0f} mm past its edge at {at(int(round(t * FPS)))}"
+            for (part, side), (past, name, t) in worst.items()]
 
 
 def turn_fails(found, allow):
@@ -302,6 +343,19 @@ def box_fails(motion, boxes, at):
     return [f"the {part} goes {deep * 1000:.0f} mm into the {name} at {at(f)}" for (part, name), (deep, f) in worst.items()]
 
 
+def floor_fails(motion, at):
+    """Nothing but the soles and palms, which have rules of their own, goes into the floor."""
+    worst = {}
+    for f, pos in enumerate(motion["pos"]):
+        solids = {"trunk": body.trunk(pos), "head": (pos[J["head"]][None], np.array([sk.RADIUS["head"]])),
+                  **{limb: body.limb(pos, limb) for limb in body.LIMBS}}
+        for part, (points, radii) in solids.items():
+            deep = float((on.GROUND + radii - points[:, 1]).max())
+            if deep > max(SINK, worst.get(part, (0, 0))[0]):
+                worst[part] = deep, f
+    return [f"the {part} goes {deep * 1000:.0f} mm into the floor at {at(f)}" for part, (deep, f) in worst.items()]
+
+
 def build(spec):
     """A Result from a description already read (the same words as the file's)."""
     known = {"name", "loop", "seconds", "repeat", "allow", "box", "pose"}
@@ -327,8 +381,10 @@ def build(spec):
         if max(miss) > MISS:
             fails.append(f"the {limb} is {max(miss) * 1000:.0f} mm short of its place at {at(int(np.argmax(miss)))}")
     boxes = {b["name"]: b for b in spec.get("box", [])}
-    planted, heels_up = contacts(found, count, period)
+    planted, heels_up = on.contacts(found, count, period, FPS)
+    fails += off_box_fails(found, [dict(zip(names, row)) for row in rows], period, boxes, at)
     fails += turn_fails(found, spec.get("allow", {})) + pose_fails(found, motion, boxes) + box_fails(motion, boxes, at)
+    fails += floor_fails(motion, at)
     fails += rules.run(motion, planted, heels_up, loop=bool(period), allow=spec.get("allow"), at=at)
     return Result(spec.get("name", "movement"), motion, fails, [(k[0], k[1]) for k in found], list(boxes.values()), bool(period))
 

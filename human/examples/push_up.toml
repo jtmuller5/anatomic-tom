@@ -1,0 +1,24 @@
+name = "Push-up"
+loop = true
+seconds = 2.8
+
+[[pose]]
+at = 0.0
+name = "top"
+plank = 74                          # one straight line from the feet to the head, this far from upright
+feet = { forward = -0.90, pitch = 60 }
+hands = { forward = 0.40, out = 0.28 }
+neck = -10
+
+[[pose]]
+at = 0.4
+name = "still at the top"
+
+[[pose]]
+at = 1.5
+name = "bottom"
+plank = 84
+
+[[pose]]
+at = 1.7
+name = "still at the bottom"

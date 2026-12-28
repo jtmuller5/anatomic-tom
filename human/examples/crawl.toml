@@ -1,0 +1,21 @@
+name = "Crawl"
+# One step: the left knee and the right hand go. It is repeated with the sides changed over.
+repeat = { times = 6, seconds = 0.8, forward = 0.24, mirror = true }
+
+[[pose]]
+at = 0.0
+name = "all fours"
+lean = 84
+neck = -25
+hips = { forward = 0.0 }
+left_knee = { forward = -0.12, up = 0, pitch = 80 }
+right_knee = { forward = 0.12, up = 0 }
+left_hand = { forward = 0.62, up = 0 }
+right_hand = { forward = 0.38, up = 0 }
+
+[[pose]]
+at = 0.4
+name = "knee and hand in the air"
+hips = { forward = 0.12 }
+left_knee = { forward = 0.13, up = 0.05, pitch = 100 }
+right_hand = { forward = 0.63, up = 0.06 }

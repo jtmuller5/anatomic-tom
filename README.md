@@ -3,7 +3,7 @@
 A simple human body you can animate with a few lines of text. It has 22 joints and a set of rules, and it tells
 you when a movement is one a body can't do.
 
-![A figure waving, standing up from a chair and walking](docs/movements.gif)
+![A figure doing a push-up, kneeling down onto all fours and walking](docs/movements.gif)
 
 This is a working draft made with AI help, and no anatomist has read it. Don't use it for medical decisions.
 
@@ -40,7 +40,8 @@ If the body can't do it, you get the reason and the time. With `elbow = 170` in 
 right elbow flexion 170 over 145 at 0.00 s (near pose 1)
 ```
 
-[human/examples/](human/examples) has three to start from: a wave, a walk, and standing up from a chair.
+[human/examples/](human/examples) has six to start from: a wave, a walk, standing up from a chair, a push-up, kneeling
+down onto all fours, and a crawl.
 
 ## What a pose can say
 
@@ -56,8 +57,13 @@ Distances are in metres, angles in degrees and times in seconds. Forward is wher
 | `neck`, `shrug` | the head forward, the shoulders up |
 | `feet`, `left_foot`, `right_foot` | `forward`, `out`, `up`, `pitch` (heel up is positive), `turn`, `knee_out` |
 | `arms`, `left_arm`, `right_arm` | `raise` forward, `out` to the side, `elbow` bend, `turn` of the upper arm, or `reach = [out, up, forward]` to put the hand in a place |
+| `knees`, `left_knee`, `right_knee` | kneeling: `forward`, `out`, `up`, `turn`, `pitch` of the foot (80 tucks the toes under, 145 lays the top of the foot down), or `on = "<box>"`. `{}` keeps the toes where they are, or puts a second knee beside the first. `feet` stands the leg up again. |
+| `hands`, `left_hand`, `right_hand` | flat on the floor: `forward`, `out`, `up`, `turn`, `elbow_out` (0 tucked in, 90 out to the side), or `on = "<box>"`. `arms` lifts the hand off again. |
+| `plank` | a straight line from the feet or knees to the shoulders, tipped this far forward. `hips` or `lean` ends it. |
 | `rests` | `{ seat = "thighs" }`: the thighs have to touch the box named `seat` |
-| `balanced = true` | the weight has to be over the feet in this pose |
+| `balanced = true` | the weight has to be over the feet, knees and hands that are down in this pose |
+
+A hand or a knee that is `on` a box has to be over it, and hips `on` a box have to have the thighs on it.
 
 | In the file | Meaning |
 |---|---|
@@ -66,14 +72,17 @@ Distances are in metres, angles in degrees and times in seconds. Forward is wher
 | `[[box]]` | something solid, with a `name`, `centre` and `size` |
 | `allow` | a limit the movement passes on purpose, such as `{ hip_flexion = 140 }` |
 
-A foot that is in the same place in two poses, and not `up`, stays there between them.
+A foot, knee or hand that is in the same place in two poses, and not `up`, stays there between them.
+
+On the knees, `hips.down` isn't used: `forward` says how far the hips are over the knees and the height follows. With
+both knees down in different places, the hips have to be halfway between them.
 
 ## The rules
 
 The checks cover how far joints go, arms going into the trunk or the legs, feet crossing, the body going into a
-box, feet that slide or sink into the floor, and jerky motion. [human/limits.toml](human/limits.toml) holds the joint limits. Each says
-where its number comes from, or that we chose it. Most come from
-[the movement table](anatomy/data/rig/movements.csv) in this repository.
+box or the floor, planted feet, knees and hands that slide, and jerky motion.
+[human/limits.toml](human/limits.toml) holds the joint limits. Each says where its number comes from, or that we
+chose it. Most come from [the movement table](anatomy/data/rig/movements.csv) in this repository.
 
 You can check a motion from another tool too:
 
@@ -91,7 +100,8 @@ To change the figure's size, copy [human/proportions.toml](human/proportions.tom
 
 ## Not working yet
 
-- Lying down, kneeling, and hands that carry weight.
+- Lying down, sitting on the floor, and leaning on the forearms.
+- Strength. A hand can carry the whole weight and the checks don't object.
 - Turning the forearm, or the leg at the hip.
 - Balance while moving. `balanced` treats the pose as if the figure stood still in it.
 - Noticing an arm that goes through the head or the other arm, or a thigh through the other thigh.

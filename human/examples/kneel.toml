@@ -1,0 +1,60 @@
+name = "Kneel down and get on all fours"
+
+[[pose]]
+at = 0.0
+name = "standing"
+
+[[pose]]
+at = 0.7
+name = "a step"
+hips = { forward = 0.18, down = 0.08 }
+left_foot = { forward = 0.22, up = 0.06, pitch = 10 }
+right_foot = { pitch = 25 }
+
+[[pose]]
+at = 1.2
+name = "the step lands"
+hips = { forward = 0.38, down = 0.24 }
+left_foot = { forward = 0.73, up = 0, pitch = 0 }
+right_foot = { pitch = 50 }
+
+[[pose]]
+at = 2.2
+name = "on one knee"
+right_knee = {}                     # the toes stay where they are, so nobody has to say where the knee goes
+balanced = true
+
+[[pose]]
+at = 2.7
+name = "the heel comes up"
+left_foot = { pitch = 45 }
+
+[[pose]]
+at = 3.3
+name = "the other foot goes back"
+left_foot = { forward = 0.34, out = 0.28, up = 0.02, pitch = 90 }
+left_arm = { out = 18 }             # out of the thigh's way
+
+[[pose]]
+at = 3.9
+name = "on both knees"
+left_knee = {}                      # beside the other one
+balanced = true
+
+[[pose]]
+at = 4.8
+name = "reaching for the floor"
+lean = 50
+neck = -20
+arms = { raise = 45, elbow = 80 }
+
+[[pose]]
+at = 5.7
+name = "on all fours"
+lean = 85
+hands = { forward = 1.00 }
+balanced = true
+
+[[pose]]
+at = 6.2
+name = "still on all fours"
