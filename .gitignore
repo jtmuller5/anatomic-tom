@@ -1,12 +1,7 @@
-# dependencies, build output and caches
-node_modules/
-/dist/
-.venv/
 __pycache__/
 *.pyc
+.venv/
 .pytest_cache/
-test-results/
-screenshots/
-web/public/data/
-/release/
-*.log
+# pages made from movements
+/*.html
+/human/examples/*.html

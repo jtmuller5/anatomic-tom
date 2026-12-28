@@ -1,21 +1,18 @@
 [project]
 name = "anatomic-tom"
 version = "0.2.0"
-description = "An open body model: muscles, attachments, skeleton and movements."
+description = "A simple human body with rules, for making movements."
 authors = [{ name = "Joe Muller" }]
 license = "MIT AND CC-BY-4.0"
 requires-python = ">=3.12"
-dependencies = ["jsonschema==4.26.0"]
+dependencies = ["numpy==2.5.5"]
 
 [dependency-groups]
 dev = ["pytest==9.2.0"]
-# Only needed to regenerate the fixture shapes and to process real meshes.
-mesh = ["trimesh==5.2.6", "numpy==2.5.5", "fast-simplification==0.2.0", "scipy==1.18.1", "rtree==1.4.1"]
 
 [tool.uv]
 package = false
-default-groups = ["dev"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
-testpaths = ["tests"]
+testpaths = ["human"]

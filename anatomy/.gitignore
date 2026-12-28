@@ -1,0 +1,12 @@
+# dependencies, build output and caches
+node_modules/
+/dist/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+test-results/
+screenshots/
+web/public/data/
+/release/
+*.log

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>__TITLE__</title>
+<style>
+:root { --bg:#f0f1f3; --ink:#16181c; --quiet:#5c626b; --skin:#c3c8d0; --far:#9299a4; --line:#16181c; --box:#dfe2e7; --floor:#d9dce1; --bad:#b3261e; color-scheme:light dark }
+@media (prefers-color-scheme:dark) { :root { --bg:#101214; --ink:#eceef1; --quiet:#9aa1ab; --skin:#e4e6e9; --far:#a3a8b1; --line:#000; --box:#3a3f47; --floor:#24282d; --bad:#ff8a80 } }
+* { box-sizing:border-box }
+html, body { margin:0; height:100%; overflow:hidden; background:var(--bg); color:var(--ink); font:16px/1.35 system-ui, sans-serif }
+canvas { position:fixed; inset:0; width:100%; height:100%; touch-action:none; cursor:grab }
+header { position:fixed; top:max(16px, env(safe-area-inset-top)); left:16px; right:16px; pointer-events:none }
+h1 { margin:0; font-size:1.25rem; font-weight:650; overflow-wrap:anywhere }
+#pose { color:var(--quiet) }
+#fails { margin:8px 0 0; padding:0; list-style:none; color:var(--bad); max-width:36em; max-height:25vh; overflow:auto; pointer-events:auto }
+footer { position:fixed; left:16px; right:16px; bottom:max(16px, env(safe-area-inset-bottom)); display:flex; gap:12px; align-items:center }
+button { flex:none; width:48px; height:48px; border:0; border-radius:50%; background:var(--ink); color:var(--bg); display:grid; place-items:center; cursor:pointer }
+button svg { width:20px; height:20px; fill:currentColor }
+input { flex:1; min-width:0; height:48px; margin:0; accent-color:var(--ink); background:none }
+:focus-visible { outline:3px solid #3b82f6; outline-offset:2px }
+</style>
+<canvas id="c" aria-label="The figure, moving. Drag to turn it."></canvas>
+<header><h1></h1><div id="pose"></div><ul id="fails"></ul></header>
+<footer><button id="play"></button><input id="at" type="range" min="0" step="any" aria-label="Time"></footer>
+<script>
+const M = __DATA__;
+const J = Object.fromEntries(M.names.map((n, i) => [n, i])), R = M.radius, N = M.pos.length;
+const $ = id => document.getElementById(id), canvas = $("c"), ctx = canvas.getContext("2d");
+document.querySelector("h1").textContent = M.name;
+$("fails").append(...M.fails.map(f => Object.assign(document.createElement("li"), { textContent:f })));
+$("at").max = (N - 1) / M.fps;
+let t = 0, playing = !matchMedia("(prefers-reduced-motion:reduce)").matches, yaw = -.75, pitch = .12, last = 0;
+
+const add = (a, b, k = 1) => a.map((v, i) => v + b[i] * k), sub = (a, b) => add(a, b, -1);
+const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k), len = a => Math.hypot(...a);
+const unit = a => { const n = len(a) || 1; return a.map(v => v / n); };
+const mean = (...p) => p.reduce((a, b) => add(a, b)).map(v => v / p.length);
+
+let W, H, scale, eye;
+function project(p) {
+  const [x, y, z] = sub(p, eye), c = Math.cos(yaw), s = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch);
+  const a = x * c + z * s, d = -x * s + z * c, k = 5 / (5 - (d * cp + y * sp));
+  return [W / 2 + a * k * scale, H * .5 - (y * cp - d * sp) * k * scale, d * cp + y * sp, k * scale];
+}
+// the outline round two discs
+function capsule(a, b, ra, rb) {
+  const [ax, ay, , ka] = project(a), [bx, by, , kb] = project(b), r = ra * ka, q = rb * kb;
+  const path = new Path2D(), d = Math.hypot(bx - ax, by - ay);
+  if (d <= Math.abs(r - q) + .01) { r > q ? path.arc(ax, ay, r, 0, 7) : path.arc(bx, by, q, 0, 7); return path; }
+  const way = Math.atan2(by - ay, bx - ax), open = Math.acos((r - q) / d);
+  path.arc(ax, ay, r, way + open, way - open + 2 * Math.PI);
+  path.arc(bx, by, q, way - open, way + open);
+  path.closePath();
+  return path;
+}
+function outline(points) {
+  points = [...points].sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const half = run => { const o = []; for (const p of run) {
+    while (o.length > 1 && (o.at(-1)[0] - o.at(-2)[0]) * (p[1] - o.at(-2)[1]) <= (o.at(-1)[1] - o.at(-2)[1]) * (p[0] - o.at(-2)[0])) o.pop();
+    o.push(p); } return o.slice(0, -1); };
+  const path = new Path2D(); half(points).concat(half(points.reverse())).forEach((p, i) => i ? path.lineTo(p[0], p[1]) : path.moveTo(p[0], p[1]));
+  path.closePath(); return path;
+}
+// a flat, wide solid: balls side by side
+const wide = (at, across, half, r) => [-1, -.5, 0, .5, 1].map(k => [add(at, across, k * half), r]);
+const skin = balls => outline(balls.flatMap(([p, r]) => { const [x, y, , k] = project(p);
+  return Array.from({ length:20 }, (_, i) => [x + Math.cos(i * Math.PI / 10) * r * k, y + Math.sin(i * Math.PI / 10) * r * k]); }));
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n);
+
+function figure(P, hands) {
+  const hipLine = unit(sub(P[J.l_hip], P[J.r_hip])), chestLine = unit(sub(P[J.l_shoulder], P[J.r_shoulder]));
+  const mid = unit(add(hipLine, chestLine)), shoulders = mean(P[J.l_shoulder], P[J.r_shoulder]);
+  const low = wide(mean(P[J.l_hip], P[J.r_hip]), hipLine, .062, .085), hip = wide(P[J.pelvis], hipLine, .045, .095);
+  const waist = wide(P[J.spine2], mid, .042, .090), chest = wide(P[J.spine3], chestLine, .060, .098);
+  const top = wide(shoulders, chestLine, .115, .050);
+  const groups = [{ at:P[J.spine2], shapes:[skin([...low, ...hip]), skin([...hip, ...waist]), skin([...waist, ...chest]), skin([...chest, ...top])] }];
+  const up = unit(sub(P[J.head], P[J.neck])), skull = add(P[J.head], up, .035);
+  groups.push({ at:P[J.head], shapes:[capsule(shoulders, P[J.head], .046, .046), capsule(add(skull, up, -.02), add(skull, up, .02), .080, .082)] });
+  const face = unit([chestLine[1] * up[2] - chestLine[2] * up[1], chestLine[2] * up[0] - chestLine[0] * up[2], chestLine[0] * up[1] - chestLine[1] * up[0]]);
+  groups.push({ at:add(P[J.head], face, .09), shapes:[capsule(add(skull, face, .07), add(add(skull, face, .088), up, -.012), .014, .016)] });
+  ["l", "r"].forEach((s, i) => {
+    const p = n => P[J[`${s}_${n}`]], limb = (n, a, b) => capsule(p(a), p(b), R[`${s === "l" ? "left" : "right"} ${n}`][0], R[`${s === "l" ? "left" : "right"} ${n}`][1]);
+    const other = s === "l" ? "r" : "l", far = n => project(p(n))[2] < project(P[J[`${other}_${n}`]])[2] - .03;
+    const ahead = unit(sub(p("toe"), p("ankle"))), sole = unit([ahead[0], 0, ahead[2]]);
+    const lift = sub(p("ankle"), [0, M.ankle, 0]), slope = sub(p("toe"), p("ankle"));
+    const heel = add(add(p("ankle"), slope, -.28), [0, -M.ankle * .78, 0]), ball = p("toe");
+    groups.push({ at:mean(p("hip"), p("knee"), p("ankle")), far:far("knee"), shapes:[limb("thigh", "hip", "knee"), limb("shin", "knee", "ankle"),
+      capsule(p("ankle"), mix(heel, ball, .35), .040, .034), capsule(heel, ball, .034, .032), capsule(ball, add(ball, sole, .045), .032, .025)] });
+    groups.push({ at:mean(p("shoulder"), p("elbow"), p("wrist")), far:far("elbow"), shapes:[limb("upper arm", "shoulder", "elbow"), limb("forearm", "elbow", "wrist"),
+      capsule(add(p("wrist"), hands[i], .02), add(p("wrist"), hands[i], .085), .031, .026)] });
+  });
+  return groups;
+}
+function box(b) {
+  const c = [];
+  for (const x of [-.5, .5]) for (const y of [-.5, .5]) for (const z of [-.5, .5]) c.push(project(add(b.centre, [x * b.size[0], y * b.size[1], z * b.size[2]])));
+  const faces = [[0, 1, 3, 2], [4, 5, 7, 6], [0, 1, 5, 4], [2, 3, 7, 6], [0, 2, 6, 4], [1, 3, 7, 5]].map(f => f.map(i => c[i]))
+    .sort((a, d) => a.reduce((s, p) => s + p[2], 0) - d.reduce((s, p) => s + p[2], 0)).slice(3);
+  return { at:b.centre, box:true, back:-.15, shapes:faces.map(f => { const p = new Path2D(); f.forEach((q, i) => i ? p.lineTo(q[0], q[1]) : p.moveTo(q[0], q[1])); p.closePath(); return p; }) };
+}
+function draw() {
+  const dpr = Math.min(devicePixelRatio || 1, 3);
+  if (canvas.width !== Math.round(innerWidth * dpr) || canvas.height !== Math.round(innerHeight * dpr)) { canvas.width = Math.round(innerWidth * dpr); canvas.height = Math.round(innerHeight * dpr); }
+  W = canvas.width; H = canvas.height; scale = Math.min(H * .72 / 1.9, W * .85 / 1.5);
+  const f = Math.min(t * M.fps, N - 1), i = Math.floor(f), k = f - i, n = M.loop ? (i + 1) % N : Math.min(i + 1, N - 1);
+  const P = M.pos[i].map((p, j) => mix(p, M.pos[n][j], k)), hands = M.hands[i].map((h, j) => unit(mix(h, M.hands[n][j], k)));
+  eye = [P[J.pelvis][0], .86, P[J.pelvis][2]];
+  ctx.clearRect(0, 0, W, H); ctx.lineJoin = "round";
+  ctx.strokeStyle = css("--floor"); ctx.lineWidth = 1.5 * dpr; ctx.beginPath();
+  const gx = Math.round(eye[0] * 2) / 2, gz = Math.round(eye[2] * 2) / 2;
+  for (let g = -1.5; g <= 1.5; g += .5) for (const [a, b] of [[[gx + g, -.03, gz - 1.5], [gx + g, -.03, gz + 1.5]], [[gx - 1.5, -.03, gz + g], [gx + 1.5, -.03, gz + g]]]) { const p = project(a), q = project(b); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); }
+  ctx.stroke();
+  const groups = [...figure(P, hands), ...M.boxes.map(box)].sort((a, b) => project(a.at)[2] + (a.back || 0) - project(b.at)[2] - (b.back || 0));
+  for (const g of groups) {
+    ctx.strokeStyle = css("--line"); ctx.lineWidth = (g.box ? .008 : .022) * scale; ctx.fillStyle = css(g.box ? "--box" : g.far ? "--far" : "--skin");
+    for (const s of g.shapes) { ctx.stroke(s); if (g.box) ctx.fill(s); }
+    if (!g.box) for (const s of g.shapes) ctx.fill(s);
+  }
+  const near = M.poses.reduce((a, b) => b[0] <= t + 1e-3 ? b : a);
+  $("pose").textContent = /^\d+$/.test(near[1]) ? "pose " + near[1] : near[1]; $("at").value = t;
+}
+function icon() {
+  $("play").innerHTML = `<svg viewBox="0 0 20 20" aria-hidden="true"><path d="${playing ? "M4 2h4v16H4zM12 2h4v16h-4z" : "M5 2l13 8-13 8z"}"/></svg>`;
+  $("play").setAttribute("aria-label", playing ? "Pause" : "Play");
+}
+function tick(now) {
+  if (playing) { t += Math.min((now - last) / 1000, .1); const end = M.loop ? N / M.fps : (N - 1) / M.fps + .6; if (t >= end) t = 0; }
+  last = now; draw(); requestAnimationFrame(tick);
+}
+$("play").onclick = () => { playing = !playing; if (playing && t >= (N - 1) / M.fps) t = 0; icon(); };
+$("at").oninput = e => { t = +e.target.value; playing = false; icon(); };
+canvas.onpointerdown = e => canvas.setPointerCapture(e.pointerId);
+canvas.onpointermove = e => { if (e.buttons) { yaw += e.movementX * .008; pitch = Math.max(-.1, Math.min(1.2, pitch + e.movementY * .006)); } };
+window.show = (at, y) => { t = at; playing = false; if (y !== undefined) yaw = y; icon(); draw(); };
+icon(); requestAnimationFrame(tick);
+</script>
+</html>

@@ -1,0 +1,13 @@
+name = "Wave"
+loop = true
+seconds = 0.9
+
+[[pose]]
+at = 0.0
+name = "in"
+right_arm = { out = 75, turn = 90, elbow = 100 }
+
+[[pose]]
+at = 0.45
+name = "out"
+right_arm = { elbow = 55 }

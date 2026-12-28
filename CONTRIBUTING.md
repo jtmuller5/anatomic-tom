@@ -1,19 +1,13 @@
-# Reporting a mistake or improving a record
+# Contributing
 
-Open an issue with the muscle id, the field you think is wrong, what it should say, and where you read it. A
-page number or a link is what lets us check it.
+**A movement.** Add a `.toml` file to `human/examples/`. The tests build every example, and each has to pass the rules.
 
-To change a record yourself:
+**A rule.** Write it in `human/rules.py` and call it from `run`. Put its number in `human/limits.toml` with the source
+beside it. Then add a movement that breaks the rule to `BROKEN` in `human/test_human.py`.
 
-1. Edit `data/records/<region>/<id>.toml`. [docs/ADDING-REGIONS.md](docs/ADDING-REGIONS.md) explains the format.
-   Don't edit the JSON under `data/atlas/muscles/`: it is generated.
-2. Run `npm ci` once. Then run `uv run python tools/make_records.py`, then `uv run python -m atlas manifest`, then
-   `uv run python tools/make_credits.py`.
-3. Run `uv run --group mesh pytest -q`.
+**A muscle record.** See [anatomy/CONTRIBUTING.md](anatomy/CONTRIBUTING.md).
 
-Write the fact in your own words. Don't paste sentences from a book or a page, and don't add anything from a
-source whose terms don't allow it to be passed on. By sending a change you agree to license it under MIT (code)
-or CC BY 4.0 (data).
+Run the tests with `uv run pytest -q`.
 
-Without saved copies of the sources, the tools check the format of a record but not whether the source says what
-the record says. Some tests skip for that reason.
+By sending a change you agree to license it under MIT (code) or CC BY 4.0 (everything else). Don't send motion
+capture, or clips from a motion generator, unless their terms allow it to be passed on.

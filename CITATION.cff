@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use anatomic-tom, cite it like this. Keep the BodyParts3D credit too (see CREDITS.md)."
-title: "anatomic-tom: an open body model of muscles, attachments, skeleton and movements"
-type: dataset
+title: "anatomic-tom: a simple human body with rules, for making movements"
+type: software
 version: "0.2.0"
 authors:
   - family-names: Muller

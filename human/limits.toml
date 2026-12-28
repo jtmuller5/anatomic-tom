@@ -1,0 +1,36 @@
+# How far the body goes, degrees, measured from the joints' positions.
+# From the movement table behind anatomic-tom, which gives the source of each.
+# Passive or end-of-range figures.
+source = "anatomic-tom movement table"
+
+[max]
+knee_flexion = 137.7
+elbow_flexion = 144.6
+hip_flexion = 130.4
+hip_extension = 17.4
+shoulder_extension = 50.2
+ankle_dorsiflexion = 31.0       # weight bearing, knee bent, heel down: 31 +- 5, PMC6617898
+                                # (the table's 12.7 is passive and unloaded)
+ankle_plantarflexion = 54.6
+trunk_flexion = 73.0            # lumbar spine
+trunk_extension = 29.0          # lumbar spine
+
+[posture]                       # read against the chest (posture.py)
+neck_bend = 45.0                # cervical flexion or extension (the table)
+wrist_bend = 80.0               # end-of-range wrist flexion (the table)
+shoulder_shrug = 25.0           # clavicle elevation in a shrug, from relaxed standing (the table)
+
+# the upper arm turned about its own length, active, arm out and elbow bent at 90 (the table, source SH6635).
+# Checked on what a pose says (movement.py): joint positions alone can't always show it
+[arm]
+turn_out = 94.9
+turn_in = 66.6
+
+# The chest against the pelvis. Our own choice of what the figure may do: no source was opened for these
+# figures, and published ranges of a real spine differ (some give less turn and more bend)
+[trunk]
+chest_turn = 45.0
+side_bend = 35.0
+# the whole body rolled about its long axis: 90 is lying on a side; a little over it lets the top
+# shoulder fall forward. Our own choice, no source
+roll = 110.0

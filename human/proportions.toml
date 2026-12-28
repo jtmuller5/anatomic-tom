@@ -1,0 +1,24 @@
+# A figure free to share: joint distances measured on the BodyParts3D skeleton, left and right averaged, with
+# the spine drawn straight. BodyParts3D, (c) The Database Center for Life Science, licensed under CC BY 4.0;
+# changed. From anatomic-tom, data/skeleton/characters/atlas_man.json. Thicknesses and grip are our own choice.
+hip = [0.0809, -0.0984, 0.0]
+spine = [0.1008, 0.0956, 0.1120]
+neck = 0.1564
+head = [0.0, 0.1194, 0.0019]
+collar = [0.0231, 0.1168, 0.0635]      # the collarbone starts at the front of the chest and runs back
+clavicle = [0.1397, -0.0191, -0.0746]
+thigh = 0.3974
+shank = 0.3741
+upper_arm = 0.2745
+forearm = 0.2478
+foot = [0.0, -0.0400, 0.1197]
+grip = 0.045
+hip_radius = 0.072
+
+[radius]
+torso = 0.10
+upper_arm = 0.045
+forearm = 0.033
+thigh = 0.070
+shank = 0.048
+head = 0.080

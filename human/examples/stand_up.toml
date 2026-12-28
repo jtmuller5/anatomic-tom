@@ -1,0 +1,44 @@
+name = "Get up from a chair"
+
+[[box]]
+name = "seat"
+centre = [0, 0.185, -0.48]
+size = [0.44, 0.37, 0.38]
+
+[[pose]]
+at = 0.0
+name = "sitting"
+hips = { on = "seat", forward = -0.40 }
+arms = { raise = 35, elbow = 40 }
+rests = { seat = "thighs" }
+
+[[pose]]
+at = 0.4
+name = "ready"
+
+[[pose]]                    # the nose goes over the toes before the hips leave the seat
+at = 1.2
+name = "leaning"
+lean = 34
+neck = -30
+arms = { raise = 65, elbow = 15 }
+
+[[pose]]
+at = 1.75
+name = "off the seat"
+hips = { down = 0.26, forward = -0.22 }
+lean = 40
+balanced = true
+
+[[pose]]
+at = 2.9
+name = "standing"
+hips = { down = 0, forward = 0.03 }
+lean = 2
+neck = 0
+arms = { raise = 0, elbow = 12 }
+balanced = true
+
+[[pose]]
+at = 3.4
+name = "still"
